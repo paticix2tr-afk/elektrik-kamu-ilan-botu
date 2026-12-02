@@ -4,6 +4,7 @@ const storage = require('./storage');
 const { scrapeKariyerKapisi } = require('./scrapers/kariyerKapisi');
 const { scrapeKamuilan } = require('./scrapers/kamuilan');
 const { scrapeMemurlarNet } = require('./scrapers/memurlarNet');
+const { scrapeResmiGazete } = require('./scrapers/resmiGazete');
 const { evaluateJob } = require('./aiService');
 const { saveReports } = require('./reporter');
 
@@ -56,7 +57,7 @@ async function executeScanAndNotify(bot, requestedByChatId = null) {
   console.log('\n🔄 [Telegram Bot] Tarama süreci başlatıldı...');
 
   if (requestedByChatId) {
-    await bot.telegram.sendMessage(requestedByChatId, '🔍 <b>Kariyer Kapısı, Kamuilan ve Memurlar.net</b> taranıyor, ilanlar yapay zekaya gönderiliyor...', { parse_mode: 'HTML' });
+    await bot.telegram.sendMessage(requestedByChatId, '🔍 <b>Kariyer Kapısı, Kamuilan, Memurlar.net ve T.C. Resmî Gazete</b> taranıyor, ilanlar yapay zekaya gönderiliyor...', { parse_mode: 'HTML' });
   }
 
   try {
@@ -64,7 +65,8 @@ async function executeScanAndNotify(bot, requestedByChatId = null) {
     const kk = await scrapeKariyerKapisi();
     const kamu = await scrapeKamuilan();
     const mem = await scrapeMemurlarNet();
-    rawJobs.push(...kk, ...kamu, ...mem);
+    const rg = await scrapeResmiGazete(3);
+    rawJobs.push(...kk, ...kamu, ...mem, ...rg);
 
     const subscribers = storage.getSubscribers();
     const newlyMatchedJobs = [];

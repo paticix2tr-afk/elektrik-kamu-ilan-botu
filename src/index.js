@@ -1,6 +1,7 @@
 const { scrapeKariyerKapisi } = require('./scrapers/kariyerKapisi');
 const { scrapeKamuilan } = require('./scrapers/kamuilan');
 const { scrapeMemurlarNet } = require('./scrapers/memurlarNet');
+const { scrapeResmiGazete } = require('./scrapers/resmiGazete');
 const { evaluateJob } = require('./aiService');
 const { addOrUpdateIlan, loadDatabase } = require('./storage');
 const { saveReports } = require('./reporter');
@@ -11,7 +12,7 @@ async function runBot() {
   console.log('⚡ ELEKTRİK-ELEKTRONİK MÜHENDİSİ KAMU İLANLARI BOTU BAŞLATILDI');
   console.log('===============================================================');
   console.log(`🤖 AI Sağlayıcı: ${config.ai.provider.toUpperCase()} ${config.ai.geminiApiKey ? '(API Key Tanımlı)' : '(Ücretsiz Kural/Ön Analiz Modunda)'}`);
-  console.log('📌 Hedef Siteler: Kariyer Kapısı, Kamuilan SBB, Memurlar.net');
+  console.log('📌 Hedef Siteler: Kariyer Kapısı, Kamuilan SBB, Memurlar.net, T.C. Resmî Gazete');
   console.log('---------------------------------------------------------------');
 
   const args = process.argv.slice(2);
@@ -33,6 +34,11 @@ async function runBot() {
   if (!sourceFilter || sourceFilter === 'memurlar') {
     const mem = await scrapeMemurlarNet();
     rawJobs.push(...mem);
+  }
+
+  if (!sourceFilter || sourceFilter === 'resmigazete') {
+    const rg = await scrapeResmiGazete(3);
+    rawJobs.push(...rg);
   }
 
   console.log(`\n📊 Toplam ${rawJobs.length} potansiyel ilan analiz havuzuna alındı.`);

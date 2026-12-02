@@ -3,6 +3,7 @@ const storage = require('./storage');
 const { scrapeKariyerKapisi } = require('./scrapers/kariyerKapisi');
 const { scrapeKamuilan } = require('./scrapers/kamuilan');
 const { scrapeMemurlarNet } = require('./scrapers/memurlarNet');
+const { scrapeResmiGazete } = require('./scrapers/resmiGazete');
 const { evaluateJob } = require('./aiService');
 const { saveReports } = require('./reporter');
 
@@ -72,7 +73,8 @@ async function runCronScan() {
   const kk = await scrapeKariyerKapisi();
   const kamu = await scrapeKamuilan();
   const mem = await scrapeMemurlarNet();
-  rawJobs.push(...kk, ...kamu, ...mem);
+  const rg = await scrapeResmiGazete(3);
+  rawJobs.push(...kk, ...kamu, ...mem, ...rg);
 
   console.log(`📊 Toplam ${rawJobs.length} potansiyel ilan analiz ediliyor...`);
 
