@@ -943,6 +943,21 @@
       "applied": false,
       "lastNotifiedDate": null,
       "createdAt": "2026-12-02T23:01:32.077Z"
+    },
+    {
+      "id": "5204394626_df20fa6157",
+      "shortId": "df20fa6157",
+      "chatId": "5204394626",
+      "jobId": "rg_20261203_tobb",
+      "kurumAdi": "TOBB Ekonomi ve Teknoloji Üniversitesi Rektörlüğü",
+      "pozisyonAdi": "Profesör (Elektrik-Elektronik Mühendisliği)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-15.pdf",
+      "basvuruTarihleri": "03.12.2026 - 18.12.2026",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-18",
+      "applied": false,
+      "lastNotifiedDate": null,
+      "createdAt": "2026-12-02T23:10:31.015Z"
     }
   ]
 }
