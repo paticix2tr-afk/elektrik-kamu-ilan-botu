@@ -1,16 +1,15 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 02.12.2026 23:46:34  
-> **Taranan Toplam Aday İlan:** undefined  
-> **Başvurulabilecek Uygun İlan:** 7  
+> **Son Güncelleme:** 02.12.2026 23:51:43  
+> **Taranan Toplam Aday İlan:** 31  
+> **Başvurulabilecek Uygun İlan:** 6  
 
 ## 📋 Hızlı Bakış Tablosu
 
 | Kurum | Pozisyon | Kontenjan | KPSS Şartı | Son Başvuru | Bağlantı |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Gelir İdaresi Başkanlığı 40 Devlet Gelir Uzman Yardımcısı Alacak** | Mühendislik / Uzmanlık Pozisyonu | İlan detayından bakınız | İlan metninde kontrol edilmeli | 29 ocak - 3 şubat | [İlana Git](https://ilan.memurlar.net/ilan/87127/gelir-idaresi-baskanligi-40-devlet-gelir-uzman-yardimcisi-alacak.html) |
-| **Rekabet Kurumu 55 uzman yardımcısı alacak: Başvuru 7 Aralık'ta** | Mühendislik / Uzmanlık Pozisyonu | İlan detayından bakınız | İlan metninde kontrol edilmeli | Detay linkinde belirtilmektedir | [İlana Git](https://ilan.memurlar.net/ilan/87081/rekabet-kurumu-55-uzman-yardimcisi-alacak-basvuru-7-aralik-ta.html) |
-| **DİCLE KALKINMA AJANSI 4 SÖZLEŞMELİ UZMAN PERSONEL ALACAK4 Aralık** | Elektrik / Elektronik / EEM Mühendisi / Uzman Yrd. | İlan detayından bakınız | KPSSP3 en az 55 puan | 4 aralık - 18 aralık | [İlana Git](https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=sO04TZF7xOm641lexhJFISaU5sKRsW36Wu0dtK9kHMCl%2b0CzD2aP7aoGxvv%2f2I8Oknj9Om4b0Y40exEuWSza8vZbiMZGL9QcvdUPPdFaI2LuNXqYZw7Kry2Kk0hjZgkb) |
+| **Dicle Kalkınma Ajansı** | Uzman Personel | 4 | İlgili puan türlerinden en az 80 puan | 4 Aralık 2026 - 18 Aralık 2026 | [İlana Git](https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=b5qEl8hGdgu0Ysc4xLM5%2fLW8yFwRka2fk4koyWi3qJOihPWyQ6uzYXWi4UnSs9LwChtmVzuU4676KmdR1oXVONdJpxDF9igpMaqkS6YQtXMoOy5R6F7b%2bojwE6URNF5r) |
+| **Dicle Kalkınma Ajansı (DİKA)** | Uzman Personel | 4 (Genel toplam, mühendislik branşları için özel kontenjan dağılımı metinde tablo 1'e atıfta bulunulmuş olup ilgili mühendislikler için ortak havuzdadır) | İlgili puan türlerinden en az 80 puan almış olmak | 4 Aralık 2026 - 18 Aralık 2026 | [İlana Git](https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Tfi7nIbnj%2fQ8b4L0Z%2bHrdArxL8oAcJBDk87uVXIODDShZ2ZxyTnN5KxChniNenpPS4Sh2Y8QCaL87hbCl8Mw5W5oJcaAAuO6Toxd9XLSnqNTVPExhhMRBqkq7Q5BX1ox) |
 | **Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı** | Alan Uzmanı | 11 | KPSS şartı aranmamaktadır | 02/12/2026 - 25/12/2026 (Saat 18.00'e kadar) | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-16.pdf) |
 | **Yalova Üniversitesi Rektörlüğü** | Araştırma Görevlisi | 1 | ALES'ten en az 70 puan (Merkezi sınav) | 02.12.2026 - 16.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-19.pdf) |
 | **Nuh Naci Yazgan Üniversitesi Rektörlüğü** | Öğretim Görevlisi (Elektrik) | 1 | ALES'ten en az 70 puan almış olmak (Merkezi sınav olarak ALES aranmaktadır) | 30.11.2026 - 14.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261130-4-4.pdf) |
@@ -20,61 +19,43 @@
 
 ## 🔍 Detaylı İlan ve Başvuru Şartları Analizi
 
-### 1. Gelir İdaresi Başkanlığı 40 Devlet Gelir Uzman Yardımcısı Alacak
+### 1. Dicle Kalkınma Ajansı
 
-- **Pozisyon:** Mühendislik / Uzmanlık Pozisyonu
-- **Kaynak:** Memurlar.Net (ilan.memurlar.net)
-- **Kontenjan:** İlan detayından bakınız
-- **KPSS Şartı:** İlan metninde kontrol edilmeli
-- **Yaş Sınırı:** 35 yaşını doldurmamış olmak
-- **Yabancı Dil:** Yabancı dil şartı aranmamaktadır
-- **Özel Şartlar / Tecrübe:** Özel şartlar ilan kılavuzundadır
-- **Başvuru Tarihleri:** 29 ocak - 3 şubat
-- **Başvuru Yeri / Şekli:** Kariyer Kapısı veya Kurum Web Sitesi
-- **Yapay Zeka Uygunluk Değerlendirmesi:** İlan metninde Elektrik/Elektronik/Haberleşme Mühendisliği veya ilgili lisans kadroları tespit edildi.
-- **Önemli Notlar:** Kural tabanlı ön değerlendirme yapıldı. Kesin başvuru kılavuzunu inceleyiniz.
-
-👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://ilan.memurlar.net/ilan/87127/gelir-idaresi-baskanligi-40-devlet-gelir-uzman-yardimcisi-alacak.html)**
-
----
-
-### 2. Rekabet Kurumu 55 uzman yardımcısı alacak: Başvuru 7 Aralık'ta
-
-- **Pozisyon:** Mühendislik / Uzmanlık Pozisyonu
-- **Kaynak:** Memurlar.Net (ilan.memurlar.net)
-- **Kontenjan:** İlan detayından bakınız
-- **KPSS Şartı:** İlan metninde kontrol edilmeli
-- **Yaş Sınırı:** 35 yaşını doldurmamış olmak
-- **Yabancı Dil:** Yabancı dil şartı aranmamaktadır
-- **Özel Şartlar / Tecrübe:** Özel şartlar ilan kılavuzundadır
-- **Başvuru Tarihleri:** Detay linkinde belirtilmektedir
-- **Başvuru Yeri / Şekli:** Kariyer Kapısı veya Kurum Web Sitesi
-- **Yapay Zeka Uygunluk Değerlendirmesi:** İlan metninde Elektrik/Elektronik/Haberleşme Mühendisliği veya ilgili lisans kadroları tespit edildi.
-- **Önemli Notlar:** Kural tabanlı ön değerlendirme yapıldı. Kesin başvuru kılavuzunu inceleyiniz.
-
-👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://ilan.memurlar.net/ilan/87081/rekabet-kurumu-55-uzman-yardimcisi-alacak-basvuru-7-aralik-ta.html)**
-
----
-
-### 3. DİCLE KALKINMA AJANSI 4 SÖZLEŞMELİ UZMAN PERSONEL ALACAK4 Aralık
-
-- **Pozisyon:** Elektrik / Elektronik / EEM Mühendisi / Uzman Yrd.
+- **Pozisyon:** Uzman Personel
 - **Kaynak:** Kamuilan (sbb.gov.tr)
-- **Kontenjan:** İlan detayından bakınız
-- **KPSS Şartı:** KPSSP3 en az 55 puan
-- **Yaş Sınırı:** 35 yaş (Genel memur kuralı)
-- **Yabancı Dil:** Yabancı dil (YDS) şartı aranabilir
-- **Özel Şartlar / Tecrübe:** Özel şartlar ilan kılavuzundadır
-- **Başvuru Tarihleri:** 4 aralık - 18 aralık
-- **Başvuru Yeri / Şekli:** Kariyer Kapısı veya Kurum Web Sitesi
-- **Yapay Zeka Uygunluk Değerlendirmesi:** İlan metninde Elektrik/Elektronik/Haberleşme Mühendisliği veya ilgili lisans kadroları tespit edildi.
-- **Önemli Notlar:** Kural tabanlı ön değerlendirme yapıldı. Kesin başvuru kılavuzunu inceleyiniz.
+- **Kontenjan:** 4
+- **KPSS Şartı:** İlgili puan türlerinden en az 80 puan
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** YDS veya e-YDS İngilizce dilinden son 5 yıl içerisinde en az 70 puan
+- **Özel Şartlar / Tecrübe:** En az dört yıllık lisans eğitimi veren ilgili bölümlerden mezun olmak
+- **Başvuru Tarihleri:** 4 Aralık 2026 - 18 Aralık 2026
+- **Başvuru Yeri / Şekli:** https://kariyerkapisi.gov.tr
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanın Tablo 1 - Uzman Personel Alımı Yapılacak Bölümler kısmında 'Elektrik Mühendisliği' ve 'Elektrik Elektronik Mühendisliği' lisans programları açıkça belirtilmiştir.
+- **Önemli Notlar:** Başvurular sadece elektronik ortamda Kariyer Kapısı üzerinden alınacaktır. Adaylar arasından puan sıralamasına göre istihdam edilecek personel sayısının 5 katı aday sözlü yarışma sınavına (mülakata) çağrılacaktır.
 
-👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=sO04TZF7xOm641lexhJFISaU5sKRsW36Wu0dtK9kHMCl%2b0CzD2aP7aoGxvv%2f2I8Oknj9Om4b0Y40exEuWSza8vZbiMZGL9QcvdUPPdFaI2LuNXqYZw7Kry2Kk0hjZgkb)**
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=b5qEl8hGdgu0Ysc4xLM5%2fLW8yFwRka2fk4koyWi3qJOihPWyQ6uzYXWi4UnSs9LwChtmVzuU4676KmdR1oXVONdJpxDF9igpMaqkS6YQtXMoOy5R6F7b%2bojwE6URNF5r)**
 
 ---
 
-### 4. Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı
+### 2. Dicle Kalkınma Ajansı (DİKA)
+
+- **Pozisyon:** Uzman Personel
+- **Kaynak:** Kamuilan (sbb.gov.tr)
+- **Kontenjan:** 4 (Genel toplam, mühendislik branşları için özel kontenjan dağılımı metinde tablo 1'e atıfta bulunulmuş olup ilgili mühendislikler için ortak havuzdadır)
+- **KPSS Şartı:** İlgili puan türlerinden en az 80 puan almış olmak
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** YDS veya e-YDS İngilizce dilinden son 5 yıl içerisinde en az 70 puan (C düzeyi) almış olmak
+- **Özel Şartlar / Tecrübe:** En az dört yıllık lisans eğitimi veren ilgili mühendislik fakültelerinden mezun olmak. Tercih nedenleri arasında bölgesel kalkınma, proje hazırlama, enerji politikaları/yenilenebilir enerji vb. alanlarda çalışma deneyimi veya yüksek lisans/doktora yer almaktadır.
+- **Başvuru Tarihleri:** 4 Aralık 2026 - 18 Aralık 2026
+- **Başvuru Yeri / Şekli:** https://kariyerkapisi.gov.tr
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanda Uzman Personel alımı yapılacak bölümler arasında Elektrik Mühendisliği ve Elektrik Elektronik Mühendisliği açıkça yer almaktadır.
+- **Önemli Notlar:** Başvurular sadece Kariyer Kapısı üzerinden elektronik ortamda alınacaktır. KPSS ve YDS şartını sağlayan adaylardan, alım yapılacak sayının 5 katı aday sözlü yarışma sınavına (mülakata) çağrılacaktır.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Tfi7nIbnj%2fQ8b4L0Z%2bHrdArxL8oAcJBDk87uVXIODDShZ2ZxyTnN5KxChniNenpPS4Sh2Y8QCaL87hbCl8Mw5W5oJcaAAuO6Toxd9XLSnqNTVPExhhMRBqkq7Q5BX1ox)**
+
+---
+
+### 3. Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı
 
 - **Pozisyon:** Alan Uzmanı
 - **Kaynak:** T.C. Resmî Gazete
@@ -92,7 +73,7 @@
 
 ---
 
-### 5. Yalova Üniversitesi Rektörlüğü
+### 4. Yalova Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Araştırma Görevlisi
 - **Kaynak:** T.C. Resmî Gazete
@@ -110,7 +91,7 @@
 
 ---
 
-### 6. Nuh Naci Yazgan Üniversitesi Rektörlüğü
+### 5. Nuh Naci Yazgan Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Öğretim Görevlisi (Elektrik)
 - **Kaynak:** T.C. Resmî Gazete
@@ -128,7 +109,7 @@
 
 ---
 
-### 7. Türk-Alman Üniversitesi Rektörlüğü
+### 6. Türk-Alman Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Sözleşmeli Bilişim Personeli (Kıdemli Ağ ve Güvenlik Uzmanı, Kıdemli Yazılım Geliştirme Uzmanı, Yazılım Geliştirme Uzmanı)
 - **Kaynak:** T.C. Resmî Gazete
