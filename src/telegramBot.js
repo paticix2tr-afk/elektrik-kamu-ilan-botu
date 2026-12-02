@@ -95,22 +95,20 @@ function formatJobDetail(job) {
          `⏳ <b>Son Başvuru:</b> <b>${basvuruTarihleri}</b>\n` +
          `📍 <b>Başvuru Kanalı:</b> ${basvuruYeri}\n` +
          `🌐 <b>Kaynak:</b> ${escapeHtml(job.source)}\n` +
+         (job.link ? `🔗 <b>Resmî Belge:</b> <a href="${job.link}">${job.link.endsWith('.pdf') ? '📄 Resmî PDF İlan Belgesi' : '🌐 Resmî İlan Sayfası'}</a>\n` : '') +
          `${aciklama}${notlar}\n`;
 }
 
 function buildJobDetailButtons(job) {
   const keyboard = [];
+  const isPdf = job.link && job.link.endsWith('.pdf');
+  const label = isPdf ? '📄 Resmî PDF Belgesini Aç' : '🌐 Resmî İlana / Başvuruya Git';
 
   if (job.link) {
-    keyboard.push([Markup.button.url('👉 Resmî İlana / Başvuruya Git', job.link)]);
+    keyboard.push([Markup.button.url(label, job.link)]);
   }
 
-  const actionRow = [];
-  if (job.link && (job.link.includes('.pdf') || job.source.includes('Resmî') || job.source.includes('Kamuilan'))) {
-    actionRow.push(Markup.button.callback('📥 PDF İndir', `pdf_${job.id}`));
-  }
-  actionRow.push(Markup.button.callback('🔙 İlan Listesine Dön', 'action_back_to_list'));
-  keyboard.push(actionRow);
+  keyboard.push([Markup.button.callback('🔙 İlan Listesine Dön', 'action_back_to_list')]);
 
   return Markup.inlineKeyboard(keyboard);
 }
@@ -445,61 +443,22 @@ function initBotHandlers(bot) {
     }
   });
 
-  // PDF gönderme
+  // PDF / Resmî Belge Linki
   bot.action(/^pdf_(.+)$/, async (ctx) => {
     const jobId = ctx.match[1];
-    await ctx.answerCbQuery('📄 PDF hazırlanıyor...');
+    await ctx.answerCbQuery();
 
     const db = storage.loadDatabase();
     const job = (db.ilanlar || []).find(i => i.id === jobId);
 
-    if (!job) {
-      return ctx.replyWithHTML('❌ İlan bilgisine ulaşılamadı.');
+    if (!job || !job.link) {
+      return ctx.replyWithHTML('❌ İlan bağlantısına ulaşılamadı.');
     }
 
-    try {
-      const cleanName = (job.aiResult?.kurumAdi || job.title)
-        .replace(/[^a-zA-Z0-9ğüşıöçĞÜŞİÖÇ\s]/g, '')
-        .trim()
-        .slice(0, 35);
-      const fileName = `${cleanName}.pdf`;
-
-      if (job.link && job.link.endsWith('.pdf')) {
-        await ctx.replyWithDocument(
-          { url: job.link, filename: fileName },
-          { caption: `📄 <b>${escapeHtml(job.title)}</b>\nT.C. Resmî Gazete İlan Belgesi`, parse_mode: 'HTML' }
-        );
-      } else if (job.source.includes('Kamuilan')) {
-        const homeRes = await fetch('https://kamuilan.sbb.gov.tr/', {
-          headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)' }
-        });
-        const rawCookie = homeRes.headers.get('set-cookie');
-        const sessionCookie = rawCookie ? rawCookie.split(';')[0] : '';
-
-        const pdfRes = await fetch(job.link, {
-          headers: {
-            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)',
-            'Referer': 'https://kamuilan.sbb.gov.tr/',
-            'Cookie': sessionCookie
-          }
-        });
-
-        if (pdfRes.ok) {
-          const buf = Buffer.from(await pdfRes.arrayBuffer());
-          await ctx.replyWithDocument(
-            { source: buf, filename: fileName },
-            { caption: `📄 <b>${escapeHtml(job.title)}</b>\nKamuilan SBB Resmî Başvuru Belgesi`, parse_mode: 'HTML' }
-          );
-        } else {
-          await ctx.replyWithHTML(`⚠️ PDF doğrudan indirilemedi:\n👉 <a href="${job.link}">İlan Kılavuzunu Aç</a>`);
-        }
-      } else {
-        await ctx.replyWithHTML(`📄 Bu ilan web sayfası olarak yayımlanmıştır:\n👉 <a href="${job.link}">İlan Detayını Görüntüle</a>`);
-      }
-    } catch (err) {
-      console.error('PDF gönderme hatası:', err.message);
-      await ctx.replyWithHTML(`⚠️ PDF gönderilemedi:\n👉 <a href="${job.link}">İlan Belgesini Aç</a>`);
-    }
+    await ctx.replyWithHTML(
+      `📄 <b>Resmî Belge / İlan Bağlantısı:</b>\n\n👉 <a href="${job.link}">Resmî Belgeyi Açmak İçin Tıklayınız</a>\n\n<i>Belge doğrudan resmî sunucudan tarayıcınızda açılacaktır.</i>`,
+      { disable_web_page_preview: false }
+    );
   });
 
   // /durum
