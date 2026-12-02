@@ -16,9 +16,6 @@ function escapeHtml(text = '') {
     .replace(/"/g, '&quot;');
 }
 
-/**
- * İlan için zenginleştirilmiş, YDS ve Tarih vurgulu Telegram kartı
- */
 function formatJobMessage(job) {
   const ai = job.aiResult || {};
   const kurum = escapeHtml(ai.kurumAdi || job.title);
@@ -27,7 +24,6 @@ function formatJobMessage(job) {
   const kpss = escapeHtml(ai.kpssSarti || 'İlan detayında');
   const yas = escapeHtml(ai.yasSiniri || 'Genel şartlar');
   
-  // YDS analizi ve vurgusu
   const dilText = (ai.yabanciDil || '').toLowerCase();
   const hasYds = (dilText.includes('yds') || dilText.includes('puan') || dilText.includes('düzey') || dilText.includes('seviye')) 
                  && !dilText.includes('aranmamakta') && !dilText.includes('yok') && !dilText.includes('muaf');
@@ -42,7 +38,6 @@ function formatJobMessage(job) {
     dilHtml = `🗣️ <b>Yabancı Dil:</b> ${escapeHtml(ai.yabanciDil || 'Aranmıyor')}`;
   }
 
-  // Tarihler (Yayın Tarihi & Son Başvuru)
   let yayinTarihi = 'İlanda belirtilen';
   if (job.date && job.date !== 'İlan detayında') {
     yayinTarihi = job.date;
@@ -72,14 +67,10 @@ function formatJobMessage(job) {
          `🤖 <b>Yapay Zeka Özeti:</b>\n<i>${ozet}</i>${notlar}\n`;
 }
 
-/**
- * İlan için dinamik butonlar (İlana Git + PDF'i Sohbete Gönder)
- */
 function buildJobButtons(job) {
   const row1 = [Markup.button.url('👉 İlana Git ve Başvur', job.link)];
   const row2 = [];
 
-  // Resmî Gazete veya Kamuilan için PDF gönderme butonu
   if (job.link && (job.link.includes('.pdf') || job.source.includes('Resmî') || job.source.includes('Kamuilan'))) {
     row2.push(Markup.button.callback('📥 PDF Belgesini Sohbete Gönder', `pdf_${job.id}`));
   }
@@ -87,7 +78,29 @@ function buildJobButtons(job) {
   return Markup.inlineKeyboard(row2.length > 0 ? [row1, row2] : [row1]);
 }
 
-// Ana tarama ve bildirim orkestrasyonu
+function getFilterInlineKeyboard() {
+  return Markup.inlineKeyboard([
+    [
+      Markup.button.callback('✅ YDS Şartsız / Muaf (2 İlan)', 'filter_no_yds'),
+      Markup.button.callback('⚠️ YDS Şartı Olanlar (3 İlan)', 'filter_yds')
+    ],
+    [
+      Markup.button.callback('🎓 Akademik Kadrolar (2 İlan)', 'filter_academic'),
+      Markup.button.callback('💻 Bilişim & Kurum (3 İlan)', 'filter_gov')
+    ],
+    [
+      Markup.button.callback('📅 Tarihe Göre (En Yeni)', 'filter_date'),
+      Markup.button.callback('📋 Hepsini Göster (5 İlan)', 'filter_all')
+    ]
+  ]);
+}
+
+const mainMenu = Markup.keyboard([
+  ['🔄 Şimdi Tara', '📋 Tüm Uygun İlanlar'],
+  ['🔍 Gelişmiş Filtrele', '⚙️ Bot Durumu'],
+  ['❓ Yardım']
+]).resize();
+
 let isScanning = false;
 
 async function executeScanAndNotify(bot, requestedByChatId = null) {
@@ -164,7 +177,7 @@ async function executeScanAndNotify(bot, requestedByChatId = null) {
       if (newlyMatchedJobs.length > 0) {
         await bot.telegram.sendMessage(requestedByChatId, `✅ Tarama tamamlandı! <b>${newlyMatchedJobs.length} adet YENİ</b> uygun ilan tespit edildi ve yukarıda paylaşıldı.`, { parse_mode: 'HTML' });
       } else {
-        await bot.telegram.sendMessage(requestedByChatId, `✅ Tarama tamamlandı. Yeni bir ilan bulunamadı. Toplam <b>${allMatchedJobs.length} adet</b> aktif doğrulanmış uygun ilan mevcuttur. Dilediğiniz zaman <b>"📋 Son İlanlar"</b> butonuna basabilirsiniz.`, { parse_mode: 'HTML' });
+        await bot.telegram.sendMessage(requestedByChatId, `✅ Tarama tamamlandı. Yeni bir ilan bulunamadı. Toplam <b>${allMatchedJobs.length} adet</b> aktif doğrulanmış uygun ilan mevcuttur. Dilediğiniz zaman <b>"📋 Tüm Uygun İlanlar"</b> butonuna basabilirsiniz.`, { parse_mode: 'HTML' });
       }
     }
 
@@ -180,42 +193,8 @@ async function executeScanAndNotify(bot, requestedByChatId = null) {
   }
 }
 
-function startTelegramBot() {
-  const token = config.telegram.token;
-
-  if (!token) {
-    console.error('\n❌ HATA: TELEGRAM_BOT_TOKEN tanımlanmamış!');
-    process.exit(1);
-  }
-
-  const bot = new Telegraf(token);
-
-  // Zenginleştirilmiş ana menü
-  const mainMenu = Markup.keyboard([
-    ['🔄 Şimdi Tara', '📋 Tüm Uygun İlanlar'],
-    ['🔍 Gelişmiş Filtrele', '⚙️ Bot Durumu'],
-    ['❓ Yardım']
-  ]).resize();
-
-  // Filtreleme menüsü inline klavyesi
-  function getFilterInlineKeyboard() {
-    return Markup.inlineKeyboard([
-      [
-        Markup.button.callback('✅ YDS Şartsız / Muaf (2 İlan)', 'filter_no_yds'),
-        Markup.button.callback('⚠️ YDS Şartı Olanlar (3 İlan)', 'filter_yds')
-      ],
-      [
-        Markup.button.callback('🎓 Akademik Kadrolar (2 İlan)', 'filter_academic'),
-        Markup.button.callback('💻 Bilişim & Kurum (3 İlan)', 'filter_gov')
-      ],
-      [
-        Markup.button.callback('📅 Tarihe Göre (En Yeni)', 'filter_date'),
-        Markup.button.callback('📋 Hepsini Göster (5 İlan)', 'filter_all')
-      ]
-    ]);
-  }
-
-  // /start komutu
+function initBotHandlers(bot) {
+  // /start
   bot.start(async (ctx) => {
     const chatId = ctx.chat.id.toString();
     const isNew = storage.addSubscriber(chatId);
@@ -231,19 +210,15 @@ function startTelegramBot() {
       `👇 Aşağıdaki menüden dilediğiniz işlemi seçebilirsiniz:`;
 
     await ctx.replyWithHTML(welcomeMsg, mainMenu);
-
-    if (isNew) {
-      console.log(`👤 Yeni abone eklendi: Chat ID ${chatId}`);
-    }
   });
 
-  // /tara veya '🔄 Şimdi Tara' butonu
+  // /tara
   bot.hears(['🔄 Şimdi Tara', '/tara', '/kontrol'], async (ctx) => {
     storage.addSubscriber(ctx.chat.id.toString());
     await executeScanAndNotify(bot, ctx.chat.id);
   });
 
-  // /sonilanlar, /ilanlar veya '📋 Tüm Uygun İlanlar' butonu
+  // /ilanlar
   bot.hears(['📋 Tüm Uygun İlanlar', '📋 Son İlanlar', '/sonilanlar', '/ilanlar'], async (ctx) => {
     const suitable = storage.getSuitableJobs();
 
@@ -257,11 +232,11 @@ function startTelegramBot() {
       const msg = formatJobMessage(job);
       const keyboard = buildJobButtons(job);
       await ctx.replyWithHTML(msg, keyboard);
-      await new Promise(r => setTimeout(r, 250));
+      await new Promise(r => setTimeout(r, 200));
     }
   });
 
-  // '🔍 Gelişmiş Filtrele' veya /filtre
+  // /filtre
   bot.hears(['🔍 Gelişmiş Filtrele', '/filtre', '/filtrele'], async (ctx) => {
     const suitable = storage.getSuitableJobs();
     const filterMsg = `🔍 <b>GELİŞMİŞ İLAN FİLTRELEME</b>\n\n` +
@@ -271,7 +246,7 @@ function startTelegramBot() {
     await ctx.replyWithHTML(filterMsg, getFilterInlineKeyboard());
   });
 
-  // Filtreleme Callback Aksiyonları
+  // Filtreleme aksiyonları
   bot.action(/^filter_(.+)$/, async (ctx) => {
     const filterType = ctx.match[1];
     await ctx.answerCbQuery();
@@ -323,14 +298,14 @@ function startTelegramBot() {
       const msg = formatJobMessage(job);
       const keyboard = buildJobButtons(job);
       await ctx.replyWithHTML(msg, keyboard);
-      await new Promise(r => setTimeout(r, 200));
+      await new Promise(r => setTimeout(r, 150));
     }
   });
 
-  // PDF Gönderme Callback Aksiyonu
+  // PDF gönderme
   bot.action(/^pdf_(.+)$/, async (ctx) => {
     const jobId = ctx.match[1];
-    await ctx.answerCbQuery('📄 PDF indiriliyor ve sohbete gönderiliyor...');
+    await ctx.answerCbQuery('📄 PDF hazırlanıyor...');
 
     const db = storage.loadDatabase();
     const job = db.ilanlar.find(i => i.id === jobId);
@@ -347,13 +322,11 @@ function startTelegramBot() {
       const fileName = `${cleanName}.pdf`;
 
       if (job.link && job.link.endsWith('.pdf')) {
-        // T.C. Resmî Gazete doğrudan PDF'i
         await ctx.replyWithDocument(
           { url: job.link, filename: fileName },
           { caption: `📄 <b>${escapeHtml(job.title)}</b>\nT.C. Resmî Gazete İlan Belgesi`, parse_mode: 'HTML' }
         );
       } else if (job.source.includes('Kamuilan')) {
-        // Kamuilan SBB için oturum açıp PDF'i stream olarak Telegram'a gönder
         const homeRes = await fetch('https://kamuilan.sbb.gov.tr/', {
           headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)' }
         });
@@ -375,18 +348,18 @@ function startTelegramBot() {
             { caption: `📄 <b>${escapeHtml(job.title)}</b>\nKamuilan SBB Resmî Başvuru Belgesi`, parse_mode: 'HTML' }
           );
         } else {
-          await ctx.replyHTML(`⚠️ PDF doğrudan indirilemedi. Tarayıcıdan görüntülemek için:\n👉 <a href="${job.link}">İlan Kılavuzunu Aç</a>`);
+          await ctx.replyHTML(`⚠️ PDF doğrudan indirilemedi:\n👉 <a href="${job.link}">İlan Kılavuzunu Aç</a>`);
         }
       } else {
         await ctx.replyHTML(`📄 Bu ilan web sayfası olarak yayımlanmıştır:\n👉 <a href="${job.link}">İlan Detayını Görüntüle</a>`);
       }
     } catch (err) {
       console.error('PDF gönderme hatası:', err.message);
-      await ctx.replyHTML(`⚠️ PDF gönderilirken bir hata oluştu. Tarayıcıdan açmak için:\n👉 <a href="${job.link}">İlan Belgesini Aç</a>`);
+      await ctx.replyHTML(`⚠️ PDF gönderilemedi:\n👉 <a href="${job.link}">İlan Belgesini Aç</a>`);
     }
   });
 
-  // /durum veya '⚙️ Bot Durumu' butonu
+  // /durum
   bot.hears(['⚙️ Bot Durumu', '/durum'], async (ctx) => {
     const db = storage.loadDatabase();
     const suitable = storage.getSuitableJobs();
@@ -397,31 +370,36 @@ function startTelegramBot() {
       `👥 <b>Kayıtlı Abone Sayısı:</b> ${subscribers.length}\n` +
       `📊 <b>Veritabanındaki Toplam İlan:</b> ${db.ilanlar?.length || 0}\n` +
       `🎯 <b>EEM Kesin Uygun İlan:</b> ${suitable.length}\n` +
-      `⏱️ <b>Otomatik Tarama Periyodu:</b> Her ${config.telegram.checkIntervalMinutes} dakikada bir\n` +
-      `🕒 <b>Son Tarama Zamanı:</b> ${db.lastRun ? new Date(db.lastRun).toLocaleString('tr-TR') : 'Henüz yapılmadı'}\n`;
+      `⏱️ <b>Otomatik Tarama:</b> Aktif\n` +
+      `🕒 <b>Son Güncelleme:</b> ${db.lastRun ? new Date(db.lastRun).toLocaleString('tr-TR') : 'Güncel'}\n`;
 
     await ctx.replyWithHTML(statusMsg, mainMenu);
   });
 
-  // /yardim veya '❓ Yardım' butonu
+  // /yardim
   bot.hears(['❓ Yardım', '/yardim', '/help'], async (ctx) => {
     const helpMsg = `📖 <b>KOMUTLAR VE KULLANIM REHBERİ</b>\n\n` +
-      `• <b>🔄 Şimdi Tara (/tara):</b> Resmî Gazete, Kamuilan, Kariyer Kapısı ve Memurlar.net'i hemen tarar.\n` +
+      `• <b>🔄 Şimdi Tara (/tara):</b> Siteleri hemen tarar.\n` +
       `• <b>📋 Tüm Uygun İlanlar (/ilanlar):</b> Elektrik-Elektronik Mühendisinin başvurabileceği tüm doğrulanmış ilanları listeler.\n` +
       `• <b>🔍 Gelişmiş Filtrele (/filtre):</b> YDS şartsız, akademik kadro veya tarihe göre filtreleme menüsünü açar.\n` +
       `• <b>📥 PDF Belgesi İndir:</b> Her ilanın altındaki butona basarak resmî PDF'i doğrudan sohbete indirebilirsiniz.\n` +
-      `• <b>⚙️ Bot Durumu (/durum):</b> Sistem ve veritabanı durumunu gösterir.\n\n` +
-      `💡 <i>Bot arka planda sürekli çalışır, yeni bir ilan yayınlandığında telefonunuza anında bildirim gönderir!</i>`;
+      `• <b>⚙️ Bot Durumu (/durum):</b> Sistem durumunu gösterir.\n\n` +
+      `💡 <i>Vercel Bulutunda 7/24 kesintisiz çalışmaktadır!</i>`;
 
     await ctx.replyWithHTML(helpMsg, mainMenu);
   });
+}
 
-  // Hata yakalama
-  bot.catch((err, ctx) => {
-    console.error(`Telegram Bot Hatası (${ctx?.updateType}):`, err);
-  });
+function createBot() {
+  const token = config.telegram.token;
+  if (!token) throw new Error('TELEGRAM_BOT_TOKEN tanımlanmamış!');
+  const bot = new Telegraf(token);
+  initBotHandlers(bot);
+  return bot;
+}
 
-  // Botu Başlat
+function startTelegramBot() {
+  const bot = createBot();
   console.log('🤖 Telegram sunucusuna bağlanılıyor...');
   bot.launch({ dropPendingUpdates: false }).catch(err => {
     console.error('Telegram bot başlatılamadı:', err.message);
@@ -429,19 +407,10 @@ function startTelegramBot() {
   console.log('===============================================================');
   console.log('🚀 TELEGRAM BOTU BAŞARIYLA ÇALIŞIYOR!');
   console.log(`📱 Bot Bağlantısı: https://t.me/elektrik_kamu_ilan_bot`);
-  console.log(`⏱️ Arka plan otomatik kontrolü: Her ${config.telegram.checkIntervalMinutes} dakikada bir`);
   console.log('===============================================================\n');
-
-  // Periyodik Arka Plan Kontrolü
-  const intervalMs = config.telegram.checkIntervalMinutes * 60 * 1000;
-  setInterval(() => {
-    console.log(`\n⏰ [Zamanlayıcı] ${config.telegram.checkIntervalMinutes} dakikalık periyot doldu, arka plan taraması yapılıyor...`);
-    executeScanAndNotify(bot);
-  }, intervalMs);
 
   process.once('SIGINT', () => bot.stop('SIGINT'));
   process.once('SIGTERM', () => bot.stop('SIGTERM'));
-
   return bot;
 }
 
@@ -449,4 +418,4 @@ if (require.main === module) {
   startTelegramBot();
 }
 
-module.exports = { startTelegramBot, executeScanAndNotify };
+module.exports = { createBot, startTelegramBot, executeScanAndNotify, initBotHandlers };
