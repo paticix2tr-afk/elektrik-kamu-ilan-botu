@@ -20,6 +20,25 @@ async function syncRemoteDatabase() {
     return cachedRemoteDb;
   }
   try {
+    const pat = process.env.GITHUB_PAT || process.env.GH_TOKEN;
+    if (pat) {
+      const res = await fetch('https://api.github.com/repos/paticix2tr-afk/elektrik-kamu-ilan-botu/contents/ilanlar.json', {
+        headers: {
+          'Authorization': `token ${pat}`,
+          'Accept': 'application/vnd.github.v3.raw',
+          'User-Agent': 'Node-Bot'
+        }
+      });
+      if (res.ok) {
+        const data = await res.json();
+        if (data && Array.isArray(data.ilanlar) && data.ilanlar.length > 0) {
+          cachedRemoteDb = data;
+          lastRemoteFetch = now;
+          return cachedRemoteDb;
+        }
+      }
+    }
+
     const res = await fetch('https://raw.githubusercontent.com/paticix2tr-afk/elektrik-kamu-ilan-botu/main/ilanlar.json');
     if (res.ok) {
       const data = await res.json();
@@ -30,7 +49,7 @@ async function syncRemoteDatabase() {
       }
     }
   } catch (e) {
-    console.warn('GitHub raw senkronizasyon uyarısı:', e.message);
+    console.warn('GitHub senkronizasyon uyarısı:', e.message);
   }
   return cachedRemoteDb || defaultData;
 }
