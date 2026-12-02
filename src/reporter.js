@@ -228,18 +228,22 @@ function generateHtmlReport(matchedJobs, allCount) {
 }
 
 function saveReports(matchedJobs, allCount) {
-  const mdContent = generateMarkdownReport(matchedJobs, allCount);
-  const htmlContent = generateHtmlReport(matchedJobs, allCount);
+  try {
+    const mdContent = generateMarkdownReport(matchedJobs, allCount);
+    const htmlContent = generateHtmlReport(matchedJobs, allCount);
 
-  const mdPath = path.resolve(__dirname, '..', config.paths.reportMd);
-  const htmlPath = path.resolve(__dirname, '..', config.paths.reportHtml);
+    const mdPath = path.resolve(__dirname, '..', config.paths.reportMd);
+    const htmlPath = path.resolve(__dirname, '..', config.paths.reportHtml);
 
-  fs.writeFileSync(mdPath, mdContent, 'utf8');
-  fs.writeFileSync(htmlPath, htmlContent, 'utf8');
+    fs.writeFileSync(mdPath, mdContent, 'utf8');
+    fs.writeFileSync(htmlPath, htmlContent, 'utf8');
 
-  console.log(`\n📄 [Raporlar Oluşturuldu]:`);
-  console.log(`   - Markdown Raporu: ${config.paths.reportMd}`);
-  console.log(`   - Web/HTML Paneli: ${config.paths.reportHtml}`);
+    console.log(`\n📄 [Raporlar Oluşturuldu]:`);
+    console.log(`   - Markdown Raporu: ${config.paths.reportMd}`);
+    console.log(`   - Web/HTML Paneli: ${config.paths.reportHtml}`);
+  } catch (err) {
+    console.warn('Rapor dosyaları diske yazılamadı (Salt okunur ortam):', err.message);
+  }
 }
 
 module.exports = {
