@@ -79,18 +79,34 @@ function buildJobButtons(job) {
 }
 
 function getFilterInlineKeyboard() {
+  const all = storage.getSuitableJobs();
+  const noYds = all.filter(j => {
+    const d = (j.aiResult?.yabanciDil || '').toLowerCase();
+    return d.includes('aranmamakta') || d.includes('yok') || d.includes('muaf') || d.includes('belge ibraz etmeyen');
+  }).length;
+  const yds = all.filter(j => {
+    const d = (j.aiResult?.yabanciDil || '').toLowerCase();
+    return (d.includes('yds') || d.includes('puan') || d.includes('düzey')) 
+           && !d.includes('aranmamakta') && !d.includes('yok') && !d.includes('muaf');
+  }).length;
+  const academic = all.filter(j => {
+    const p = (j.aiResult?.pozisyonAdi || j.title).toLowerCase();
+    return p.includes('araştırma') || p.includes('öğretim') || p.includes('görevlisi') || p.includes('prof') || p.includes('doçent');
+  }).length;
+  const gov = all.length - academic;
+
   return Markup.inlineKeyboard([
     [
-      Markup.button.callback('✅ YDS Şartsız / Muaf (2 İlan)', 'filter_no_yds'),
-      Markup.button.callback('⚠️ YDS Şartı Olanlar (3 İlan)', 'filter_yds')
+      Markup.button.callback(`✅ YDS Şartsız (${noYds})`, 'filter_no_yds'),
+      Markup.button.callback(`⚠️ YDS Şartlı (${yds})`, 'filter_yds')
     ],
     [
-      Markup.button.callback('🎓 Akademik Kadrolar (2 İlan)', 'filter_academic'),
-      Markup.button.callback('💻 Bilişim & Kurum (3 İlan)', 'filter_gov')
+      Markup.button.callback(`🎓 Akademik (${academic})`, 'filter_academic'),
+      Markup.button.callback(`💻 Kurum & Bilişim (${gov > 0 ? gov : 0})`, 'filter_gov')
     ],
     [
       Markup.button.callback('📅 Tarihe Göre (En Yeni)', 'filter_date'),
-      Markup.button.callback('📋 Hepsini Göster (5 İlan)', 'filter_all')
+      Markup.button.callback(`📋 Hepsini Göster (${all.length})`, 'filter_all')
     ]
   ]);
 }
@@ -243,6 +259,7 @@ function initBotHandlers(bot) {
   // /tara
   bot.hears(['🔄 Şimdi Tara', '/tara', '/kontrol'], async (ctx) => {
     storage.addSubscriber(ctx.chat.id.toString());
+    await storage.syncRemoteDatabase();
     const suitable = storage.getSuitableJobs();
 
     // Arka planda GitHub Actions bulut tarayıcısını tetikle
@@ -254,36 +271,43 @@ function initBotHandlers(bot) {
       `• 🏛️ <b>Kamuilan (Cumhurbaşkanlığı SBB)</b>\n` +
       `• 💼 <b>Kariyer Kapısı (CBİKO)</b>\n` +
       `• 📰 <b>Memurlar.net</b>\n\n` +
-      `⚡ <i>Bulut tarama motoru tüm siteleri tarayıp ilanları Gemini yapay zekası ile analiz ediyor. Yeni bir ilan tespit edildiğinde anında bildirim alacaksınız.</i>\n\n` +
-      `📊 <b>Mevcut Durum:</b>\n` +
-      `Sistemde şu an <b>${suitable.length} adet doğrulanmış güncel EEM ilanı</b> mevcuttur. Aşağıdaki butonlardan hemen inceleyebilirsiniz:`;
+      `⚡ <i>Bulut tarama motoru siteleri kontrol ediyor. Yeni bir ilan tespit edildiğinde anında bildirim alacaksınız.</i>\n\n` +
+      `📋 <b>Doğrulanmış Aktif İlanlar (${suitable.length} Adet):</b>`;
 
-    const scanKeyboard = Markup.inlineKeyboard([
-      [Markup.button.callback('📋 Mevcut İlanları Listele', 'action_list_all')],
-      [Markup.button.callback('🔍 Gelişmiş Filtrele', 'action_open_filter')]
-    ]);
+    await ctx.replyWithHTML(scanMsg);
 
-    await ctx.replyWithHTML(scanMsg, scanKeyboard);
+    if (suitable.length > 0) {
+      for (const job of suitable) {
+        const msg = formatJobMessage(job);
+        const keyboard = buildJobButtons(job);
+        await ctx.replyWithHTML(msg, keyboard);
+        await new Promise(r => setTimeout(r, 100));
+      }
+    } else {
+      await ctx.replyWithHTML('ℹ️ Sistemde şu anda uygun ilan bulunmuyor. Yeni bir ilan açıldığında bildirim alacaksınız.');
+    }
   });
 
   // Hızlı Aksiyonlar (Inline Butonlar)
   bot.action('action_list_all', async (ctx) => {
     await ctx.answerCbQuery();
+    await storage.syncRemoteDatabase();
     const suitable = storage.getSuitableJobs();
     if (suitable.length === 0) {
       return ctx.replyWithHTML('ℹ️ Sistemde kayıtlı uygun ilan bulunmuyor.');
     }
     await ctx.replyWithHTML(`📋 <b>Sistemde Kayıtlı ${suitable.length} Doğrulanmış Uygun İlan Listeleniyor:</b>\n`);
-    for (const job of suitable.slice(0, 10)) {
+    for (const job of suitable) {
       const msg = formatJobMessage(job);
       const keyboard = buildJobButtons(job);
       await ctx.replyWithHTML(msg, keyboard);
-      await new Promise(r => setTimeout(r, 150));
+      await new Promise(r => setTimeout(r, 100));
     }
   });
 
   bot.action('action_open_filter', async (ctx) => {
     await ctx.answerCbQuery();
+    await storage.syncRemoteDatabase();
     const suitable = storage.getSuitableJobs();
     const filterMsg = `🔍 <b>GELİŞMİŞ İLAN FİLTRELEME</b>\n\n` +
       `Toplam <b>${suitable.length} adet</b> doğrulanmış ilan bulunmaktadır.\n` +
@@ -293,6 +317,7 @@ function initBotHandlers(bot) {
 
   // /ilanlar
   bot.hears(['📋 Tüm Uygun İlanlar', '📋 Son İlanlar', '/sonilanlar', '/ilanlar'], async (ctx) => {
+    await storage.syncRemoteDatabase();
     const suitable = storage.getSuitableJobs();
 
     if (suitable.length === 0) {
@@ -301,16 +326,17 @@ function initBotHandlers(bot) {
 
     await ctx.replyWithHTML(`📋 <b>Sistemde Kayıtlı ${suitable.length} Doğrulanmış Uygun İlan Listeleniyor:</b>\n`);
 
-    for (const job of suitable.slice(0, 10)) {
+    for (const job of suitable) {
       const msg = formatJobMessage(job);
       const keyboard = buildJobButtons(job);
       await ctx.replyWithHTML(msg, keyboard);
-      await new Promise(r => setTimeout(r, 200));
+      await new Promise(r => setTimeout(r, 100));
     }
   });
 
   // /filtre
   bot.hears(['🔍 Gelişmiş Filtrele', '/filtre', '/filtrele'], async (ctx) => {
+    await storage.syncRemoteDatabase();
     const suitable = storage.getSuitableJobs();
     const filterMsg = `🔍 <b>GELİŞMİŞ İLAN FİLTRELEME</b>\n\n` +
       `Toplam <b>${suitable.length} adet</b> doğrulanmış ilan bulunmaktadır.\n` +
@@ -323,6 +349,7 @@ function initBotHandlers(bot) {
   bot.action(/^filter_(.+)$/, async (ctx) => {
     const filterType = ctx.match[1];
     await ctx.answerCbQuery();
+    await storage.syncRemoteDatabase();
 
     const all = storage.getSuitableJobs();
     let filtered = [];
@@ -342,16 +369,16 @@ function initBotHandlers(bot) {
                && !d.includes('aranmamakta') && !d.includes('yok') && !d.includes('muaf');
       });
     } else if (filterType === 'academic') {
-      filterTitle = '🎓 Akademik Kadrolar (Araştırma / Öğretim Görevlisi)';
+      filterTitle = '🎓 Akademik Kadrolar (Araştırma / Öğretim Görevlisi / Öğretim Üyesi)';
       filtered = all.filter(j => {
         const p = (j.aiResult?.pozisyonAdi || j.title).toLowerCase();
-        return p.includes('araştırma') || p.includes('öğretim') || p.includes('görevlisi');
+        return p.includes('araştırma') || p.includes('öğretim') || p.includes('görevlisi') || p.includes('prof') || p.includes('doçent');
       });
     } else if (filterType === 'gov') {
       filterTitle = '💻 Bilişim, Kalkınma Ajansı ve Kamu Kurumu Kadroları';
       filtered = all.filter(j => {
         const p = (j.aiResult?.pozisyonAdi || j.title).toLowerCase();
-        return !p.includes('araştırma') && !p.includes('öğretim görevlisi');
+        return !p.includes('araştırma') && !p.includes('öğretim görevlisi') && !p.includes('prof') && !p.includes('doçent');
       });
     } else if (filterType === 'date') {
       filterTitle = '📅 En Yeniden Eskiye Sıralı İlanlar';
