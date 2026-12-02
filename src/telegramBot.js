@@ -279,18 +279,17 @@ async function executeScanAndNotify(bot, requestedByChatId = null) {
       }
     }
 
-    // 🔔 Bekleyen hatırlatıcıları kontrol et ve ilet
+    // 🔔 Bekleyen günlük hatırlatıcıları kontrol et ve ilet
     try {
       const dueReminders = storage.getDueReminders();
       for (const item of dueReminders) {
         try {
           await bot.telegram.sendMessage(item.reminder.chatId, item.message, {
             parse_mode: 'HTML',
-            reply_markup: item.reminder.link ? {
-              inline_keyboard: [[{ text: '👉 İlana Git ve Başvur', url: item.reminder.link }]]
-            } : undefined
+            disable_web_page_preview: true,
+            reply_markup: item.buttons
           });
-          storage.markReminderNotified(item.reminder.id, item.type);
+          storage.markReminderNotifiedToday(item.reminder.id);
         } catch (e) {
           console.error('Hatırlatıcı gönderme hatası:', e.message);
         }
@@ -478,6 +477,37 @@ function initBotHandlers(bot) {
         });
       } catch (e) {}
     }
+  });
+
+  // Günlük Hatırlatıcı: Başvurdum Butonu (Hatırlatıcıyı Kapat)
+  bot.action(/^applied_(.+)$/, async (ctx) => {
+    const reminderId = ctx.match[1];
+    await ctx.answerCbQuery('🎉 Tebrikler! Başvurunuz kaydedildi. Hatırlatıcı durduruldu.', { show_alert: true });
+
+    const rem = storage.markReminderApplied(reminderId);
+    const kurum = rem ? rem.kurumAdi : 'İlan';
+
+    try {
+      await ctx.editMessageText(
+        `✅ <b>BAŞVURU TAMAMLANDI</b>\n\n` +
+        `🏛️ <b>${escapeHtml(kurum)}</b> ilanına başvurunuzu başarıyla tamamladığınız kaydedildi.\n\n` +
+        `🎯 Sürecinizde başarılar dileriz! Bu ilan için günlük hatırlatıcılar kapatıldı.`,
+        { parse_mode: 'HTML' }
+      );
+    } catch (e) {}
+  });
+
+  // Günlük Hatırlatıcı: Henüz Başvurmadım Butonu (Hatırlatmaya Devam Et)
+  bot.action(/^notapplied_(.+)$/, async (ctx) => {
+    const reminderId = ctx.match[1];
+    const db = storage.loadDatabase();
+    const rem = (db.reminders || []).find(r => r.id === reminderId);
+    const endDate = rem?.endDate || rem?.basvuruTarihleri || 'Son başvuru tarihine kadar';
+
+    await ctx.answerCbQuery(
+      `👍 Anlaşıldı! Fırsatı kaçırmamanız için her gün hatırlatmaya devam edeceğim.\n\n⏳ Son Başvuru: ${endDate}`,
+      { show_alert: true }
+    );
   });
 
   // Hatırlatıcı Listesinden Silme
