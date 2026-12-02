@@ -296,6 +296,25 @@ async function executeScanAndNotify(bot, requestedByChatId = null) {
 }
 
 function initBotHandlers(bot) {
+  // Sadece yetkili kullanıcıya özel erişim kontrolü (Whitelist)
+  bot.use(async (ctx, next) => {
+    const fromId = ctx.from?.id ? ctx.from.id.toString() : '';
+    const adminId = (config.telegram.adminChatId || '5204394626').toString();
+
+    if (fromId !== adminId) {
+      console.warn(`[Yetkisiz Erişim Engellendi] Kullanıcı ID: ${fromId}, Ad: ${ctx.from?.first_name || 'Bilinmiyor'}`);
+      if (ctx.callbackQuery) {
+        return ctx.answerCbQuery('⛔ Bu bot kişiye özeldir. Erişim yetkiniz bulunmamaktadır.', { show_alert: true });
+      }
+      return ctx.replyWithHTML(
+        '⛔ <b>ERİŞİM ENGELLENDİ</b>\n\n' +
+        'Bu bot kişiye özel olarak geliştirilmiştir. Erişim yetkiniz bulunmamaktadır.'
+      );
+    }
+
+    return next();
+  });
+
   // /start
   bot.start(async (ctx) => {
     const chatId = ctx.chat.id.toString();
