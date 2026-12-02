@@ -68,6 +68,25 @@ function formatJobMessage(job) {
          `🤖 <b>Yapay Zeka Özeti:</b>\n<i>${ozet}</i>${notlar}\n`;
 }
 
+async function sendTelegramReminder(token, chatId, text, replyMarkup) {
+  const apiUrl = `https://api.telegram.org/bot${token}/sendMessage`;
+  const body = {
+    chat_id: chatId,
+    text: text,
+    parse_mode: 'HTML',
+    disable_web_page_preview: true,
+    reply_markup: replyMarkup
+  };
+
+  const res = await fetch(apiUrl, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(body)
+  });
+
+  return res.json();
+}
+
 async function sendTelegramMessage(token, chatId, text, url) {
   const apiUrl = `https://api.telegram.org/bot${token}/sendMessage`;
   const body = {
@@ -147,17 +166,17 @@ async function runCronScan() {
     }
   }
 
-  // 🔔 Hatırlatıcıları Kontrol Et ve Gönder
+  // 🔔 Günlük Başvuru Hatırlatıcılarını Kontrol Et ve Gönder
   if (token) {
     try {
       const dueReminders = storage.getDueReminders();
       if (dueReminders.length > 0) {
-        console.log(`🔔 Gönderilecek ${dueReminders.length} adet başvuru hatırlatıcısı bulundu...`);
+        console.log(`🔔 Gönderilecek ${dueReminders.length} adet günlük başvuru hatırlatıcısı bulundu...`);
         for (const item of dueReminders) {
           try {
-            console.log(`📨 Hatırlatıcı iletiliyor -> Chat ID: ${item.reminder.chatId}, Kurum: ${item.reminder.kurumAdi}`);
-            await sendTelegramMessage(token, item.reminder.chatId, item.message, item.reminder.link);
-            storage.markReminderNotified(item.reminder.id, item.type);
+            console.log(`📨 Günlük hatırlatıcı iletiliyor -> Chat ID: ${item.reminder.chatId}, Kurum: ${item.reminder.kurumAdi}`);
+            await sendTelegramReminder(token, item.reminder.chatId, item.message, item.buttons);
+            storage.markReminderNotifiedToday(item.reminder.id);
           } catch (err) {
             console.error('Hatırlatıcı gönderilemedi:', err.message);
           }
