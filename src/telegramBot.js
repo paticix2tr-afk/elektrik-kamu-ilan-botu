@@ -112,9 +112,10 @@ function buildJobDetailButtons(job, chatId = null) {
     keyboard.push([Markup.button.url(label, job.link)]);
   }
 
-  const isReminded = chatId ? storage.hasReminder(chatId, job.id) : false;
+  const shortId = job.shortId || storage.getShortId(job.id);
+  const isReminded = chatId ? storage.hasReminder(chatId, shortId) : false;
   const remindLabel = isReminded ? '🔕 Hatırlatıcıyı İptal Et' : '🔔 Başvuru Hatırlatıcısı Kur';
-  const remindAction = isReminded ? `unremind_${job.id}` : `remind_${job.id}`;
+  const remindAction = isReminded ? `unremind_${shortId}` : `remind_${shortId}`;
   keyboard.push([Markup.button.callback(remindLabel, remindAction)]);
 
   keyboard.push([Markup.button.callback('🔙 İlan Listesine Dön', 'action_back_to_list')]);
@@ -153,7 +154,8 @@ function buildJobsListMenu(jobs, filterType = 'all') {
     if (kurum.length > 22) kurum = kurum.slice(0, 21) + '…';
     const yds = getYdsStatusInfo(ai);
     const label = `${index + 1}. ${kurum} [${yds.badge}]`;
-    buttons.push([Markup.button.callback(label, `view_${job.id}`)]);
+    const shortId = job.shortId || storage.getShortId(job.id);
+    buttons.push([Markup.button.callback(label, `view_${shortId}`)]);
   });
 
   const bottomRow = [];
@@ -403,13 +405,12 @@ function initBotHandlers(bot) {
 
   // İlan Detayını Görüntüleme (Seçilen ilana tıklandığında)
   bot.action(/^view_(.+)$/, async (ctx) => {
-    const jobId = ctx.match[1];
+    const jobIdentifier = ctx.match[1];
     const chatId = ctx.chat?.id ? ctx.chat.id.toString() : null;
     await ctx.answerCbQuery();
     await storage.syncRemoteDatabase();
 
-    const db = storage.loadDatabase();
-    const job = (db.ilanlar || []).find(j => j.id === jobId);
+    const job = storage.findJob(jobIdentifier);
 
     if (!job) {
       return ctx.replyWithHTML('❌ İlan bulunamadı veya süresi dolmuş olabilir.');
@@ -430,18 +431,17 @@ function initBotHandlers(bot) {
 
   // Hatırlatıcı Kur (Inline Buton)
   bot.action(/^remind_(.+)$/, async (ctx) => {
-    const jobId = ctx.match[1];
+    const jobIdentifier = ctx.match[1];
     const chatId = ctx.chat?.id ? ctx.chat.id.toString() : '';
     await storage.syncRemoteDatabase();
 
-    const db = storage.loadDatabase();
-    const job = (db.ilanlar || []).find(j => j.id === jobId);
+    const job = storage.findJob(jobIdentifier);
 
     if (!job) {
       return ctx.answerCbQuery('❌ İlan bulunamadı.', { show_alert: true });
     }
 
-    const rem = storage.addReminder(chatId, jobId);
+    const rem = storage.addReminder(chatId, jobIdentifier);
     await ctx.answerCbQuery('🔔 Hatırlatıcı kuruldu! Başvuru başladığında ve son günde size bildirim gönderilecektir.', { show_alert: true });
 
     const detailText = formatJobDetail(job, chatId);
@@ -457,14 +457,13 @@ function initBotHandlers(bot) {
 
   // Hatırlatıcıyı İptal Et (Inline Buton)
   bot.action(/^unremind_(.+)$/, async (ctx) => {
-    const jobId = ctx.match[1];
+    const jobIdentifier = ctx.match[1];
     const chatId = ctx.chat?.id ? ctx.chat.id.toString() : '';
     await storage.syncRemoteDatabase();
 
-    const db = storage.loadDatabase();
-    const job = (db.ilanlar || []).find(j => j.id === jobId);
+    const job = storage.findJob(jobIdentifier);
 
-    storage.removeReminder(chatId, jobId);
+    storage.removeReminder(chatId, jobIdentifier);
     await ctx.answerCbQuery('🔕 Bu ilan için hatırlatıcı iptal edildi.', { show_alert: true });
 
     if (job) {
@@ -501,7 +500,8 @@ function initBotHandlers(bot) {
   bot.action(/^notapplied_(.+)$/, async (ctx) => {
     const reminderId = ctx.match[1];
     const db = storage.loadDatabase();
-    const rem = (db.reminders || []).find(r => r.id === reminderId);
+    const shortId = storage.getShortId(reminderId);
+    const rem = (db.reminders || []).find(r => r.id === reminderId || r.shortId === reminderId || r.shortId === shortId);
     const endDate = rem?.endDate || rem?.basvuruTarihleri || 'Son başvuru tarihine kadar';
 
     await ctx.answerCbQuery(
@@ -512,9 +512,9 @@ function initBotHandlers(bot) {
 
   // Hatırlatıcı Listesinden Silme
   bot.action(/^delremind_(.+)$/, async (ctx) => {
-    const jobId = ctx.match[1];
+    const jobIdentifier = ctx.match[1];
     const chatId = ctx.chat?.id ? ctx.chat.id.toString() : '';
-    storage.removeReminder(chatId, jobId);
+    storage.removeReminder(chatId, jobIdentifier);
     await ctx.answerCbQuery('🗑️ Hatırlatıcı silindi.', { show_alert: true });
 
     const reminders = storage.getUserReminders(chatId);
@@ -526,10 +526,11 @@ function initBotHandlers(bot) {
     const buttons = [];
     reminders.forEach((r, idx) => {
       let kurum = (r.kurumAdi || 'Kurum').slice(0, 22);
+      const shortId = r.shortId || storage.getShortId(r.jobId || r.id);
       text += `${idx + 1}. <b>${escapeHtml(r.kurumAdi)}</b>\n⏳ Başvuru: <b>${escapeHtml(r.basvuruTarihleri)}</b>\n\n`;
       buttons.push([
-        Markup.button.callback(`🔍 ${kurum}`, `view_${r.jobId}`),
-        Markup.button.callback('🗑️ Sil', `delremind_${r.jobId}`)
+        Markup.button.callback(`🔍 ${kurum}`, `view_${shortId}`),
+        Markup.button.callback('🗑️ Sil', `delremind_${shortId}`)
       ]);
     });
 
@@ -559,11 +560,12 @@ function initBotHandlers(bot) {
     const buttons = [];
     reminders.forEach((r, idx) => {
       let kurum = (r.kurumAdi || 'Kurum').slice(0, 22);
+      const shortId = r.shortId || storage.getShortId(r.jobId || r.id);
       text += `${idx + 1}. <b>${escapeHtml(r.kurumAdi)}</b>\n` +
               `⏳ Başvuru: <b>${escapeHtml(r.basvuruTarihleri)}</b>\n\n`;
       buttons.push([
-        Markup.button.callback(`🔍 ${kurum}`, `view_${r.jobId}`),
-        Markup.button.callback('🗑️ Sil', `delremind_${r.jobId}`)
+        Markup.button.callback(`🔍 ${kurum}`, `view_${shortId}`),
+        Markup.button.callback('🗑️ Sil', `delremind_${shortId}`)
       ]);
     });
 
@@ -677,11 +679,10 @@ function initBotHandlers(bot) {
 
   // PDF / Resmî Belge Linki
   bot.action(/^pdf_(.+)$/, async (ctx) => {
-    const jobId = ctx.match[1];
+    const jobIdentifier = ctx.match[1];
     await ctx.answerCbQuery();
 
-    const db = storage.loadDatabase();
-    const job = (db.ilanlar || []).find(i => i.id === jobId);
+    const job = storage.findJob(jobIdentifier);
 
     if (!job || !job.link) {
       return ctx.replyWithHTML('❌ İlan bağlantısına ulaşılamadı.');
