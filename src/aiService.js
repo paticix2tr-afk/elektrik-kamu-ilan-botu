@@ -41,7 +41,7 @@ KURALLAR:
  */
 async function analyzeWithGemini(prompt) {
   const apiKey = config.ai.geminiApiKey;
-  const model = config.ai.geminiModel || 'gemini-2.0-flash';
+  const model = config.ai.geminiModel || 'gemini-3.5-flash-lite';
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
 
   const response = await fetch(url, {
