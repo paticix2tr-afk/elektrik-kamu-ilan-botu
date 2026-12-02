@@ -147,6 +147,27 @@ async function runCronScan() {
     }
   }
 
+  // 🔔 Hatırlatıcıları Kontrol Et ve Gönder
+  if (token) {
+    try {
+      const dueReminders = storage.getDueReminders();
+      if (dueReminders.length > 0) {
+        console.log(`🔔 Gönderilecek ${dueReminders.length} adet başvuru hatırlatıcısı bulundu...`);
+        for (const item of dueReminders) {
+          try {
+            console.log(`📨 Hatırlatıcı iletiliyor -> Chat ID: ${item.reminder.chatId}, Kurum: ${item.reminder.kurumAdi}`);
+            await sendTelegramMessage(token, item.reminder.chatId, item.message, item.reminder.link);
+            storage.markReminderNotified(item.reminder.id, item.type);
+          } catch (err) {
+            console.error('Hatırlatıcı gönderilemedi:', err.message);
+          }
+        }
+      }
+    } catch (e) {
+      console.warn('Hatırlatıcı kontrol hatası:', e.message);
+    }
+  }
+
   saveReports(allMatchedJobs, rawJobs.length);
   console.log(`✅ [Zamanlanmış Tarama Bitti] Toplam uygun: ${allMatchedJobs.length}, Yeni bildirilen: ${newlyMatchedJobs.length}`);
 }
