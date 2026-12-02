@@ -912,6 +912,20 @@
       "createdAt": "2026-12-02T22:41:02.841Z",
       "notifiedStart": false,
       "notifiedEnd": false
+    },
+    {
+      "id": "5204394626_kamu_UwNTBtU2hmZ2pFR09Ud1l1cGR4MUVn",
+      "chatId": "5204394626",
+      "jobId": "kamu_UwNTBtU2hmZ2pFR09Ud1l1cGR4MUVn",
+      "kurumAdi": "Dicle Kalkınma Ajansı",
+      "pozisyonAdi": "Uzman Personel",
+      "link": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=vCPS%2bwoRf7pJNc%2fOe5%2fc2uyfIs8qRMz6InGYnSkTWKXZw8nCruEMAOFs%2fnV7e1vPUJmdndZvYhycaibkr9etQjO72ThKtqiibXrSgc7KAU050mShfgjEGOTwYupdx1Eg",
+      "basvuruTarihleri": "4 Aralık 2026 - 18 Aralık 2026",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-18",
+      "createdAt": "2026-12-02T22:41:38.182Z",
+      "notifiedStart": false,
+      "notifiedEnd": false
     }
   ]
 }
