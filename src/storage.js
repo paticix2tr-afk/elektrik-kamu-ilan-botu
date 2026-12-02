@@ -167,6 +167,210 @@ function getSuitableJobs() {
   return result;
 }
 
+const GITHUB_PAT = process.env.GITHUB_PAT || process.env.GH_TOKEN || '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';
+const GITHUB_REPO = 'paticix2tr-afk/elektrik-kamu-ilan-botu';
+
+async function pushRemindersToGitHub(reminders) {
+  try {
+    const getRes = await fetch('https://api.github.com/repos/' + GITHUB_REPO + '/contents/ilanlar.json', {
+      headers: {
+        'Authorization': 'token ' + GITHUB_PAT,
+        'Accept': 'application/vnd.github.v3+json',
+        'User-Agent': 'Node-Bot'
+      }
+    });
+    if (!getRes.ok) return;
+    const fileData = await getRes.json();
+    const sha = fileData.sha;
+    const currentJson = JSON.parse(Buffer.from(fileData.content, 'base64').toString('utf8'));
+    currentJson.reminders = reminders;
+    const updatedContent = Buffer.from(JSON.stringify(currentJson, null, 2), 'utf8').toString('base64');
+    
+    await fetch('https://api.github.com/repos/' + GITHUB_REPO + '/contents/ilanlar.json', {
+      method: 'PUT',
+      headers: {
+        'Authorization': 'token ' + GITHUB_PAT,
+        'Accept': 'application/vnd.github.v3+json',
+        'Content-Type': 'application/json',
+        'User-Agent': 'Node-Bot'
+      },
+      body: JSON.stringify({
+        message: 'chore: hatirlatici listesi guncellendi',
+        content: updatedContent,
+        sha,
+        branch: 'main'
+      })
+    });
+  } catch (e) {
+    console.warn('GitHub hatirlatici senkronizasyon hatasi:', e.message);
+  }
+}
+
+const monthMap = {
+  ocak: '01', subat: '02', şubat: '02', mart: '03', nisan: '04',
+  mayis: '05', mayıs: '05', haziran: '06', temmuz: '07', agustos: '08', ağustos: '08',
+  eylul: '09', eylül: '09', ekim: '10', kasim: '11', kasım: '11', aralik: '12', aralık: '12'
+};
+
+function extractDates(text = '') {
+  if (!text) return { startDate: null, endDate: null };
+  
+  const numRegex = /(\d{1,2})[./](\d{1,2})[./](\d{4})/g;
+  const numMatches = [...text.matchAll(numRegex)].map(m => {
+    const day = m[1].padStart(2, '0');
+    const month = m[2].padStart(2, '0');
+    const year = m[3];
+    return year + '-' + month + '-' + day;
+  });
+
+  const wordRegex = /(\d{1,2})\s+([a-zA-ZğüşıöçĞÜŞİÖÇ]+)\s+(\d{4})/g;
+  const wordMatches = [...text.matchAll(wordRegex)].map(m => {
+    const day = m[1].padStart(2, '0');
+    const monthName = m[2].toLowerCase();
+    const month = monthMap[monthName];
+    const year = m[3];
+    if (month) return year + '-' + month + '-' + day;
+    return null;
+  }).filter(Boolean);
+
+  const all = [...numMatches, ...wordMatches];
+  all.sort();
+
+  return {
+    startDate: all[0] || null,
+    endDate: all.length > 1 ? all[all.length - 1] : all[0] || null
+  };
+}
+
+function addReminder(chatId, jobId) {
+  const db = loadDatabase();
+  if (!Array.isArray(db.reminders)) {
+    db.reminders = [];
+  }
+  const job = (db.ilanlar || []).find(j => j.id === jobId);
+  const dates = extractDates(job?.aiResult?.basvuruTarihleri || '');
+  
+  const id = chatId.toString() + '_' + jobId;
+  const existingIdx = db.reminders.findIndex(r => r.id === id);
+  
+  const reminderObj = {
+    id,
+    chatId: chatId.toString(),
+    jobId,
+    kurumAdi: job?.aiResult?.kurumAdi || job?.title || 'Kamu Kurumu',
+    pozisyonAdi: job?.aiResult?.pozisyonAdi || 'Elektrik-Elektronik Mühendisi',
+    link: job?.link || '',
+    basvuruTarihleri: job?.aiResult?.basvuruTarihleri || 'Belirtilmemiş',
+    startDate: dates.startDate,
+    endDate: dates.endDate,
+    createdAt: new Date().toISOString(),
+    notifiedStart: false,
+    notifiedEnd: false
+  };
+
+  if (existingIdx >= 0) {
+    db.reminders[existingIdx] = { ...db.reminders[existingIdx], ...reminderObj };
+  } else {
+    db.reminders.push(reminderObj);
+  }
+
+  saveDatabase(db);
+  pushRemindersToGitHub(db.reminders).catch(() => {});
+  return reminderObj;
+}
+
+function removeReminder(chatId, jobId) {
+  const db = loadDatabase();
+  if (!Array.isArray(db.reminders)) return false;
+  const id = chatId.toString() + '_' + jobId;
+  const prevLen = db.reminders.length;
+  db.reminders = db.reminders.filter(r => r.id !== id);
+  if (db.reminders.length !== prevLen) {
+    saveDatabase(db);
+    pushRemindersToGitHub(db.reminders).catch(() => {});
+    return true;
+  }
+  return false;
+}
+
+function hasReminder(chatId, jobId) {
+  const db = loadDatabase();
+  if (!Array.isArray(db.reminders)) return false;
+  const id = chatId.toString() + '_' + jobId;
+  return db.reminders.some(r => r.id === id);
+}
+
+function getUserReminders(chatId) {
+  const db = loadDatabase();
+  if (!Array.isArray(db.reminders)) return [];
+  return db.reminders.filter(r => r.chatId === chatId.toString());
+}
+
+function getAllReminders() {
+  const db = loadDatabase();
+  return Array.isArray(db.reminders) ? db.reminders : [];
+}
+
+function getDueReminders(targetDateStr = null) {
+  const db = loadDatabase();
+  const reminders = Array.isArray(db.reminders) ? db.reminders : [];
+  if (reminders.length === 0) return [];
+
+  const todayStr = targetDateStr || new Date().toISOString().slice(0, 10);
+  
+  const tomorrow = new Date();
+  tomorrow.setDate(tomorrow.getDate() + 1);
+  const tomorrowStr = tomorrow.toISOString().slice(0, 10);
+
+  const dueList = [];
+
+  for (const r of reminders) {
+    // 1. Başvuru başladı bildirimi
+    if (r.startDate && r.startDate === todayStr && !r.notifiedStart) {
+      dueList.push({
+        reminder: r,
+        type: 'start',
+        message: '🔔 <b>BAŞVURU HATIRLATMASI: Başvurular Başladı!</b>\n\n' +
+                 '🏛️ <b>' + r.kurumAdi + '</b> için başvuru süreci bugün başladı!\n' +
+                 '💼 <b>Pozisyon:</b> ' + (r.pozisyonAdi || 'Elektrik-Elektronik Mühendisi') + '\n' +
+                 '⏳ <b>Son Başvuru Tarihi:</b> <b>' + (r.endDate || r.basvuruTarihleri) + '</b>\n' +
+                 (r.link ? '\n🔗 <a href="' + r.link + '">Resmî Başvuru / İlan Sayfası</a>' : '')
+      });
+    }
+
+    // 2. Son gün / Yaklaşan son gün bildirimi
+    if (r.endDate && (r.endDate === todayStr || r.endDate === tomorrowStr) && !r.notifiedEnd) {
+      const isToday = r.endDate === todayStr;
+      const titlePrefix = isToday ? '🚨 <b>DİKKAT: Bugün Son Başvuru Günü!</b>' : '⏳ <b>DİKKAT: Son Başvuru Günü Yaklaştı (Yarın Son Gün)!</b>';
+      
+      dueList.push({
+        reminder: r,
+        type: 'end',
+        message: titlePrefix + '\n\n' +
+                 '🏛️ <b>' + r.kurumAdi + '</b>\n' +
+                 '💼 <b>Pozisyon:</b> ' + (r.pozisyonAdi || 'Elektrik-Elektronik Mühendisi') + '\n' +
+                 '⏳ <b>Son Başvuru:</b> <b>' + r.endDate + '</b>\n\n' +
+                 'Fırsatı kaçırmamak için başvurunuzu tamamlamayı unutmayın!' +
+                 (r.link ? '\n\n🔗 <a href="' + r.link + '">Hemen Başvur / İlan Sayfası</a>' : '')
+      });
+    }
+  }
+
+  return dueList;
+}
+
+function markReminderNotified(id, type) {
+  const db = loadDatabase();
+  if (!Array.isArray(db.reminders)) return;
+  const rem = db.reminders.find(r => r.id === id);
+  if (rem) {
+    if (type === 'start') rem.notifiedStart = true;
+    if (type === 'end') rem.notifiedEnd = true;
+    saveDatabase(db);
+    pushRemindersToGitHub(db.reminders).catch(() => {});
+  }
+}
+
 module.exports = {
   loadDatabase,
   saveDatabase,
@@ -177,5 +381,13 @@ module.exports = {
   addOrUpdateIlan,
   markAsNotified,
   getSuitableJobs,
-  syncRemoteDatabase
+  syncRemoteDatabase,
+  extractDates,
+  addReminder,
+  removeReminder,
+  hasReminder,
+  getUserReminders,
+  getAllReminders,
+  getDueReminders,
+  markReminderNotified
 };
