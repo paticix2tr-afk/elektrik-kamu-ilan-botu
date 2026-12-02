@@ -2,61 +2,104 @@ const http = require('http');
 const fs = require('fs');
 const path = require('path');
 const config = require('./config');
-const { startTelegramBot, executeScanAndNotify } = require('./telegramBot');
+const { createBot } = require('./telegramBot');
 
-const PORT = process.env.PORT || 3000;
+let bot = null;
+function getBot() {
+  if (!bot) bot = createBot();
+  return bot;
+}
 
-function createServer() {
-  const bot = startTelegramBot();
+// Vercel Serverless ve Node.js uyumlu ana HTTP handler
+async function handler(req, res) {
+  const url = req.url || '/';
 
-  const server = http.createServer(async (req, res) => {
-    // 1. Health check endpoint (Render, Koyeb ve Vercel için)
-    if (req.method === 'GET' && (req.url === '/' || req.url === '/health')) {
+  // 1. Health check
+  if (url === '/' || url === '/health' || url.startsWith('/api/health')) {
+    if (res.writeHead) {
       res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8' });
       return res.end(JSON.stringify({
         status: 'online',
         service: 'Elektrik-Elektronik Mühendisi Kamu İlan Botu',
         bot: '@elektrik_kamu_ilan_bot',
+        platform: 'Vercel Serverless',
         timestamp: new Date().toISOString()
       }, null, 2));
+    } else if (res.status) {
+      return res.status(200).json({
+        status: 'online',
+        service: 'Elektrik-Elektronik Mühendisi Kamu İlan Botu',
+        bot: '@elektrik_kamu_ilan_bot',
+        platform: 'Vercel Serverless',
+        timestamp: new Date().toISOString()
+      });
+    }
+  }
+
+  // 2. Telegram Webhook Endpoint
+  if (url.includes('webhook')) {
+    if (req.method === 'GET') {
+      if (res.writeHead) {
+        res.writeHead(200, { 'Content-Type': 'text/plain; charset=utf-8' });
+        return res.end('⚡ Webhook Aktif!');
+      }
+      return res.status(200).send('⚡ Webhook Aktif!');
     }
 
-    // 2. Canlı HTML Rapor Paneli
-    if (req.method === 'GET' && (req.url === '/rapor' || req.url === '/dashboard')) {
-      const htmlPath = path.resolve(__dirname, '..', config.paths.reportHtml);
-      if (fs.existsSync(htmlPath)) {
+    if (req.method === 'POST') {
+      try {
+        const b = getBot();
+        let body = req.body;
+        if (!body) {
+          const buffers = [];
+          for await (const chunk of req) buffers.push(chunk);
+          const raw = Buffer.concat(buffers).toString();
+          body = raw ? JSON.parse(raw) : {};
+        }
+        await b.handleUpdate(body);
+        if (res.writeHead) {
+          res.writeHead(200, { 'Content-Type': 'text/plain' });
+          return res.end('OK');
+        }
+        return res.status(200).send('OK');
+      } catch (err) {
+        console.error('Webhook Error:', err);
+        if (res.writeHead) {
+          res.writeHead(200, { 'Content-Type': 'text/plain' });
+          return res.end('OK');
+        }
+        return res.status(200).send('OK');
+      }
+    }
+  }
+
+  // 3. Canlı HTML Rapor Paneli
+  if (url === '/rapor' || url === '/dashboard') {
+    const htmlPath = path.resolve(__dirname, '..', config.paths.reportHtml);
+    if (fs.existsSync(htmlPath)) {
+      if (res.writeHead) {
         res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' });
         return res.end(fs.readFileSync(htmlPath));
       }
-      res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' });
-      return res.end('Rapor henüz üretilmedi.');
+      return res.status(200).send(fs.readFileSync(htmlPath, 'utf8'));
     }
+  }
 
-    // 3. Webhook veya Harici Cron Tetikleme Endpoint'i (Vercel Cron veya Cron-Job.org için)
-    if ((req.method === 'GET' || req.method === 'POST') && req.url === '/api/scan') {
-      res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8' });
-      res.write(JSON.stringify({ message: 'Tarama başlatıldı...' }));
-      res.end();
-      // Arka planda taramayı başlat
-      executeScanAndNotify(bot);
-      return;
-    }
-
+  if (res.writeHead) {
     res.writeHead(404, { 'Content-Type': 'text/plain' });
-    res.end('Not Found');
-  });
+    return res.end('Not Found');
+  }
+  return res.status(404).send('Not Found');
+}
 
+// Sadece doğrudan çalıştırıldığında portu dinle
+if (require.main === module) {
+  const PORT = process.env.PORT || 3000;
+  const server = http.createServer(handler);
   server.listen(PORT, () => {
     console.log(`🌐 HTTP Sunucusu Port ${PORT} üzerinde hazır!`);
-    console.log(`🔗 Sağlık Kontrolü: http://localhost:${PORT}/health`);
-    console.log(`📊 Canlı Rapor:     http://localhost:${PORT}/rapor`);
   });
-
-  return server;
 }
 
-if (require.main === module) {
-  createServer();
-}
-
-module.exports = { createServer };
+module.exports = handler;
+module.exports.default = handler;
