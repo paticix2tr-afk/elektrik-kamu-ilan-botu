@@ -1,0 +1,42 @@
+name: Elektrik Ilan Otomatik Kontrol
+
+on:
+  schedule:
+    # Her 2 saatte bir otomatik çalışır (00:00, 02:00, 04:00, ... UTC)
+    - cron: '0 */2 * * *'
+  # GitHub arayüzünden tek tıkla elle de çalıştırılabilir:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scan-and-notify:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Kodu Çek
+        uses: actions/checkout@v4
+
+      - name: Node.js Kurulumu
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+
+      - name: Bağımlılıkları Yükle
+        run: npm ci
+
+      - name: İlanları Tara, Yapay Zeka ile Analiz Et ve Telegram'a Gönder
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          AI_PROVIDER: ${{ secrets.AI_PROVIDER || 'gemini' }}
+        run: node src/cronNotifier.js
+
+      - name: Güncellenmiş Veritabanı ve Raporları Kaydet
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Automated: Güncel kamu ilanları veritabanı ve raporları güncellendi"
+          file_pattern: "ilanlar.json ozet_rapor.md rapor.html"
