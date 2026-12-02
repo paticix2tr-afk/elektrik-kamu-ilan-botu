@@ -80,9 +80,11 @@ function saveDatabase(data) {
 }
 
 function addSubscriber(chatId) {
+  const adminId = (config.telegram.adminChatId || '5204394626').toString();
+  if (chatId.toString() !== adminId) return false;
   const db = loadDatabase();
-  if (!db.subscribers.includes(chatId)) {
-    db.subscribers.push(chatId);
+  if (!db.subscribers.includes(adminId)) {
+    db.subscribers = [adminId];
     saveDatabase(db);
     return true;
   }
@@ -96,12 +98,8 @@ function removeSubscriber(chatId) {
 }
 
 function getSubscribers() {
-  const db = loadDatabase();
-  const list = [...db.subscribers];
-  if (config.telegram.adminChatId && !list.includes(config.telegram.adminChatId)) {
-    list.push(config.telegram.adminChatId);
-  }
-  return list;
+  const adminId = (config.telegram.adminChatId || '5204394626').toString();
+  return [adminId];
 }
 
 function normalizeTitle(t = '') {
