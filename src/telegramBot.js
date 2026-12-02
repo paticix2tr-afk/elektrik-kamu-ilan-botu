@@ -295,14 +295,19 @@ async function executeScanAndNotify(bot, requestedByChatId = null) {
   }
 }
 
+const ALLOWED_ADMIN_ID = (config.telegram.adminChatId || '5204394626').toString();
+const ALLOWED_USERNAMES = ['ahmet_fb', 'sulee143'];
+
 function initBotHandlers(bot) {
   // Sadece yetkili kullanıcıya özel erişim kontrolü (Whitelist)
   bot.use(async (ctx, next) => {
     const fromId = ctx.from?.id ? ctx.from.id.toString() : '';
-    const adminId = (config.telegram.adminChatId || '5204394626').toString();
+    const fromUsername = (ctx.from?.username || '').toLowerCase().replace(/^@/, '');
 
-    if (fromId !== adminId) {
-      console.warn(`[Yetkisiz Erişim Engellendi] Kullanıcı ID: ${fromId}, Ad: ${ctx.from?.first_name || 'Bilinmiyor'}`);
+    const isAuthorized = fromId === ALLOWED_ADMIN_ID || ALLOWED_USERNAMES.includes(fromUsername);
+
+    if (!isAuthorized) {
+      console.warn(`[Yetkisiz Erişim Engellendi] ID: ${fromId}, Username: @${ctx.from?.username || 'yok'}, Ad: ${ctx.from?.first_name || 'Bilinmiyor'}`);
       if (ctx.callbackQuery) {
         return ctx.answerCbQuery('⛔ Bu bot kişiye özeldir. Erişim yetkiniz bulunmamaktadır.', { show_alert: true });
       }
@@ -310,6 +315,11 @@ function initBotHandlers(bot) {
         '⛔ <b>ERİŞİM ENGELLENDİ</b>\n\n' +
         'Bu bot kişiye özel olarak geliştirilmiştir. Erişim yetkiniz bulunmamaktadır.'
       );
+    }
+
+    // Yetkili kullanıcıyı aboneler listesine kaydet (Böylece 2 saatte bir çıkan yeni ilan bildirimlerini de alsınlar)
+    if (fromId) {
+      storage.addSubscriber(fromId);
     }
 
     return next();
