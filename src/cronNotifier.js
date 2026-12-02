@@ -22,24 +22,50 @@ function formatJobMessage(job) {
   const kontenjan = escapeHtml(ai.kontenjan || 'Belirtilmemiş');
   const kpss = escapeHtml(ai.kpssSarti || 'İlan detayında');
   const yas = escapeHtml(ai.yasSiniri || 'Genel şartlar');
-  const dil = escapeHtml(ai.yabanciDil || 'Aranmıyor/Yok');
-  const tarihler = escapeHtml(ai.basvuruTarihleri || job.date || 'İlanda belirtilen');
+  
+  // YDS durumu
+  const dilText = (ai.yabanciDil || '').toLowerCase();
+  const hasYds = (dilText.includes('yds') || dilText.includes('puan') || dilText.includes('düzey') || dilText.includes('seviye')) 
+                 && !dilText.includes('aranmamakta') && !dilText.includes('yok') && !dilText.includes('muaf');
+  const isNoYds = dilText.includes('aranmamakta') || dilText.includes('yok') || dilText.includes('muaf') || dilText.includes('belge ibraz etmeyen');
+
+  let dilHtml = '';
+  if (isNoYds) {
+    dilHtml = `✅ <b>YDS Şartı:</b> Aranmıyor / Muaf`;
+  } else if (hasYds) {
+    dilHtml = `⚠️ <b>YDS Şartı:</b> <b>${escapeHtml(ai.yabanciDil)}</b>`;
+  } else {
+    dilHtml = `🗣️ <b>Yabancı Dil:</b> ${escapeHtml(ai.yabanciDil || 'Aranmıyor')}`;
+  }
+
+  // Tarihler
+  let yayinTarihi = 'İlanda belirtilen';
+  if (job.date && job.date !== 'İlan detayında') {
+    yayinTarihi = job.date;
+  } else if (job.title.includes('(') && job.title.includes('2026')) {
+    const match = job.title.match(/(\d{2}\.\d{2}\.\d{4})/);
+    if (match) yayinTarihi = match[1];
+  } else if (job.createdAt) {
+    yayinTarihi = new Date(job.createdAt).toLocaleDateString('tr-TR');
+  }
+
+  const basvuruTarihleri = escapeHtml(ai.basvuruTarihleri || 'İlanda belirtilen sürede');
   const basvuruYeri = escapeHtml(ai.basvuruYeri || 'Kariyer Kapısı / Kurum');
   const ozet = escapeHtml(ai.uygunlukNedeni || 'İlan Elektrik/Elektronik Mühendisi alımına uygundur.');
-  const notlar = ai.onemliNotlar ? `\n💡 <b>Not:</b> ${escapeHtml(ai.onemliNotlar)}` : '';
+  const notlar = ai.onemliNotlar ? `\n💡 <b>Önemli Not:</b> ${escapeHtml(ai.onemliNotlar)}` : '';
 
-  return `⚡ <b>ELEKTRİK-ELEKTRONİK MÜHENDİSİ ALIM İLANI</b>\n\n` +
+  return `⚡ <b>YENİ ELEKTRİK-ELEKTRONİK MÜHENDİSİ ALIM İLANI</b>\n\n` +
          `🏛️ <b>Kurum:</b> ${kurum}\n` +
          `💼 <b>Pozisyon:</b> ${pozisyon}\n` +
-         `🌐 <b>Kaynak:</b> ${escapeHtml(job.source)}\n` +
          `👥 <b>Kontenjan:</b> ${kontenjan}\n` +
-         `🎯 <b>KPSS:</b> ${kpss}\n` +
+         `🌐 <b>Kaynak:</b> ${escapeHtml(job.source)}\n\n` +
+         `📅 <b>Yayın / İlan Tarihi:</b> ${escapeHtml(yayinTarihi)}\n` +
+         `⏳ <b>Başvuru Tarihleri:</b> <b>${basvuruTarihleri}</b>\n\n` +
+         `🎯 <b>Sınav / KPSS:</b> ${kpss}\n` +
+         `${dilHtml}\n` +
          `🎂 <b>Yaş Sınırı:</b> ${yas}\n` +
-         `🗣️ <b>Yabancı Dil:</b> ${dil}\n` +
-         `📅 <b>Tarihler:</b> ${tarihler}\n` +
          `📍 <b>Başvuru:</b> ${basvuruYeri}\n\n` +
-         `🤖 <b>Yapay Zeka Özeti:</b>\n<i>${ozet}</i>${notlar}\n\n` +
-         `👉 <a href="${job.link}">İlana Git ve Başvur</a>`;
+         `🤖 <b>Yapay Zeka Özeti:</b>\n<i>${ozet}</i>${notlar}\n`;
 }
 
 async function sendTelegramMessage(token, chatId, text, url) {
