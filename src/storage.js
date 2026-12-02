@@ -4,20 +4,52 @@ const config = require('./config');
 
 const dbPath = path.resolve(__dirname, '..', config.paths.dbFile);
 
-function loadDatabase() {
-  if (!fs.existsSync(dbPath)) {
-    return { lastRun: null, subscribers: [], ilanlar: [] };
+let defaultData = null;
+try {
+  defaultData = require('../ilanlar.json');
+} catch (e) {
+  defaultData = { lastRun: null, subscribers: [], ilanlar: [] };
+}
+
+let cachedRemoteDb = null;
+let lastRemoteFetch = 0;
+
+async function syncRemoteDatabase() {
+  const now = Date.now();
+  if (cachedRemoteDb && (now - lastRemoteFetch < 60000)) {
+    return cachedRemoteDb;
   }
   try {
-    const raw = fs.readFileSync(dbPath, 'utf8');
-    const data = JSON.parse(raw);
-    if (!data.subscribers) data.subscribers = [];
-    if (!data.ilanlar) data.ilanlar = [];
-    return data;
-  } catch (err) {
-    console.error('Veritabanı okunamadı, sıfırlanıyor:', err.message);
-    return { lastRun: null, subscribers: [], ilanlar: [] };
+    const res = await fetch('https://raw.githubusercontent.com/paticix2tr-afk/elektrik-kamu-ilan-botu/main/ilanlar.json');
+    if (res.ok) {
+      const data = await res.json();
+      if (data && Array.isArray(data.ilanlar) && data.ilanlar.length > 0) {
+        cachedRemoteDb = data;
+        lastRemoteFetch = now;
+        return cachedRemoteDb;
+      }
+    }
+  } catch (e) {
+    console.warn('GitHub raw senkronizasyon uyarısı:', e.message);
   }
+  return cachedRemoteDb || defaultData;
+}
+
+function loadDatabase() {
+  if (cachedRemoteDb && cachedRemoteDb.ilanlar && cachedRemoteDb.ilanlar.length > 0) {
+    return cachedRemoteDb;
+  }
+  if (fs.existsSync(dbPath)) {
+    try {
+      const raw = fs.readFileSync(dbPath, 'utf8');
+      const data = JSON.parse(raw);
+      if (data.ilanlar && data.ilanlar.length > 0) return data;
+    } catch (err) {}
+  }
+  if (defaultData && defaultData.ilanlar && defaultData.ilanlar.length > 0) {
+    return defaultData;
+  }
+  return { lastRun: null, subscribers: [], ilanlar: [] };
 }
 
 function saveDatabase(data) {
@@ -116,5 +148,6 @@ module.exports = {
   isAlreadyProcessed,
   addOrUpdateIlan,
   markAsNotified,
-  getSuitableJobs
+  getSuitableJobs,
+  syncRemoteDatabase
 };
