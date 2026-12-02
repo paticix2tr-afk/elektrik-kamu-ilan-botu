@@ -88,12 +88,16 @@ async function runBot() {
   return matchedJobs;
 }
 
-// Watch modu (belirli aralıklarla çalıştırmak için)
-if (process.argv.includes('--watch')) {
-  const intervalMinutes = 60;
-  console.log(`⏱️ Otomatik izleme (Watch) modu aktif: Her ${intervalMinutes} dakikada bir kontrol edilecek.`);
-  runBot();
-  setInterval(runBot, intervalMinutes * 60 * 1000);
-} else {
-  runBot();
+// Sadece doğrudan CLI'dan çalıştırıldığında çalıştır
+if (require.main === module) {
+  if (process.argv.includes('--watch')) {
+    const intervalMinutes = 60;
+    console.log(`⏱️ Otomatik izleme (Watch) modu aktif: Her ${intervalMinutes} dakikada bir kontrol edilecek.`);
+    runBot();
+    setInterval(runBot, intervalMinutes * 60 * 1000);
+  } else {
+    runBot();
+  }
 }
+
+module.exports = { runBot };
