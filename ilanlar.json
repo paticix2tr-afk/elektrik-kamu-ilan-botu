@@ -913,21 +913,6 @@
       "lastNotifiedDate": null,
       "createdAt": "2026-12-02T22:49:13.683Z",
       "shortId": "0485a75ddf"
-    },
-    {
-      "id": "5204394626_0cf2a6e8d2",
-      "shortId": "0cf2a6e8d2",
-      "chatId": "5204394626",
-      "jobId": "rg_20261203_mersin",
-      "kurumAdi": "Mersin Üniversitesi Rektörlüğü",
-      "pozisyonAdi": "Profesör, Doçent, Doktor Öğretim Üyesi (Öğretim Üyesi Kadroları)",
-      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-19.pdf",
-      "basvuruTarihleri": "Belirtilmemiş (Resmi Gazete yayım tarihi: 03.12.2026)",
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-03",
-      "applied": false,
-      "lastNotifiedDate": null,
-      "createdAt": "2026-12-02T23:10:48.457Z"
     }
   ]
 }
