@@ -85,8 +85,8 @@ async function scrapeResmiGazete(daysToCheck = 3) {
           if (!pdfRes.ok) continue;
 
           const pdfBuffer = Buffer.from(await pdfRes.arrayBuffer());
-          // Performans ve hız için ilk 3 sayfayı ayrıştıralım
-          const pdfData = await pdfParse(pdfBuffer, { max: 3 });
+          // İlan tablolarının kaçmaması için ilk 10 sayfayı ayrıştıralım
+          const pdfData = await pdfParse(pdfBuffer, { max: 10 });
           const text = pdfData.text || '';
 
           // Personel / Memur / Mühendis / Akademik alım filtresi
@@ -113,7 +113,7 @@ async function scrapeResmiGazete(daysToCheck = 3) {
             title: `${item.text} (${displayDate})`,
             link: item.url,
             date: displayDate,
-            content: `RESMÎ GAZETE PERSONEL ALIM İLANI\nKurum: ${item.text}\nTarih: ${displayDate}\nLink: ${item.url}\n\nİLAN METNİ:\n${text.slice(0, 12000)}`
+            content: `RESMÎ GAZETE PERSONEL ALIM İLANI\nKurum: ${item.text}\nTarih: ${displayDate}\nLink: ${item.url}\n\nİLAN METNİ:\n${text.slice(0, 40000)}`
           });
         } catch (pdfErr) {
           // Bozuk veya şifreli PDF olursa yoksay
