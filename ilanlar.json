@@ -898,20 +898,5 @@
     "1143326428",
     "8297874073"
   ],
-  "reminders": [
-    {
-      "id": "5204394626_rg_20261203_kgm",
-      "chatId": "5204394626",
-      "jobId": "rg_20261203_kgm",
-      "kurumAdi": "Karayolları Genel Müdürlüğü",
-      "pozisyonAdi": "Elektrik Elektronik Mühendisi",
-      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-8.pdf",
-      "basvuruTarihleri": "03/12/2026 - 17/12/2026",
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-17",
-      "applied": false,
-      "lastNotifiedDate": "2026-12-03",
-      "createdAt": "2026-12-02T22:45:40.618Z"
-    }
-  ]
+  "reminders": []
 }
