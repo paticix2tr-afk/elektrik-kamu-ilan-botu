@@ -1,5 +1,6 @@
 const fs = require('fs');
 const path = require('path');
+const crypto = require('crypto');
 const config = require('./config');
 
 const dbPath = path.resolve(__dirname, '..', config.paths.dbFile);
@@ -13,6 +14,11 @@ try {
 
 let cachedRemoteDb = null;
 let lastRemoteFetch = 0;
+
+function getShortId(id) {
+  if (!id) return '';
+  return crypto.createHash('md5').update(String(id)).digest('hex').slice(0, 10);
+}
 
 async function syncRemoteDatabase() {
   const now = Date.now();
@@ -55,20 +61,42 @@ async function syncRemoteDatabase() {
 }
 
 function loadDatabase() {
+  let db = null;
   if (cachedRemoteDb && cachedRemoteDb.ilanlar && cachedRemoteDb.ilanlar.length > 0) {
-    return cachedRemoteDb;
-  }
-  if (fs.existsSync(dbPath)) {
+    db = cachedRemoteDb;
+  } else if (fs.existsSync(dbPath)) {
     try {
       const raw = fs.readFileSync(dbPath, 'utf8');
       const data = JSON.parse(raw);
-      if (data.ilanlar && data.ilanlar.length > 0) return data;
+      if (data.ilanlar && data.ilanlar.length > 0) db = data;
     } catch (err) {}
   }
-  if (defaultData && defaultData.ilanlar && defaultData.ilanlar.length > 0) {
-    return defaultData;
+  if (!db && defaultData && defaultData.ilanlar && defaultData.ilanlar.length > 0) {
+    db = defaultData;
   }
-  return { lastRun: null, subscribers: [], ilanlar: [] };
+  if (!db) {
+    db = { lastRun: null, subscribers: [], ilanlar: [], reminders: [] };
+  }
+
+  // Ensure every job has shortId
+  if (Array.isArray(db.ilanlar)) {
+    for (const job of db.ilanlar) {
+      if (!job.shortId) {
+        job.shortId = getShortId(job.id);
+      }
+    }
+  }
+
+  // Ensure every reminder has shortId and proper id
+  if (Array.isArray(db.reminders)) {
+    for (const rem of db.reminders) {
+      if (!rem.shortId) {
+        rem.shortId = getShortId(rem.jobId || rem.id);
+      }
+    }
+  }
+
+  return db;
 }
 
 function saveDatabase(data) {
@@ -77,6 +105,17 @@ function saveDatabase(data) {
   } catch (err) {
     console.error('Veritabanı kaydedilemedi:', err.message);
   }
+}
+
+function findJob(identifier) {
+  if (!identifier) return null;
+  const db = loadDatabase();
+  const target = String(identifier).trim();
+  return (db.ilanlar || []).find(j => 
+    j.id === target || 
+    j.shortId === target || 
+    getShortId(j.id) === target
+  ) || null;
 }
 
 function addSubscriber(chatId) {
@@ -132,10 +171,13 @@ function addOrUpdateIlan(ilan) {
   const norm = normalizeTitle(ilan.title);
   const index = db.ilanlar.findIndex(item => item.id === ilan.id || (norm && normalizeTitle(item.title) === norm));
   
+  const shortId = getShortId(ilan.id);
+  const fullIlan = { ...ilan, shortId };
+
   if (index >= 0) {
-    db.ilanlar[index] = { ...db.ilanlar[index], ...ilan, updatedAt: new Date().toISOString() };
+    db.ilanlar[index] = { ...db.ilanlar[index], ...fullIlan, updatedAt: new Date().toISOString() };
   } else {
-    db.ilanlar.push({ ...ilan, createdAt: new Date().toISOString(), notifiedTelegram: false });
+    db.ilanlar.push({ ...fullIlan, createdAt: new Date().toISOString(), notifiedTelegram: false });
   }
   db.lastRun = new Date().toISOString();
   saveDatabase(db);
@@ -143,7 +185,7 @@ function addOrUpdateIlan(ilan) {
 
 function markAsNotified(id) {
   const db = loadDatabase();
-  const item = db.ilanlar.find(i => i.id === id);
+  const item = db.ilanlar.find(i => i.id === id || i.shortId === id);
   if (item) {
     item.notifiedTelegram = true;
     saveDatabase(db);
@@ -160,6 +202,7 @@ function getSuitableJobs() {
       const norm = normalizeTitle(item.title);
       if (!seen.has(norm)) {
         seen.add(norm);
+        if (!item.shortId) item.shortId = getShortId(item.id);
         result.push(item);
       }
     }
@@ -183,6 +226,7 @@ async function pushRemindersToGitHub(reminders) {
     const fileData = await getRes.json();
     const sha = fileData.sha;
     const currentJson = JSON.parse(Buffer.from(fileData.content, 'base64').toString('utf8'));
+    
     currentJson.reminders = reminders;
     const updatedContent = Buffer.from(JSON.stringify(currentJson, null, 2), 'utf8').toString('base64');
     
@@ -242,21 +286,24 @@ function extractDates(text = '') {
   };
 }
 
-function addReminder(chatId, jobId) {
+function addReminder(chatId, jobIdentifier) {
   const db = loadDatabase();
   if (!Array.isArray(db.reminders)) {
     db.reminders = [];
   }
-  const job = (db.ilanlar || []).find(j => j.id === jobId);
+  const job = findJob(jobIdentifier);
+  const actualJobId = job ? job.id : jobIdentifier;
+  const shortId = job ? (job.shortId || getShortId(job.id)) : getShortId(jobIdentifier);
   const dates = extractDates(job?.aiResult?.basvuruTarihleri || '');
   
-  const id = chatId.toString() + '_' + jobId;
-  const existingIdx = db.reminders.findIndex(r => r.id === id);
+  const id = chatId.toString() + '_' + shortId;
+  const existingIdx = db.reminders.findIndex(r => r.id === id || r.jobId === actualJobId || r.shortId === shortId);
   
   const reminderObj = {
     id,
+    shortId,
     chatId: chatId.toString(),
-    jobId,
+    jobId: actualJobId,
     kurumAdi: job?.aiResult?.kurumAdi || job?.title || 'Kamu Kurumu',
     pozisyonAdi: job?.aiResult?.pozisyonAdi || 'Elektrik-Elektronik Mühendisi',
     link: job?.link || '',
@@ -279,12 +326,19 @@ function addReminder(chatId, jobId) {
   return reminderObj;
 }
 
-function removeReminder(chatId, jobId) {
+function removeReminder(chatId, jobIdentifier) {
   const db = loadDatabase();
   if (!Array.isArray(db.reminders)) return false;
-  const id = chatId.toString() + '_' + jobId;
+  const shortId = getShortId(jobIdentifier);
+  const id = chatId.toString() + '_' + shortId;
   const prevLen = db.reminders.length;
-  db.reminders = db.reminders.filter(r => r.id !== id);
+  db.reminders = db.reminders.filter(r => 
+    r.chatId === chatId.toString() && 
+    r.id !== id && 
+    r.jobId !== jobIdentifier && 
+    r.shortId !== shortId && 
+    r.shortId !== jobIdentifier
+  );
   if (db.reminders.length !== prevLen) {
     saveDatabase(db);
     pushRemindersToGitHub(db.reminders).catch(() => {});
@@ -293,11 +347,15 @@ function removeReminder(chatId, jobId) {
   return false;
 }
 
-function hasReminder(chatId, jobId) {
+function hasReminder(chatId, jobIdentifier) {
   const db = loadDatabase();
   if (!Array.isArray(db.reminders)) return false;
-  const id = chatId.toString() + '_' + jobId;
-  const rem = db.reminders.find(r => r.id === id);
+  const shortId = getShortId(jobIdentifier);
+  const id = chatId.toString() + '_' + shortId;
+  const rem = db.reminders.find(r => 
+    r.chatId === chatId.toString() && 
+    (r.id === id || r.jobId === jobIdentifier || r.shortId === shortId || r.shortId === jobIdentifier)
+  );
   return !!(rem && !rem.applied);
 }
 
@@ -305,7 +363,14 @@ function getUserReminders(chatId) {
   const db = loadDatabase();
   if (!Array.isArray(db.reminders)) return [];
   const todayStr = new Date().toISOString().slice(0, 10);
-  return db.reminders.filter(r => r.chatId === chatId.toString() && !r.applied && (!r.endDate || todayStr <= r.endDate));
+  return db.reminders.filter(r => 
+    r.chatId === chatId.toString() && 
+    !r.applied && 
+    (!r.endDate || todayStr <= r.endDate)
+  ).map(r => ({
+    ...r,
+    shortId: r.shortId || getShortId(r.jobId || r.id)
+  }));
 }
 
 function getAllReminders() {
@@ -313,10 +378,16 @@ function getAllReminders() {
   return Array.isArray(db.reminders) ? db.reminders : [];
 }
 
-function markReminderApplied(id) {
+function markReminderApplied(identifier) {
   const db = loadDatabase();
   if (!Array.isArray(db.reminders)) return null;
-  const rem = db.reminders.find(r => r.id === id);
+  const shortId = getShortId(identifier);
+  const rem = db.reminders.find(r => 
+    r.id === identifier || 
+    r.shortId === identifier || 
+    r.jobId === identifier || 
+    r.shortId === shortId
+  );
   if (rem) {
     rem.applied = true;
     saveDatabase(db);
@@ -326,10 +397,16 @@ function markReminderApplied(id) {
   return null;
 }
 
-function markReminderNotifiedToday(id, todayStr = null) {
+function markReminderNotifiedToday(identifier, todayStr = null) {
   const db = loadDatabase();
   if (!Array.isArray(db.reminders)) return;
-  const rem = db.reminders.find(r => r.id === id);
+  const shortId = getShortId(identifier);
+  const rem = db.reminders.find(r => 
+    r.id === identifier || 
+    r.shortId === identifier || 
+    r.jobId === identifier || 
+    r.shortId === shortId
+  );
   if (rem) {
     rem.lastNotifiedDate = todayStr || new Date().toISOString().slice(0, 10);
     saveDatabase(db);
@@ -358,6 +435,8 @@ function getDueReminders(targetDateStr = null) {
     // Bugün zaten bildirim gönderildiyse tekrar gönderme (günde 1 kez)
     if (r.lastNotifiedDate === todayStr) continue;
 
+    const shortId = r.shortId || getShortId(r.jobId || r.id);
+
     let daysLeftText = '';
     if (r.endDate) {
       const diffDays = Math.round((new Date(r.endDate + 'T00:00:00Z') - new Date(todayStr + 'T00:00:00Z')) / (1000 * 60 * 60 * 24));
@@ -381,8 +460,8 @@ function getDueReminders(targetDateStr = null) {
     const buttons = {
       inline_keyboard: [
         [
-          { text: '✅ Başvurdum (Hatırlatmayı Kapat)', callback_data: 'applied_' + r.id },
-          { text: '⏳ Henüz Başvurmadım', callback_data: 'notapplied_' + r.id }
+          { text: '✅ Başvurdum (Hatırlatmayı Kapat)', callback_data: 'applied_' + shortId },
+          { text: '⏳ Henüz Başvurmadım', callback_data: 'notapplied_' + shortId }
         ],
         ...(r.link ? [[{ text: '🌐 Başvuru / İlan Sayfası', url: r.link }]] : [])
       ]
@@ -403,6 +482,8 @@ function markReminderNotified(id, type = null) {
 }
 
 module.exports = {
+  getShortId,
+  findJob,
   loadDatabase,
   saveDatabase,
   addSubscriber,
