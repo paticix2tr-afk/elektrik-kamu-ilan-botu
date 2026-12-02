@@ -263,13 +263,13 @@ function addReminder(chatId, jobId) {
     basvuruTarihleri: job?.aiResult?.basvuruTarihleri || 'Belirtilmemiş',
     startDate: dates.startDate,
     endDate: dates.endDate,
-    createdAt: new Date().toISOString(),
-    notifiedStart: false,
-    notifiedEnd: false
+    applied: false,
+    lastNotifiedDate: null,
+    createdAt: new Date().toISOString()
   };
 
   if (existingIdx >= 0) {
-    db.reminders[existingIdx] = { ...db.reminders[existingIdx], ...reminderObj };
+    db.reminders[existingIdx] = { ...db.reminders[existingIdx], ...reminderObj, applied: false };
   } else {
     db.reminders.push(reminderObj);
   }
@@ -297,18 +297,44 @@ function hasReminder(chatId, jobId) {
   const db = loadDatabase();
   if (!Array.isArray(db.reminders)) return false;
   const id = chatId.toString() + '_' + jobId;
-  return db.reminders.some(r => r.id === id);
+  const rem = db.reminders.find(r => r.id === id);
+  return !!(rem && !rem.applied);
 }
 
 function getUserReminders(chatId) {
   const db = loadDatabase();
   if (!Array.isArray(db.reminders)) return [];
-  return db.reminders.filter(r => r.chatId === chatId.toString());
+  const todayStr = new Date().toISOString().slice(0, 10);
+  return db.reminders.filter(r => r.chatId === chatId.toString() && !r.applied && (!r.endDate || todayStr <= r.endDate));
 }
 
 function getAllReminders() {
   const db = loadDatabase();
   return Array.isArray(db.reminders) ? db.reminders : [];
+}
+
+function markReminderApplied(id) {
+  const db = loadDatabase();
+  if (!Array.isArray(db.reminders)) return null;
+  const rem = db.reminders.find(r => r.id === id);
+  if (rem) {
+    rem.applied = true;
+    saveDatabase(db);
+    pushRemindersToGitHub(db.reminders).catch(() => {});
+    return rem;
+  }
+  return null;
+}
+
+function markReminderNotifiedToday(id, todayStr = null) {
+  const db = loadDatabase();
+  if (!Array.isArray(db.reminders)) return;
+  const rem = db.reminders.find(r => r.id === id);
+  if (rem) {
+    rem.lastNotifiedDate = todayStr || new Date().toISOString().slice(0, 10);
+    saveDatabase(db);
+    pushRemindersToGitHub(db.reminders).catch(() => {});
+  }
 }
 
 function getDueReminders(targetDateStr = null) {
@@ -317,58 +343,63 @@ function getDueReminders(targetDateStr = null) {
   if (reminders.length === 0) return [];
 
   const todayStr = targetDateStr || new Date().toISOString().slice(0, 10);
-  
-  const tomorrow = new Date();
-  tomorrow.setDate(tomorrow.getDate() + 1);
-  const tomorrowStr = tomorrow.toISOString().slice(0, 10);
-
   const dueList = [];
 
   for (const r of reminders) {
-    // 1. Başvuru başladı bildirimi
-    if (r.startDate && r.startDate === todayStr && !r.notifiedStart) {
-      dueList.push({
-        reminder: r,
-        type: 'start',
-        message: '🔔 <b>BAŞVURU HATIRLATMASI: Başvurular Başladı!</b>\n\n' +
-                 '🏛️ <b>' + r.kurumAdi + '</b> için başvuru süreci bugün başladı!\n' +
-                 '💼 <b>Pozisyon:</b> ' + (r.pozisyonAdi || 'Elektrik-Elektronik Mühendisi') + '\n' +
-                 '⏳ <b>Son Başvuru Tarihi:</b> <b>' + (r.endDate || r.basvuruTarihleri) + '</b>\n' +
-                 (r.link ? '\n🔗 <a href="' + r.link + '">Resmî Başvuru / İlan Sayfası</a>' : '')
-      });
+    // Başvurulduysa gönderme
+    if (r.applied) continue;
+
+    // Son başvuru tarihi geçmişse gönderme
+    if (r.endDate && todayStr > r.endDate) continue;
+
+    // Başvuru henüz başlamadıysa gönderme
+    if (r.startDate && todayStr < r.startDate) continue;
+
+    // Bugün zaten bildirim gönderildiyse tekrar gönderme (günde 1 kez)
+    if (r.lastNotifiedDate === todayStr) continue;
+
+    let daysLeftText = '';
+    if (r.endDate) {
+      const diffDays = Math.round((new Date(r.endDate + 'T00:00:00Z') - new Date(todayStr + 'T00:00:00Z')) / (1000 * 60 * 60 * 24));
+      if (diffDays === 0) {
+        daysLeftText = '🚨 <b>DİKKAT: BUGÜN SON BAŞVURU GÜNÜ!</b>\n';
+      } else if (diffDays === 1) {
+        daysLeftText = '⏳ <b>DİKKAT: Son başvuruya 1 GÜN kaldı (Yarın son gün)!</b>\n';
+      } else if (diffDays > 1) {
+        daysLeftText = '⏳ <b>Son başvuruya ' + diffDays + ' gün kaldı!</b>\n';
+      }
     }
 
-    // 2. Son gün / Yaklaşan son gün bildirimi
-    if (r.endDate && (r.endDate === todayStr || r.endDate === tomorrowStr) && !r.notifiedEnd) {
-      const isToday = r.endDate === todayStr;
-      const titlePrefix = isToday ? '🚨 <b>DİKKAT: Bugün Son Başvuru Günü!</b>' : '⏳ <b>DİKKAT: Son Başvuru Günü Yaklaştı (Yarın Son Gün)!</b>';
-      
-      dueList.push({
-        reminder: r,
-        type: 'end',
-        message: titlePrefix + '\n\n' +
-                 '🏛️ <b>' + r.kurumAdi + '</b>\n' +
-                 '💼 <b>Pozisyon:</b> ' + (r.pozisyonAdi || 'Elektrik-Elektronik Mühendisi') + '\n' +
-                 '⏳ <b>Son Başvuru:</b> <b>' + r.endDate + '</b>\n\n' +
-                 'Fırsatı kaçırmamak için başvurunuzu tamamlamayı unutmayın!' +
-                 (r.link ? '\n\n🔗 <a href="' + r.link + '">Hemen Başvur / İlan Sayfası</a>' : '')
-      });
-    }
+    const message = '🔔 <b>GÜNLÜK BAŞVURU HATIRLATMASI</b>\n\n' +
+      '🏛️ <b>Kurum:</b> <b>' + r.kurumAdi + '</b>\n' +
+      '💼 <b>Pozisyon:</b> ' + (r.pozisyonAdi || 'Elektrik-Elektronik Mühendisi') + '\n' +
+      '📅 <b>Son Başvuru Tarihi:</b> <b>' + (r.endDate || r.basvuruTarihleri) + '</b>\n\n' +
+      daysLeftText +
+      '❓ <b>Bu ilana başvurunuzu tamamladınız mı?</b>\n' +
+      '<i>(Başvurduysanız aşağıdaki butondan bildiriniz, hatırlatıcı kapatılacaktır.)</i>';
+
+    const buttons = {
+      inline_keyboard: [
+        [
+          { text: '✅ Başvurdum (Hatırlatmayı Kapat)', callback_data: 'applied_' + r.id },
+          { text: '⏳ Henüz Başvurmadım', callback_data: 'notapplied_' + r.id }
+        ],
+        ...(r.link ? [[{ text: '🌐 Başvuru / İlan Sayfası', url: r.link }]] : [])
+      ]
+    };
+
+    dueList.push({
+      reminder: r,
+      message,
+      buttons
+    });
   }
 
   return dueList;
 }
 
-function markReminderNotified(id, type) {
-  const db = loadDatabase();
-  if (!Array.isArray(db.reminders)) return;
-  const rem = db.reminders.find(r => r.id === id);
-  if (rem) {
-    if (type === 'start') rem.notifiedStart = true;
-    if (type === 'end') rem.notifiedEnd = true;
-    saveDatabase(db);
-    pushRemindersToGitHub(db.reminders).catch(() => {});
-  }
+function markReminderNotified(id, type = null) {
+  return markReminderNotifiedToday(id);
 }
 
 module.exports = {
@@ -389,5 +420,7 @@ module.exports = {
   getUserReminders,
   getAllReminders,
   getDueReminders,
-  markReminderNotified
+  markReminderNotified,
+  markReminderApplied,
+  markReminderNotifiedToday
 };
