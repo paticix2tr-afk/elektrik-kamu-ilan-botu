@@ -2,6 +2,7 @@ const http = require('http');
 const fs = require('fs');
 const path = require('path');
 const config = require('./config');
+const storage = require('./storage');
 const { createBot } = require('./telegramBot');
 
 let bot = null;
@@ -16,23 +17,25 @@ async function handler(req, res) {
 
   // 1. Health check
   if (url === '/' || url === '/health' || url.startsWith('/api/health')) {
+    await storage.syncRemoteDatabase();
+    const db = storage.loadDatabase();
+    const suitable = storage.getSuitableJobs();
+
+    const data = {
+      status: 'online',
+      service: 'Elektrik-Elektronik Mühendisi Kamu İlan Botu',
+      bot: '@elektrik_kamu_ilan_bot',
+      platform: 'Vercel Serverless',
+      totalJobs: db.ilanlar ? db.ilanlar.length : 0,
+      suitableJobs: suitable.length,
+      timestamp: new Date().toISOString()
+    };
+
     if (res.writeHead) {
       res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8' });
-      return res.end(JSON.stringify({
-        status: 'online',
-        service: 'Elektrik-Elektronik Mühendisi Kamu İlan Botu',
-        bot: '@elektrik_kamu_ilan_bot',
-        platform: 'Vercel Serverless',
-        timestamp: new Date().toISOString()
-      }, null, 2));
+      return res.end(JSON.stringify(data, null, 2));
     } else if (res.status) {
-      return res.status(200).json({
-        status: 'online',
-        service: 'Elektrik-Elektronik Mühendisi Kamu İlan Botu',
-        bot: '@elektrik_kamu_ilan_bot',
-        platform: 'Vercel Serverless',
-        timestamp: new Date().toISOString()
-      });
+      return res.status(200).json(data);
     }
   }
 
@@ -48,6 +51,7 @@ async function handler(req, res) {
 
     if (req.method === 'POST') {
       try {
+        await storage.syncRemoteDatabase();
         const b = getBot();
         let body = req.body;
         if (!body) {
