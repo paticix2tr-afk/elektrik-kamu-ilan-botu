@@ -2,7 +2,6 @@
   "name": "elektrik-kamu-ilan-botu",
   "version": "1.0.0",
   "description": "Kariyer Kapısı, Kamuilan SBB ve Memurlar.net sitelerinden Elektrik-Elektronik Mühendisliği kamu ilanlarını toplayıp yapay zeka ile özetleyen ve Telegram'a bildiren bot.",
-  "main": "src/telegramBot.js",
   "scripts": {
     "start": "node src/server.js",
     "bot": "node src/telegramBot.js",
