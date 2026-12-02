@@ -103,6 +103,30 @@ const mainMenu = Markup.keyboard([
 
 let isScanning = false;
 
+async function triggerCloudScan() {
+  const pat = process.env.GITHUB_PAT || process.env.GH_TOKEN;
+  if (!pat) {
+    console.log('GITHUB_PAT tanımlı değil, zamanlanmış GitHub Action kontrol edilecek.');
+    return false;
+  }
+  const repo = 'paticix2tr-afk/elektrik-kamu-ilan-botu';
+  try {
+    const res = await fetch(`https://api.github.com/repos/${repo}/actions/workflows/scheduled-bot.yml/dispatches`, {
+      method: 'POST',
+      headers: {
+        'Authorization': `token ${pat}`,
+        'Accept': 'application/vnd.github.v3+json',
+        'User-Agent': 'TelegramBot'
+      },
+      body: JSON.stringify({ ref: 'main' })
+    });
+    return res.status === 204;
+  } catch (err) {
+    console.error('Cloud scan trigger error:', err.message);
+    return false;
+  }
+}
+
 async function executeScanAndNotify(bot, requestedByChatId = null) {
   if (isScanning) {
     if (requestedByChatId) {
@@ -123,7 +147,7 @@ async function executeScanAndNotify(bot, requestedByChatId = null) {
     const kk = await scrapeKariyerKapisi();
     const kamu = await scrapeKamuilan();
     const mem = await scrapeMemurlarNet();
-    const rg = await scrapeResmiGazete(3);
+    const rg = await scrapeResmiGazete(2);
     rawJobs.push(...kk, ...kamu, ...mem, ...rg);
 
     const subscribers = storage.getSubscribers();
@@ -171,7 +195,11 @@ async function executeScanAndNotify(bot, requestedByChatId = null) {
       }
     }
 
-    saveReports(allMatchedJobs, rawJobs.length);
+    try {
+      saveReports(allMatchedJobs, rawJobs.length);
+    } catch (rErr) {
+      console.warn('Rapor kaydetme atlandı:', rErr.message);
+    }
 
     if (requestedByChatId) {
       if (newlyMatchedJobs.length > 0) {
@@ -197,7 +225,7 @@ function initBotHandlers(bot) {
   // /start
   bot.start(async (ctx) => {
     const chatId = ctx.chat.id.toString();
-    const isNew = storage.addSubscriber(chatId);
+    storage.addSubscriber(chatId);
 
     const welcomeMsg = `⚡ <b>Elektrik-Elektronik Mühendisi Kamu İlanları Botuna Hoş Geldiniz!</b>\n\n` +
       `Bu bot sizin için <b>Kariyer Kapısı</b>, <b>Kamuilan SBB</b>, <b>Memurlar.net</b> ve <b>T.C. Resmî Gazete</b>'yi düzenli olarak takip eder.\n\n` +
@@ -215,7 +243,52 @@ function initBotHandlers(bot) {
   // /tara
   bot.hears(['🔄 Şimdi Tara', '/tara', '/kontrol'], async (ctx) => {
     storage.addSubscriber(ctx.chat.id.toString());
-    await executeScanAndNotify(bot, ctx.chat.id);
+    const suitable = storage.getSuitableJobs();
+
+    // Arka planda GitHub Actions bulut tarayıcısını tetikle
+    triggerCloudScan().catch(err => console.error('Cloud trigger error:', err.message));
+
+    const scanMsg = `🔄 <b>Canlı Kamu İlanları Taraması Başlatıldı!</b>\n\n` +
+      `🌐 <b>Taranan Resmî Kanallar:</b>\n` +
+      `• 📜 <b>T.C. Resmî Gazete</b>\n` +
+      `• 🏛️ <b>Kamuilan (Cumhurbaşkanlığı SBB)</b>\n` +
+      `• 💼 <b>Kariyer Kapısı (CBİKO)</b>\n` +
+      `• 📰 <b>Memurlar.net</b>\n\n` +
+      `⚡ <i>Bulut tarama motoru tüm siteleri tarayıp ilanları Gemini yapay zekası ile analiz ediyor. Yeni bir ilan tespit edildiğinde anında bildirim alacaksınız.</i>\n\n` +
+      `📊 <b>Mevcut Durum:</b>\n` +
+      `Sistemde şu an <b>${suitable.length} adet doğrulanmış güncel EEM ilanı</b> mevcuttur. Aşağıdaki butonlardan hemen inceleyebilirsiniz:`;
+
+    const scanKeyboard = Markup.inlineKeyboard([
+      [Markup.button.callback('📋 Mevcut İlanları Listele', 'action_list_all')],
+      [Markup.button.callback('🔍 Gelişmiş Filtrele', 'action_open_filter')]
+    ]);
+
+    await ctx.replyWithHTML(scanMsg, scanKeyboard);
+  });
+
+  // Hızlı Aksiyonlar (Inline Butonlar)
+  bot.action('action_list_all', async (ctx) => {
+    await ctx.answerCbQuery();
+    const suitable = storage.getSuitableJobs();
+    if (suitable.length === 0) {
+      return ctx.replyWithHTML('ℹ️ Sistemde kayıtlı uygun ilan bulunmuyor.');
+    }
+    await ctx.replyWithHTML(`📋 <b>Sistemde Kayıtlı ${suitable.length} Doğrulanmış Uygun İlan Listeleniyor:</b>\n`);
+    for (const job of suitable.slice(0, 10)) {
+      const msg = formatJobMessage(job);
+      const keyboard = buildJobButtons(job);
+      await ctx.replyWithHTML(msg, keyboard);
+      await new Promise(r => setTimeout(r, 150));
+    }
+  });
+
+  bot.action('action_open_filter', async (ctx) => {
+    await ctx.answerCbQuery();
+    const suitable = storage.getSuitableJobs();
+    const filterMsg = `🔍 <b>GELİŞMİŞ İLAN FİLTRELEME</b>\n\n` +
+      `Toplam <b>${suitable.length} adet</b> doğrulanmış ilan bulunmaktadır.\n` +
+      `Aşağıdaki butonlara tıklayarak ilanları anında filtreleyebilirsiniz:`;
+    await ctx.replyWithHTML(filterMsg, getFilterInlineKeyboard());
   });
 
   // /ilanlar
@@ -311,7 +384,7 @@ function initBotHandlers(bot) {
     const job = db.ilanlar.find(i => i.id === jobId);
 
     if (!job) {
-      return ctx.replyHTML('❌ İlan bilgisine ulaşılamadı.');
+      return ctx.replyWithHTML('❌ İlan bilgisine ulaşılamadı.');
     }
 
     try {
@@ -348,14 +421,14 @@ function initBotHandlers(bot) {
             { caption: `📄 <b>${escapeHtml(job.title)}</b>\nKamuilan SBB Resmî Başvuru Belgesi`, parse_mode: 'HTML' }
           );
         } else {
-          await ctx.replyHTML(`⚠️ PDF doğrudan indirilemedi:\n👉 <a href="${job.link}">İlan Kılavuzunu Aç</a>`);
+          await ctx.replyWithHTML(`⚠️ PDF doğrudan indirilemedi:\n👉 <a href="${job.link}">İlan Kılavuzunu Aç</a>`);
         }
       } else {
-        await ctx.replyHTML(`📄 Bu ilan web sayfası olarak yayımlanmıştır:\n👉 <a href="${job.link}">İlan Detayını Görüntüle</a>`);
+        await ctx.replyWithHTML(`📄 Bu ilan web sayfası olarak yayımlanmıştır:\n👉 <a href="${job.link}">İlan Detayını Görüntüle</a>`);
       }
     } catch (err) {
       console.error('PDF gönderme hatası:', err.message);
-      await ctx.replyHTML(`⚠️ PDF gönderilemedi:\n👉 <a href="${job.link}">İlan Belgesini Aç</a>`);
+      await ctx.replyWithHTML(`⚠️ PDF gönderilemedi:\n👉 <a href="${job.link}">İlan Belgesini Aç</a>`);
     }
   });
 
