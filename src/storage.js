@@ -80,11 +80,14 @@ function saveDatabase(data) {
 }
 
 function addSubscriber(chatId) {
-  const adminId = (config.telegram.adminChatId || '5204394626').toString();
-  if (chatId.toString() !== adminId) return false;
+  if (!chatId) return false;
+  const idStr = chatId.toString();
   const db = loadDatabase();
-  if (!db.subscribers.includes(adminId)) {
-    db.subscribers = [adminId];
+  if (!Array.isArray(db.subscribers)) {
+    db.subscribers = [];
+  }
+  if (!db.subscribers.includes(idStr)) {
+    db.subscribers.push(idStr);
     saveDatabase(db);
     return true;
   }
@@ -93,13 +96,21 @@ function addSubscriber(chatId) {
 
 function removeSubscriber(chatId) {
   const db = loadDatabase();
-  db.subscribers = db.subscribers.filter(id => id !== chatId);
-  saveDatabase(db);
+  if (Array.isArray(db.subscribers)) {
+    db.subscribers = db.subscribers.filter(id => id.toString() !== chatId.toString());
+    saveDatabase(db);
+  }
 }
 
 function getSubscribers() {
   const adminId = (config.telegram.adminChatId || '5204394626').toString();
-  return [adminId];
+  const db = loadDatabase();
+  const list = new Set();
+  if (adminId) list.add(adminId);
+  if (Array.isArray(db.subscribers)) {
+    db.subscribers.forEach(id => list.add(id.toString()));
+  }
+  return Array.from(list);
 }
 
 function normalizeTitle(t = '') {
