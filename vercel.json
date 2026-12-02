@@ -3,12 +3,6 @@
   "rewrites": [
     { "source": "/", "destination": "/api/health" },
     { "source": "/health", "destination": "/api/health" },
-    { "source": "/rapor", "destination": "/rapor.html" }
-  ],
-  "crons": [
-    {
-      "path": "/api/cron",
-      "schedule": "0 */2 * * *"
-    }
+    { "source": "/webhook", "destination": "/api/webhook" }
   ]
 }
