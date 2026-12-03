@@ -114,6 +114,8 @@ async function runCronScan() {
   console.log('🚀 [Zamanlanmış Tarama] Başlatılıyor...');
   const token = config.telegram.token;
 
+  await storage.syncRemoteDatabase();
+
   const rawJobs = [];
   const kk = await scrapeKariyerKapisi();
   const kamu = await scrapeKamuilan();
@@ -166,6 +168,11 @@ async function runCronScan() {
     }
   }
 
+  // Veritabanı son çalışma zamanını kesin olarak güncelle ve kaydet
+  const currentDb = storage.loadDatabase();
+  currentDb.lastRun = new Date().toISOString();
+  storage.saveDatabase(currentDb);
+
   // 🔔 Günlük Başvuru Hatırlatıcılarını Kontrol Et ve Gönder
   if (token) {
     try {
@@ -188,7 +195,7 @@ async function runCronScan() {
   }
 
   saveReports(allMatchedJobs, rawJobs.length);
-  console.log(`✅ [Zamanlanmış Tarama Bitti] Toplam uygun: ${allMatchedJobs.length}, Yeni bildirilen: ${newlyMatchedJobs.length}`);
+  console.log(`✅ [Zamanlanmış Tarama Bitti] Toplam uygun: ${allMatchedJobs.length}, Yeni bildirilen: ${newlyMatchedJobs.length}, Zaman: ${currentDb.lastRun}`);
 }
 
 if (require.main === module) {
