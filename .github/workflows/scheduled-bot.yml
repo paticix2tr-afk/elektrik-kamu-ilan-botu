@@ -40,9 +40,13 @@ jobs:
         run: node src/cronNotifier.js
 
       - name: Güncellenmiş Veritabanı ve Raporları Kaydet
-        uses: stefanzweifel/git-auto-commit-action@v5
-        with:
-          commit_message: "Automated: Güncel kamu ilanları veritabanı ve raporları güncellendi"
-          file_pattern: "ilanlar.json ozet_rapor.md rapor.html"
-          commit_user_name: "github-actions[bot]"
-          commit_user_email: "github-actions[bot]@users.noreply.github.com"
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add ilanlar.json ozet_rapor.md rapor.html
+          if git diff --staged --quiet; then
+            echo "Herhangi bir değişiklik tespit edilmedi."
+          else
+            git commit -m "Automated: Güncel kamu ilanları veritabanı ve raporları güncellendi"
+            git push origin main
+          fi
