@@ -960,5 +960,21 @@
     "1143326428",
     "8297874073"
   ],
-  "reminders": []
+  "reminders": [
+    {
+      "id": "5204394626_3bfb9cf9b6",
+      "shortId": "3bfb9cf9b6",
+      "chatId": "5204394626",
+      "jobId": "rg_20261203_20261203_4_8_pdf",
+      "kurumAdi": "Karayolları Genel Müdürlüğünden: (03.12.2026)",
+      "pozisyonAdi": "Elektrik / Elektronik / EEM Mühendisi / Uzman Yrd.",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-8.pdf",
+      "basvuruTarihleri": "Detay linkinde belirtilmektedir",
+      "startDate": null,
+      "endDate": null,
+      "applied": false,
+      "lastNotifiedDate": null,
+      "createdAt": "2026-12-03T19:46:34.156Z"
+    }
+  ]
 }
