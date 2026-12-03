@@ -2,9 +2,9 @@ name: Elektrik Ilan Otomatik Kontrol
 
 on:
   schedule:
-    # Her 2 saatte bir otomatik çalışır (00:00, 02:00, 04:00, ... UTC)
-    - cron: '0 */2 * * *'
-  # GitHub arayüzünden tek tıkla elle de çalıştırılabilir:
+    # Her 2 saatte bir (dakika ofsetli: 15. dakikada) çalışır
+    - cron: '15 */2 * * *'
+  # GitHub arayüzünden tek tıkla veya Telegram botundan elle de çalıştırılabilir:
   workflow_dispatch:
 
 permissions:
@@ -17,6 +17,9 @@ jobs:
     steps:
       - name: Kodu Çek
         uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+          fetch-depth: 0
 
       - name: Node.js Kurulumu
         uses: actions/setup-node@v4
@@ -33,6 +36,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           AI_PROVIDER: ${{ secrets.AI_PROVIDER || 'gemini' }}
+          GITHUB_PAT: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
         run: node src/cronNotifier.js
 
       - name: Güncellenmiş Veritabanı ve Raporları Kaydet
@@ -40,3 +44,5 @@ jobs:
         with:
           commit_message: "Automated: Güncel kamu ilanları veritabanı ve raporları güncellendi"
           file_pattern: "ilanlar.json ozet_rapor.md rapor.html"
+          commit_user_name: "github-actions[bot]"
+          commit_user_email: "github-actions[bot]@users.noreply.github.com"
