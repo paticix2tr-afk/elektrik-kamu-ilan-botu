@@ -1,23 +1,78 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 02.12.2026 22:18:10  
-> **Taranan Toplam Aday İlan:** 26  
-> **Başvurulabilecek Uygun İlan:** 4  
+> **Son Güncelleme:** 03.12.2026 19:19:39  
+> **Taranan Toplam Aday İlan:** 22  
+> **Başvurulabilecek Uygun İlan:** 5  
 
 ## 📋 Hızlı Bakış Tablosu
 
 | Kurum | Pozisyon | Kontenjan | KPSS Şartı | Son Başvuru | Bağlantı |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Karayolları Genel Müdürlüğünden: (03.12.2026)** | Elektrik / Elektronik / EEM Mühendisi / Uzman Yrd. | İlan detayından bakınız | İlan metninde kontrol edilmeli | Detay linkinde belirtilmektedir | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-8.pdf) |
+| **Ankara Bilim Üniversitesi Rektörlüğü** | Prof. Dr. / Doçent Dr. / Dr. Öğretim Üyesi | 3 (Elektrik Elektronik Mühendisliği için toplam 3 farklı ilan kadrosu) | KPSS şartı aranmamaktadır (Akademik kadro ilanı) | 03.12.2026 - 17.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-12.pdf) |
+| **TOBB Ekonomi ve Teknoloji Üniversitesi Rektörlüğü** | Profesör (Elektrik-Elektronik Mühendisliği) | 2 | KPSS şartı aranmamaktadır (Akademik kadro ilanıdır). | 03.12.2026 - 18/12/2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-15.pdf) |
 | **Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı** | Alan Uzmanı | 11 | KPSS şartı aranmamaktadır | 02/12/2026 - 25/12/2026 (Saat 18.00'e kadar) | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-16.pdf) |
 | **Yalova Üniversitesi Rektörlüğü** | Araştırma Görevlisi | 1 | ALES'ten en az 70 puan (Merkezi sınav) | 02.12.2026 - 16.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-19.pdf) |
-| **Nuh Naci Yazgan Üniversitesi Rektörlüğü** | Öğretim Görevlisi (Elektrik) | 1 | ALES'ten en az 70 puan almış olmak (Merkezi sınav olarak ALES aranmaktadır) | 30.11.2026 - 14.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261130-4-4.pdf) |
-| **Türk-Alman Üniversitesi Rektörlüğü** | Sözleşmeli Bilişim Personeli (Kıdemli Ağ ve Güvenlik Uzmanı, Kıdemli Yazılım Geliştirme Uzmanı, Yazılım Geliştirme Uzmanı) | 5 | 2026 KPSSP3 sınav sonuç puanının yüzde yetmişi ile yabancı dil puanının yüzde otuzunun toplamı esas alınacaktır. KPSS puanı olmayan veya belge ibraz edemeyen adayın KPSSP3 puanı 70 sayılacaktır. | 30.11.2026 tarihinde yayımlanan ilan için detaylı başvuru tarihleri metinde tam tarih olarak verilmemiş olup Resmî Gazete'deki ilanın yayımlandığı dönem itibarıyla geçerlidir. | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261130-4-5.pdf) |
 
 ---
 
 ## 🔍 Detaylı İlan ve Başvuru Şartları Analizi
 
-### 1. Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı
+### 1. Karayolları Genel Müdürlüğünden: (03.12.2026)
+
+- **Pozisyon:** Elektrik / Elektronik / EEM Mühendisi / Uzman Yrd.
+- **Kaynak:** T.C. Resmî Gazete
+- **Kontenjan:** İlan detayından bakınız
+- **KPSS Şartı:** İlan metninde kontrol edilmeli
+- **Yaş Sınırı:** 35 yaş (Genel memur kuralı)
+- **Yabancı Dil:** Yabancı dil şartı aranmamaktadır
+- **Özel Şartlar / Tecrübe:** Özel şartlar ilan kılavuzundadır
+- **Başvuru Tarihleri:** Detay linkinde belirtilmektedir
+- **Başvuru Yeri / Şekli:** Kariyer Kapısı veya Kurum Web Sitesi
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlan metninde Elektrik/Elektronik/Haberleşme Mühendisliği veya ilgili lisans kadroları tespit edildi.
+- **Önemli Notlar:** Kural tabanlı ön değerlendirme yapıldı. Kesin başvuru kılavuzunu inceleyiniz.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-8.pdf)**
+
+---
+
+### 2. Ankara Bilim Üniversitesi Rektörlüğü
+
+- **Pozisyon:** Prof. Dr. / Doçent Dr. / Dr. Öğretim Üyesi
+- **Kaynak:** T.C. Resmî Gazete
+- **Kontenjan:** 3 (Elektrik Elektronik Mühendisliği için toplam 3 farklı ilan kadrosu)
+- **KPSS Şartı:** KPSS şartı aranmamaktadır (Akademik kadro ilanı)
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** İngilizce eğitim veren bölümler için İngilizce dilinden en az 85 puan
+- **Özel Şartlar / Tecrübe:** İlgili alanda doçentlik unvanına ya da doktora derecesine sahip olmak, elektrik makineleri, güç elektroniği, telekomünikasyon veya elektronik derslerini vermiş olmak
+- **Başvuru Tarihleri:** 03.12.2026 - 17.12.2026
+- **Başvuru Yeri / Şekli:** Ankara Bilim Üniversitesi Şehit Gönenç Cad. No:5 Maltepe/Çankaya/ANKARA adresine şahsen veya posta yoluyla
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanda yer alan Mühendislik ve Mimarlık Fakültesi Elektrik Elektronik Mühendisliği (İngilizce) bölümleri için Profesör, Doçent, Doktor Öğretim Üyesi kadrolarına lisans ve doktora derecelerini Elektrik-Elektronik, Elektrik veya Enerji mühendisliği alanlarından almış olan adaylar başvurabilmektedir.
+- **Önemli Notlar:** Adayın halihazırdaki unvanı dikkate alınır, düşük unvanlı kadroya başvuru kabul edilmeyecektir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-12.pdf)**
+
+---
+
+### 3. TOBB Ekonomi ve Teknoloji Üniversitesi Rektörlüğü
+
+- **Pozisyon:** Profesör (Elektrik-Elektronik Mühendisliği)
+- **Kaynak:** T.C. Resmî Gazete
+- **Kontenjan:** 2
+- **KPSS Şartı:** KPSS şartı aranmamaktadır (Akademik kadro ilanıdır).
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** TOBB ETÜ Akademik Personel Atama ve Yükseltme Esaslarına göre gerekiyorsa yabancı dil belgesi
+- **Özel Şartlar / Tecrübe:** Lisans ve lisansüstü derecelerini Elektrik-Elektronik Mühendisliği (veya Elektrik-Bilgisayar/Elektrik) alanında almış olmak, Doçentlik ünvanını Elektrik-Elektronik Mühendisliği alanında almış olmak ve ilgili alanlarda bilimsel çalışmalar yapmış olmak.
+- **Başvuru Tarihleri:** 03.12.2026 - 18/12/2026
+- **Başvuru Yeri / Şekli:** Rektörlük İnsan Kaynakları Müdürlüğüne şahsen (Söğütözü Caddesi No: 43 Söğütözü/ANKARA)
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanda Mühendislik Fakültesi Elektrik-Elektronik Mühendisliği bölümü için Profesör kadroları bulunmaktadır. İlgili lisans mezuniyeti ve akademik şartları sağlayan adaylar başvuru yapabilir.
+- **Önemli Notlar:** Posta ve internet yolu ile yapılan başvurular kabul edilmemektedir. Şahsen başvuru zorunludur.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-15.pdf)**
+
+---
+
+### 4. Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı
 
 - **Pozisyon:** Alan Uzmanı
 - **Kaynak:** T.C. Resmî Gazete
@@ -35,7 +90,7 @@
 
 ---
 
-### 2. Yalova Üniversitesi Rektörlüğü
+### 5. Yalova Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Araştırma Görevlisi
 - **Kaynak:** T.C. Resmî Gazete
@@ -50,42 +105,6 @@
 - **Önemli Notlar:** Ön değerlendirme açıklama tarihi 18.12.2026, giriş sınav tarihi 23.12.2026, nihai değerlendirme açıklama tarihi 25.12.2026'dır. Başvurular sadece on-line olarak kabul edilmektedir.
 
 👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-19.pdf)**
-
----
-
-### 3. Nuh Naci Yazgan Üniversitesi Rektörlüğü
-
-- **Pozisyon:** Öğretim Görevlisi (Elektrik)
-- **Kaynak:** T.C. Resmî Gazete
-- **Kontenjan:** 1
-- **KPSS Şartı:** ALES'ten en az 70 puan almış olmak (Merkezi sınav olarak ALES aranmaktadır)
-- **Yaş Sınırı:** Belirtilmemiş
-- **Yabancı Dil:** Dil şartı aranmamaktadır
-- **Özel Şartlar / Tecrübe:** Elektrik Elektronik Mühendisliği veya Elektrik Mühendisliği Bölümünden lisans mezunu olup, Elektrik Elektronik Mühendisliği veya Elektrik Mühendisliği Anabilim Dalında tezli yüksek lisans derecesine sahip olmak
-- **Başvuru Tarihleri:** 30.11.2026 - 14.12.2026
-- **Başvuru Yeri / Şekli:** Şahsen veya posta aracılığı ile Üniversite Rektörlüğüne / ilgili birime başvuru yapılacaktır. İnternet üzerinden başvurular kabul edilmez.
-- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanda Meslek Yüksekokulu Elektrik Programı için alınacak Öğretim Görevlisi kadrosunda Elektrik Elektronik Mühendisliği veya Elektrik Mühendisliği bölümünden lisans mezunu olma şartı yer almaktadır.
-- **Önemli Notlar:** Ön değerlendirme ve nihai değerlendirme aşamaları, 09.11.2018 tarihli Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik hükümlerine göre yapılacaktır.
-
-👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261130-4-4.pdf)**
-
----
-
-### 4. Türk-Alman Üniversitesi Rektörlüğü
-
-- **Pozisyon:** Sözleşmeli Bilişim Personeli (Kıdemli Ağ ve Güvenlik Uzmanı, Kıdemli Yazılım Geliştirme Uzmanı, Yazılım Geliştirme Uzmanı)
-- **Kaynak:** T.C. Resmî Gazete
-- **Kontenjan:** 5
-- **KPSS Şartı:** 2026 KPSSP3 sınav sonuç puanının yüzde yetmişi ile yabancı dil puanının yüzde otuzunun toplamı esas alınacaktır. KPSS puanı olmayan veya belge ibraz edemeyen adayın KPSSP3 puanı 70 sayılacaktır.
-- **Yaş Sınırı:** Belirtilmemiş
-- **Yabancı Dil:** Yabancı dil belgesi ibraz etmeyenlerin puanı (0) sıfır olarak hesaplanacaktır.
-- **Özel Şartlar / Tecrübe:** Ücret tavanı iki katını geçmeyecekler için en az 3 yıllık, diğerleri için en az 5 yıllık mesleki tecrübe. Güncel programlama dillerinden en az ikisini bildiğini belgelemek ve pozisyonlara göre özel teknik tecrübe şartları.
-- **Başvuru Tarihleri:** 30.11.2026 tarihinde yayımlanan ilan için detaylı başvuru tarihleri metinde tam tarih olarak verilmemiş olup Resmî Gazete'deki ilanın yayımlandığı dönem itibarıyla geçerlidir.
-- **Başvuru Yeri / Şekli:** Türk-Alman Üniversitesi Rektörlüğü
-- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanın genel şartlar kısmında (A bendi b maddesi), fakültelerin elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği bölümlerinden mezun olanların başvurabileceği açıkça belirtilmiştir.
-- **Önemli Notlar:** Üniversite tarafından gerçekleştirilecek yazılı ve sözlü sınava katılacak adaylar sıralamaya göre belirlenecektir.
-
-👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261130-4-5.pdf)**
 
 ---
 
