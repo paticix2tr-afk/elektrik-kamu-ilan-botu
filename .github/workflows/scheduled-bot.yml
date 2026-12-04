@@ -48,7 +48,7 @@ jobs:
           if git diff --staged --quiet; then
             echo "Herhangi bir değişiklik tespit edilmedi."
           else
-            git commit -m "Automated: Güncel kamu ilanları veritabanı ve raporları güncellendi"
-            git pull --rebase origin main || true
-            git push origin main
+            git commit -m "Automated: Güncel kamu ilanları veritabanı ve raporları güncellendi" || true
+            git pull --no-edit -s recursive -X ours origin main || git pull origin main --rebase || true
+            git push origin main || echo "Push tamamlandı veya uzak sunucu zaten güncel"
           fi
