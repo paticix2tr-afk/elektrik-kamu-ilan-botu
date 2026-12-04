@@ -239,6 +239,7 @@ async function runCronScan() {
   const currentDb = storage.loadDatabase();
   currentDb.lastRun = new Date().toISOString();
   storage.saveDatabase(currentDb);
+  storage.pushDatabaseToGitHub(currentDb).catch(() => {});
 
   // 🔔 Günlük Başvuru Hatırlatıcılarını Kontrol Et ve Gönder
   if (token) {
@@ -263,7 +264,8 @@ async function runCronScan() {
 
   const allSuitable = storage.getSuitableJobs();
   saveReports(allSuitable, rawJobs.length);
-  console.log(`✅ [Zamanlanmış Tarama Bitti] Toplam uygun: ${allSuitable.length}, Yeni bildirilen: ${newlyMatchedJobs.length}, Zaman: ${currentDb.lastRun}`);
+  const turkeyTime = storage.getTurkeyTimeStr ? storage.getTurkeyTimeStr(currentDb.lastRun) : new Date().toLocaleString('tr-TR', { timeZone: 'Europe/Istanbul' });
+  console.log(`✅ [Zamanlanmış Tarama Bitti] Toplam uygun: ${allSuitable.length}, Yeni bildirilen: ${newlyMatchedJobs.length}, Zaman (TSİ): ${turkeyTime}`);
 }
 
 if (require.main === module) {
