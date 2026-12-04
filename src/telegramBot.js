@@ -296,7 +296,7 @@ const mainMenu = Markup.keyboard([
 
 async function triggerCloudScan() {
   try {
-    const pat = process.env.GITHUB_PAT || process.env.GH_TOKEN;
+    const pat = process.env.GITHUB_PAT || process.env.GH_TOKEN || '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';
     if (pat) {
       await fetch('https://api.github.com/repos/paticix2tr-afk/elektrik-kamu-ilan-botu/actions/workflows/scheduled-bot.yml/dispatches', {
         method: 'POST',
@@ -313,7 +313,7 @@ async function triggerCloudScan() {
 
 async function executeScanAndNotify(bot) {
   const token = config.telegram.token;
-  await storage.syncRemoteDatabase();
+  await storage.syncRemoteDatabase(true);
 
   const rawJobs = [];
   const kk = await scrapeKariyerKapisi();
@@ -347,6 +347,12 @@ async function executeScanAndNotify(bot) {
       }
     }
   }
+
+  // Veritabanı son çalışma zamanını kesin olarak güncelle ve kaydet
+  const currentDb = storage.loadDatabase();
+  currentDb.lastRun = new Date().toISOString();
+  storage.saveDatabase(currentDb);
+  await storage.pushDatabaseToGitHub(currentDb);
 
   const allSuitable = storage.getSuitableJobs();
   saveReports(allSuitable, rawJobs.length);
@@ -438,8 +444,9 @@ function initBotHandlers(bot) {
     try {
       const newMatched = await executeScanAndNotify(bot);
       const allSuitable = storage.getSuitableJobs();
+      const turkeyNow = storage.getTurkeyTimeStr();
       const newInfo = newMatched.length > 0 ? ` (<b>${newMatched.length}</b> yeni ilan)` : ' (yeni ilan yok)';
-      await ctx.replyWithHTML(`🎉 <b>Tarama Tamamlandı!</b> Toplam <b>${allSuitable.length}</b> aktif EEM ilanı mevcut${newInfo}.`);
+      await ctx.replyWithHTML(`🎉 <b>Tarama Tamamlandı!</b> (TSİ <b>${turkeyNow}</b>)\nToplam <b>${allSuitable.length}</b> aktif EEM ilanı mevcut${newInfo}.`);
       const menu = buildJobsListMenu(allSuitable, 'all');
       await ctx.replyWithHTML(menu.text, menu.keyboard);
     } catch (e) {
@@ -550,7 +557,7 @@ function initBotHandlers(bot) {
   bot.action('action_refresh_scan', async (ctx) => {
     await ctx.answerCbQuery('🔄 İlanlar güncelleniyor...');
     triggerCloudScan().catch(() => {});
-    await storage.syncRemoteDatabase();
+    await storage.syncRemoteDatabase(true);
     const suitable = storage.getSuitableJobs();
     const menu = buildJobsListMenu(suitable, 'all');
     try {
@@ -562,7 +569,7 @@ function initBotHandlers(bot) {
 
   bot.action(['action_list_all', 'action_open_filter'], async (ctx) => {
     await ctx.answerCbQuery();
-    await storage.syncRemoteDatabase();
+    await storage.syncRemoteDatabase(true);
     const suitable = storage.getSuitableJobs();
     const menu = buildJobsListMenu(suitable, 'all');
     try {
@@ -574,7 +581,7 @@ function initBotHandlers(bot) {
 
   // /durum
   bot.hears(['⚙️ Bot Durumu', '⚙️ Durum', '/durum'], async (ctx) => {
-    await storage.syncRemoteDatabase();
+    await storage.syncRemoteDatabase(true);
     const db = storage.loadDatabase();
     const suitable = storage.getSuitableJobs();
     const subscribers = storage.getSubscribers();
