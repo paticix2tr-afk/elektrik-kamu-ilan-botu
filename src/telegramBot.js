@@ -5,6 +5,9 @@ const { scrapeKariyerKapisi } = require('./scrapers/kariyerKapisi');
 const { scrapeKamuilan } = require('./scrapers/kamuilan');
 const { scrapeMemurlarNet } = require('./scrapers/memurlarNet');
 const { scrapeResmiGazete } = require('./scrapers/resmiGazete');
+const { scrapeIskur } = require('./scrapers/iskur');
+const { scrapeIlanGovTr } = require('./scrapers/ilanGovTr');
+const { checkAllSourcesHealth, formatSourceHealthMessage } = require('./sourceHealth');
 const { evaluateJob } = require('./aiService');
 const { saveReports } = require('./reporter');
 
@@ -291,7 +294,8 @@ function buildJobsListMenu(jobs, filterType = 'all') {
 const mainMenu = Markup.keyboard([
   ['📋 İlan Listesi', '🟢 YDS Şartsızlar'],
   ['🔔 Hatırlatıcılarım', '🔄 Şimdi Tara'],
-  ['⚙️ Bot Durumu', '❓ Yardım']
+  ['⚙️ Bot Durumu', '📡 Kaynak Durumları'],
+  ['❓ Yardım']
 ]).resize();
 
 async function triggerCloudScan() {
@@ -320,7 +324,9 @@ async function executeScanAndNotify(bot) {
   const kamu = await scrapeKamuilan();
   const mem = await scrapeMemurlarNet();
   const rg = await scrapeResmiGazete(3);
-  rawJobs.push(...kk, ...kamu, ...mem, ...rg);
+  const iskur = await scrapeIskur();
+  const ilanGov = await scrapeIlanGovTr();
+  rawJobs.push(...kk, ...kamu, ...mem, ...rg, ...iskur, ...ilanGov);
 
   const newlyMatchedJobs = [];
   for (const job of rawJobs) {
@@ -368,8 +374,8 @@ function initBotHandlers(bot) {
 
     const welcomeMsg = `👋 <b>Merhaba ${escapeHtml(ctx.from?.first_name || 'Mühendis')}!</b>\n\n` +
       `⚡ <b>Elektrik-Elektronik Mühendisliği Kamu İlanları Takip Botu</b>na hoş geldiniz.\n\n` +
-      `🔍 Bot; <b>Kariyer Kapısı, Kamuilan SBB, Memurlar.net ve Resmî Gazete</b>yi 24 saat tarayarak yapay zeka ile sadece size uygun ilanları filtreler.\n\n` +
-      `Aşağıdaki menüden tüm ilanları listeleyebilir, YDS şartsız olanları filtreleyebilir veya son başvuru tarihi için hatırlatıcı kurabilirsiniz.`;
+      `🔍 Bot; <b>İŞKUR, Kariyer Kapısı, İlan.gov.tr, Kamuilan SBB, Memurlar.net ve Resmî Gazete</b>yi 24 saat tarayarak yapay zeka ile sadece size uygun ilanları filtreler.\n\n` +
+      `Aşağıdaki menüden tüm ilanları listeleyebilir, YDS şartsız olanları filtreleyebilir, kaynakların canlı sağlık durumunu sorgulayabilir veya son başvuru tarihi için hatırlatıcı kurabilirsiniz.`;
 
     await ctx.replyWithHTML(welcomeMsg, mainMenu);
 
@@ -600,18 +606,67 @@ function initBotHandlers(bot) {
       `📊 <b>Taranan Toplam İlan:</b> ${db.ilanlar?.length || 0}\n` +
       `🤖 <b>AI Motoru:</b> ${config.ai.provider.toUpperCase()} (${config.ai.geminiModel || 'gemini-3.5-flash-lite'})\n`;
 
-    await ctx.replyWithHTML(statusMsg, mainMenu);
+    const statusKeyboard = Markup.inlineKeyboard([
+      [{ text: '📡 Canlı Kaynak Sağlığını Kontrol Et', callback_data: 'action_check_health' }]
+    ]);
+
+    await ctx.replyWithHTML(statusMsg, statusKeyboard);
+  });
+
+  // 📡 Kaynak Durumları
+  bot.hears(['📡 Kaynak Durumları', '📡 Kaynaklar', '/kaynaklar', '/health'], async (ctx) => {
+    const loadingMsg = await ctx.replyWithHTML('⏳ <b>Tüm kamu ilan kaynakları (İŞKUR, Kariyer Kapısı, İlan.gov.tr, SBB, Memurlar.net, Resmî Gazete) canlı kontrol ediliyor...</b>');
+    try {
+      const health = await checkAllSourcesHealth();
+      const turkeyNow = storage.getTurkeyTimeStr();
+      const reportText = formatSourceHealthMessage(health, turkeyNow);
+      const healthKeyboard = Markup.inlineKeyboard([
+        [{ text: '🔄 Yeniden Kontrol Et', callback_data: 'action_check_health' }]
+      ]);
+      await ctx.telegram.editMessageText(ctx.chat.id, loadingMsg.message_id, null, reportText, {
+        parse_mode: 'HTML',
+        ...healthKeyboard
+      });
+    } catch (err) {
+      await ctx.telegram.editMessageText(ctx.chat.id, loadingMsg.message_id, null, `⚠️ Kaynak kontrolü sırasında hata: ${err.message}`);
+    }
+  });
+
+  // Canlı Kaynak Sağlığı Buton Callback'i
+  bot.action('action_check_health', async (ctx) => {
+    await ctx.answerCbQuery('📡 Kaynaklar sorgulanıyor...');
+    try {
+      const health = await checkAllSourcesHealth();
+      const turkeyNow = storage.getTurkeyTimeStr();
+      const reportText = formatSourceHealthMessage(health, turkeyNow);
+      const healthKeyboard = Markup.inlineKeyboard([
+        [{ text: '🔄 Yeniden Kontrol Et', callback_data: 'action_check_health' }]
+      ]);
+      await ctx.editMessageText(reportText, {
+        parse_mode: 'HTML',
+        ...healthKeyboard
+      });
+    } catch (err) {
+      await ctx.replyWithHTML(`⚠️ Kaynak kontrolü sırasında hata: ${err.message}`);
+    }
   });
 
   // /yardim
   bot.hears(['❓ Yardım', '/yardim', '/help'], async (ctx) => {
     const helpMsg = `📖 <b>ELEKTRİK-ELEKTRONİK KAMU İLAN BOTU REHBERİ</b>\n\n` +
-      `Bu bot resmî kamu kurumlarını 24 saat otomatik takip eder.\n\n` +
+      `Bu bot 6 resmî kamu kurumunu 24 saat otomatik takip eder:\n` +
+      `1️⃣ İŞKUR (Kamu Memur Alımları)\n` +
+      `2️⃣ Kariyer Kapısı (CBİKO)\n` +
+      `3️⃣ İlan.gov.tr (Basın İlan Kurumu)\n` +
+      `4️⃣ Kamu İlan (Cumhurbaşkanlığı SBB)\n` +
+      `5️⃣ Memurlar.net İlan Portalı\n` +
+      `6️⃣ T.C. Resmî Gazete\n\n` +
       `🔹 <b>Nasıl Kullanılır?</b>\n` +
       `• <b>📋 İlan Listesi:</b> Güncel ilan listesini butonlar halinde getirir.\n` +
-      `• Butonlara tıklayarak istediğiniz ilanın <b>KPSS şartı, YDS aranıyor/aranmıyor durumu ve son başvuru tarihini</b> görebilirsiniz.\n` +
+      `• Butonlara tıklayarak istediğiniz ilanın <b>KPSS şartı, YDS durumu ve son başvuru tarihini</b> görebilirsiniz.\n` +
       `• İlan detayındaki <b>🔔 Hatırlatıcı Kur</b> butonuyla son başvuru yaklaşınca bildirim alabilirsiniz.\n` +
-      `• <b>🟢 YDS Şartsızlar</b> butonuna basarak sadece yabancı dil istemeyen ilanları görebilirsiniz.\n\n` +
+      `• <b>🟢 YDS Şartsızlar:</b> Yabancı dil istemeyen ilanları filtreler.\n` +
+      `• <b>📡 Kaynak Durumları:</b> Tüm resmî sitelerin anlık açık/kapalı ve HTML durumunu canlı denetler.\n\n` +
       `ℹ️ Yeni bir ilan yayımlandığında bot size otomatik bildirim atacaktır.`;
 
     await ctx.replyWithHTML(helpMsg, mainMenu);
