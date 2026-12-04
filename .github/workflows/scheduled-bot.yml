@@ -35,6 +35,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ secrets.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
           AI_PROVIDER: ${{ secrets.AI_PROVIDER || 'gemini' }}
           GITHUB_PAT: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
         run: node src/cronNotifier.js
@@ -48,5 +49,6 @@ jobs:
             echo "Herhangi bir değişiklik tespit edilmedi."
           else
             git commit -m "Automated: Güncel kamu ilanları veritabanı ve raporları güncellendi"
+            git pull --rebase origin main || true
             git push origin main
           fi
