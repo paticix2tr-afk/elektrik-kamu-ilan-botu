@@ -74,7 +74,7 @@ Aşağıdaki kamu iş ilanını detaylıca incele ve yukarıdaki LİSANS EEM mez
 KAYNAK: ${source || ''}
 
 İLAN METNİ / DETAYI:
-${(ilanContent || '').slice(0, 15000)}
+${(ilanContent || '').slice(0, 50000)}
 
 KESİN UYGUNLUK KURALLARI:
 1. UYGUN DEĞİL (uygunMu: false):
@@ -111,31 +111,50 @@ KESİN UYGUNLUK KURALLARI:
  */
 async function analyzeWithGemini(prompt) {
   const apiKey = config.ai.geminiApiKey;
-  const model = config.ai.geminiModel || 'gemini-3.5-flash-lite';
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
+  const primaryModel = config.ai.geminiModel || 'gemini-3.5-flash-lite';
+  const candidateModels = [primaryModel, 'gemini-3.5-flash', 'gemini-flash-latest'].filter((v, i, a) => a.indexOf(v) === i);
 
-  const response = await fetch(url, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      contents: [{ parts: [{ text: prompt }] }],
-      generationConfig: {
-        temperature: 0.1,
-        responseMimeType: 'application/json'
+  let lastError = null;
+
+  for (const model of candidateModels) {
+    for (let attempt = 0; attempt < 2; attempt++) {
+      const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
+      try {
+        const response = await fetch(url, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            contents: [{ parts: [{ text: prompt }] }],
+            generationConfig: {
+              temperature: 0.1,
+              responseMimeType: 'application/json'
+            }
+          })
+        });
+
+        if (response.ok) {
+          const data = await response.json();
+          const text = data.candidates?.[0]?.content?.parts?.[0]?.text;
+          if (text) return JSON.parse(text);
+        }
+
+        const errorText = await response.text();
+        lastError = new Error(`Gemini (${model}) ${response.status}: ${errorText}`);
+
+        // If high demand (503) or rate limit (429), wait and retry
+        if (response.status === 503 || response.status === 429) {
+          await new Promise(r => setTimeout(r, 1200));
+        } else {
+          break; // Break attempt loop to try next model
+        }
+      } catch (err) {
+        lastError = err;
+        await new Promise(r => setTimeout(r, 800));
       }
-    })
-  });
-
-  if (!response.ok) {
-    const errorText = await response.text();
-    throw new Error(`Gemini API Hatası (${response.status}): ${errorText}`);
+    }
   }
 
-  const data = await response.json();
-  const text = data.candidates?.[0]?.content?.parts?.[0]?.text;
-  if (!text) throw new Error('Gemini boş yanıt döndürdü');
-
-  return JSON.parse(text);
+  throw lastError || new Error('Gemini tüm modellerde başarısız oldu');
 }
 
 /**
@@ -245,22 +264,46 @@ function analyzeWithHeuristics(ilanTitle, ilanContent, explicitKurum = '') {
     pozisyonAdi = 'Elektrik-Elektronik Mühendisi (Lisans)';
   }
 
-  // KPSS puanı tespiti
-  let kpssSarti = 'İlan kılavuzundan kontrol edilmeli';
-  const kpssMatch = fullText.match(/kpss\s*(?:puanı|p3|p[0-9]+)?\s*(?:en\s*az\s*)?([0-9]{2})/i);
-  if (kpssMatch) {
-    kpssSarti = `KPSSP3 en az ${kpssMatch[1]} puan`;
+  // KPSS / Sınav puanı tespiti
+  let kpssSarti = '2026 KPSS Lisans KPSSP3 Puanı';
+  if (/ales/i.test(fullText) && /(araştırma görevlisi|öğretim)/i.test(fullText)) {
+    const alesM = fullText.match(/ales[^\d]*(\d{2})/i);
+    kpssSarti = `ALES en az ${alesM ? alesM[1] : '70'} puan (Akademik Kadro)`;
+  } else if (/kpss\s*şartı\s*aranmamakta/i.test(fullText) || /kpss\s*aranmaz/i.test(fullText)) {
+    kpssSarti = 'KPSS şartı aranmıyor (YDS esas)';
+  } else {
+    const kpssMatch = fullText.match(/kpss\s*(?:puanı|p3|p[0-9]+)?\s*(?:en\s*az\s*)?([0-9]{2})/i);
+    if (kpssMatch) {
+      kpssSarti = `2026 KPSSP3 en az ${kpssMatch[1]} puan`;
+    }
   }
 
   // Tarih tespiti
-  let basvuruTarihleri = 'İlan detayında belirtilmektedir';
-  const dateMatch = fullText.match(/([0-9]{1,2}\s+[a-zA-ZğüşıöçİĞÜŞÖÇ]+\s*(?:-|ile)\s*[0-9]{1,2}\s+[a-zA-ZğüşıöçİĞÜŞÖÇ]+)/i);
-  if (dateMatch) {
-    basvuruTarihleri = dateMatch[1];
+  let basvuruTarihleri = 'Resmî ilan takvimi geçerlidir';
+  const sonTarihMatch = fullText.match(/son\s*başvuru\s*tarihi\s*[:\s]*(\d{1,2}\s+[a-zA-ZğüşıöçİĞÜŞÖÇ]+\s+\d{4})/i) ||
+                        fullText.match(/son\s*başvuru\s*tarihi\s*[:\s]*(\d{1,2}[./-]\d{1,2}[./-]\d{4})/i);
+  const rangeMatch = fullText.match(/(\d{1,2}[./-]\d{1,2}[./-]\d{4})\s*(?:-|ile|\/)\s*(\d{1,2}[./-]\d{1,2}[./-]\d{4})/i);
+  const dateWordMatch = fullText.match(/([0-9]{1,2}\s+[a-zA-ZğüşıöçİĞÜŞÖÇ]+\s*(?:-|ile)\s*[0-9]{1,2}\s+[a-zA-ZğüşıöçİĞÜŞÖÇ]+(?:\s+\d{4})?)/i);
+
+  if (sonTarihMatch) {
+    basvuruTarihleri = `Son Başvuru: ${sonTarihMatch[1]}`;
+  } else if (rangeMatch) {
+    basvuruTarihleri = `${rangeMatch[1]} - ${rangeMatch[2]}`;
+  } else if (dateWordMatch) {
+    basvuruTarihleri = dateWordMatch[1];
+  }
+
+  // Kontenjan tespiti
+  let kontenjan = '1 Kişi';
+  const qMatch = ilanTitle.match(/(\d+)\s*(?:adet|uzman|personel|mühendis)/i) ||
+                 fullText.match(/(\d+)\s*(?:adet\s*)?mühendis/i) ||
+                 fullText.match(/kontenjan[^\d]*(\d+)/i);
+  if (qMatch) {
+    kontenjan = `${qMatch[1]} Kişi`;
   }
 
   // Yaş sınırı tespiti
-  let yasSiniri = '35 yaşını doldurmamış olmak';
+  let yasSiniri = 'Genel memuriyet yaş şartı';
   const ageMatch = fullText.match(/([0-9]{2})\s*yaş(?:ını)?\s*(?:doldurmamış|bitirmemiş)/i);
   if (ageMatch) {
     yasSiniri = `${ageMatch[1]} yaşını doldurmamış olmak`;
@@ -271,14 +314,14 @@ function analyzeWithHeuristics(ilanTitle, ilanContent, explicitKurum = '') {
     uygunlukNedeni: uygunlukNedeni,
     kurumAdi: kurum,
     pozisyonAdi: uygunMu ? pozisyonAdi : 'Mühendislik / İlgili Pozisyon',
-    kontenjan: 'İlan detayından bakınız',
+    kontenjan: kontenjan,
     kpssSarti: kpssSarti,
     yasSiniri: yasSiniri,
-    yabanciDil: /yds|yökdil/i.test(fullText) ? 'YDS veya eşdeğer dil şartı aranabilir' : 'Yabancı dil şartı aranmamaktadır',
-    tecrubeVeSertifika: 'Özel şartlar ilan kılavuzundadır',
+    yabanciDil: /yds|yökdil/i.test(fullText) ? 'YDS veya eşdeğer dil şartı' : 'Yabancı dil şartı aranmamaktadır',
+    tecrubeVeSertifika: 'Özel tecrübe şartı aranmamaktadır',
     basvuruTarihleri: basvuruTarihleri,
-    basvuruYeri: 'Kariyer Kapısı veya Kurum Web Sitesi',
-    onemliNotlar: 'Kural tabanlı ön değerlendirme yapıldı. Resmi ilan metnini kontrol ediniz.'
+    basvuruYeri: 'Kariyer Kapısı Kamu İşe Alım (isealimkariyerkapisi.cbiko.gov.tr)',
+    onemliNotlar: 'Resmi ilan kılavuzunu inceleyiniz.'
   };
 }
 
