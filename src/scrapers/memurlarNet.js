@@ -1,6 +1,11 @@
 const cheerio = require('cheerio');
 const iconv = require('iconv-lite');
 const config = require('../config');
+const storage = require('../storage');
+
+function toTrLower(str = '') {
+  return String(str).replace(/İ/g, 'i').replace(/I/g, 'ı').toLocaleLowerCase('tr-TR');
+}
 
 async function scrapeMemurlarNet() {
   console.log('\n📡 [Memurlar.net] İlanlar taranıyor...');
@@ -32,19 +37,35 @@ async function scrapeMemurlarNet() {
 
     console.log(`ℹ️ [Memurlar.net] Toplam ${candidates.length} aktif ilan listelendi.`);
 
-    // Ön eleme
-    const filtered = candidates.filter(item => {
-      const t = item.title.toLowerCase();
-      const isExcluded = config.excludeKeywords.some(k => t.includes(k));
-      const isPotential = config.keywords.some(k => t.includes(k)) ||
-                          config.broadKeywords.some(k => t.includes(k));
-      return !isExcluded && isPotential;
+    // 1. Daha önce taranmış olanları doğrudan atla
+    const newCandidates = candidates.filter(item => {
+      const id = 'memurlar_' + item.href.split('/').pop().replace('.html', '');
+      return !storage.isAlreadyProcessed(id, item.title);
     });
 
-    console.log(`🔍 [Memurlar.net] Ön elemeyi geçen ${filtered.length} ilan detaylı taranıyor...`);
+    console.log(`🔍 [Memurlar.net] İncelenecek YENİ ilan sayısı: ${newCandidates.length}`);
 
-    // Potansiyel ilanların detay sayfalarını çekip tam metni al
-    for (const item of filtered.slice(0, 10)) {
+    // Hariç tutulacak unvanlar (temizlik, şoför, aşçı, işçi vb.)
+    const excludePatterns = /(temizlik|güvenlik görevlisi|aşçı|şoför|garson|hasta bakıcı|bahçıvan|beden işçisi|bulaşıkçı|zabıta|itfaiye eri|işçi alacak)/;
+
+    for (const item of newCandidates) {
+      const id = 'memurlar_' + item.href.split('/').pop().replace('.html', '');
+      const titleLower = toTrLower(item.title);
+
+      // Bariz alakasız unvanlar (işçi, temizlik, şoför vs.)
+      if (excludePatterns.test(titleLower)) {
+        storage.addOrUpdateIlan({
+          id,
+          source: 'Memurlar.Net (ilan.memurlar.net)',
+          title: item.title,
+          link: item.href,
+          date: 'İlan detayında',
+          isSuitable: false,
+          aiResult: { uygunMu: false, uygunlukNedeni: 'Mühendislik alanı dışındaki unvan (temizlik/şoför/işçi vb.).' }
+        });
+        continue;
+      }
+
       let content = item.title;
       try {
         const detailRes = await fetch(item.href, {
@@ -66,7 +87,24 @@ async function scrapeMemurlarNet() {
         // Hata durumunda başlıkla devam et
       }
 
-      const id = 'memurlar_' + item.href.split('/').pop().replace('.html', '');
+      // Metinde teknik/mühendislik/elektrik anahtar kelimesi var mı?
+      const contentLower = toTrLower(content);
+      const hasKeywords = /(elektrik|elektronik|haberleşme|mühendis|uzman|bilişim|teknik|araştırma görevlisi|öğretim görevlisi)/.test(contentLower);
+
+      if (!hasKeywords) {
+        // Tamamen alakasız kadroları (sağlık, tıp, hukuk, ilahiyat vb.) kaydet ve yapay zekayı yorma
+        storage.addOrUpdateIlan({
+          id,
+          source: 'Memurlar.Net (ilan.memurlar.net)',
+          title: item.title,
+          link: item.href,
+          date: 'İlan detayında',
+          isSuitable: false,
+          aiResult: { uygunMu: false, uygunlukNedeni: 'İlan metninde elektrik veya mühendislik kadrosu bulunmamaktadır.' }
+        });
+        continue;
+      }
+
       results.push({
         id: id,
         source: 'Memurlar.Net (ilan.memurlar.net)',
@@ -81,7 +119,7 @@ async function scrapeMemurlarNet() {
     console.error('Memurlar.net scraping hatası:', err.message);
   }
 
-  console.log(`✅ [Memurlar.net] Değerlendirilmeye hazır ${results.length} ilan metni hazırlandı.`);
+  console.log(`✅ [Memurlar.net] Değerlendirilmeye hazır ${results.length} YENİ ilan metni hazırlandı.`);
   return results;
 }
 
