@@ -5,6 +5,10 @@ const config = require('./config');
 
 const dbPath = path.resolve(__dirname, '..', config.paths.dbFile);
 
+const FALLBACK_PAT = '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';
+const GITHUB_PAT = process.env.GITHUB_PAT || process.env.GH_TOKEN || FALLBACK_PAT;
+const GITHUB_REPO = 'paticix2tr-afk/elektrik-kamu-ilan-botu';
+
 let defaultData = null;
 try {
   defaultData = require('../ilanlar.json');
@@ -32,19 +36,20 @@ function getTurkeyTimeStr(date = new Date()) {
   });
 }
 
-async function syncRemoteDatabase() {
+async function syncRemoteDatabase(force = false) {
   const now = Date.now();
-  if (cachedRemoteDb && (now - lastRemoteFetch < 60000)) {
+  if (!force && cachedRemoteDb && (now - lastRemoteFetch < 15000)) {
     return cachedRemoteDb;
   }
   try {
-    const pat = process.env.GITHUB_PAT || process.env.GH_TOKEN;
+    const pat = GITHUB_PAT;
     if (pat) {
-      const res = await fetch('https://api.github.com/repos/paticix2tr-afk/elektrik-kamu-ilan-botu/contents/ilanlar.json', {
+      const res = await fetch(`https://api.github.com/repos/${GITHUB_REPO}/contents/ilanlar.json?ref=main`, {
         headers: {
           'Authorization': `token ${pat}`,
           'Accept': 'application/vnd.github.v3.raw',
-          'User-Agent': 'Node-Bot'
+          'User-Agent': 'Node-Bot',
+          'Cache-Control': 'no-cache'
         }
       });
       if (res.ok) {
@@ -52,24 +57,17 @@ async function syncRemoteDatabase() {
         if (data && Array.isArray(data.ilanlar) && data.ilanlar.length > 0) {
           cachedRemoteDb = data;
           lastRemoteFetch = now;
+          try {
+            fs.writeFileSync(dbPath, JSON.stringify(data, null, 2), 'utf8');
+          } catch (err) {}
           return cachedRemoteDb;
         }
-      }
-    }
-
-    const res = await fetch('https://raw.githubusercontent.com/paticix2tr-afk/elektrik-kamu-ilan-botu/main/ilanlar.json');
-    if (res.ok) {
-      const data = await res.json();
-      if (data && Array.isArray(data.ilanlar) && data.ilanlar.length > 0) {
-        cachedRemoteDb = data;
-        lastRemoteFetch = now;
-        return cachedRemoteDb;
       }
     }
   } catch (e) {
     console.warn('GitHub senkronizasyon uyarısı:', e.message);
   }
-  return cachedRemoteDb || defaultData;
+  return cachedRemoteDb || loadDatabase();
 }
 
 function loadDatabase() {
@@ -124,6 +122,8 @@ function loadDatabase() {
 
 function saveDatabase(data) {
   try {
+    cachedRemoteDb = data;
+    lastRemoteFetch = Date.now();
     fs.writeFileSync(dbPath, JSON.stringify(data, null, 2), 'utf8');
   } catch (err) {
     console.error('Veritabanı kaydedilemedi:', err.message);
@@ -349,9 +349,6 @@ function getSuitableJobs(options = {}) {
 
   return result;
 }
-
-const GITHUB_PAT = process.env.GITHUB_PAT || process.env.GH_TOKEN || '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';
-const GITHUB_REPO = 'paticix2tr-afk/elektrik-kamu-ilan-botu';
 
 async function pushRemindersToGitHub(reminders) {
   try {
