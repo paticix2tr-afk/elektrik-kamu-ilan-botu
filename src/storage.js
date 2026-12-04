@@ -75,14 +75,25 @@ function loadDatabase() {
     db = defaultData;
   }
   if (!db) {
-    db = { lastRun: null, subscribers: [], ilanlar: [], reminders: [] };
+    db = { lastRun: null, subscribers: [], ilanlar: [], reminders: [], sentJobIds: [], notifiedJobs: [] };
   }
 
-  // Ensure every job has shortId
+  if (!Array.isArray(db.sentJobIds)) {
+    db.sentJobIds = [];
+  }
+  if (!Array.isArray(db.notifiedJobs)) {
+    db.notifiedJobs = [];
+  }
+
+  // Ensure every job has shortId and seed sentJobIds if already notified
   if (Array.isArray(db.ilanlar)) {
     for (const job of db.ilanlar) {
       if (!job.shortId) {
         job.shortId = getShortId(job.id);
+      }
+      if (job.notifiedTelegram) {
+        if (!db.sentJobIds.includes(job.id)) db.sentJobIds.push(job.id);
+        if (job.shortId && !db.sentJobIds.includes(job.shortId)) db.sentJobIds.push(job.shortId);
       }
     }
   }
@@ -171,6 +182,47 @@ function isAlreadyProcessed(id, title = '') {
   });
 }
 
+function isJobNotified(id, chatId = null) {
+  if (!id) return false;
+  const db = loadDatabase();
+  const idStr = String(id).trim();
+  const shortId = getShortId(idStr);
+
+  // 1. Check in persistent sentJobIds
+  if (Array.isArray(db.sentJobIds)) {
+    if (db.sentJobIds.includes(idStr) || db.sentJobIds.includes(shortId)) {
+      if (!chatId) return true;
+    }
+  }
+
+  // 2. Check in db.notifiedJobs log
+  if (Array.isArray(db.notifiedJobs)) {
+    const entry = db.notifiedJobs.find(n => n.id === idStr || n.shortId === shortId);
+    if (entry) {
+      if (!chatId) return true;
+      if (Array.isArray(entry.recipients) && entry.recipients.includes(String(chatId))) {
+        return true;
+      }
+    }
+  }
+
+  // 3. Check directly on the job object
+  const item = (db.ilanlar || []).find(i => i.id === idStr || i.shortId === idStr || getShortId(i.id) === idStr);
+  if (item) {
+    if (item.notifiedTelegram) {
+      if (!chatId) return true;
+      if (Array.isArray(item.notifiedChatIds) && item.notifiedChatIds.includes(String(chatId))) {
+        return true;
+      }
+      if (!item.notifiedChatIds || item.notifiedChatIds.length === 0) {
+        return true;
+      }
+    }
+  }
+
+  return false;
+}
+
 function addOrUpdateIlan(ilan) {
   const db = loadDatabase();
   const norm = normalizeTitle(ilan.title);
@@ -180,21 +232,68 @@ function addOrUpdateIlan(ilan) {
   const fullIlan = { ...ilan, shortId };
 
   if (index >= 0) {
-    db.ilanlar[index] = { ...db.ilanlar[index], ...fullIlan, updatedAt: new Date().toISOString() };
+    const existing = db.ilanlar[index];
+    const wasNotified = existing.notifiedTelegram || (Array.isArray(db.sentJobIds) && (db.sentJobIds.includes(ilan.id) || db.sentJobIds.includes(shortId)));
+    const chatIds = existing.notifiedChatIds || [];
+    db.ilanlar[index] = { 
+      ...existing, 
+      ...fullIlan, 
+      notifiedTelegram: wasNotified,
+      notifiedChatIds: chatIds,
+      updatedAt: new Date().toISOString() 
+    };
   } else {
-    db.ilanlar.push({ ...fullIlan, createdAt: new Date().toISOString(), notifiedTelegram: false });
+    const isSent = Array.isArray(db.sentJobIds) && (db.sentJobIds.includes(ilan.id) || db.sentJobIds.includes(shortId));
+    db.ilanlar.push({ 
+      ...fullIlan, 
+      createdAt: new Date().toISOString(), 
+      notifiedTelegram: isSent,
+      notifiedChatIds: [] 
+    });
   }
   db.lastRun = new Date().toISOString();
   saveDatabase(db);
 }
 
-function markAsNotified(id) {
+function markAsNotified(id, chatId = null) {
   const db = loadDatabase();
-  const item = db.ilanlar.find(i => i.id === id || i.shortId === id);
+  const idStr = String(id).trim();
+  const shortId = getShortId(idStr);
+
+  if (!Array.isArray(db.sentJobIds)) db.sentJobIds = [];
+  if (!db.sentJobIds.includes(idStr)) db.sentJobIds.push(idStr);
+  if (!db.sentJobIds.includes(shortId)) db.sentJobIds.push(shortId);
+
+  if (!Array.isArray(db.notifiedJobs)) db.notifiedJobs = [];
+  let logEntry = db.notifiedJobs.find(n => n.id === idStr || n.shortId === shortId);
+  if (!logEntry) {
+    logEntry = {
+      id: idStr,
+      shortId: shortId,
+      sentAt: new Date().toISOString(),
+      recipients: []
+    };
+    db.notifiedJobs.push(logEntry);
+  }
+  if (chatId) {
+    const cStr = String(chatId);
+    if (!logEntry.recipients.includes(cStr)) {
+      logEntry.recipients.push(cStr);
+    }
+  }
+
+  const item = (db.ilanlar || []).find(i => i.id === idStr || i.shortId === idStr || getShortId(i.id) === idStr);
   if (item) {
     item.notifiedTelegram = true;
-    saveDatabase(db);
+    item.notifiedAt = item.notifiedAt || new Date().toISOString();
+    if (!Array.isArray(item.notifiedChatIds)) item.notifiedChatIds = [];
+    if (chatId) {
+      const cStr = String(chatId);
+      if (!item.notifiedChatIds.includes(cStr)) item.notifiedChatIds.push(cStr);
+    }
   }
+
+  saveDatabase(db);
 }
 
 function getSuitableJobs() {
@@ -252,6 +351,41 @@ async function pushRemindersToGitHub(reminders) {
     });
   } catch (e) {
     console.warn('GitHub hatirlatici senkronizasyon hatasi:', e.message);
+  }
+}
+
+async function pushDatabaseToGitHub(customDb = null) {
+  try {
+    const dbToPush = customDb || loadDatabase();
+    const getRes = await fetch('https://api.github.com/repos/' + GITHUB_REPO + '/contents/ilanlar.json', {
+      headers: {
+        'Authorization': 'token ' + GITHUB_PAT,
+        'Accept': 'application/vnd.github.v3+json',
+        'User-Agent': 'Node-Bot'
+      }
+    });
+    if (!getRes.ok) return;
+    const fileData = await getRes.json();
+    const sha = fileData.sha;
+    const updatedContent = Buffer.from(JSON.stringify(dbToPush, null, 2), 'utf8').toString('base64');
+    
+    await fetch('https://api.github.com/repos/' + GITHUB_REPO + '/contents/ilanlar.json', {
+      method: 'PUT',
+      headers: {
+        'Authorization': 'token ' + GITHUB_PAT,
+        'Accept': 'application/vnd.github.v3+json',
+        'Content-Type': 'application/json',
+        'User-Agent': 'Node-Bot'
+      },
+      body: JSON.stringify({
+        message: 'chore: ilan ve bildirim durumu guncellendi',
+        content: updatedContent,
+        sha,
+        branch: 'main'
+      })
+    });
+  } catch (e) {
+    console.warn('GitHub db senkronizasyon hatasi:', e.message);
   }
 }
 
@@ -495,10 +629,12 @@ module.exports = {
   removeSubscriber,
   getSubscribers,
   isAlreadyProcessed,
+  isJobNotified,
   addOrUpdateIlan,
   markAsNotified,
   getSuitableJobs,
   syncRemoteDatabase,
+  pushDatabaseToGitHub,
   extractDates,
   addReminder,
   removeReminder,
