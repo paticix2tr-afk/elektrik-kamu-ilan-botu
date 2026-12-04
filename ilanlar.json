@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-04T21:06:29.356Z",
+  "lastRun": "2026-12-04T21:07:25.366Z",
   "subscribers": [],
   "ilanlar": [
     {
@@ -679,23 +679,23 @@
       "content": "RESMÎ GAZETE PERSONEL ALIM İLANI\nKurum: Necmettin Erbakan Üniversitesi Rektörlüğünden:\nTarih: 02.12.2026\nLink: https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-2.pdf\n\nİLAN METNİ:\n\n\n \nNecmettin Erbakan Üniversitesi Rektörlüğünden: \nİPTAL İLANI \n05.11.2026  tarih  ve  33421  sayılı  Resmî Gazete’de  yayımlanan  aşağıda  birim,  bölüm, \nanabilim dalı belirtilen kadro iptal edilmiştir. \nİLAN \nNO \nBİRİM/BÖLÜM/ \nABD \nK. \nÜNVANI \nDERECE ADET ALES YDS ÖZEL ŞARTLAR \n2026-\n22 \nUygulamalı \nBilimler \nFakültesi/Muhasebe \nve Finans \nYönetimi/ \nMuhasebe ve \nFinans Yönetimi \nAraştırma \nGörevlisi \n7 1 75 80 \nMuhasebe ve Finans \nYönetimi, İktisat, \nİşletme veya İşletme \nMühendisliği lisans \nprogramlarının birinden \nlisans mezun olmak. Bu \nalanların birinde tezli \nyüksek lisans yapıyor \nolmak. \n 12448/1-1 \n ",
       "aiResult": {
         "uygunMu": false,
-        "uygunlukNedeni": "İlan, Necmettin Erbakan Üniversitesi'ne ait bir İPTAL İLANI olup, Uygulamalı Bilimler Fakültesi Muhasebe ve Finans Yönetimi Bölümü için daha önce yayımlanan Araştırma Görevlisi kadrosunun iptal edildiğini duyurmaktadır. İlanda Elektrik-Elektronik Mühendisliği lisans mezunlarının başvurabileceği herhangi bir kadro bulunmamaktadır.",
+        "uygunlukNedeni": "İlan edilen kadro Muhasebe ve Finans Yönetimi, İktisat, İşletme veya İşletme Mühendisliği lisans programı mezunlarına yöneliktir. Elektrik-Elektronik Mühendisliği mezunları için uygun bir kadro bulunmamaktadır.",
         "kurumAdi": "Necmettin Erbakan Üniversitesi",
-        "pozisyonAdi": "Uygun pozisyon bulunmamaktadır (İptal İlanı)",
-        "kontenjan": "0",
-        "kpssSarti": "Yok",
+        "pozisyonAdi": "Araştırma Görevlisi",
+        "kontenjan": "1",
+        "kpssSarti": "ALES en az 75",
         "yasSiniri": "Belirtilmemiş",
-        "yabanciDil": "Belirtilmemiş",
-        "tecrubeVeSertifika": "Belirtilmemiş",
+        "yabanciDil": "YDS en az 80",
+        "tecrubeVeSertifika": "Muhasebe ve Finans Yönetimi, İktisat, İşletme veya İşletme Mühendisliği lisans mezunu olmak ve bu alanların birinde tezli yüksek lisans yapıyor olmak.",
         "basvuruTarihleri": "Belirtilmemiş",
         "basvuruYeri": "Belirtilmemiş",
-        "onemliNotlar": "Bu ilan bir iptal ilanıdır."
+        "onemliNotlar": "Bu ilan, daha önce yayımlanan bir kadronun iptal edildiğini bildiren iptal ilanıdır."
       },
       "isSuitable": false,
       "shortId": "f7fe25439e",
       "createdAt": "2026-12-03T21:24:28.205Z",
       "notifiedTelegram": false,
-      "updatedAt": "2026-12-04T21:06:28.950Z",
+      "updatedAt": "2026-12-04T21:07:24.962Z",
       "kurumAdi": "Necmettin Erbakan Üniversitesi",
       "notifiedChatIds": []
     },
@@ -4895,7 +4895,7 @@
       "startDate": "2026-12-03",
       "endDate": "2026-12-17",
       "applied": false,
-      "lastNotifiedDate": "2026-12-05",
+      "lastNotifiedDate": "2026-12-04",
       "createdAt": "2026-12-04T13:35:51.193Z"
     }
   ],
