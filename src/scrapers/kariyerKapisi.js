@@ -93,11 +93,12 @@ async function scrapeKariyerKapisi() {
             storage.addOrUpdateIlan({
               id: id,
               source: 'Kariyer Kapısı (cbiko.gov.tr)',
+              kurumAdi: item.kurumAdi,
               title: title,
               link: `https://kariyerkapisi.gov.tr/IlanDetay?i=${item.guid}`,
               date: `${item.basTarih?.slice(0, 10) || ''} - ${item.bitTarih?.slice(0, 10) || ''}`,
               isSuitable: false,
-              aiResult: { uygunMu: false, uygunlukNedeni: 'İlan kadroları arasında elektrik veya mühendislik unvanı bulunmamaktadır.' }
+              aiResult: { uygunMu: false, uygunlukNedeni: 'İlan kadroları arasında elektrik veya mühendislik unvanı bulunmamaktadır.', kurumAdi: item.kurumAdi }
             });
             continue;
           }
@@ -105,6 +106,7 @@ async function scrapeKariyerKapisi() {
           results.push({
             id: id,
             source: 'Kariyer Kapısı (cbiko.gov.tr)',
+            kurumAdi: item.kurumAdi,
             title: title,
             link: `https://kariyerkapisi.gov.tr/IlanDetay?i=${item.guid}`,
             date: `${item.basTarih?.slice(0, 10) || ''} - ${item.bitTarih?.slice(0, 10) || ''}`,
