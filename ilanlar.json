@@ -3713,23 +3713,7 @@
       "createdAt": "2026-12-04T12:58:13.668Z"
     }
   ],
-  "reminders": [
-    {
-      "id": "999999999_148e40b260",
-      "shortId": "148e40b260",
-      "chatId": "999999999",
-      "jobId": "kk_a75fb51f-19e0-4d1e-95fe-1e52774310c2",
-      "kurumAdi": "Ankara Yıldırım Beyazıt Üniversitesi Rektörlüğü",
-      "pozisyonAdi": "Sözleşmeli Bilişim Personeli (Sistem Uzmanı - 3 Katı)",
-      "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=a75fb51f-19e0-4d1e-95fe-1e52774310c2",
-      "basvuruTarihleri": "23.11.2026 - 07.12.2026 (Saat 13:00)",
-      "startDate": "2026-11-23",
-      "endDate": "2026-12-07",
-      "applied": false,
-      "lastNotifiedDate": null,
-      "createdAt": "2026-12-04T13:33:44.941Z"
-    }
-  ],
+  "reminders": [],
   "sentJobIds": [
     "memurlar_doga-koruma-ve-milli-parklar-genel-mudurlugu-406-sozlesmeli-personel-alacak",
     "3df51b9a37",
