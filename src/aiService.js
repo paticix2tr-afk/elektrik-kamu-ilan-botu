@@ -60,7 +60,7 @@ function extractCleanKurum(title = '', explicitKurum = '') {
 /**
  * Yapay zeka modeline gönderilecek sistem ve görev istemi
  */
-function buildPrompt(ilanTitle, ilanContent, source) {
+function buildPrompt(ilanTitle = '', ilanContent = '', source = '') {
   return `Sen Türkiye'deki kamu kurumları, bakanlıklar, üniversiteler ve belediyelerin personel alım ilanlarını analiz eden uzman bir kariyer danışmanısın.
 
 HEDEF ADAY PROFİLİ:
@@ -70,11 +70,11 @@ HEDEF ADAY PROFİLİ:
 GÖREV:
 Aşağıdaki kamu iş ilanını detaylıca incele ve yukarıdaki LİSANS EEM mezunlarının başvurabileceği bir kadro olup olmadığını belirle.
 
-İLAN BAŞLIĞI: ${ilanTitle}
-KAYNAK: ${source}
+İLAN BAŞLIĞI: ${ilanTitle || ''}
+KAYNAK: ${source || ''}
 
 İLAN METNİ / DETAYI:
-${ilanContent.slice(0, 15000)}
+${(ilanContent || '').slice(0, 15000)}
 
 KESİN UYGUNLUK KURALLARI:
 1. UYGUN DEĞİL (uygunMu: false):
@@ -111,7 +111,7 @@ KESİN UYGUNLUK KURALLARI:
  */
 async function analyzeWithGemini(prompt) {
   const apiKey = config.ai.geminiApiKey;
-  const model = config.ai.geminiModel || 'gemini-2.0-flash';
+  const model = config.ai.geminiModel || 'gemini-3.5-flash-lite';
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
 
   const response = await fetch(url, {
