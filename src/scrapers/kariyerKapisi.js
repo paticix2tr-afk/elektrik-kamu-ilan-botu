@@ -1,10 +1,123 @@
 const config = require('../config');
+const storage = require('../storage');
+
+function toTrLower(str = '') {
+  return String(str).replace(/İ/g, 'i').replace(/I/g, 'ı').toLocaleLowerCase('tr-TR');
+}
 
 async function scrapeKariyerKapisi() {
-  console.log('\n📡 [Kariyer Kapısı] İlanlar taranıyor...');
+  console.log('\n📡 [Kariyer Kapısı] Tüm aktif ilanlar taranıyor...');
   const results = [];
+  const seenIds = new Set();
 
-  // 1. RSS Akışından İlanları Al
+  try {
+    // 1. Kariyer Kapısı Kamu API üzerinden tüm güncel ilanları al
+    const apiRes = await fetch('https://api.kariyerkapisi.gov.tr/api/ilan/SearchIlanPublic', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
+      },
+      body: JSON.stringify({ krM_ID: 0, searchText: '', il: '0', ilanTuru: '0' })
+    });
+
+    if (apiRes.ok) {
+      const allJobs = await apiRes.json();
+      if (Array.isArray(allJobs)) {
+        console.log(`ℹ️ [Kariyer Kapısı] Toplam ${allJobs.length} aktif ilan listelendi. Detaylar inceleniyor...`);
+
+        for (const item of allJobs) {
+          const id = `kk_${item.guid}`;
+          const title = `${item.kurumAdi} - ${item.ilanBaslik}`;
+          seenIds.add(id);
+
+          // Daha önce taranmış ve yapay zeka tarafından değerlendirilmişse atla
+          if (storage.isAlreadyProcessed(id, title)) {
+            continue;
+          }
+
+          // Yeni ilan: Alt pozisyonları ve detayları çek
+          let altIlanMetni = '';
+          let altIlanUnvanlari = [];
+          try {
+            const altRes = await fetch('https://api.kariyerkapisi.gov.tr/api/altilan/GetAltIlanInfoByIlanIdPublic', {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json',
+                'User-Agent': 'Mozilla/5.0'
+              },
+              body: JSON.stringify({ ilanGuid: item.guid })
+            });
+
+            if (altRes.ok) {
+              const altData = await altRes.json();
+              if (Array.isArray(altData) && altData.length > 0) {
+                altIlanUnvanlari = altData.map(a => `${a.unvan || ''} (${a.ilanBaslik || ''})`);
+                altIlanMetni = altData.map(a => {
+                  const kontenjanlar = (a.kontenjanList || []).map(k => `${k.il || ''}: ${k.kontenjan || 0} adet`).join(', ');
+                  return `POZİSYON: ${a.unvan} - ${a.ilanBaslik}\nKontenjan: ${kontenjanlar}\nŞartlar/Açıklama: ${(a.ilanMetni || '').replace(/\[[^\]]+\]/g, ' ').replace(/\s+/g, ' ').trim()}`;
+                }).join('\n\n');
+              }
+            }
+          } catch (altErr) {
+            console.warn(`[Kariyer Kapısı] Alt ilan çekilemedi (${item.guid}):`, altErr.message);
+          }
+
+          // Ana ilan metnini çek
+          let anaIlanMetni = '';
+          try {
+            const prevRes = await fetch('https://api.kariyerkapisi.gov.tr/api/ilan/GetIlanPreviewPublic', {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json',
+                'User-Agent': 'Mozilla/5.0'
+              },
+              body: JSON.stringify({ ilanGuid: item.guid })
+            });
+            if (prevRes.ok) {
+              const prevData = await prevRes.json();
+              anaIlanMetni = (prevData.ilanMetni || '').replace(/\[[^\]]+\]/g, ' ').replace(/\s+/g, ' ').trim();
+            }
+          } catch (pErr) {}
+
+          const fullContent = `KURUM: ${item.kurumAdi}\nBİRİM: ${item.birimAdi}\nİLAN BAŞLIĞI: ${item.ilanBaslik}\nTÜRÜ: ${item.ilanTuru}\nTARİHLER: ${item.basTarih} - ${item.bitTarih}\n\nALT KADROLAR / UNVANLAR:\n${altIlanUnvanlari.join('\n')}\n\nDETAYLI POZİSYON BİLGİLERİ:\n${altIlanMetni}\n\nGENEL İLAN METNİ:\n${anaIlanMetni}`;
+
+          // İlanda veya alt kadrolarda mühendislik/teknik/elektrik/bilişim unvanı var mı? (Türkçe karakter duyarlı)
+          const allTitlesText = toTrLower(`${item.ilanBaslik} ${altIlanUnvanlari.join(' ')}`);
+          const fullContentLower = toTrLower(fullContent);
+          const hasEngineering = /(mühendis|elektrik|elektronik|haberleşme|teknik|bilişim|programcı|çözümleyici|ar-ge|uzman yardımcısı|kalkınma ajansı)/.test(allTitlesText) ||
+                                 /(elektrik|elektronik|haberleşme|mühendisliği|mühendis)/.test(fullContentLower);
+
+          if (!hasEngineering) {
+            // Tamamen alakasız kadroları (şoför, temizlik, hekim vb.) veritabanına taranmış olarak kaydet ve AI kotasını harcama
+            storage.addOrUpdateIlan({
+              id: id,
+              source: 'Kariyer Kapısı (cbiko.gov.tr)',
+              title: title,
+              link: `https://kariyerkapisi.gov.tr/IlanDetay?i=${item.guid}`,
+              date: `${item.basTarih?.slice(0, 10) || ''} - ${item.bitTarih?.slice(0, 10) || ''}`,
+              isSuitable: false,
+              aiResult: { uygunMu: false, uygunlukNedeni: 'İlan kadroları arasında elektrik veya mühendislik unvanı bulunmamaktadır.' }
+            });
+            continue;
+          }
+
+          results.push({
+            id: id,
+            source: 'Kariyer Kapısı (cbiko.gov.tr)',
+            title: title,
+            link: `https://kariyerkapisi.gov.tr/IlanDetay?i=${item.guid}`,
+            date: `${item.basTarih?.slice(0, 10) || ''} - ${item.bitTarih?.slice(0, 10) || ''}`,
+            content: fullContent
+          });
+        }
+      }
+    }
+  } catch (err) {
+    console.error('Kariyer Kapısı API Hatası:', err.message);
+  }
+
+  // 2. RSS üzerinden ek güvence kontrolü (yeni yayımlananlar)
   try {
     const rssRes = await fetch('https://kariyerkapisi.gov.tr/RSS', {
       headers: {
@@ -22,72 +135,29 @@ async function scrapeKariyerKapisi() {
         const link = itemXml.match(/<link>([\s\S]*?)<\/link>/i)?.[1]?.trim() || '';
         const pubDate = itemXml.match(/<pubDate>([\s\S]*?)<\/pubDate>/i)?.[1]?.trim() || '';
         const desc = itemXml.match(/<description>([\s\S]*?)<\/description>/i)?.[1]?.trim() || '';
-        const guid = itemXml.match(/<guid[^>]*>([\s\S]*?)<\/guid>/i)?.[1]?.trim() || link;
+        const rawGuid = itemXml.match(/<guid[^>]*>([\s\S]*?)<\/guid>/i)?.[1]?.trim() || link;
+        const cleanGuid = rawGuid.includes('?i=') ? rawGuid.split('?i=')[1] : rawGuid.replace(/^https?:\/\/[^\/]+\//, '');
+        const id = `kk_${cleanGuid}`;
 
-        // Ön eleme: Başlık ve açıklamada mühendislik/teknik/uzman kelimeleri var mı?
-        const textToTest = (title + ' ' + desc).toLowerCase();
-        const isExcluded = config.excludeKeywords.some(k => textToTest.includes(k));
-        const isPotential = config.keywords.some(k => textToTest.includes(k)) ||
-                            config.broadKeywords.some(k => textToTest.includes(k));
-
-        if (!isExcluded && isPotential) {
-          results.push({
-            id: `kk_${guid}`,
-            source: 'Kariyer Kapısı (cbiko.gov.tr)',
-            title: title,
-            link: link,
-            date: pubDate,
-            content: `${title}\n\nAçıklama: ${desc}\n\nBaşvuru Bağlantısı: ${link}`
-          });
+        if (seenIds.has(id) || storage.isAlreadyProcessed(id, title) || results.some(r => r.id === id)) {
+          continue;
         }
+
+        results.push({
+          id: id,
+          source: 'Kariyer Kapısı (cbiko.gov.tr)',
+          title: title,
+          link: link,
+          date: pubDate,
+          content: `${title}\n\nAçıklama: ${desc}\n\nBaşvuru Bağlantısı: ${link}`
+        });
       }
     }
   } catch (err) {
     console.error('Kariyer Kapısı RSS Hatası:', err.message);
   }
 
-  // 2. Kamu API Endpoint'i ile ek kontrol
-  try {
-    const apiRes = await fetch('https://api.kariyerkapisi.gov.tr/api/ilan/SearchIlanPublic', {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
-      },
-      body: JSON.stringify({ krM_ID: 0, searchText: '', il: '0', ilanTuru: '0' })
-    });
-
-    if (apiRes.ok) {
-      const data = await apiRes.json();
-      if (Array.isArray(data)) {
-        for (const item of data) {
-          const id = `kk_${item.guid}`;
-          if (results.some(r => r.id === id)) continue;
-
-          const title = `${item.kurumAdi} - ${item.ilanBaslik}`;
-          const textToTest = title.toLowerCase();
-          const isExcluded = config.excludeKeywords.some(k => textToTest.includes(k));
-          const isPotential = config.keywords.some(k => textToTest.includes(k)) ||
-                              config.broadKeywords.some(k => textToTest.includes(k));
-
-          if (!isExcluded && isPotential) {
-            results.push({
-              id: id,
-              source: 'Kariyer Kapısı (cbiko.gov.tr)',
-              title: title,
-              link: `https://kariyerkapisi.gov.tr/isealim/IlanDetay?i=${item.guid}`,
-              date: `${item.basTarih?.slice(0, 10)} - ${item.bitTarih?.slice(0, 10)}`,
-              content: `Kurum: ${item.kurumAdi}\nBirim: ${item.birimAdi}\nBaşlık: ${item.ilanBaslik}\nTür: ${item.ilanTuru}\nTarihler: ${item.basTarih} - ${item.bitTarih}`
-            });
-          }
-        }
-      }
-    }
-  } catch (err) {
-    console.error('Kariyer Kapısı API Hatası:', err.message);
-  }
-
-  console.log(`✅ [Kariyer Kapısı] Değerlendirilmeye uygun ${results.length} potansiyel ilan bulundu.`);
+  console.log(`✅ [Kariyer Kapısı] İncelenecek YENİ ilan sayısı: ${results.length}`);
   return results;
 }
 
