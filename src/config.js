@@ -12,7 +12,7 @@ module.exports = {
   ai: {
     provider: process.env.AI_PROVIDER || 'gemini', // 'gemini', 'groq', 'ollama'
     geminiApiKey: process.env.GEMINI_API_KEY || '',
-    geminiModel: process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite',
+    geminiModel: process.env.GEMINI_MODEL || 'gemini-2.0-flash',
     groqApiKey: process.env.GROQ_API_KEY || '',
     groqModel: process.env.GROQ_MODEL || 'llama-3.3-70b-versatile',
     ollamaBaseUrl: process.env.OLLAMA_BASE_URL || 'http://localhost:11434',
