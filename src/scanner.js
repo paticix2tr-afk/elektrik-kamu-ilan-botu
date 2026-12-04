@@ -51,10 +51,11 @@ async function runBot() {
     console.log(`[${i + 1}/${rawJobs.length}] Değerlendiriliyor: ${job.title.slice(0, 60)}...`);
 
     try {
-      const aiResult = await evaluateJob(job.title, job.content, job.source);
+      const aiResult = await evaluateJob(job.title, job.content, job.source, job.kurumAdi);
       
       const processedJob = {
         ...job,
+        kurumAdi: aiResult.kurumAdi || job.kurumAdi,
         aiResult: aiResult,
         isSuitable: aiResult.uygunMu
       };
