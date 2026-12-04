@@ -1,6 +1,11 @@
 const cheerio = require('cheerio');
 const pdf = require('pdf-parse');
 const config = require('../config');
+const storage = require('../storage');
+
+function toTrLower(str = '') {
+  return String(str).replace(/İ/g, 'i').replace(/I/g, 'ı').toLocaleLowerCase('tr-TR');
+}
 
 async function scrapeKamuilan() {
   console.log('\n📡 [Kamuilan SBB] İlanlar taranıyor...');
@@ -33,21 +38,37 @@ async function scrapeKamuilan() {
 
     console.log(`ℹ️ [Kamuilan SBB] Toplam ${candidates.length} aktif ilan listelendi.`);
 
-    // Ön eleme: Başlıkta aranan meslek veya genel mühendislik unvanı var mı?
-    const filtered = candidates.filter(item => {
-      const t = item.title.toLowerCase();
-      const isExcluded = config.excludeKeywords.some(k => t.includes(k));
-      const isPotential = config.keywords.some(k => t.includes(k)) ||
-                          config.broadKeywords.some(k => t.includes(k));
-      return !isExcluded && isPotential;
+    // Sadece daha önce taranmamış YENİ ilanları filtrele
+    const newCandidates = candidates.filter(item => {
+      const id = 'kamu_' + Buffer.from(item.url).toString('base64').slice(-30);
+      return !storage.isAlreadyProcessed(id, item.title);
     });
 
-    console.log(`🔍 [Kamuilan SBB] Ön elemeyi geçen ${filtered.length} ilan detaylı inceleniyor (PDF'ler taranıyor)...`);
+    console.log(`🔍 [Kamuilan SBB] İncelenecek YENİ ilan sayısı: ${newCandidates.length}`);
 
-    // İlk 15 potansiyel ilanın resmi PDF kılavuzunu indirip metnini çıkar
-    const targetSlice = filtered.slice(0, 15);
-    for (const item of targetSlice) {
+    // Bariz alakasız unvanlar (işçi, temizlik, şoför, aşçı vb.)
+    const excludePatterns = /(sürekli işçi|engelli işçi|eski hükümlü|geçici işçi|temizlik|güvenlik|aşçı|şoför|garson|hasta bakıcı|bahçıvan|beden işçisi|bulaşıkçı|itfaiye|zabıta)/;
+
+    // Her taramada en güncel yeni ilanları tara
+    for (const item of newCandidates.slice(0, 30)) {
+      const id = 'kamu_' + Buffer.from(item.url).toString('base64').slice(-30);
+      const titleLower = toTrLower(item.title);
+
+      if (excludePatterns.test(titleLower)) {
+        storage.addOrUpdateIlan({
+          id,
+          source: 'Kamuilan (sbb.gov.tr)',
+          title: item.title,
+          link: item.url,
+          date: 'İlan detayında',
+          isSuitable: false,
+          aiResult: { uygunMu: false, uygunlukNedeni: 'İşçi/temizlik/şoför kadrosu (Mühendislik dışı).' }
+        });
+        continue;
+      }
+
       let content = item.title;
+
       try {
         const pdfRes = await fetch(item.url, {
           headers: {
@@ -59,7 +80,6 @@ async function scrapeKamuilan() {
 
         if (pdfRes.ok) {
           const buf = Buffer.from(await pdfRes.arrayBuffer());
-          // PDF olup olmadığını kontrol et
           if (buf.slice(0, 5).toString().startsWith('%PDF')) {
             const pdfData = await pdf(buf);
             content = `${item.title}\n\n${pdfData.text.replace(/\s+/g, ' ').trim()}`;
@@ -69,7 +89,23 @@ async function scrapeKamuilan() {
         // PDF okunamazsa başlık ile devam et
       }
 
-      const id = 'kamu_' + Buffer.from(item.url).toString('base64').slice(-30);
+      // PDF metninde elektrik / mühendislik / teknik anahtar kelimeleri var mı?
+      const contentLower = toTrLower(content);
+      const hasKeywords = /(elektrik|elektronik|haberleşme|mühendis|teknik|uzman|bilişim)/.test(contentLower);
+      if (!hasKeywords && content !== item.title) {
+        // Alakasız kadroları kaydet ve AI kotasını koru
+        storage.addOrUpdateIlan({
+          id: id,
+          source: 'Kamuilan (sbb.gov.tr)',
+          title: item.title,
+          link: item.url,
+          date: 'İlan detayında',
+          isSuitable: false,
+          aiResult: { uygunMu: false, uygunlukNedeni: 'İlan metninde elektrik veya mühendislik kadrosu bulunmamaktadır.' }
+        });
+        continue;
+      }
+
       results.push({
         id: id,
         source: 'Kamuilan (sbb.gov.tr)',
@@ -84,7 +120,7 @@ async function scrapeKamuilan() {
     console.error('Kamuilan scraping hatası:', err.message);
   }
 
-  console.log(`✅ [Kamuilan SBB] Değerlendirilmeye hazır ${results.length} ilan metni hazırlandı.`);
+  console.log(`✅ [Kamuilan SBB] Değerlendirilmeye hazır ${results.length} YENİ ilan metni hazırlandı.`);
   return results;
 }
 
