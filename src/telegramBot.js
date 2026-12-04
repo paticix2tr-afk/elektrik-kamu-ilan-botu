@@ -62,7 +62,7 @@ function getYdsStatusInfo(ai = {}) {
 
 function formatJobDetail(job, chatId = null) {
   const ai = job.aiResult || {};
-  const kurum = escapeHtml(ai.kurumAdi || job.title);
+  const kurum = escapeHtml(ai.kurumAdi || job.kurumAdi || job.title);
   const pozisyon = escapeHtml(ai.pozisyonAdi || 'Elektrik-Elektronik Mühendisi');
   const kontenjan = escapeHtml(ai.kontenjan || 'Belirtilmemiş');
   const kpss = escapeHtml(ai.kpssSarti || 'İlan detayında belirtilen');
@@ -154,8 +154,9 @@ function buildJobsListMenu(jobs, filterType = 'all') {
   } else {
     filtered.slice(0, 15).forEach((job, idx) => {
       const ai = job.aiResult || {};
-      const kurum = (ai.kurumAdi || job.title).split(' ')[0].slice(0, 14);
-      const poz = (ai.pozisyonAdi || 'Mühendis').slice(0, 18);
+      const kurumFull = (ai.kurumAdi || job.kurumAdi || job.title).replace(/^\s*\d{1,2}[:.]\d{2}\s*/, '').trim();
+      const kurum = kurumFull.length > 18 ? kurumFull.slice(0, 17) + '…' : kurumFull;
+      const poz = (ai.pozisyonAdi || 'Mühendis').slice(0, 16);
       const yds = getYdsStatusInfo(ai);
       const shortId = job.shortId || storage.getShortId(job.id);
 
@@ -213,9 +214,10 @@ async function executeScanAndNotify(bot) {
     let processed = existing;
 
     if (!existing || !existing.aiResult) {
-      const aiResult = await evaluateJob(job.title, job.content, job.source);
+      const aiResult = await evaluateJob(job.title, job.content, job.source, job.kurumAdi);
       processed = {
         ...job,
+        kurumAdi: aiResult.kurumAdi || job.kurumAdi,
         aiResult,
         isSuitable: aiResult.uygunMu,
         notifiedTelegram: false
