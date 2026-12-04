@@ -1,13 +1,74 @@
 const config = require('./config');
 
 /**
+ * Kurum adını başlık veya ilan metninden temiz, yalın ve standart bir biçimde çıkarır.
+ * Başındaki saatler (00:15), sonundaki tarihler (03.12.2026), ilan ekleri (-den/-dan)
+ * ve personel alım sayıları ("406 Sözleşmeli Personel Alacak") temizlenir.
+ */
+function extractCleanKurum(title = '', explicitKurum = '') {
+  if (explicitKurum && explicitKurum.trim().length > 3) {
+    let clean = explicitKurum.trim();
+    clean = clean.replace(/Rekt[oöOÖ]rl[uüUÜ][gğGĞ][uüUÜ]nden:?$/i, 'Rektörlüğü')
+                 .replace(/M[uüUÜ]d[uüUÜ]rl[uüUÜ][gğGĞ][uüUÜ]nden:?$/i, 'Müdürlüğü')
+                 .replace(/Ba[sşSŞ]kanl[ıiIİ][gğGĞ][ıiIİ]ndan:?$/i, 'Başkanlığı')
+                 .replace(/Dekanl[ıiIİ][gğGĞ][ıiIİ]ndan:?$/i, 'Dekanlığı')
+                 .replace(/Bakanl[ıiIİ][gğGĞ][ıiIİ]ndan:?$/i, 'Bakanlığı');
+    return clean;
+  }
+
+  let text = String(title || '');
+
+  // 1. Başlangıçtaki saat (örn: "00:15 \n\n") ve gereksiz boşlukları sil
+  text = text.replace(/^\s*\d{1,2}[:.]\d{2}\s*/, '');
+  text = text.replace(/[\r\n]+/g, ' ').trim();
+
+  // 2. Parantez içindeki tarihleri sil (örn: "(03.12.2026)")
+  text = text.replace(/\(\s*\d{1,2}[./-]\d{1,2}[./-]\d{2,4}\s*\)/g, '');
+
+  // 3. Tire veya dikey çizgi ile ayrılmışsa kurum kısmını al
+  if (text.includes(' - ')) {
+    const parts = text.split(' - ');
+    if (parts[0].trim().length > 4) {
+      text = parts[0];
+    }
+  } else if (text.includes(' | ')) {
+    text = text.split(' | ')[0];
+  }
+
+  // 4. İki nokta ile ayrılmış ve devamında ilan kelimeleri geliyorsa sol tarafı al
+  if (text.includes(':') && /(?:S[öoOÖ]zle[sşSŞ]meli|Personel|[Iİiı]lan|Memur|S[uüUÜ]rekli)/i.test(text.split(':')[1] || '')) {
+    text = text.split(':')[0];
+  }
+
+  // 5. Resmi Gazete eklerini kurumsal ada dönüştür (-den / -dan)
+  text = text.replace(/Rekt[oöOÖ]rl[uüUÜ][gğGĞ][uüUÜ]nden:?/gi, 'Rektörlüğü')
+             .replace(/M[uüUÜ]d[uüUÜ]rl[uüUÜ][gğGĞ][uüUÜ]nden:?/gi, 'Müdürlüğü')
+             .replace(/Ba[sşSŞ]kanl[ıiIİ][gğGĞ][ıiIİ]ndan:?/gi, 'Başkanlığı')
+             .replace(/Dekanl[ıiIİ][gğGĞ][ıiIİ]ndan:?/gi, 'Dekanlığı')
+             .replace(/Bakanl[ıiIİ][gğGĞ][ıiIİ]ndan:?/gi, 'Bakanlığı');
+
+  // 6. Alım sayıları ve genel personel ifadelerini temizle
+  text = text.replace(/\s*\d+\s*(?:Adet\s*)?(?:S[öoOÖ]zle[sşSŞ]meli|Kadrolu|S[uüUÜ]rekli|Ge[cçCÇ]ici)?\s*(?:Personel|Memur|[Iİiı][sşSŞ][cçCÇ]i|M[uüUÜ]hendis|Bili[sşSŞ]im Personeli|[OÖoö][gğGĞ]retim [UÜuü][yY]esi)?\s*(?:Al[ıiIİ]m[ıiIİ]?|Alacak|S[ıiIİ]nav[ıiIİ]|Duyurusu).*$/gi, '');
+  text = text.replace(/\s*(?:S[öoOÖ]zle[sşSŞ]meli|Kadrolu|S[uüUÜ]rekli)?\s*Personel\s*Al[ıiIİ]m[ıiIİ]?\s*(?:[Iİiı]lan[ıiIİ])?.*$/gi, '');
+
+  // 7. Kalan noktalama işaretlerini temizle
+  text = text.replace(/[:\-–\s]+$/, '').trim();
+
+  return text || 'Kamu Kurumu';
+}
+
+/**
  * Yapay zeka modeline gönderilecek sistem ve görev istemi
  */
 function buildPrompt(ilanTitle, ilanContent, source) {
-  return `Sen Türkiye'deki kamu kurumları, bakanlıklar, üniversiteler, kalkınma ajansları ve belediyelerin personel alım ilanlarını analiz eden uzman bir kariyer danışmanısın.
+  return `Sen Türkiye'deki kamu kurumları, bakanlıklar, üniversiteler ve belediyelerin personel alım ilanlarını analiz eden uzman bir kariyer danışmanısın.
+
+HEDEF ADAY PROFİLİ:
+- 4 YILLIK LİSANS MEZUNU: Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği (EEM) veya Elektronik ve Haberleşme Mühendisliği.
+- KPSS Nitelik Kodları: 4611, 4619, 4629, 4639 (LİSANS).
 
 GÖREV:
-Aşağıdaki kamu iş ilanını detaylıca incele ve ELEKTRİK MÜHENDİSLİĞİ, ELEKTRONİK MÜHENDİSLİĞİ veya ELEKTRİK-ELEKTRONİK MÜHENDİSLİĞİ (veya Elektronik ve Haberleşme) lisans mezunlarının bu ilandaki herhangi bir pozisyona (Mühendis, Uzman Yardımcısı, Denetçi Yardımcısı, AR-GE personeli, Programcı vb.) BAŞVURUP BAŞVURAMAYACAĞINI tespit et.
+Aşağıdaki kamu iş ilanını detaylıca incele ve yukarıdaki LİSANS EEM mezunlarının başvurabileceği bir kadro olup olmadığını belirle.
 
 İLAN BAŞLIĞI: ${ilanTitle}
 KAYNAK: ${source}
@@ -15,33 +76,42 @@ KAYNAK: ${source}
 İLAN METNİ / DETAYI:
 ${ilanContent.slice(0, 15000)}
 
-KURALLAR:
-1. Eğer ilan sadece İnşaat, Makine, Hukuk, İktisat, Sağlık veya İşçi (şoför, temizlikçi, elektrik teknisyeni/ustası) alımıysa ve lisans düzeyinde Elektrik/Elektronik/Elektrik-Elektronik Mühendisi almıyorsa "uygunMu" DEĞERİNİ false YAP.
-2. Eğer ilanda açıkça "Elektrik Mühendisliği", "Elektronik Mühendisliği", "Elektrik-Elektronik Mühendisliği", 4611 veya 4619 lisans kodu geçiyorsa ya da "Mühendislik Fakültelerinin ilgili bölümleri" denilip bu bölümler dahil ediliyorsa "uygunMu" DEĞERİNİ true YAP.
-3. Çıktıyı SADECE ve KESİNLİKLE aşağıdaki JSON formatında ver, başına veya sonuna markdown (örn. \`\`\`json) ekleme:
+KESİN UYGUNLUK KURALLARI:
+1. UYGUN DEĞİL (uygunMu: false):
+   - Önlisans (2 yıllık MYO), Tekniker kadroları (Elektrik Teknikeri, 3373, 9043 vb.) KESİNLİKLE UYGUN DEĞİLDİR.
+   - Lise/Meslek Lisesi, Teknisyen veya Usta kadroları (Elektrik Teknisyeni vb.) KESİNLİKLE UYGUN DEĞİLDİR.
+   - Sürekli İşçi, Geçici İşçi kadroları (Elektrikçi, Bakımcı vb.) KESİNLİKLE UYGUN DEĞİLDİR.
+   - Sadece Makine, İnşaat, Harita, Bilgisayar (EEM kabul etmeyen), Hukuk, İktisat, Sağlık vb. alanlar KESİNLİKLE UYGUN DEĞİLDİR.
+2. UYGUN (uygunMu: true):
+   - YALNIZCA ilanda LİSANS düzeyinde "Elektrik Mühendisi", "Elektronik Mühendisi", "Elektrik-Elektronik Mühendisi", "Elektronik ve Haberleşme Mühendisi" unvanı varsa VEYA EEM mezunlarının başvurabildiği Lisans Uzman Yardımcısı / Bilişim Personeli / Müfettiş Yardımcısı kadrosu varsa true olmalıdır.
+3. KURUM ADI:
+   - İlanı yayımlayan kurumun RESMİ ve TEMİZ adını yaz (Örn: "Doğa Koruma ve Milli Parklar Genel Müdürlüğü", "Karayolları Genel Müdürlüğü", "Necmettin Erbakan Üniversitesi").
+   - Başındaki saat (örn. 00:15), sonundaki tarihler (örn. (03.12.2026)) veya personel sayısı ("406 Sözleşmeli Personel Alacak") gibi fazlalıkları KESİNLİKLE EKLEME!
+
+Çıktıyı SADECE ve KESİNLİKLE aşağıdaki JSON formatında ver, başına veya sonuna markdown (\`\`\`json) ekleme:
 
 {
   "uygunMu": true veya false,
-  "uygunlukNedeni": "Elektrik-Elektronik Mühendisinin başvurabileceği pozisyon ve gerekçe açıklaması",
-  "kurumAdi": "İlanı veren kurumun adı",
-  "pozisyonAdi": "Başvurulabilecek pozisyon veya kadro unvanı (örn: Mühendis, Uzman Yardımcısı)",
+  "uygunlukNedeni": "EEM Lisans mezununun başvurabileceği kadro ve net gerekçe",
+  "kurumAdi": "Temiz ve net kurum adı",
+  "pozisyonAdi": "Başvurulabilecek lisans pozisyonu (örn: Mühendis, Uzman Yardımcısı)",
   "kontenjan": "Kontenjan sayısı (örn: 2 veya Belirtilmemiş)",
-  "kpssSarti": "KPSS puan türü ve taban puanı (örn: KPSSP3 en az 70 puan)",
-  "yasSiniri": "Yaş şartı (örn: 35 yaşını doldurmamış olmak / 01.01.1991 sonrası doğumlular)",
-  "yabanciDil": "YDS veya eşdeğer dil şartı (örn: YDS C düzeyi veya Dil şartı aranmamaktadır)",
-  "tecrubeVeSertifika": "Özel şartlar, tecrübe yılı, sertifikalar veya ehliyet",
+  "kpssSarti": "KPSS lisans puan türü ve taban puanı (örn: KPSSP3 en az 70 puan)",
+  "yasSiniri": "Yaş şartı (örn: 35 yaşını doldurmamış olmak)",
+  "yabanciDil": "YDS veya eşdeğer dil şartı",
+  "tecrubeVeSertifika": "Özel şartlar, tecrübe yılı veya sertifikalar",
   "basvuruTarihleri": "Başvuru başlangıç ve son başvuru tarihi",
-  "basvuruYeri": "Başvuru adresi veya linki (örn: Kariyer Kapısı veya şahsen)",
-  "onemliNotlar": "Sınav şekli (yazılı/sözlü/mülakat), ikamet şartı veya dikkat edilmesi gereken kritik detay"
+  "basvuruYeri": "Başvuru adresi veya linki",
+  "onemliNotlar": "Sınav şekli veya kritik detay"
 }`;
 }
 
 /**
- * Google Gemini API üzerinden ücretsiz analiz
+ * Google Gemini API üzerinden analiz
  */
 async function analyzeWithGemini(prompt) {
   const apiKey = config.ai.geminiApiKey;
-  const model = config.ai.geminiModel || 'gemini-3.5-flash-lite';
+  const model = config.ai.geminiModel || 'gemini-2.0-flash';
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
 
   const response = await fetch(url, {
@@ -69,7 +139,7 @@ async function analyzeWithGemini(prompt) {
 }
 
 /**
- * Groq API üzerinden ücretsiz analiz
+ * Groq API üzerinden analiz
  */
 async function analyzeWithGroq(prompt) {
   const apiKey = config.ai.groqApiKey;
@@ -125,34 +195,72 @@ async function analyzeWithOllama(prompt) {
 }
 
 /**
- * Kural Tabanlı Akıllı Ön Eleme ve Analiz (API Key olmadığında veya yedek olarak devreye girer)
+ * Kural Tabanlı Akıllı Ön Eleme ve Analiz (Yalnızca Lisans EEM hedefler)
  */
-function analyzeWithHeuristics(ilanTitle, ilanContent) {
+function analyzeWithHeuristics(ilanTitle, ilanContent, explicitKurum = '') {
   const fullText = (ilanTitle + '\n' + ilanContent).toLowerCase();
+  const kurum = extractCleanKurum(ilanTitle, explicitKurum);
 
-  // Hedef kelimelerin varlığı
-  const hasEem = /elektrik[-\s]?elektronik|elektrik mühendis|elektronik mühendis|elektronik ve haberleşme|4611|4619/i.test(fullText);
-  const hasEngineer = /mühendis|uzman yardımc|alan uzmanı|araştırmacı|bilişim/i.test(fullText);
-  const isTechnicianOnly = /teknisyen|tekniker|elektrik ustası|şoför|temizlik/i.test(ilanTitle.toLowerCase()) && !hasEem;
+  // 1. Lisans EEM Mühendislik İfadeleri
+  const hasLisansEem = /(elektrik[-\s]?elektronik mühendis|elektrik mühendis|elektronik mühendis|elektronik ve haberleşme mühendis|4611|4619|4629|4639)/i.test(fullText);
+  const hasLisansContext = /(lisans|mühendislik fakülte)/i.test(fullText) && /(elektrik|elektronik)/i.test(fullText) && /(mühendis|uzman yardımc)/i.test(fullText);
 
-  const uygunMu = hasEem || (hasEngineer && !isTechnicianOnly && /lisans/i.test(fullText));
+  // 2. Önlisans / Tekniker / Teknisyen tespiti
+  const isTechnicianOrAssociate = /(tekniker|teknisyen|önlisans|ön lisans|meslek yüksekokul|3373|9043|2001|2061)/i.test(fullText);
+
+  // 3. Sadece Doktora / Profesör / Doçent şartı içeren Öğretim Üyeliği kadroları (Lisans mezunu başvuramaz)
+  const isOnlyProfOrDocent = /(öğretim üyesi|profesör|doçent|doktor öğretim üyesi)/i.test(fullText) && 
+                             !/(mühendis\b|mühendisi|uzman yardımc|araştırma görevlisi|öğretim görevlisi)/i.test(fullText);
+
+  // Uygunluk Kararı: Yalnızca Lisans EEM varsa uygun
+  let uygunMu = false;
+  let uygunlukNedeni = '';
+
+  if (isOnlyProfOrDocent) {
+    uygunMu = false;
+    uygunlukNedeni = 'Yalnızca doktora ve akademik unvan (Prof./Doç./Dr. Öğr. Üyesi) şartı aranan kadrodur (Lisans mezuniyeti yeterli değildir).';
+  } else if (hasLisansEem || hasLisansContext) {
+    if (isTechnicianOrAssociate && !hasLisansEem) {
+      uygunMu = false;
+      uygunlukNedeni = 'İlanda yalnızca önlisans/tekniker/teknisyen düzeyinde elektrik kadrosu bulunuyor (Lisans EEM şartı yok).';
+    } else {
+      uygunMu = true;
+      uygunlukNedeni = 'Elektrik / Elektronik / Elektrik-Elektronik Mühendisliği 4 yıllık lisans kadrosu (4611/4619/4629) tespit edildi.';
+    }
+  } else if (isTechnicianOrAssociate) {
+    uygunMu = false;
+    uygunlukNedeni = 'İlandaki kadrolar önlisans (tekniker) veya meslek lisesi (teknisyen) düzeyindedir. Lisans mühendislik şartı bulunmamaktadır.';
+  } else {
+    uygunMu = false;
+    uygunlukNedeni = 'İlan genelinde Elektrik-Elektronik Mühendisliği lisans mezuniyeti şartı tespit edilemedi.';
+  }
+
+  // Pozisyon unvanı belirleme
+  let pozisyonAdi = 'Elektrik-Elektronik Mühendisi (Lisans)';
+  if (/(araştırma görevlisi|öğretim görevlisi|öğretim elemanı)/i.test(fullText)) {
+    pozisyonAdi = 'Araştırma / Öğretim Görevlisi (EEM Lisans)';
+  } else if (/uzman yardımc/i.test(fullText)) {
+    pozisyonAdi = 'Uzman Yardımcısı (EEM Lisans)';
+  } else if (/mühendis/i.test(fullText)) {
+    pozisyonAdi = 'Elektrik-Elektronik Mühendisi (Lisans)';
+  }
 
   // KPSS puanı tespiti
-  let kpssSarti = 'İlan metninde kontrol edilmeli';
+  let kpssSarti = 'İlan kılavuzundan kontrol edilmeli';
   const kpssMatch = fullText.match(/kpss\s*(?:puanı|p3|p[0-9]+)?\s*(?:en\s*az\s*)?([0-9]{2})/i);
   if (kpssMatch) {
     kpssSarti = `KPSSP3 en az ${kpssMatch[1]} puan`;
   }
 
   // Tarih tespiti
-  let basvuruTarihleri = 'Detay linkinde belirtilmektedir';
+  let basvuruTarihleri = 'İlan detayında belirtilmektedir';
   const dateMatch = fullText.match(/([0-9]{1,2}\s+[a-zA-ZğüşıöçİĞÜŞÖÇ]+\s*(?:-|ile)\s*[0-9]{1,2}\s+[a-zA-ZğüşıöçİĞÜŞÖÇ]+)/i);
   if (dateMatch) {
     basvuruTarihleri = dateMatch[1];
   }
 
   // Yaş sınırı tespiti
-  let yasSiniri = '35 yaş (Genel memur kuralı)';
+  let yasSiniri = '35 yaşını doldurmamış olmak';
   const ageMatch = fullText.match(/([0-9]{2})\s*yaş(?:ını)?\s*(?:doldurmamış|bitirmemiş)/i);
   if (ageMatch) {
     yasSiniri = `${ageMatch[1]} yaşını doldurmamış olmak`;
@@ -160,64 +268,81 @@ function analyzeWithHeuristics(ilanTitle, ilanContent) {
 
   return {
     uygunMu: uygunMu,
-    uygunlukNedeni: uygunMu
-      ? 'İlan metninde Elektrik/Elektronik/Haberleşme Mühendisliği veya ilgili lisans kadroları tespit edildi.'
-      : 'İlan genelinde Elektrik-Elektronik Mühendisliği lisans şartı tespit edilemedi.',
-    kurumAdi: ilanTitle.split(/[-–|]/)[0]?.trim() || 'Kamu Kurumu',
-    pozisyonAdi: hasEem ? 'Elektrik / Elektronik / EEM Mühendisi / Uzman Yrd.' : 'Mühendislik / Uzmanlık Pozisyonu',
+    uygunlukNedeni: uygunlukNedeni,
+    kurumAdi: kurum,
+    pozisyonAdi: uygunMu ? pozisyonAdi : 'Mühendislik / İlgili Pozisyon',
     kontenjan: 'İlan detayından bakınız',
     kpssSarti: kpssSarti,
     yasSiniri: yasSiniri,
-    yabanciDil: /yds|yökdil/i.test(fullText) ? 'Yabancı dil (YDS) şartı aranabilir' : 'Yabancı dil şartı aranmamaktadır',
+    yabanciDil: /yds|yökdil/i.test(fullText) ? 'YDS veya eşdeğer dil şartı aranabilir' : 'Yabancı dil şartı aranmamaktadır',
     tecrubeVeSertifika: 'Özel şartlar ilan kılavuzundadır',
     basvuruTarihleri: basvuruTarihleri,
     basvuruYeri: 'Kariyer Kapısı veya Kurum Web Sitesi',
-    onemliNotlar: 'Kural tabanlı ön değerlendirme yapıldı. Kesin başvuru kılavuzunu inceleyiniz.'
+    onemliNotlar: 'Kural tabanlı ön değerlendirme yapıldı. Resmi ilan metnini kontrol ediniz.'
   };
 }
 
 /**
  * Ana AI Değerlendirme Fonksiyonu
  */
-async function evaluateJob(ilanTitle, ilanContent, source) {
+async function evaluateJob(ilanTitle, ilanContent, source, explicitKurum = '') {
   const prompt = buildPrompt(ilanTitle, ilanContent, source);
+  let result = null;
 
-  // 1. Kullanıcı Gemini API Key tanımlamışsa
+  // 1. Google Gemini API
   if (config.ai.provider === 'gemini' && config.ai.geminiApiKey) {
     try {
       console.log(`  🤖 [Gemini AI Analizi]: "${ilanTitle.slice(0, 45)}..."`);
-      return await analyzeWithGemini(prompt);
+      result = await analyzeWithGemini(prompt);
     } catch (err) {
       console.warn(`  ⚠️ Gemini API çağrısı başarısız oldu (${err.message}). Kural tabanlı analize geçiliyor.`);
     }
   }
 
-  // 2. Kullanıcı Groq API Key tanımlamışsa
-  if (config.ai.provider === 'groq' && config.ai.groqApiKey) {
+  // 2. Groq API
+  if (!result && config.ai.provider === 'groq' && config.ai.groqApiKey) {
     try {
       console.log(`  🤖 [Groq AI Analizi]: "${ilanTitle.slice(0, 45)}..."`);
-      return await analyzeWithGroq(prompt);
+      result = await analyzeWithGroq(prompt);
     } catch (err) {
       console.warn(`  ⚠️ Groq API çağrısı başarısız oldu (${err.message}). Kural tabanlı analize geçiliyor.`);
     }
   }
 
-  // 3. Yerel Ollama tanımlıysa
-  if (config.ai.provider === 'ollama') {
+  // 3. Ollama
+  if (!result && config.ai.provider === 'ollama') {
     try {
       console.log(`  🤖 [Ollama AI Analizi]: "${ilanTitle.slice(0, 45)}..."`);
-      return await analyzeWithOllama(prompt);
+      result = await analyzeWithOllama(prompt);
     } catch (err) {
       console.warn(`  ⚠️ Ollama çağrısı başarısız oldu (${err.message}). Kural tabanlı analize geçiliyor.`);
     }
   }
 
-  // 4. API Key yoksa akıllı kural tabanlı analiz
-  console.log(`  🔍 [Akıllı Ön Analiz]: "${ilanTitle.slice(0, 45)}..."`);
-  return analyzeWithHeuristics(ilanTitle, ilanContent);
+  // 4. Yedek kural tabanlı analiz
+  if (!result) {
+    console.log(`  🔍 [Akıllı Kural Analizi]: "${ilanTitle.slice(0, 45)}..."`);
+    result = analyzeWithHeuristics(ilanTitle, ilanContent, explicitKurum);
+  }
+
+  // 5. Kurum Adı Sanitizasyonu: Yapay zeka veya kuraldan dönen kurum adını temizle
+  result.kurumAdi = extractCleanKurum(result.kurumAdi || ilanTitle, explicitKurum);
+
+  // 6. Lisans Güvenlik Filtresi (Tekniker/Önlisans kesin eleme garantisi)
+  const fullCheckText = `${result.uygunlukNedeni || ''} ${result.pozisyonAdi || ''}`.toLowerCase();
+  const mentionsTech = /(tekniker|teknisyen|önlisans|ön lisans|meslek yüksekokul|3373|9043|ortaöğretim|lise)/i.test(fullCheckText);
+  const mentionsEngineer = /(mühendis|uzman yardımc|denetçi|müfettiş|ar-ge|bilişim personeli)/i.test(fullCheckText);
+
+  if (result.uygunMu && mentionsTech && !mentionsEngineer) {
+    result.uygunMu = false;
+    result.uygunlukNedeni = 'Önlisans veya Tekniker pozisyonu olduğu için elendi (Yalnızca 4 yıllık Lisans Elektrik/Elektronik Mühendisliği hedeflenmektedir).';
+  }
+
+  return result;
 }
 
 module.exports = {
+  extractCleanKurum,
   evaluateJob,
   analyzeWithHeuristics
 };
