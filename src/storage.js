@@ -20,6 +20,18 @@ function getShortId(id) {
   return crypto.createHash('md5').update(String(id)).digest('hex').slice(0, 10);
 }
 
+function getTurkeyDateStr(date = new Date()) {
+  return new Date(date).toLocaleDateString('en-CA', { timeZone: 'Europe/Istanbul' });
+}
+
+function getTurkeyTimeStr(date = new Date()) {
+  return new Date(date).toLocaleString('tr-TR', { 
+    timeZone: 'Europe/Istanbul',
+    dateStyle: 'short',
+    timeStyle: 'medium'
+  });
+}
+
 async function syncRemoteDatabase() {
   const now = Date.now();
   if (cachedRemoteDb && (now - lastRemoteFetch < 60000)) {
@@ -120,6 +132,9 @@ function saveDatabase(data) {
 
 function findJob(identifier) {
   if (!identifier) return null;
+  if (typeof identifier === 'object' && identifier !== null && identifier.id) {
+    return identifier;
+  }
   const db = loadDatabase();
   const target = String(identifier).trim();
   return (db.ilanlar || []).find(j => 
@@ -296,21 +311,42 @@ function markAsNotified(id, chatId = null) {
   saveDatabase(db);
 }
 
-function getSuitableJobs() {
+function getSuitableJobs(options = {}) {
+  const includeExpired = options.includeExpired || false;
+  const todayStr = getTurkeyDateStr();
   const db = loadDatabase();
   const seen = new Set();
   const result = [];
 
-  for (const item of db.ilanlar) {
+  for (const item of (db.ilanlar || [])) {
     if (item.isSuitable) {
       const norm = normalizeTitle(item.title);
       if (!seen.has(norm)) {
         seen.add(norm);
         if (!item.shortId) item.shortId = getShortId(item.id);
-        result.push(item);
+
+        const dateSource = (item.aiResult?.basvuruTarihleri || '') + ' ' + (item.date || '') + ' ' + (item.basvuruTarihleri || '');
+        const dates = extractDates(dateSource);
+        const isExpired = dates.endDate && dates.endDate < todayStr;
+
+        if (!isExpired || includeExpired) {
+          result.push({
+            ...item,
+            extractedDates: dates,
+            isExpired: !!isExpired
+          });
+        }
       }
     }
   }
+
+  // En yakın son başvuru tarihi en üstte olacak şekilde sırala (acil olanlar önce)
+  result.sort((a, b) => {
+    const endA = a.extractedDates?.endDate || '9999-99-99';
+    const endB = b.extractedDates?.endDate || '9999-99-99';
+    return endA.localeCompare(endB);
+  });
+
   return result;
 }
 
@@ -425,28 +461,40 @@ function extractDates(text = '') {
   };
 }
 
-function addReminder(chatId, jobIdentifier) {
+function addReminder(chatId, jobOrId) {
   const db = loadDatabase();
   if (!Array.isArray(db.reminders)) {
     db.reminders = [];
   }
-  const job = findJob(jobIdentifier);
-  const actualJobId = job ? job.id : jobIdentifier;
-  const shortId = job ? (job.shortId || getShortId(job.id)) : getShortId(jobIdentifier);
-  const dates = extractDates(job?.aiResult?.basvuruTarihleri || '');
+  const job = (typeof jobOrId === 'object' && jobOrId !== null && jobOrId.id) 
+    ? jobOrId 
+    : findJob(jobOrId);
+
+  const actualJobId = job ? job.id : (typeof jobOrId === 'string' ? jobOrId : '');
+  if (!actualJobId) return null;
+
+  const shortId = job ? (job.shortId || getShortId(job.id)) : getShortId(actualJobId);
+  const dateSource = (job?.aiResult?.basvuruTarihleri || '') + ' ' + (job?.date || '') + ' ' + (job?.basvuruTarihleri || '');
+  const dates = extractDates(dateSource);
   
   const id = chatId.toString() + '_' + shortId;
-  const existingIdx = db.reminders.findIndex(r => r.id === id || r.jobId === actualJobId || r.shortId === shortId);
-  
+  const existingIdx = db.reminders.findIndex(r => 
+    r.chatId === chatId.toString() && (r.id === id || r.jobId === actualJobId || r.shortId === shortId)
+  );
+
+  const kurum = (job?.aiResult?.kurumAdi || job?.kurumAdi || job?.title || 'Kamu Kurumu').replace(/^\s*\d{1,2}[:.]\d{2}\s*/, '').trim();
+  const pozisyon = job?.aiResult?.pozisyonAdi || job?.pozisyon || 'Elektrik-Elektronik Mühendisi';
+  const basvuruTarihleri = job?.aiResult?.basvuruTarihleri || job?.date || 'Belirtilmemiş';
+
   const reminderObj = {
     id,
     shortId,
     chatId: chatId.toString(),
     jobId: actualJobId,
-    kurumAdi: job?.aiResult?.kurumAdi || job?.title || 'Kamu Kurumu',
-    pozisyonAdi: job?.aiResult?.pozisyonAdi || 'Elektrik-Elektronik Mühendisi',
+    kurumAdi: kurum,
+    pozisyonAdi: pozisyon,
     link: job?.link || '',
-    basvuruTarihleri: job?.aiResult?.basvuruTarihleri || 'Belirtilmemiş',
+    basvuruTarihleri,
     startDate: dates.startDate,
     endDate: dates.endDate,
     applied: false,
@@ -461,39 +509,43 @@ function addReminder(chatId, jobIdentifier) {
   }
 
   saveDatabase(db);
-  pushRemindersToGitHub(db.reminders).catch(() => {});
+  pushDatabaseToGitHub(db).catch(() => {});
   return reminderObj;
 }
 
-function removeReminder(chatId, jobIdentifier) {
+function removeReminder(chatId, jobOrId) {
   const db = loadDatabase();
   if (!Array.isArray(db.reminders)) return false;
-  const shortId = getShortId(jobIdentifier);
+  const targetId = (typeof jobOrId === 'object' && jobOrId !== null && jobOrId.id) ? jobOrId.id : String(jobOrId);
+  const shortId = getShortId(targetId);
   const id = chatId.toString() + '_' + shortId;
   const prevLen = db.reminders.length;
   db.reminders = db.reminders.filter(r => 
-    r.chatId === chatId.toString() && 
-    r.id !== id && 
-    r.jobId !== jobIdentifier && 
-    r.shortId !== shortId && 
-    r.shortId !== jobIdentifier
+    !(r.chatId === chatId.toString() && (
+      r.id === id || 
+      r.jobId === targetId || 
+      r.shortId === shortId || 
+      r.shortId === targetId || 
+      r.jobId === jobOrId
+    ))
   );
   if (db.reminders.length !== prevLen) {
     saveDatabase(db);
-    pushRemindersToGitHub(db.reminders).catch(() => {});
+    pushDatabaseToGitHub(db).catch(() => {});
     return true;
   }
   return false;
 }
 
-function hasReminder(chatId, jobIdentifier) {
+function hasReminder(chatId, jobOrId) {
   const db = loadDatabase();
   if (!Array.isArray(db.reminders)) return false;
-  const shortId = getShortId(jobIdentifier);
+  const targetId = (typeof jobOrId === 'object' && jobOrId !== null && jobOrId.id) ? jobOrId.id : String(jobOrId);
+  const shortId = getShortId(targetId);
   const id = chatId.toString() + '_' + shortId;
   const rem = db.reminders.find(r => 
     r.chatId === chatId.toString() && 
-    (r.id === id || r.jobId === jobIdentifier || r.shortId === shortId || r.shortId === jobIdentifier)
+    (r.id === id || r.jobId === targetId || r.shortId === shortId || r.shortId === targetId)
   );
   return !!(rem && !rem.applied);
 }
@@ -501,7 +553,7 @@ function hasReminder(chatId, jobIdentifier) {
 function getUserReminders(chatId) {
   const db = loadDatabase();
   if (!Array.isArray(db.reminders)) return [];
-  const todayStr = new Date().toISOString().slice(0, 10);
+  const todayStr = getTurkeyDateStr();
   return db.reminders.filter(r => 
     r.chatId === chatId.toString() && 
     !r.applied && 
@@ -530,7 +582,7 @@ function markReminderApplied(identifier) {
   if (rem) {
     rem.applied = true;
     saveDatabase(db);
-    pushRemindersToGitHub(db.reminders).catch(() => {});
+    pushDatabaseToGitHub(db).catch(() => {});
     return rem;
   }
   return null;
@@ -547,9 +599,9 @@ function markReminderNotifiedToday(identifier, todayStr = null) {
     r.shortId === shortId
   );
   if (rem) {
-    rem.lastNotifiedDate = todayStr || new Date().toISOString().slice(0, 10);
+    rem.lastNotifiedDate = todayStr || getTurkeyDateStr();
     saveDatabase(db);
-    pushRemindersToGitHub(db.reminders).catch(() => {});
+    pushDatabaseToGitHub(db).catch(() => {});
   }
 }
 
@@ -558,7 +610,7 @@ function getDueReminders(targetDateStr = null) {
   const reminders = Array.isArray(db.reminders) ? db.reminders : [];
   if (reminders.length === 0) return [];
 
-  const todayStr = targetDateStr || new Date().toISOString().slice(0, 10);
+  const todayStr = targetDateStr || getTurkeyDateStr();
   const dueList = [];
 
   for (const r of reminders) {
@@ -622,6 +674,8 @@ function markReminderNotified(id, type = null) {
 
 module.exports = {
   getShortId,
+  getTurkeyDateStr,
+  getTurkeyTimeStr,
   findJob,
   loadDatabase,
   saveDatabase,
