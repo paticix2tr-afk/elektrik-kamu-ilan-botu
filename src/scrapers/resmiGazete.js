@@ -1,6 +1,11 @@
 const cheerio = require('cheerio');
 const iconv = require('iconv-lite');
 const pdfParse = require('pdf-parse');
+const storage = require('../storage');
+
+function toTrLower(str = '') {
+  return String(str).replace(/İ/g, 'i').replace(/I/g, 'ı').toLocaleLowerCase('tr-TR');
+}
 
 /**
  * Belirli bir tarihin YYYYMMDD formatını üretir
@@ -76,8 +81,13 @@ async function scrapeResmiGazete(daysToCheck = 3) {
 
       // Her PDF'i incele
       for (const item of pdfLinks) {
-        // İptal veya düzeltme ilanlarını doğrudan eleyebilir veya işaretleyebiliriz
-        // Ancak önce metni çekelim
+        const id = `rg_${dateStr}_${item.href.replace(/[^a-zA-Z0-9]/g, '_')}`;
+
+        // Daha önce taranmışsa PDF indirmeden doğrudan atla
+        if (storage.isAlreadyProcessed(id, item.text)) {
+          continue;
+        }
+
         try {
           const pdfRes = await fetch(item.url, {
             headers: { 'User-Agent': 'Mozilla/5.0' }
@@ -89,23 +99,41 @@ async function scrapeResmiGazete(daysToCheck = 3) {
           const pdfData = await pdfParse(pdfBuffer, { max: 10 });
           const text = pdfData.text || '';
 
+          const textLower = toTrLower(text);
+
           // Personel / Memur / Mühendis / Akademik alım filtresi
-          const isRecruitment = /(personel alım|sözleşmeli|memur|mühendis|uzman|öğretim elemanı|araştırma görevlisi|mühendisliği|uzman yardımcısı|kadro)/i.test(text);
+          const isRecruitment = /(personel alım|sözleşmeli|memur|mühendis|uzman|öğretim elemanı|araştırma görevlisi|mühendisliği|uzman yardımcısı|kadro)/.test(textLower);
 
           if (!isRecruitment) {
-            // İhale yasaklama, şirket kararı vb. ilanları atla
+            // İhale yasaklama, şirket kararı vb. ilanları kaydedip atla (tekrar indirilmesin)
+            storage.addOrUpdateIlan({
+              id,
+              source: 'T.C. Resmî Gazete',
+              title: `${item.text} (${displayDate})`,
+              link: item.url,
+              date: displayDate,
+              isSuitable: false,
+              aiResult: { uygunMu: false, uygunlukNedeni: 'Personel alım ilanı değil (ihale, tebliğ vb.).' }
+            });
             continue;
           }
 
           // Elektrik / Elektronik / Mühendislik veya genel mühendislik adayı mı?
-          const hasEngineeringKeywords = /(elektrik|elektronik|haberleşme|mühendis|uzman yardımcısı|bilişim|araştırma görevlisi)/i.test(text);
+          const hasEngineeringKeywords = /(elektrik|elektronik|haberleşme|mühendis|uzman yardımcısı|bilişim|araştırma görevlisi)/.test(textLower);
 
           if (!hasEngineeringKeywords) {
-            // Sağlık, tıp, hukuk gibi tamamen alakasız kadroları hızlıca filtrele
+            // Sağlık, tıp, hukuk gibi tamamen alakasız kadroları kaydet ve yapay zekayı yorma
+            storage.addOrUpdateIlan({
+              id,
+              source: 'T.C. Resmî Gazete',
+              title: `${item.text} (${displayDate})`,
+              link: item.url,
+              date: displayDate,
+              isSuitable: false,
+              aiResult: { uygunMu: false, uygunlukNedeni: 'İlan içeriğinde elektrik veya mühendislik kadrosu bulunmamaktadır.' }
+            });
             continue;
           }
-
-          const id = `rg_${dateStr}_${item.href.replace(/[^a-zA-Z0-9]/g, '_')}`;
 
           jobs.push({
             id,
