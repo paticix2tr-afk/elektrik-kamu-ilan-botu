@@ -116,9 +116,10 @@ async function runCronScan() {
 
     if (!existing || !existing.aiResult) {
       console.log(`🤖 Değerlendiriliyor: ${job.title.slice(0, 50)}...`);
-      const aiResult = await evaluateJob(job.title, job.content, job.source);
+      const aiResult = await evaluateJob(job.title, job.content, job.source, job.kurumAdi);
       processedJob = {
         ...job,
+        kurumAdi: aiResult.kurumAdi || job.kurumAdi,
         aiResult,
         isSuitable: aiResult.uygunMu,
         notifiedTelegram: false
