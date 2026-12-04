@@ -157,13 +157,18 @@ function normalizeTitle(t = '') {
     .toLowerCase()
     .replace(/[^a-z0-9ğüşıöç]/gi, '')
     .trim()
-    .slice(0, 45);
+    .slice(0, 100);
 }
 
 function isAlreadyProcessed(id, title = '') {
   const db = loadDatabase();
   const norm = normalizeTitle(title);
-  return db.ilanlar.some(item => item.id === id || (norm && normalizeTitle(item.title) === norm));
+  return db.ilanlar.some(item => {
+    if (item.id === id) return true;
+    if (id && item.id && (item.id.includes(id) || id.includes(item.id))) return true;
+    if (norm && normalizeTitle(item.title) === norm) return true;
+    return false;
+  });
 }
 
 function addOrUpdateIlan(ilan) {
