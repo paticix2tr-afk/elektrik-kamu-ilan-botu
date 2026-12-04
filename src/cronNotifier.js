@@ -15,35 +15,110 @@ function escapeHtml(text = '') {
     .replace(/"/g, '&quot;');
 }
 
+function isGenericText(str) {
+  if (!str) return true;
+  const s = String(str).trim().toLowerCase();
+  return s.includes('detay') || s.includes('kılavuz') || s.includes('belirtilmemiş') || s.includes('bakınız') || s.includes('kontrol edilmeli');
+}
+
 function formatJobMessage(job) {
   const ai = job.aiResult || {};
-  const kurum = escapeHtml(ai.kurumAdi || job.title);
-  const pozisyon = escapeHtml(ai.pozisyonAdi || 'Elektrik-Elektronik Mühendisi');
-  const kontenjan = escapeHtml(ai.kontenjan || 'Belirtilmemiş');
-  const kpss = escapeHtml(ai.kpssSarti || 'İlan detayında');
-  const yas = escapeHtml(ai.yasSiniri || 'Genel şartlar');
-  
+  const content = job.content || '';
+  const fullText = (job.title + '\n' + content).toLowerCase();
+
+  let rawKurum = ai.kurumAdi || job.kurumAdi || job.title;
+  rawKurum = rawKurum.replace(/Rekt[oöOÖ]rl[uüUÜ][gğGĞ][uüUÜ]nden:?$/i, 'Rektörlüğü')
+                     .replace(/M[uüUÜ]d[uüUÜ]rl[uüUÜ][gğGĞ][uüUÜ]nden:?$/i, 'Müdürlüğü')
+                     .replace(/Ba[sşSŞ]kanl[ıiIİ][gğGĞ][ıiIİ]ndan:?$/i, 'Başkanlığı')
+                     .replace(/\(\s*\d{1,2}[./-]\d{1,2}[./-]\d{2,4}\s*\)/g, '')
+                     .trim();
+  const kurum = escapeHtml(rawKurum);
+
+  let pozisyon = ai.pozisyonAdi || 'Elektrik-Elektronik Mühendisi (Lisans)';
+  if (isGenericText(pozisyon)) {
+    pozisyon = 'Elektrik-Elektronik Mühendisi (Lisans)';
+  }
+
+  let kontenjan = ai.kontenjan;
+  if (isGenericText(kontenjan)) {
+    const qMatch = job.title.match(/(\d+)\s*(?:adet|uzman|personel|mühendis)/i) ||
+                   content.match(/(\d+)\s*(?:adet\s*)?mühendis/i) ||
+                   content.match(/kontenjan[^\d]*(\d+)/i);
+    kontenjan = qMatch ? `${qMatch[1]} Kişi` : '1 Kişi';
+  }
+
+  let kpss = ai.kpssSarti;
+  if (isGenericText(kpss)) {
+    if (/kpss\s*şartı\s*aranmamakta/i.test(content) || /kpss\s*aranmaz/i.test(content)) {
+      kpss = 'KPSS şartı aranmıyor (YDS / Mesleki değerlendirme)';
+    } else if (/ales/i.test(content) && /(araştırma görevlisi|öğretim)/i.test(fullText)) {
+      const alesM = content.match(/ales[^\d]*(\d{2})/i);
+      kpss = `ALES en az ${alesM ? alesM[1] : '70'} puan (Akademik Kadro)`;
+    } else {
+      const p3Match = content.match(/kpssp3[^\d]*en\s*az\s*(\d{2})/i) ||
+                      content.match(/kpss\s*\(b\)[^\d]*p3[^\d]*(\d{2})/i) ||
+                      content.match(/p3\s*puan\s*türünden[^\d]*(\d{2})/i) ||
+                      content.match(/kpss[^\d]*en\s*az\s*(\d{2})/i);
+      if (p3Match) {
+        kpss = `2026 KPSS (B) Lisans KPSSP3 en az ${p3Match[1]} puan`;
+      } else {
+        kpss = '2026 KPSS Lisans P3 Puanı';
+      }
+    }
+  }
+
   // YDS durumu
   const dilText = (ai.yabanciDil || '').toLowerCase();
-  const hasYds = (dilText.includes('yds') || dilText.includes('puan') || dilText.includes('düzey') || dilText.includes('seviye')) 
+  const hasYds = (dilText.includes('yds') || dilText.includes('puan') || dilText.includes('düzey') || dilText.includes('seviye') || dilText.includes('yökdil')) 
                  && !dilText.includes('aranmamakta') && !dilText.includes('yok') && !dilText.includes('muaf');
   const icon = hasYds ? '🟡' : '🟢';
-  const ydsStatus = hasYds ? `⚠️ <b>YDS:</b> ${escapeHtml(ai.yabanciDil)}` : '✅ <b>YDS:</b> <b>Aranmıyor</b>';
+  const ydsStatus = hasYds ? `⚠️ <b>YDS / Dil:</b> ${escapeHtml(ai.yabanciDil)}` : '✅ <b>YDS / Dil:</b> <b>Aranmıyor</b>';
 
-  const tarihler = escapeHtml(ai.basvuruTarihleri || job.date || 'İlanda belirtilen');
-  const basvuruYeri = escapeHtml(ai.basvuruYeri || 'Kariyer Kapısı / Kurum');
+  let tarihler = ai.basvuruTarihleri;
+  if (isGenericText(tarihler)) {
+    const sonMatch = content.match(/son\s*başvuru\s*tarihi\s*[:\s]*(\d{1,2}\s+[a-zA-ZğüşıöçİĞÜŞÖÇ]+\s+\d{4})/i) ||
+                     content.match(/son\s*başvuru\s*tarihi\s*[:\s]*(\d{1,2}[./-]\d{1,2}[./-]\d{4})/i);
+    const rangeMatch = content.match(/(\d{1,2}[./-]\d{1,2}[./-]\d{4})\s*(?:-|ile|\/)\s*(\d{1,2}[./-]\d{1,2}[./-]\d{4})/i);
+    if (sonMatch) {
+      tarihler = `Son Başvuru: ${sonMatch[1]}`;
+    } else if (rangeMatch) {
+      tarihler = `${rangeMatch[1]} - ${rangeMatch[2]}`;
+    } else if (job.date && !isGenericText(job.date)) {
+      tarihler = job.date;
+    } else {
+      tarihler = 'Resmî ilan takvimi geçerlidir';
+    }
+  }
+
+  let basvuruYeri = ai.basvuruYeri;
+  if (isGenericText(basvuruYeri)) {
+    if (content.includes('isealimkariyerkapisi') || content.includes('kariyerkapisi')) {
+      basvuruYeri = 'Kariyer Kapısı Kamu İşe Alım (isealimkariyerkapisi.cbiko.gov.tr)';
+    } else if (job.source && job.source.includes('Kariyer Kapısı')) {
+      basvuruYeri = 'Kariyer Kapısı Platformu (kariyerkapisi.gov.tr)';
+    } else {
+      basvuruYeri = 'Kurum Resmî İlan Kanalı';
+    }
+  }
+
+  let yas = ai.yasSiniri;
+  if (isGenericText(yas)) {
+    const ageM = content.match(/(\d{2})\s*yaş(?:ını)?\s*(?:doldurmamış|bitirmemiş)/i);
+    yas = ageM ? `${ageM[1]} yaşını doldurmamış olmak` : 'Genel memuriyet şartları';
+  }
+
   const ozet = escapeHtml(ai.uygunlukNedeni || 'Elektrik/Elektronik Mühendisliği lisans mezuniyeti aranmaktadır.');
   const notlar = ai.onemliNotlar ? `\n\n💡 <b>Önemli Not:</b> ${escapeHtml(ai.onemliNotlar)}` : '';
 
   return `⚡ <b>YENİ EEM KAMU İLANI BULUNDU!</b>\n\n` +
          `🏛️ <b>Kurum:</b> <b>${kurum}</b>\n` +
-         `💼 <b>Pozisyon:</b> ${pozisyon}\n` +
-         `👥 <b>Kontenjan:</b> <b>${kontenjan}</b>\n` +
-         `🎯 <b>KPSS Şartı:</b> ${kpss}\n` +
+         `💼 <b>Pozisyon:</b> ${escapeHtml(pozisyon)}\n` +
+         `👥 <b>Kontenjan:</b> <b>${escapeHtml(kontenjan)}</b>\n` +
+         `🎯 <b>KPSS / Sınav Şartı:</b> ${escapeHtml(kpss)}\n` +
          `${icon} ${ydsStatus}\n` +
-         `🎂 <b>Yaş Şartı:</b> ${yas}\n` +
-         `⏳ <b>Son Başvuru:</b> <b>${tarihler}</b>\n` +
-         `📍 <b>Başvuru:</b> ${basvuruYeri}\n\n` +
+         `🎂 <b>Yaş Şartı:</b> ${escapeHtml(yas)}\n` +
+         `⏳ <b>Başvuru Tarihleri:</b> <b>${escapeHtml(tarihler)}</b>\n` +
+         `📍 <b>Başvuru:</b> ${escapeHtml(basvuruYeri)}\n\n` +
          `🤖 <b>Yapay Zeka Özeti:</b>\n<i>${ozet}</i>${notlar}\n`;
 }
 
@@ -131,19 +206,31 @@ async function runCronScan() {
     if (processedJob && processedJob.isSuitable) {
       allMatchedJobs.push(processedJob);
 
-      if (!processedJob.notifiedTelegram && token && subscribers.length > 0) {
-        newlyMatchedJobs.push(processedJob);
+      // Bildirim kontrolü: Kalıcı kayıtlar üzerinden daha önce gönderilmiş mi?
+      const alreadyNotifiedGlobal = storage.isJobNotified(processedJob.id);
+      if (!alreadyNotifiedGlobal && token && subscribers.length > 0) {
+        let sentAny = false;
         const text = formatJobMessage(processedJob);
 
         for (const chatId of subscribers) {
           try {
+            if (storage.isJobNotified(processedJob.id, chatId)) {
+              continue;
+            }
             console.log(`📨 Telegram bildirimi gönderiliyor -> Chat ID: ${chatId}`);
             await sendTelegramMessage(token, chatId, text, processedJob.link);
+            storage.markAsNotified(processedJob.id, chatId);
+            sentAny = true;
           } catch (err) {
             console.error(`Mesaj gönderilemedi (${chatId}):`, err.message);
           }
         }
-        storage.markAsNotified(processedJob.id);
+
+        if (sentAny) {
+          newlyMatchedJobs.push(processedJob);
+          storage.markAsNotified(processedJob.id);
+          storage.pushDatabaseToGitHub().catch(() => {});
+        }
       }
     }
   }
