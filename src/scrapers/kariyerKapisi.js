@@ -11,14 +11,15 @@ async function scrapeKariyerKapisi() {
   const seenIds = new Set();
 
   try {
-    // 1. Kariyer Kapısı Kamu API üzerinden tüm güncel ilanları al
+    // 1. Kariyer Kapısı Kamu API üzerinden tüm güncel ilanları al (3 saniye zaman aşımı ile)
     const apiRes = await fetch('https://api.kariyerkapisi.gov.tr/api/ilan/SearchIlanPublic', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
         'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
       },
-      body: JSON.stringify({ krM_ID: 0, searchText: '', il: '0', ilanTuru: '0' })
+      body: JSON.stringify({ krM_ID: 0, searchText: '', il: '0', ilanTuru: '0' }),
+      signal: AbortSignal.timeout(3000)
     });
 
     if (apiRes.ok) {
