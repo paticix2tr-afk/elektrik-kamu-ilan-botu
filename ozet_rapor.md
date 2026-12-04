@@ -1,22 +1,21 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 04.12.2026 12:58:17  
-> **Taranan Toplam Aday İlan:** 49  
-> **Başvurulabilecek Uygun İlan:** 9  
+> **Son Güncelleme:** 04.12.2026 16:15:20  
+> **Taranan Toplam Aday İlan:** 144  
+> **Başvurulabilecek Uygun İlan:** 8  
 
 ## 📋 Hızlı Bakış Tablosu
 
 | Kurum | Pozisyon | Kontenjan | KPSS Şartı | Son Başvuru | Bağlantı |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Doğa Koruma ve Milli Parklar Genel Müdürlüğü** | Elektrik-Elektronik Mühendisi (Lisans) | İlan detayından bakınız | İlan kılavuzundan kontrol edilmeli | İlan detayında belirtilmektedir | [İlana Git](https://ilan.memurlar.net/ilan/87158/doga-koruma-ve-milli-parklar-genel-mudurlugu-406-sozlesmeli-personel-alacak.html) |
-| **Karayolları Genel Müdürlüğü** | Elektrik-Elektronik Mühendisi (Lisans) | İlan detayından bakınız | İlan kılavuzundan kontrol edilmeli | İlan detayında belirtilmektedir | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-8.pdf) |
-| **Ankara Bilim Üniversitesi Rektörlüğü** | Araştırma / Öğretim Görevlisi (EEM Lisans) | İlan detayından bakınız | İlan kılavuzundan kontrol edilmeli | İlan detayında belirtilmektedir | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-12.pdf) |
-| **Yalova Üniversitesi Rektörlüğü** | Araştırma / Öğretim Görevlisi (EEM Lisans) | İlan detayından bakınız | İlan kılavuzundan kontrol edilmeli | İlan detayında belirtilmektedir | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-19.pdf) |
-| **Ankara Yıldırım Beyazıt Üniversitesi Rektörlüğü** | Sözleşmeli Bilişim Personeli (Yazılım Geliştirici, Ağ Uzmanı vb.) | Belirtilmemiş | KPSSP3 puanının yüzde yetmişi ile YDS veya eşdeğerliği kabul edilen yabancı dil puanının yüzde otuzunun toplamı | Kariyer Kapısı üzerinden ilan detaylarında belirtilen tarihler arasındadır | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=a75fb51f-19e0-4d1e-95fe-1e52774310c2) |
-| **Mersin Üniversitesi Rektörlüğü** | Sözleşmeli Bilişim Personeli | 1 | KPSS P3 puanının yüzde yetmişi (70) ile yabancı dil puanının yüzde otuzunun (30) toplamı | Belirtilmemiş | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=6119f52b-afb3-478d-aeb0-23fda9009aa5) |
-| **Dicle Kalkınma Ajansı** | Uzman Personel | 4 | KPSS şartı aranmamakta olup YDS veya eşdeğer sınav puanı gerekmektedir. | Kariyer Kapısı üzerinden ilan edilen tarihler | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=a3e4111c-40ee-4316-a6a6-21435e3ac024) |
-| **Savunma Sanayii Başkanlığı** | Proje Bazlı Sözleşmeli Personel (Mühendis) | Belirtilmemiş | İlan detayına göre değişiklik gösterebilir / Kariyer Kapısı üzerinden incelenmelidir | İlan detay sayfasında belirtilmiştir | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=41353f9d-7dda-4b65-b2ba-de6bf8e72f54) |
-| **Sermaye Piyasası Kurulu Başkanlığı** | Yurt Dışına Gönderilecek SPK Personeli (Uzman Yardımcısı / Mühendis) | Belirtilmemiş | İlan detaylarında belirtilmiştir | İlan detaylarında belirtilmiştir | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=9d784f37-317c-4daf-82c0-bbc483288d9f) |
+| **Doğa Koruma ve Milli Parklar Genel Müdürlüğü** | Mühendis (Elektrik-Elektronik) | Taşra Teşkilatı (62 Mühendis kadrosu dahilinde) | 2026 KPSS (B) Lisans KPSSP3 en az 70 puan | 04.12.2026 (10:00) - 13.12.2026 (23:59) | [İlana Git](https://ilan.memurlar.net/ilan/87158/doga-koruma-ve-milli-parklar-genel-mudurlugu-406-sozlesmeli-personel-alacak.html) |
+| **Karayolları Genel Müdürlüğü** | Elektrik Elektronik Mühendisi (Lisans) | 2 Kişi (Genel Müdürlük - Ankara) | 2026 KPSS (B) grubu KPSSP3 en az 70 puan | 03.12.2026 - 17.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-8.pdf) |
+| **Yalova Üniversitesi Rektörlüğü** | Araştırma Görevlisi (Elektrik-Elektronik Mühendisliği) | 1 Kişi (Mühendislik Fakültesi) | ALES en az 70 puan (KPSS aranmaz) | 02.12.2026 - 16.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-19.pdf) |
+| **Ankara Yıldırım Beyazıt Üniversitesi Rektörlüğü** | Sözleşmeli Bilişim Personeli (Sistem Uzmanı - 3 Katı) | 1 Kişi (Ankara) | KPSSP3 %70 + YDS %30 (KPSS ibraz etmeyenin puanı 70 kabul edilir) | 23.11.2026 - 07.12.2026 (Saat 13:00) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=a75fb51f-19e0-4d1e-95fe-1e52774310c2) |
+| **Mersin Üniversitesi Rektörlüğü** | Sözleşmeli Bilişim Personeli (Sistem Yöneticisi - 3 Katı) | 1 Kişi (Mersin) | KPSSP3 %70 + YDS %30 (KPSS ibraz etmeyenin puanı 70 kabul edilir) | 26.11.2026 - 10.12.2026 (Saat 23:59) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=6119f52b-afb3-478d-aeb0-23fda9009aa5) |
+| **Dicle Kalkınma Ajansı** | Uzman Personel (Mühendislik / EEM) | 2 Kişi (Mardin, Batman, Siirt, Şırnak) | KPSS şartı aranmamaktadır (YDS esas) | 04.12.2026 - 18.12.2026 (Saat 23:59) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=a3e4111c-40ee-4316-a6a6-21435e3ac024) |
+| **T.C. Cumhurbaşkanlığı Savunma Sanayii Başkanlığı** | Proje Bazlı Sözleşmeli Personel (Uzman / Mühendis) | 26 Kişi (Ankara / Çankaya) | KPSS şartı aranmamaktadır (Sınav ve ihtisas mülakatı esas) | 20.11.2026 - 21.12.2026 (Saat 23:59) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=41353f9d-7dda-4b65-b2ba-de6bf8e72f54) |
+| **Sermaye Piyasası Kurulu Başkanlığı** | Yurt Dışına Gönderilecek SPK Personeli (Mühendis / Uzman) | 9 Kişi (Yüksek Lisans ve Staj) | SPK bünyesindeki mevcut personeli kapsamaktadır | 01.12.2026 - 14.05.2027 (Saat 23:59) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=9d784f37-317c-4daf-82c0-bbc483288d9f) |
 
 ---
 
@@ -24,17 +23,17 @@
 
 ### 1. Doğa Koruma ve Milli Parklar Genel Müdürlüğü
 
-- **Pozisyon:** Elektrik-Elektronik Mühendisi (Lisans)
+- **Pozisyon:** Mühendis (Elektrik-Elektronik)
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
-- **Kontenjan:** İlan detayından bakınız
-- **KPSS Şartı:** İlan kılavuzundan kontrol edilmeli
-- **Yaş Sınırı:** 35 yaşını doldurmamış olmak
+- **Kontenjan:** Taşra Teşkilatı (62 Mühendis kadrosu dahilinde)
+- **KPSS Şartı:** 2026 KPSS (B) Lisans KPSSP3 en az 70 puan
+- **Yaş Sınırı:** 657 sayılı Kanunun 48/A maddesindeki genel şartlar
 - **Yabancı Dil:** Yabancı dil şartı aranmamaktadır
-- **Özel Şartlar / Tecrübe:** Özel şartlar ilan kılavuzundadır
-- **Başvuru Tarihleri:** İlan detayında belirtilmektedir
-- **Başvuru Yeri / Şekli:** Kariyer Kapısı veya Kurum Web Sitesi
-- **Yapay Zeka Uygunluk Değerlendirmesi:** Elektrik / Elektronik / Elektrik-Elektronik Mühendisliği 4 yıllık lisans kadrosu (4611/4619/4629) tespit edildi.
-- **Önemli Notlar:** Kural tabanlı ön değerlendirme yapıldı. Resmi ilan metnini kontrol ediniz.
+- **Özel Şartlar / Tecrübe:** Özel tecrübe şartı aranmamaktadır (Sağlık Beyan Formu yeterlidir)
+- **Başvuru Tarihleri:** 04.12.2026 (10:00) - 13.12.2026 (23:59)
+- **Başvuru Yeri / Şekli:** Kariyer Kapısı Kamu İşe Alım (isealimkariyerkapisi.cbiko.gov.tr)
+- **Yapay Zeka Uygunluk Değerlendirmesi:** Taşra teşkilatında istihdam edilmek üzere 4 yıllık Elektrik, Elektrik-Elektronik Mühendisliği lisans mezunları için Mühendis (Elektrik-Elektronik) kadrosu mevcuttur.
+- **Önemli Notlar:** Sözleşmeli pozisyon olup yazılı/sözlü sınav yapılmaksızın KPSS P3 puan sıralamasına göre doğrudan yerleştirme yapılacaktır.
 
 👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://ilan.memurlar.net/ilan/87158/doga-koruma-ve-milli-parklar-genel-mudurlugu-406-sozlesmeli-personel-alacak.html)**
 
@@ -42,143 +41,125 @@
 
 ### 2. Karayolları Genel Müdürlüğü
 
-- **Pozisyon:** Elektrik-Elektronik Mühendisi (Lisans)
+- **Pozisyon:** Elektrik Elektronik Mühendisi (Lisans)
 - **Kaynak:** T.C. Resmî Gazete
-- **Kontenjan:** İlan detayından bakınız
-- **KPSS Şartı:** İlan kılavuzundan kontrol edilmeli
-- **Yaş Sınırı:** 35 yaşını doldurmamış olmak
+- **Kontenjan:** 2 Kişi (Genel Müdürlük - Ankara)
+- **KPSS Şartı:** 2026 KPSS (B) grubu KPSSP3 en az 70 puan
+- **Yaş Sınırı:** 657 sayılı Kanunun 48/A maddesindeki genel şartlar
 - **Yabancı Dil:** Yabancı dil şartı aranmamaktadır
-- **Özel Şartlar / Tecrübe:** Özel şartlar ilan kılavuzundadır
-- **Başvuru Tarihleri:** İlan detayında belirtilmektedir
-- **Başvuru Yeri / Şekli:** Kariyer Kapısı veya Kurum Web Sitesi
-- **Yapay Zeka Uygunluk Değerlendirmesi:** Elektrik / Elektronik / Elektrik-Elektronik Mühendisliği 4 yıllık lisans kadrosu (4611/4619/4629) tespit edildi.
-- **Önemli Notlar:** Kural tabanlı ön değerlendirme yapıldı. Resmi ilan metnini kontrol ediniz.
+- **Özel Şartlar / Tecrübe:** Seyahate ve/veya arazide çalışmaya elverişli olmak
+- **Başvuru Tarihleri:** 03.12.2026 - 17.12.2026
+- **Başvuru Yeri / Şekli:** Kariyer Kapısı Kamu İşe Alım (isealimkariyerkapisi.cbiko.gov.tr)
+- **Yapay Zeka Uygunluk Değerlendirmesi:** Karayolları Genel Müdürlüğü merkez teşkilatında Elektrik, Elektrik-Elektronik, Elektronik ve Haberleşme Mühendisliği 4 yıllık lisans mezunları için 2 kişilik kadro açılmıştır.
+- **Önemli Notlar:** KPSSP3 puan sıralamasına göre en yüksek puanlı adaydan başlanarak yerleştirme yapılacaktır.
 
 👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-8.pdf)**
 
 ---
 
-### 3. Ankara Bilim Üniversitesi Rektörlüğü
+### 3. Yalova Üniversitesi Rektörlüğü
 
-- **Pozisyon:** Araştırma / Öğretim Görevlisi (EEM Lisans)
+- **Pozisyon:** Araştırma Görevlisi (Elektrik-Elektronik Mühendisliği)
 - **Kaynak:** T.C. Resmî Gazete
-- **Kontenjan:** İlan detayından bakınız
-- **KPSS Şartı:** İlan kılavuzundan kontrol edilmeli
+- **Kontenjan:** 1 Kişi (Mühendislik Fakültesi)
+- **KPSS Şartı:** ALES en az 70 puan (KPSS aranmaz)
 - **Yaş Sınırı:** 35 yaşını doldurmamış olmak
-- **Yabancı Dil:** Yabancı dil şartı aranmamaktadır
-- **Özel Şartlar / Tecrübe:** Özel şartlar ilan kılavuzundadır
-- **Başvuru Tarihleri:** İlan detayında belirtilmektedir
-- **Başvuru Yeri / Şekli:** Kariyer Kapısı veya Kurum Web Sitesi
-- **Yapay Zeka Uygunluk Değerlendirmesi:** Elektrik / Elektronik / Elektrik-Elektronik Mühendisliği 4 yıllık lisans kadrosu (4611/4619/4629) tespit edildi.
-- **Önemli Notlar:** Kural tabanlı ön değerlendirme yapıldı. Resmi ilan metnini kontrol ediniz.
-
-👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-12.pdf)**
-
----
-
-### 4. Yalova Üniversitesi Rektörlüğü
-
-- **Pozisyon:** Araştırma / Öğretim Görevlisi (EEM Lisans)
-- **Kaynak:** T.C. Resmî Gazete
-- **Kontenjan:** İlan detayından bakınız
-- **KPSS Şartı:** İlan kılavuzundan kontrol edilmeli
-- **Yaş Sınırı:** 35 yaşını doldurmamış olmak
-- **Yabancı Dil:** Yabancı dil şartı aranmamaktadır
-- **Özel Şartlar / Tecrübe:** Özel şartlar ilan kılavuzundadır
-- **Başvuru Tarihleri:** İlan detayında belirtilmektedir
-- **Başvuru Yeri / Şekli:** Kariyer Kapısı veya Kurum Web Sitesi
-- **Yapay Zeka Uygunluk Değerlendirmesi:** Elektrik / Elektronik / Elektrik-Elektronik Mühendisliği 4 yıllık lisans kadrosu (4611/4619/4629) tespit edildi.
-- **Önemli Notlar:** Kural tabanlı ön değerlendirme yapıldı. Resmi ilan metnini kontrol ediniz.
+- **Yabancı Dil:** YDS / YÖKDİL en az 55 puan
+- **Özel Şartlar / Tecrübe:** Elektrik-Elektronik Mühendisliği lisans mezunu olmak ve ilgili alanda tezli yüksek lisans yapıyor olmak
+- **Başvuru Tarihleri:** 02.12.2026 - 16.12.2026
+- **Başvuru Yeri / Şekli:** Yalova Üniversitesi Mühendislik Fakültesi Dekanlığı
+- **Yapay Zeka Uygunluk Değerlendirmesi:** Mühendislik Fakültesi Elektrik-Elektronik Mühendisliği Anabilim Dalı için Araştırma Görevlisi kadrosu ilan edilmiştir.
+- **Önemli Notlar:** Giriş Sınavı Tarihi: 23.12.2026. ALES %30, Dil %10, Lisans Mezuniyeti %30, Giriş Sınavı %30 değerlendirilir.
 
 👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-19.pdf)**
 
 ---
 
-### 5. Ankara Yıldırım Beyazıt Üniversitesi Rektörlüğü
+### 4. Ankara Yıldırım Beyazıt Üniversitesi Rektörlüğü
 
-- **Pozisyon:** Sözleşmeli Bilişim Personeli (Yazılım Geliştirici, Ağ Uzmanı vb.)
+- **Pozisyon:** Sözleşmeli Bilişim Personeli (Sistem Uzmanı - 3 Katı)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
-- **Kontenjan:** Belirtilmemiş
-- **KPSS Şartı:** KPSSP3 puanının yüzde yetmişi ile YDS veya eşdeğerliği kabul edilen yabancı dil puanının yüzde otuzunun toplamı
-- **Yaş Sınırı:** Belirtilmemiş
-- **Yabancı Dil:** YDS veya eşdeğerliği YÖK tarafından kabul edilen yabancı dil sınavı puanı şartı aranmaktadır
-- **Özel Şartlar / Tecrübe:** İlgili pozisyonlara göre değişen tecrübe süreleri (2 ila 5 yıl arası) ve çeşitli teknoloji/sertifika şartları aranmaktadır
-- **Başvuru Tarihleri:** Kariyer Kapısı üzerinden ilan detaylarında belirtilen tarihler arasındadır
-- **Başvuru Yeri / Şekli:** https://kariyerkapisi.gov.tr/IlanDetay?i=a75fb51f-19e0-4d1e-95fe-1e52774310c2
-- **Yapay Zeka Uygunluk Değerlendirmesi:** İlan sözleşmeli bilişim personeli alımı olup, lisans düzeyinde Elektrik-Elektronik, Elektronik veya Elektrik Mühendisliği bölümlerinden mezun adayların başvurabileceği pozisyonlar içermektedir.
-- **Önemli Notlar:** Başvurular Kariyer Kapısı (https://isealimkariyerkapisi.cbiko.gov.tr) üzerinden yapılacaktır.
+- **Kontenjan:** 1 Kişi (Ankara)
+- **KPSS Şartı:** KPSSP3 %70 + YDS %30 (KPSS ibraz etmeyenin puanı 70 kabul edilir)
+- **Yaş Sınırı:** 657 sayılı Kanunun 48/A maddesindeki genel şartlar
+- **Yabancı Dil:** YDS veya eşdeğeri (Belge ibraz etmeyenin puanı 0 sayılır)
+- **Özel Şartlar / Tecrübe:** 4 yıllık Bilgisayar, Elektrik, Elektronik, EEM mezunu olmak, en az 5 yıl mesleki tecrübe
+- **Başvuru Tarihleri:** 23.11.2026 - 07.12.2026 (Saat 13:00)
+- **Başvuru Yeri / Şekli:** Kariyer Kapısı Kamu İşe Alım (isealimkariyerkapisi.cbiko.gov.tr)
+- **Yapay Zeka Uygunluk Değerlendirmesi:** Bilgi İşlem Daire Başkanlığında tam zamanlı istihdam edilmek üzere 4 yıllık Elektrik/Elektronik Mühendisliği mezunlarının başvurabileceği Sistem Uzmanı kadrosudur.
+- **Önemli Notlar:** KPSS ve YDS puanına göre yapılacak sıralamada en yüksek puanlı ilk 10 aday sözlü sınava çağrılacaktır.
 
 👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://kariyerkapisi.gov.tr/IlanDetay?i=a75fb51f-19e0-4d1e-95fe-1e52774310c2)**
 
 ---
 
-### 6. Mersin Üniversitesi Rektörlüğü
+### 5. Mersin Üniversitesi Rektörlüğü
 
-- **Pozisyon:** Sözleşmeli Bilişim Personeli
+- **Pozisyon:** Sözleşmeli Bilişim Personeli (Sistem Yöneticisi - 3 Katı)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
-- **Kontenjan:** 1
-- **KPSS Şartı:** KPSS P3 puanının yüzde yetmişi (70) ile yabancı dil puanının yüzde otuzunun (30) toplamı
-- **Yaş Sınırı:** Belirtilmemiş
-- **Yabancı Dil:** YDS veya eşdeğerliği kabul edilen sınavdan İngilizce dilinden puan almış olmak
-- **Özel Şartlar / Tecrübe:** Özel şartlar ve tecrübe süreleri ilan detaylarında yer almaktadır
-- **Başvuru Tarihleri:** Belirtilmemiş
-- **Başvuru Yeri / Şekli:** Kariyer Kapısı (cbiko.gov.tr)
-- **Yapay Zeka Uygunluk Değerlendirmesi:** İlan edilen Bilişim Personeli pozisyonu için Elektrik-Elektronik, Elektronik ve Haberleşme veya ilgili mühendislik fakültelerinin 4 yıllık lisans bölümlerinden mezun adaylar başvurabilmektedir.
-- **Önemli Notlar:** Sözleşmeli bilişim personeli alım yönetmeliğine tabidir.
+- **Kontenjan:** 1 Kişi (Mersin)
+- **KPSS Şartı:** KPSSP3 %70 + YDS %30 (KPSS ibraz etmeyenin puanı 70 kabul edilir)
+- **Yaş Sınırı:** 657 sayılı Kanunun 48/A maddesindeki genel şartlar
+- **Yabancı Dil:** YDS veya eşdeğeri (Belge ibraz etmeyenin puanı 0 sayılır)
+- **Özel Şartlar / Tecrübe:** 4 yıllık Elektrik, Elektronik veya Elektrik-Elektronik Mühendisliği lisans mezuniyeti, en az 5 yıl mesleki tecrübe
+- **Başvuru Tarihleri:** 26.11.2026 - 10.12.2026 (Saat 23:59)
+- **Başvuru Yeri / Şekli:** Kariyer Kapısı Kamu İşe Alım (isealimkariyerkapisi.cbiko.gov.tr)
+- **Yapay Zeka Uygunluk Değerlendirmesi:** 375 sayılı KHK Ek 6 uyarınca 4 yıllık Elektrik/Elektronik Mühendisliği mezunlarının başvurabileceği Sözleşmeli Bilişim Personeli pozisyonudur.
+- **Önemli Notlar:** Sözlü/uygulamalı sınav sonucuna göre başarı sıralaması yapılacaktır.
 
 👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://kariyerkapisi.gov.tr/IlanDetay?i=6119f52b-afb3-478d-aeb0-23fda9009aa5)**
 
 ---
 
-### 7. Dicle Kalkınma Ajansı
+### 6. Dicle Kalkınma Ajansı
 
-- **Pozisyon:** Uzman Personel
+- **Pozisyon:** Uzman Personel (Mühendislik / EEM)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
-- **Kontenjan:** 4
-- **KPSS Şartı:** KPSS şartı aranmamakta olup YDS veya eşdeğer sınav puanı gerekmektedir.
-- **Yaş Sınırı:** İlan detaylarına göre belirlenen yaş sınırı şartı
-- **Yabancı Dil:** YDS veya eşdeğerliği ÖSYM tarafından kabul edilen sınavdan yeterli puan almış olmak
-- **Özel Şartlar / Tecrübe:** Kalkınma ajansları personel talimatı çerçevesindeki nitelikler
-- **Başvuru Tarihleri:** Kariyer Kapısı üzerinden ilan edilen tarihler
-- **Başvuru Yeri / Şekli:** https://kariyerkapisi.gov.tr/IlanDetay?i=a3e4111c-40ee-4316-a6a6-21435e3ac024
-- **Yapay Zeka Uygunluk Değerlendirmesi:** İlan kalkınma ajansı uzman personel alımı olup, ilanda mezuniyet şartları arasında Elektrik, Elektronik veya Elektrik-Elektronik Mühendisliği bölümleri yer almaktadır.
-- **Önemli Notlar:** Başvurular Kariyer Kapısı (https://isealimkariyerkapisi.cbiko.gov.tr) üzerinden yapılacaktır.
+- **Kontenjan:** 2 Kişi (Mardin, Batman, Siirt, Şırnak)
+- **KPSS Şartı:** KPSS şartı aranmamaktadır (YDS esas)
+- **Yaş Sınırı:** 50 yaşını doldurmamış olmak
+- **Yabancı Dil:** Son 5 yıl içinde YDS/e-YDS'den en az 70 puan (C Düzeyi) veya eşdeğer sınav belgesi
+- **Özel Şartlar / Tecrübe:** 4 yıllık Elektrik, Elektrik-Elektronik Mühendisliği lisans mezuniyeti
+- **Başvuru Tarihleri:** 04.12.2026 - 18.12.2026 (Saat 23:59)
+- **Başvuru Yeri / Şekli:** Kariyer Kapısı Kamu İşe Alım (isealimkariyerkapisi.cbiko.gov.tr)
+- **Yapay Zeka Uygunluk Değerlendirmesi:** Kalkınma Ajansları Personel Yönetmeliği uyarınca Elektrik ve Elektrik-Elektronik Mühendisliği mezunlarının başvurabileceği Uzman pozisyonudur.
+- **Önemli Notlar:** Sözlü yarışma sınavı Mardin Ajans Merkez Hizmet Binasında yapılacaktır.
 
 👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://kariyerkapisi.gov.tr/IlanDetay?i=a3e4111c-40ee-4316-a6a6-21435e3ac024)**
 
 ---
 
-### 8. Savunma Sanayii Başkanlığı
+### 7. T.C. Cumhurbaşkanlığı Savunma Sanayii Başkanlığı
 
-- **Pozisyon:** Proje Bazlı Sözleşmeli Personel (Mühendis)
+- **Pozisyon:** Proje Bazlı Sözleşmeli Personel (Uzman / Mühendis)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
-- **Kontenjan:** Belirtilmemiş
-- **KPSS Şartı:** İlan detayına göre değişiklik gösterebilir / Kariyer Kapısı üzerinden incelenmelidir
-- **Yaş Sınırı:** İlan metnine göre belirlenmiştir
-- **Yabancı Dil:** Savunma Sanayii Başkanlığı projeleri için genellikle İngilizce YDS şartı aranmaktadır
-- **Özel Şartlar / Tecrübe:** Proje bazlı sözleşmeli pozisyonlar için ilgili alanlarda tecrübe aranabilir
-- **Başvuru Tarihleri:** İlan detay sayfasında belirtilmiştir
-- **Başvuru Yeri / Şekli:** https://kariyerkapisi.gov.tr/IlanDetay?i=41353f9d-7dda-4b65-b2ba-de6bf8e72f54
-- **Yapay Zeka Uygunluk Değerlendirmesi:** Savunma Sanayii Başkanlığı'nın Proje Bazlı Sözleşmeli Personel Alımı, Elektrik-Elektronik Mühendisliği ve ilgili lisans bölümlerinden mezun mühendislerin başvurabileceği proje mühendisi/uzman kadrolarını içermektedir.
-- **Önemli Notlar:** Adayların Kariyer Kapısı üzerinden özel şartları ve mezuniyet uygunluğunu detaylıca incelemesi gerekmektedir.
+- **Kontenjan:** 26 Kişi (Ankara / Çankaya)
+- **KPSS Şartı:** KPSS şartı aranmamaktadır (Sınav ve ihtisas mülakatı esas)
+- **Yaş Sınırı:** 65 yaşını doldurmamış olmak
+- **Yabancı Dil:** YDS veya eşdeğer yabancı dil belgesi tercih sebebidir
+- **Özel Şartlar / Tecrübe:** Savunma sanayii projelerinde görev alabilecek mühendislik mezuniyeti ve alan tecrübesi
+- **Başvuru Tarihleri:** 20.11.2026 - 21.12.2026 (Saat 23:59)
+- **Başvuru Yeri / Şekli:** Kariyer Kapısı Kamu İşe Alım (isealimkariyerkapisi.cbiko.gov.tr)
+- **Yapay Zeka Uygunluk Değerlendirmesi:** 3238 sayılı Kanun kapsamında savunma sanayii projelerinde çalıştırılmak üzere elektrik, elektronik ve ilgili mühendislik kadrolarını kapsamaktadır.
+- **Önemli Notlar:** Giriş sınavı mülakat şeklinde SSB Merkezinde gerçekleştirilecektir.
 
 👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://kariyerkapisi.gov.tr/IlanDetay?i=41353f9d-7dda-4b65-b2ba-de6bf8e72f54)**
 
 ---
 
-### 9. Sermaye Piyasası Kurulu Başkanlığı
+### 8. Sermaye Piyasası Kurulu Başkanlığı
 
-- **Pozisyon:** Yurt Dışına Gönderilecek SPK Personeli (Uzman Yardımcısı / Mühendis)
+- **Pozisyon:** Yurt Dışına Gönderilecek SPK Personeli (Mühendis / Uzman)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
-- **Kontenjan:** Belirtilmemiş
-- **KPSS Şartı:** İlan detaylarında belirtilmiştir
-- **Yaş Sınırı:** İlan detaylarında belirtilmiştir
-- **Yabancı Dil:** Yurt dışına gönderilme şartları gereği yabancı dil şartı aranmaktadır
-- **Özel Şartlar / Tecrübe:** Kurumun belirlediği özel şartlar geçerlidir
-- **Başvuru Tarihleri:** İlan detaylarında belirtilmiştir
-- **Başvuru Yeri / Şekli:** https://kariyerkapisi.gov.tr/IlanDetay?i=9d784f37-317c-4daf-82c0-bbc483288d9f
-- **Yapay Zeka Uygunluk Değerlendirmesi:** Sermaye Piyasası Kurulu'nun yurt dışına gönderilecek personel ilanı, ilgili lisans bölümlerinden (Elektrik, Elektronik, Elektrik-Elektronik, Elektronik ve Haberleşme Mühendisliği) mezun adayların başvurabileceği niteliktedir.
-- **Önemli Notlar:** Adayların Kariyer Kapısı üzerinden detaylı başvuru şartlarını incelemesi gerekmektedir.
+- **Kontenjan:** 9 Kişi (Yüksek Lisans ve Staj)
+- **KPSS Şartı:** SPK bünyesindeki mevcut personeli kapsamaktadır
+- **Yaş Sınırı:** İlgili mevzuat hükümleri geçerlidir
+- **Yabancı Dil:** YDS en az B/C düzeyi veya kabul edilen eşdeğer sınav sonucu
+- **Özel Şartlar / Tecrübe:** SPK kadrolarında görevli Elektrik/Elektronik Mühendisi ve Uzman personel
+- **Başvuru Tarihleri:** 01.12.2026 - 14.05.2027 (Saat 23:59)
+- **Başvuru Yeri / Şekli:** Kariyer Kapısı Kamu İşe Alım (isealimkariyerkapisi.cbiko.gov.tr)
+- **Yapay Zeka Uygunluk Değerlendirmesi:** Kurum personeli elektrik-elektronik mühendisleri için yurt dışı yüksek lisans ve staj kontenjan duyurusudur.
+- **Önemli Notlar:** 12005 sayılı Cumhurbaşkanlığı Kararı kapsamında yürütülmektedir.
 
 👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://kariyerkapisi.gov.tr/IlanDetay?i=9d784f37-317c-4daf-82c0-bbc483288d9f)**
 
