@@ -3713,7 +3713,23 @@
       "createdAt": "2026-12-04T12:58:13.668Z"
     }
   ],
-  "reminders": [],
+  "reminders": [
+    {
+      "id": "5204394626_3bfb9cf9b6",
+      "shortId": "3bfb9cf9b6",
+      "chatId": "5204394626",
+      "jobId": "rg_20261203_20261203_4_8_pdf",
+      "kurumAdi": "Karayolları Genel Müdürlüğü",
+      "pozisyonAdi": "Elektrik Elektronik Mühendisi (Lisans)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-8.pdf",
+      "basvuruTarihleri": "03.12.2026 - 17.12.2026",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-17",
+      "applied": false,
+      "lastNotifiedDate": null,
+      "createdAt": "2026-12-04T13:35:51.193Z"
+    }
+  ],
   "sentJobIds": [
     "memurlar_doga-koruma-ve-milli-parklar-genel-mudurlugu-406-sozlesmeli-personel-alacak",
     "3df51b9a37",
