@@ -21,7 +21,7 @@ function generateMarkdownReport(matchedJobs, allCount) {
 
   matchedJobs.forEach(job => {
     const ai = job.aiResult || {};
-    const kurum = ai.kurumAdi || job.title;
+    const kurum = ai.kurumAdi || job.kurumAdi || job.title;
     const pozisyon = ai.pozisyonAdi || 'Mühendislik';
     const kontenjan = ai.kontenjan || '-';
     const kpss = ai.kpssSarti || '-';
@@ -34,7 +34,7 @@ function generateMarkdownReport(matchedJobs, allCount) {
 
   matchedJobs.forEach((job, index) => {
     const ai = job.aiResult || {};
-    md += `### ${index + 1}. ${ai.kurumAdi || job.title}\n\n`;
+    md += `### ${index + 1}. ${ai.kurumAdi || job.kurumAdi || job.title}\n\n`;
     md += `- **Pozisyon:** ${ai.pozisyonAdi || 'Belirtilmemiş'}\n`;
     md += `- **Kaynak:** ${job.source}\n`;
     md += `- **Kontenjan:** ${ai.kontenjan || 'Belirtilmemiş'}\n`;
@@ -66,7 +66,7 @@ function generateHtmlReport(matchedJobs, allCount) {
         <span class="badge kpss">${ai.kpssSarti || 'KPSS'}</span>
         <span class="badge quota">${ai.kontenjan ? ai.kontenjan + ' Kişi' : 'Kontenjan Belirsiz'}</span>
       </div>
-      <h2>${idx + 1}. ${ai.kurumAdi || job.title}</h2>
+      <h2>${idx + 1}. ${ai.kurumAdi || job.kurumAdi || job.title}</h2>
       <div class="position-title">${ai.pozisyonAdi || 'Elektrik-Elektronik Mühendisi / Uzman'}</div>
       
       <div class="details-grid">
