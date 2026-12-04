@@ -179,8 +179,27 @@ function formatJobDetail(job, chatId = null) {
   const notlar = ai.onemliNotlar ? `\n💡 <b>Önemli Not:</b> ${escapeHtml(ai.onemliNotlar)}` : '';
   const aciklama = ai.uygunlukNedeni ? `\nℹ️ <b>Yapay Zeka Analizi:</b> <i>${escapeHtml(ai.uygunlukNedeni)}</i>` : '';
 
-  const isReminded = chatId ? storage.hasReminder(chatId, job.id) : false;
+  const isReminded = chatId ? storage.hasReminder(chatId, job) : false;
   const hatirlaticiHtml = isReminded ? `\n🔔 <b>Başvuru Hatırlatıcısı:</b> <b>Aktif</b> ✅ (Tarih yaklaşınca bildirim alacaksınız)\n` : '';
+
+  // Kalan gün hesabı
+  let kalanGunHtml = '';
+  const dateSource = basvuruTarihleri + ' ' + (job.date || '');
+  const dates = storage.extractDates(dateSource);
+  const todayStr = storage.getTurkeyDateStr();
+
+  if (dates.endDate) {
+    const diffDays = Math.round((new Date(dates.endDate + 'T00:00:00Z') - new Date(todayStr + 'T00:00:00Z')) / (1000 * 60 * 60 * 24));
+    if (diffDays === 0) {
+      kalanGunHtml = ' 🚨 <b>(BUGÜN SON GÜN!)</b>';
+    } else if (diffDays === 1) {
+      kalanGunHtml = ' ⚠️ <b>(YARIN SON GÜN!)</b>';
+    } else if (diffDays > 1) {
+      kalanGunHtml = ` ⏳ <i>(${diffDays} gün kaldı)</i>`;
+    } else if (diffDays < 0) {
+      kalanGunHtml = ' ❌ <i>(Başvuru süresi doldu)</i>';
+    }
+  }
 
   return `⚡ <b>İLAN DETAYI</b>\n\n` +
          `🏛️ <b>Kurum:</b> <b>${kurum}</b>\n` +
@@ -191,7 +210,7 @@ function formatJobDetail(job, chatId = null) {
          `${yas}` +
          `${tecrubeHtml}\n` +
          `📅 <b>Yayın Tarihi:</b> ${escapeHtml(yayinTarihi)}\n` +
-         `⏳ <b>Başvuru Tarihleri:</b> <b>${escapeHtml(basvuruTarihleri)}</b>\n` +
+         `⏳ <b>Başvuru Tarihleri:</b> <b>${escapeHtml(basvuruTarihleri)}</b>${kalanGunHtml}\n` +
          `📍 <b>Başvuru Kanalı:</b> ${escapeHtml(basvuruYeri)}\n` +
          `${hatirlaticiHtml}` +
          `🌐 <b>Kaynak:</b> ${escapeHtml(job.source)}\n` +
@@ -209,7 +228,7 @@ function buildJobDetailButtons(job, chatId = null) {
   }
 
   const shortId = job.shortId || storage.getShortId(job.id);
-  const isReminded = chatId ? storage.hasReminder(chatId, job.id) : false;
+  const isReminded = chatId ? storage.hasReminder(chatId, job) : false;
 
   if (isReminded) {
     keyboard.push([{ text: '🔕 Hatırlatıcıyı Kapat', callback_data: `unremind_${shortId}` }]);
@@ -371,6 +390,7 @@ function initBotHandlers(bot) {
 
   // Hatırlatıcılarım
   bot.hears(['🔔 Hatırlatıcılarım', '/hatirlaticilar'], async (ctx) => {
+    await storage.syncRemoteDatabase();
     const chatId = ctx.chat.id.toString();
     const reminders = storage.getUserReminders(chatId);
 
@@ -384,15 +404,25 @@ function initBotHandlers(bot) {
 
     let text = `🔔 <b>AKTİF BAŞVURU HATIRLATICILARINIZ (${reminders.length})</b>\n\n`;
     const buttons = [];
+    const todayStr = storage.getTurkeyDateStr();
 
     reminders.forEach((r, idx) => {
+      let kalanGun = '';
+      if (r.endDate) {
+        const diffDays = Math.round((new Date(r.endDate + 'T00:00:00Z') - new Date(todayStr + 'T00:00:00Z')) / (1000 * 60 * 60 * 24));
+        if (diffDays === 0) kalanGun = ' 🚨 <b>(BUGÜN SON GÜN!)</b>';
+        else if (diffDays === 1) kalanGun = ' ⚠️ <b>(YARIN SON GÜN!)</b>';
+        else if (diffDays > 1) kalanGun = ` ⏳ <i>(${diffDays} gün kaldı)</i>`;
+        else if (diffDays < 0) kalanGun = ' ❌ <i>(Süresi doldu)</i>';
+      }
+
       text += `${idx + 1}. 🏛️ <b>${escapeHtml(r.kurumAdi)}</b>\n`;
       text += `   💼 ${escapeHtml(r.pozisyonAdi || 'Mühendis')}\n`;
-      text += `   ⏳ Son Başvuru: <b>${escapeHtml(r.endDate || r.basvuruTarihleri)}</b>\n\n`;
+      text += `   ⏳ Son Başvuru: <b>${escapeHtml(r.endDate || r.basvuruTarihleri)}</b>${kalanGun}\n\n`;
 
       const shortId = r.shortId || storage.getShortId(r.jobId || r.id);
       buttons.push([
-        { text: `✅ Başvurdum: ${r.kurumAdi.slice(0, 15)}`, callback_data: `applied_${shortId}` },
+        { text: `✅ Başvurdum: ${r.kurumAdi.slice(0, 14)}`, callback_data: `applied_${shortId}` },
         { text: `🔕 Kapat`, callback_data: `unremind_${shortId}` }
       ]);
     });
@@ -471,12 +501,12 @@ function initBotHandlers(bot) {
     const job = storage.findJob(jobIdentifier);
 
     if (!job) {
-      await ctx.answerCbQuery('❌ İlan bulunamadı.');
+      await ctx.answerCbQuery('❌ İlan bulunamadı veya süresi dolmuş.');
       return;
     }
 
     storage.addReminder(ctx.chat.id, job);
-    await ctx.answerCbQuery('🔔 Başvuru hatırlatıcısı kuruldu!');
+    await ctx.answerCbQuery('🔔 Başvuru hatırlatıcısı başarıyla kuruldu!');
 
     const detailText = formatJobDetail(job, ctx.chat.id);
     const detailButtons = buildJobDetailButtons(job, ctx.chat.id);
@@ -544,17 +574,24 @@ function initBotHandlers(bot) {
 
   // /durum
   bot.hears(['⚙️ Bot Durumu', '⚙️ Durum', '/durum'], async (ctx) => {
+    await storage.syncRemoteDatabase();
     const db = storage.loadDatabase();
     const suitable = storage.getSuitableJobs();
     const subscribers = storage.getSubscribers();
+    const activeReminders = storage.getAllReminders().filter(r => !r.applied);
+
+    const turkeyNow = storage.getTurkeyTimeStr();
+    const lastRunFormatted = db.lastRun ? storage.getTurkeyTimeStr(db.lastRun) : 'Az önce';
 
     const statusMsg = `⚙️ <b>SİSTEM VE BOT DURUMU</b>\n\n` +
-      `🤖 <b>AI Modeli:</b> ${config.ai.provider.toUpperCase()} (${config.ai.geminiModel || 'gemini-3.5-flash-lite'})\n` +
-      `👥 <b>Kayıtlı Abone Sayısı:</b> ${subscribers.length}\n` +
-      `📊 <b>Veritabanındaki Toplam İlan:</b> ${db.ilanlar?.length || 0}\n` +
-      `🎯 <b>EEM Kesin Uygun İlan:</b> ${suitable.length}\n` +
-      `⏱️ <b>Otomatik Tarama:</b> Aktif (2 Saatte Bir)\n` +
-      `🕒 <b>Son Güncelleme:</b> ${db.lastRun ? new Date(db.lastRun).toLocaleString('tr-TR') : 'Güncel'}\n`;
+      `🕒 <b>Anlık Saat (TSİ):</b> <b>${turkeyNow}</b>\n` +
+      `🔄 <b>Son Başarılı Tarama:</b> <b>${lastRunFormatted}</b>\n` +
+      `⏱️ <b>Tarama Periyodu:</b> Aktif (2 Saatte Bir)\n\n` +
+      `🎯 <b>Aktif Uygun İlan:</b> <b>${suitable.length}</b> adet\n` +
+      `👥 <b>Kayıtlı Abone:</b> ${subscribers.length} kişi\n` +
+      `🔔 <b>Aktif Hatırlatıcı:</b> ${activeReminders.length} adet\n` +
+      `📊 <b>Taranan Toplam İlan:</b> ${db.ilanlar?.length || 0}\n` +
+      `🤖 <b>AI Motoru:</b> ${config.ai.provider.toUpperCase()} (${config.ai.geminiModel || 'gemini-3.5-flash-lite'})\n`;
 
     await ctx.replyWithHTML(statusMsg, mainMenu);
   });
