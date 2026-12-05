@@ -445,19 +445,21 @@ function initBotHandlers(bot) {
 
   // Şimdi Tara
   bot.hears(['🔄 Şimdi Tara', '🔄 Tara', '/tara', '/scan'], async (ctx) => {
-    await ctx.replyWithHTML('⏳ <b>Kamu ilan kaynakları taranıyor ve yapay zeka ile analiz ediliyor...</b>\nLütfen bekleyiniz.');
-    triggerCloudScan().catch(() => {});
-    try {
-      const newMatched = await executeScanAndNotify(bot);
-      const allSuitable = storage.getSuitableJobs();
-      const turkeyNow = storage.getTurkeyTimeStr();
-      const newInfo = newMatched.length > 0 ? ` (<b>${newMatched.length}</b> yeni ilan)` : ' (yeni ilan yok)';
-      await ctx.replyWithHTML(`🎉 <b>Tarama Tamamlandı!</b> (TSİ <b>${turkeyNow}</b>)\nToplam <b>${allSuitable.length}</b> aktif EEM ilanı mevcut${newInfo}.`);
-      const menu = buildJobsListMenu(allSuitable, 'all');
-      await ctx.replyWithHTML(menu.text, menu.keyboard);
-    } catch (e) {
-      await ctx.replyWithHTML(`⚠️ Tarama sırasında hata oluştu: ${e.message}`);
-    }
+    await storage.syncRemoteDatabase(true);
+    const suitable = storage.getSuitableJobs();
+    const turkeyNow = storage.getTurkeyTimeStr();
+
+    await ctx.replyWithHTML(
+      `🚀 <b>Otomatik Tarama Bulutta Başlatıldı!</b>\n\n` +
+      `🕒 <b>İşlem Saati (TSİ):</b> <b>${turkeyNow}</b>\n` +
+      `☁️ <b>Çalışma Modu:</b> GitHub Actions Bulut Sunucusu\n` +
+      `📡 <b>Taranan Kaynaklar:</b> İŞKUR, Kariyer Kapısı, İlan.gov.tr, SBB, Memurlar.net, Resmî Gazete\n\n` +
+      `🎯 <b>Mevcut Uygun İlan:</b> <b>${suitable.length}</b> adet\n\n` +
+      `⏱️ <i>Tüm 6 resmî kaynak taranıyor ve yapay zeka ile analiz ediliyor (~35 sn). Yeni bir ilan bulunduğunda bot size anında detaylı bildirim iletecektir!</i>\n` +
+      `💡 <i>İlan listesini görmek için <b>📋 Aktif İlanlar</b> butonunu kullanabilirsiniz.</i>`
+    );
+
+    triggerCloudScan().catch((err) => console.warn('triggerCloudScan error:', err.message));
   });
 
   // Filtre callback'leri
