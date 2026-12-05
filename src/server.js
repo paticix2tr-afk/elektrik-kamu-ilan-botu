@@ -89,6 +89,44 @@ async function handler(req, res) {
     }
   }
 
+  // 4. Cron & Zamanlanmış Tarama Tetikleyici (GitHub Actions dispatch)
+  if (url === '/api/cron' || url === '/cron' || url === '/api/trigger-scan' || url.startsWith('/api/cron') || url.startsWith('/api/trigger-scan')) {
+    try {
+      const pat = process.env.GITHUB_PAT || process.env.GH_TOKEN || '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';
+      const ghRes = await fetch('https://api.github.com/repos/paticix2tr-afk/elektrik-kamu-ilan-botu/actions/workflows/scheduled-bot.yml/dispatches', {
+        method: 'POST',
+        headers: {
+          'Authorization': `token ${pat}`,
+          'Accept': 'application/vnd.github.v3+json',
+          'User-Agent': 'Vercel-Cron-Trigger',
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({ ref: 'main' })
+      });
+
+      const success = ghRes.status === 204;
+      const respData = {
+        ok: success,
+        status: ghRes.status,
+        triggered: success,
+        message: success ? 'GitHub Actions 2 saatlik otomatik kamu ilanı tarama işi başarıyla başlatıldı.' : 'GitHub Actions tetiklenirken hata oluştu.',
+        timestamp: new Date().toISOString()
+      };
+
+      if (res.writeHead) {
+        res.writeHead(success ? 200 : 500, { 'Content-Type': 'application/json; charset=utf-8' });
+        return res.end(JSON.stringify(respData, null, 2));
+      }
+      return res.status(success ? 200 : 500).json(respData);
+    } catch (err) {
+      if (res.writeHead) {
+        res.writeHead(500, { 'Content-Type': 'application/json; charset=utf-8' });
+        return res.end(JSON.stringify({ ok: false, error: err.message }));
+      }
+      return res.status(500).json({ ok: false, error: err.message });
+    }
+  }
+
   if (res.writeHead) {
     res.writeHead(404, { 'Content-Type': 'text/plain' });
     return res.end('Not Found');
