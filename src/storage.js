@@ -154,6 +154,7 @@ function addSubscriber(chatId) {
   if (!db.subscribers.includes(idStr)) {
     db.subscribers.push(idStr);
     saveDatabase(db);
+    pushDatabaseToGitHub(db).catch(() => {});
     return true;
   }
   return false;
@@ -164,6 +165,7 @@ function removeSubscriber(chatId) {
   if (Array.isArray(db.subscribers)) {
     db.subscribers = db.subscribers.filter(id => id.toString() !== chatId.toString());
     saveDatabase(db);
+    pushDatabaseToGitHub(db).catch(() => {});
   }
 }
 
