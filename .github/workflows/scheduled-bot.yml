@@ -2,9 +2,9 @@ name: Elektrik Ilan Otomatik Kontrol
 
 on:
   schedule:
-    # Her 2 saatte bir (dakika ofsetli: 15. dakikada) çalışır
-    - cron: '15 */2 * * *'
-  # GitHub arayüzünden tek tıkla veya Telegram botundan elle de çalıştırılabilir:
+    # Her 2 saatte bir (yoğunluktan kaçınmak için 20. dakikada) çalışır
+    - cron: '20 */2 * * *'
+  # GitHub arayüzünden tek tıkla, Vercel cron ile veya Telegram botundan elle de çalıştırılabilir:
   workflow_dispatch:
 
 permissions:
@@ -24,7 +24,7 @@ jobs:
       - name: Node.js Kurulumu
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
           cache: 'npm'
 
       - name: Bağımlılıkları Yükle
@@ -48,7 +48,7 @@ jobs:
           if git diff --staged --quiet; then
             echo "Herhangi bir değişiklik tespit edilmedi."
           else
-            git commit -m "Automated: Güncel kamu ilanları veritabanı ve raporları güncellendi" || true
+            git commit -m "Automated: Güncel kamu ilanları veritabanı ve raporları güncellendi [skip ci]" || true
             git pull --no-edit -s recursive -X ours origin main || git pull origin main --rebase || true
             git push origin main || echo "Push tamamlandı veya uzak sunucu zaten güncel"
           fi
