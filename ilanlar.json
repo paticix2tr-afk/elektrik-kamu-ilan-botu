@@ -5476,6 +5476,21 @@
       "applied": false,
       "lastNotifiedDate": "2026-12-06",
       "createdAt": "2026-12-04T13:35:51.193Z"
+    },
+    {
+      "id": "5204394626_3df51b9a37",
+      "shortId": "3df51b9a37",
+      "chatId": "5204394626",
+      "jobId": "memurlar_doga-koruma-ve-milli-parklar-genel-mudurlugu-406-sozlesmeli-personel-alacak",
+      "kurumAdi": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü",
+      "pozisyonAdi": "Mühendis (Elektrik-Elektronik)",
+      "link": "https://ilan.memurlar.net/ilan/87158/doga-koruma-ve-milli-parklar-genel-mudurlugu-406-sozlesmeli-personel-alacak.html",
+      "basvuruTarihleri": "04.12.2026 (10:00) - 13.12.2026 (23:59)",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-13",
+      "applied": false,
+      "lastNotifiedDate": null,
+      "createdAt": "2026-12-05T23:05:54.799Z"
     }
   ],
   "sentJobIds": [
