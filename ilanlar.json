@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-06T13:33:56.245Z",
+  "lastRun": "2026-12-06T15:00:59.432Z",
   "subscribers": [
     "5204394626"
   ],
@@ -5534,6 +5534,22 @@
       "notifiedTelegram": false,
       "shortId": "95887c21c0",
       "createdAt": "2026-12-06T01:01:05.934Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_ondokuz-mayis-universitesi-21-isci-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Ondokuz Mayıs Üniversitesi 21 İşçi Alacak",
+      "link": "https://ilan.memurlar.net/ilan/87062/ondokuz-mayis-universitesi-21-isci-alacak.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Mühendislik alanı dışındaki unvan (temizlik/şoför/işçi vb.)."
+      },
+      "shortId": "1c692a1b00",
+      "createdAt": "2026-12-06T15:00:26.079Z",
+      "notifiedTelegram": false,
       "notifiedChatIds": []
     }
   ],
