@@ -57,14 +57,16 @@ async function scrapeKamuilan() {
     console.log(`🔍 [Kamuilan SBB] İncelenecek YENİ ilan sayısı: ${newCandidates.length}`);
 
     // Bariz alakasız unvanlar (işçi, temizlik, şoför, aşçı vb.)
-    const excludePatterns = /(sürekli işçi|engelli işçi|eski hükümlü|geçici işçi|temizlik|güvenlik|aşçı|şoför|garson|hasta bakıcı|bahçıvan|beden işçisi|bulaşıkçı|itfaiye|zabıta)/;
+    const excludePatterns = /(sürekli işçi|engelli işçi|eski hükümlü|geçici işçi|temizlik görevlisi|güvenlik görevlisi|aşçı|şoför|garson|hasta bakıcı|bahçıvan|beden işçisi|bulaşıkçı|itfaiye eri|\bzabıta memuru\b)/;
 
     // Her taramada en güncel yeni ilanları tara
     for (const item of newCandidates.slice(0, 30)) {
       const id = 'kamu_' + Buffer.from(item.url).toString('base64').slice(-30);
       const titleLower = toTrLower(item.title);
 
-      if (excludePatterns.test(titleLower)) {
+      const isProtectedTitle = /(katip|kâtip|büro personeli|mühendis|uzman|denetçi|muhafaza|yurt yönetim|4001)/.test(titleLower);
+
+      if (!isProtectedTitle && excludePatterns.test(titleLower)) {
         storage.addOrUpdateIlan({
           id,
           source: 'Kamuilan (sbb.gov.tr)',
@@ -72,7 +74,7 @@ async function scrapeKamuilan() {
           link: item.url,
           date: 'İlan detayında',
           isSuitable: false,
-          aiResult: { uygunMu: false, uygunlukNedeni: 'İşçi/temizlik/şoför kadrosu (Mühendislik dışı).' }
+          aiResult: { uygunMu: false, uygunlukNedeni: 'İşçi/temizlik/şoför kadrosu (Mühendislik / Lisans memuriyet dışı).' }
         });
         continue;
       }
@@ -101,9 +103,9 @@ async function scrapeKamuilan() {
         // PDF okunamazsa başlık ile devam et
       }
 
-      // PDF metninde elektrik / mühendislik / teknik anahtar kelimeleri var mı?
+      // PDF metninde elektrik / mühendislik / teknik veya 4001 / tüm lisans anahtar kelimeleri var mı?
       const contentLower = toTrLower(content);
-      const hasKeywords = /(elektrik|elektronik|haberleşme|mühendis|teknik|uzman|bilişim)/.test(contentLower);
+      const hasKeywords = /(elektrik|elektronik|haberleşme|mühendis|teknik|uzman|bilişim|4001|tüm lisans|herhangi bir lisans|genel lisans|zabıt|k[aâ]tip|büro personeli|yurt yönetim|muhafaza memuru|pomem)/.test(contentLower);
       if (!hasKeywords && content !== item.title) {
         // Alakasız kadroları kaydet ve AI kotasını koru
         storage.addOrUpdateIlan({
@@ -113,7 +115,7 @@ async function scrapeKamuilan() {
           link: item.url,
           date: 'İlan detayında',
           isSuitable: false,
-          aiResult: { uygunMu: false, uygunlukNedeni: 'İlan metninde elektrik veya mühendislik kadrosu bulunmamaktadır.' }
+          aiResult: { uygunMu: false, uygunlukNedeni: 'İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır.' }
         });
         continue;
       }
