@@ -1,8 +1,8 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 07.12.2026 05:00:59  
-> **Taranan Toplam Aday İlan:** 0  
-> **Başvurulabilecek Uygun İlan:** 8  
+> **Son Güncelleme:** 07.12.2026 07:01:19  
+> **Taranan Toplam Aday İlan:** 5  
+> **Başvurulabilecek Uygun İlan:** 9  
 
 ## 📋 Hızlı Bakış Tablosu
 
@@ -16,6 +16,7 @@
 | **Dicle Kalkınma Ajansı** | Uzman Personel (Mühendislik / EEM) | 2 Kişi (Mardin, Batman, Siirt, Şırnak) | KPSS şartı aranmamaktadır (YDS esas) | 04.12.2026 - 18.12.2026 (Saat 23:59) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=a3e4111c-40ee-4316-a6a6-21435e3ac024) |
 | **T.C. Cumhurbaşkanlığı Savunma Sanayii Başkanlığı** | Proje Bazlı Sözleşmeli Personel (Uzman / Mühendis) | 26 Kişi (Ankara / Çankaya) | KPSS şartı aranmamaktadır (Sınav ve ihtisas mülakatı esas) | 20.11.2026 - 21.12.2026 (Saat 23:59) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=41353f9d-7dda-4b65-b2ba-de6bf8e72f54) |
 | **Sermaye Piyasası Kurulu Başkanlığı** | Yurt Dışına Gönderilecek SPK Personeli (Mühendis / Uzman) | 9 Kişi (Yüksek Lisans ve Staj) | SPK bünyesindeki mevcut personeli kapsamaktadır | 01.12.2026 - 14.05.2027 (Saat 23:59) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=9d784f37-317c-4daf-82c0-bbc483288d9f) |
+| **Karayolları Genel Müdürlüğü** | Müfettiş Yardımcısı | Belirtilmemiş | Belirtilmemiş | Belirtilmemiş | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=4799e236-0689-457d-bc93-4f3117dd773f) |
 
 ---
 
@@ -162,6 +163,24 @@
 - **Önemli Notlar:** 12005 sayılı Cumhurbaşkanlığı Kararı kapsamında yürütülmektedir.
 
 👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://kariyerkapisi.gov.tr/IlanDetay?i=9d784f37-317c-4daf-82c0-bbc483288d9f)**
+
+---
+
+### 9. Karayolları Genel Müdürlüğü
+
+- **Pozisyon:** Müfettiş Yardımcısı
+- **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
+- **Kontenjan:** Belirtilmemiş
+- **KPSS Şartı:** Belirtilmemiş
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** Belirtilmemiş
+- **Özel Şartlar / Tecrübe:** Belirtilmemiş
+- **Başvuru Tarihleri:** Belirtilmemiş
+- **Başvuru Yeri / Şekli:** https://kariyerkapisi.gov.tr/IlanDetay?i=4799e236-0689-457d-bc93-4f3117dd773f
+- **Yapay Zeka Uygunluk Değerlendirmesi:** Karayolları Genel Müdürlüğü Müfettiş Yardımcılığı giriş sınavı, genel olarak mühendislik fakültelerinin ilgili bölümlerinden (Elektrik, Elektrik-Elektronik Mühendisliği dahil) mezun adayların başvurusuna açık olabilen kariyer meslek kadrolarındandır.
+- **Önemli Notlar:** Detaylı şartlar ve başvuru tarihleri için Kariyer Kapısı üzerindeki ilan metni incelenmelidir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://kariyerkapisi.gov.tr/IlanDetay?i=4799e236-0689-457d-bc93-4f3117dd773f)**
 
 ---
 
