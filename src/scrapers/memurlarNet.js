@@ -33,7 +33,12 @@ async function scrapeMemurlarNet() {
       `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('sözleşmeli')}&SearchLocation=title&IsExpired=false`,
       `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('bilişim')}&SearchLocation=title&IsExpired=false`,
       `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('personel alımı')}&SearchLocation=title&IsExpired=false`,
-      `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('İçişleri')}&SearchLocation=title&IsExpired=false`
+      `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('İçişleri')}&SearchLocation=title&IsExpired=false`,
+      `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('katip')}&SearchLocation=title&IsExpired=false`,
+      `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('büro personeli')}&SearchLocation=title&IsExpired=false`,
+      `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('4001')}&SearchLocation=all&IsExpired=false`,
+      `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('Adalet')}&SearchLocation=title&IsExpired=false`,
+      `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('muhafaza')}&SearchLocation=title&IsExpired=false`
     ];
 
     const candidates = [];
@@ -78,15 +83,17 @@ async function scrapeMemurlarNet() {
 
     console.log(`🔍 [Memurlar.net] İncelenecek YENİ ilan sayısı: ${newCandidates.length}`);
 
-    // Hariç tutulacak unvanlar (temizlik, şoför, aşçı, işçi vb.)
-    const excludePatterns = /(temizlik|güvenlik görevlisi|aşçı|şoför|garson|hasta bakıcı|bahçıvan|beden işçisi|bulaşıkçı|zabıta|itfaiye eri|işçi alacak)/;
+    // Hariç tutulacak bariz bedeni unvanlar (temizlik, şoför, aşçı, işçi vb.)
+    const excludePatterns = /(temizlik görevlisi|güvenlik görevlisi|aşçı|şoför|garson|hasta bakıcı|bahçıvan|beden işçisi|bulaşıkçı|\bzabıta memuru\b|itfaiye eri|işçi alacak)/;
 
     for (const item of newCandidates) {
       const id = 'memurlar_' + item.href.split('/').pop().replace('.html', '');
       const titleLower = toTrLower(item.title);
 
-      // Bariz alakasız unvanlar (işçi, temizlik, şoför vs.)
-      if (excludePatterns.test(titleLower)) {
+      // Katip, büro personeli, mühendis, 4001 gibi memuriyet unvanları korunur
+      const isProtectedTitle = /(katip|kâtip|büro personeli|mühendis|uzman|denetçi|muhafaza|yurt yönetim|4001)/.test(titleLower);
+
+      if (!isProtectedTitle && excludePatterns.test(titleLower)) {
         storage.addOrUpdateIlan({
           id,
           source: 'Memurlar.Net (ilan.memurlar.net)',
@@ -94,7 +101,7 @@ async function scrapeMemurlarNet() {
           link: item.href,
           date: 'İlan detayında',
           isSuitable: false,
-          aiResult: { uygunMu: false, uygunlukNedeni: 'Mühendislik alanı dışındaki unvan (temizlik/şoför/işçi vb.).' }
+          aiResult: { uygunMu: false, uygunlukNedeni: 'Mühendislik / Lisans memuriyet alanı dışındaki unvan (temizlik/şoför/işçi vb.).' }
         });
         continue;
       }
@@ -120,12 +127,12 @@ async function scrapeMemurlarNet() {
         // Hata durumunda başlıkla devam et
       }
 
-      // Metinde teknik/mühendislik/elektrik anahtar kelimesi var mı?
+      // Metinde teknik/mühendislik/elektrik veya 4001/tüm lisans anahtar kelimesi var mı?
       const contentLower = toTrLower(content);
-      const hasKeywords = /(elektrik|elektronik|haberleşme|mühendis|uzman|bilişim|teknik|araştırma görevlisi|öğretim görevlisi)/.test(contentLower);
+      const hasKeywords = /(elektrik|elektronik|haberleşme|mühendis|uzman|bilişim|teknik|araştırma görevlisi|öğretim görevlisi|4001|tüm lisans|herhangi bir lisans|genel lisans|zabıt|k[aâ]tip|büro personeli|yurt yönetim|muhafaza memuru|muayene memuru|pomem)/.test(contentLower);
 
       if (!hasKeywords) {
-        // Tamamen alakasız kadroları (sağlık, tıp, hukuk, ilahiyat vb.) kaydet ve yapay zekayı yorma
+        // Tamamen alakasız kadroları (sağlık, tıp, ilahiyat vb.) kaydet ve yapay zekayı yorma
         storage.addOrUpdateIlan({
           id,
           source: 'Memurlar.Net (ilan.memurlar.net)',
@@ -133,7 +140,7 @@ async function scrapeMemurlarNet() {
           link: item.href,
           date: 'İlan detayında',
           isSuitable: false,
-          aiResult: { uygunMu: false, uygunlukNedeni: 'İlan metninde elektrik veya mühendislik kadrosu bulunmamaktadır.' }
+          aiResult: { uygunMu: false, uygunlukNedeni: 'İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır.' }
         });
         continue;
       }
