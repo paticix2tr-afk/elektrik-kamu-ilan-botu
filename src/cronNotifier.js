@@ -109,12 +109,23 @@ function formatJobMessage(job) {
     yas = ageM ? `${ageM[1]} yaşını doldurmamış olmak` : 'Genel memuriyet şartları';
   }
 
-  const ozet = escapeHtml(ai.uygunlukNedeni || 'Elektrik/Elektronik Mühendisliği lisans mezuniyeti aranmaktadır.');
+  const ozet = escapeHtml(ai.uygunlukNedeni || 'Elektrik/Elektronik Mühendisliği veya 4001 lisans mezuniyeti aranmaktadır.');
   const notlar = ai.onemliNotlar ? `\n\n💡 <b>Önemli Not:</b> ${escapeHtml(ai.onemliNotlar)}` : '';
 
-  return `⚡ <b>YENİ EEM KAMU İLANI BULUNDU!</b>\n\n` +
+  let header = '⚡ <b>YENİ EEM KAMU İLANI BULUNDU!</b>';
+  let kadroBadge = '⚡ <b>Kadro Türü:</b> Elektrik-Elektronik Mühendisliği (EEM)';
+  if (ai.kadroTuru === 'TUM_LISANS_4001') {
+    header = '🌐 <b>YENİ TÜM LİSANS (4001) KAMU İLANI!</b>';
+    kadroBadge = '🌐 <b>Kadro Türü:</b> Tüm Lisans Mezunları (4001 / Genel Lisans)';
+  } else if (ai.kadroTuru === 'EEM_VE_4001') {
+    header = '⚡🌐 <b>YENİ EEM & TÜM LİSANS KAMU İLANI!</b>';
+    kadroBadge = '⚡🌐 <b>Kadro Türü:</b> EEM & Tüm Lisans (4001)';
+  }
+
+  return `${header}\n\n` +
          `🏛️ <b>Kurum:</b> <b>${kurum}</b>\n` +
          `💼 <b>Pozisyon:</b> ${escapeHtml(pozisyon)}\n` +
+         `${kadroBadge}\n` +
          `👥 <b>Kontenjan:</b> <b>${escapeHtml(kontenjan)}</b>\n` +
          `🎯 <b>KPSS / Sınav Şartı:</b> ${escapeHtml(kpss)}\n` +
          `${icon} ${ydsStatus}\n` +
