@@ -7,33 +7,66 @@ function toTrLower(str = '') {
   return String(str).replace(/İ/g, 'i').replace(/I/g, 'ı').toLocaleLowerCase('tr-TR');
 }
 
+function urlEncodeWin1254(str) {
+  const buf = iconv.encode(str, 'windows-1254');
+  let res = '';
+  for (const byte of buf) {
+    if ((byte >= 0x30 && byte <= 0x39) || (byte >= 0x41 && byte <= 0x5a) || (byte >= 0x61 && byte <= 0x7a)) {
+      res += String.fromCharCode(byte);
+    } else {
+      res += '%' + byte.toString(16).toUpperCase().padStart(2, '0');
+    }
+  }
+  return res;
+}
+
 async function scrapeMemurlarNet() {
-  console.log('\n📡 [Memurlar.net] İlanlar taranıyor...');
+  console.log('\n📡 [Memurlar.net] Geniş kapsamlı aktif ilanlar taranıyor...');
   const results = [];
 
   try {
-    const res = await fetch('https://ilan.memurlar.net/', {
-      headers: {
-        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
-      }
-    });
-
-    const arrayBuf = await res.arrayBuffer();
-    const html = iconv.decode(Buffer.from(arrayBuf), 'windows-1254');
-    const $ = cheerio.load(html);
+    const targetUrls = [
+      'https://ilan.memurlar.net/',
+      `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('mühendis')}&SearchLocation=title&IsExpired=false`,
+      `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('elektrik')}&SearchLocation=all&IsExpired=false`,
+      `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('elektronik')}&SearchLocation=all&IsExpired=false`,
+      `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('sözleşmeli')}&SearchLocation=title&IsExpired=false`,
+      `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('bilişim')}&SearchLocation=title&IsExpired=false`,
+      `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('personel alımı')}&SearchLocation=title&IsExpired=false`,
+      `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('İçişleri')}&SearchLocation=title&IsExpired=false`
+    ];
 
     const candidates = [];
-    $('a[href^="/ilan/"]').each((_, el) => {
-      const href = $(el).attr('href');
-      const title = $(el).text().trim();
 
-      if (href && title && !candidates.some(c => c.href === href)) {
-        candidates.push({
-          href: 'https://ilan.memurlar.net' + href,
-          title: title
+    for (const url of targetUrls) {
+      try {
+        const res = await fetch(url, {
+          headers: {
+            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'
+          },
+          signal: AbortSignal.timeout(6000)
         });
-      }
-    });
+
+        if (!res.ok) continue;
+
+        const arrayBuf = await res.arrayBuffer();
+        const html = iconv.decode(Buffer.from(arrayBuf), 'windows-1254');
+        const $ = cheerio.load(html);
+
+        $('a[href^="/ilan/"]').each((_, el) => {
+          const href = $(el).attr('href');
+          let title = $(el).text().replace(/\s+/g, ' ').trim();
+          title = title.replace(/^\d{2}\/\d{2}\/\d{4}\s*-\s*\d{2}\/\d{2}\/\d{4}\s*-\s*/, '').trim();
+
+          if (href && title && !candidates.some(c => c.href === href)) {
+            candidates.push({
+              href: href.startsWith('http') ? href : 'https://ilan.memurlar.net' + href,
+              title: title
+            });
+          }
+        });
+      } catch (qErr) {}
+    }
 
     console.log(`ℹ️ [Memurlar.net] Toplam ${candidates.length} aktif ilan listelendi.`);
 
