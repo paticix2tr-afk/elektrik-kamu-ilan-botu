@@ -219,7 +219,14 @@ async function runCronScan() {
       await new Promise(r => setTimeout(r, 400));
     }
 
-    if (processedJob && processedJob.isSuitable) {
+    if (processedJob) {
+      if (storage.isJobExpired(processedJob)) {
+        processedJob.isSuitable = false;
+        processedJob.isExpired = true;
+      }
+    }
+
+    if (processedJob && processedJob.isSuitable && !processedJob.isDuplicate) {
       allMatchedJobs.push(processedJob);
 
       // Bildirim kontrolü: Kalıcı kayıtlar üzerinden daha önce gönderilmiş mi?
@@ -253,6 +260,7 @@ async function runCronScan() {
 
   // Veritabanı son çalışma zamanını kesin olarak güncelle ve kaydet
   const currentDb = storage.loadDatabase();
+  storage.sanitizeDatabase(currentDb);
   currentDb.lastRun = new Date().toISOString();
   storage.saveDatabase(currentDb);
   storage.pushDatabaseToGitHub(currentDb).catch(() => {});
@@ -285,7 +293,10 @@ async function runCronScan() {
   console.log(`✅ [Tarama Bitti] Toplam uygun: ${allSuitable.length}, Yeni bildirilen: ${newlyMatchedJobs.length}, Süre: ${elapsedSec}s, Zaman (TSİ): ${turkeyTime}`);
 
   // Manuel tetikleme veya buton ile başlatılmışsa sonuç özetini kullanıcıya ilet
-  const triggeredChatId = (process.env.TRIGGERED_BY_CHAT_ID || '').trim();
+  let triggeredChatId = (process.env.TRIGGERED_BY_CHAT_ID || '').trim();
+  if (!triggeredChatId && (process.env.TRIGGER_SOURCE === 'telegram_button' || process.env.TRIGGER_SOURCE === 'manual')) {
+    triggeredChatId = (process.env.TELEGRAM_CHAT_ID || config.telegram.adminChatId || '5204394626').trim();
+  }
   if (triggeredChatId && token) {
     let eemCount = 0;
     let lisansCount = 0;
