@@ -98,10 +98,10 @@ async function scrapeIlanGovTr() {
       const lowerKurum = toTrLower(kurumAdi);
 
       // İlgisiz açık alanları (şoför, aşçı, temizlik, güvenlik vb.) ön filtrele
-      const hasEngineeringTitle = /(mühendis|elektrik|elektronik|haberleşme|teknik|bilişim|programcı|çözümleyici|ar-ge|uzman|denetçi|kontrolör)/.test(lowerTitle);
+      const hasEngineeringOr4001Title = /(mühendis|elektrik|elektronik|haberleşme|teknik|bilişim|programcı|çözümleyici|ar-ge|uzman|denetçi|kontrolör|4001|tüm lisans|herhangi bir lisans|zabıt|k[aâ]tip|büro personeli|yurt yönetim|muhafaza memuru|pomem)/.test(lowerTitle);
       
       let detailContent = '';
-      if (hasEngineeringTitle || lowerTitle.includes('personel') || lowerTitle.includes('memur') || lowerTitle.includes('sözleşmeli')) {
+      if (hasEngineeringOr4001Title || lowerTitle.includes('personel') || lowerTitle.includes('memur') || lowerTitle.includes('sözleşmeli')) {
         // Detay metnini çek
         try {
           const detailRes = await requestJson(`${DETAIL_API_URL}?id=${item.id}`);
@@ -118,10 +118,10 @@ async function scrapeIlanGovTr() {
       const fullContent = `KURUM: ${kurumAdi}\nBAŞLIK: ${title}\nŞEHİR: ${item.addressCityName || ''}\nTARİH: ${dateText}\nLİNK: ${link}\nİÇERİK:\n${detailContent.slice(0, 4000)}`;
       const lowerFull = toTrLower(fullContent);
 
-      const hasEngineering = /(mühendis|elektrik|elektronik|haberleşme|teknik|bilişim|programcı|çözümleyici|ar-ge|uzman yardımcısı|kontrolör)/.test(lowerTitle) ||
-                             /(elektrik|elektronik|haberleşme|mühendisliği|mühendis)/.test(lowerFull);
+      const hasEngineeringOr4001 = /(mühendis|elektrik|elektronik|haberleşme|teknik|bilişim|programcı|çözümleyici|ar-ge|uzman yardımcısı|kontrolör|4001|tüm lisans|herhangi bir lisans|genel lisans|zabıt|k[aâ]tip|büro personeli|yurt yönetim|muhafaza memuru|pomem)/.test(lowerTitle) ||
+                                   /(elektrik|elektronik|haberleşme|mühendisliği|mühendis|4001|tüm lisans|herhangi bir lisans)/.test(lowerFull);
 
-      if (!hasEngineering) {
+      if (!hasEngineeringOr4001) {
         storage.addOrUpdateIlan({
           id: id,
           source: 'İlan.gov.tr Kamu',
@@ -130,7 +130,7 @@ async function scrapeIlanGovTr() {
           link: link,
           date: dateText,
           isSuitable: false,
-          aiResult: { uygunMu: false, uygunlukNedeni: 'İlan içeriğinde elektrik veya mühendislik kadrosu yer almamaktadır.', kurumAdi: kurumAdi }
+          aiResult: { uygunMu: false, uygunlukNedeni: 'İlan içeriğinde EEM veya Tüm Lisans (4001) kadrosu yer almamaktadır.', kurumAdi: kurumAdi }
         });
         continue;
       }
