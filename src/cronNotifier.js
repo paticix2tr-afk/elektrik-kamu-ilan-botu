@@ -178,7 +178,8 @@ async function sendTelegramMessage(token, chatId, text, url) {
 }
 
 async function runCronScan() {
-  console.log('🚀 [Zamanlanmış Tarama] Başlatılıyor...');
+  const startTime = Date.now();
+  console.log('🚀 [Tarama] Başlatılıyor...');
   const token = config.telegram.token;
 
   await storage.syncRemoteDatabase();
@@ -280,7 +281,62 @@ async function runCronScan() {
   const allSuitable = storage.getSuitableJobs();
   saveReports(allSuitable, rawJobs.length);
   const turkeyTime = storage.getTurkeyTimeStr ? storage.getTurkeyTimeStr(currentDb.lastRun) : new Date().toLocaleString('tr-TR', { timeZone: 'Europe/Istanbul' });
-  console.log(`✅ [Zamanlanmış Tarama Bitti] Toplam uygun: ${allSuitable.length}, Yeni bildirilen: ${newlyMatchedJobs.length}, Zaman (TSİ): ${turkeyTime}`);
+  const elapsedSec = Math.max(1, Math.round((Date.now() - startTime) / 1000));
+  console.log(`✅ [Tarama Bitti] Toplam uygun: ${allSuitable.length}, Yeni bildirilen: ${newlyMatchedJobs.length}, Süre: ${elapsedSec}s, Zaman (TSİ): ${turkeyTime}`);
+
+  // Manuel tetikleme veya buton ile başlatılmışsa sonuç özetini kullanıcıya ilet
+  const triggeredChatId = (process.env.TRIGGERED_BY_CHAT_ID || '').trim();
+  if (triggeredChatId && token) {
+    let eemCount = 0;
+    let lisansCount = 0;
+    for (const job of allSuitable) {
+      const kt = job.aiResult?.kadroTuru;
+      if (kt === 'TUM_LISANS_4001') {
+        lisansCount++;
+      } else if (kt === 'EEM_VE_4001') {
+        eemCount++;
+        lisansCount++;
+      } else {
+        eemCount++;
+      }
+    }
+
+    const summaryMsg =
+      `✅ <b>TARAMA BAŞARIYLA TAMAMLANDI!</b>\n\n` +
+      `🕒 <b>Tamamlanma Saati (TSİ):</b> <b>${turkeyTime}</b>\n` +
+      `⏱️ <b>Geçen Süre:</b> <b>${elapsedSec} saniye</b>\n` +
+      `📡 <b>Kaynaklar:</b> 6 Resmî Kurum (İŞKUR, Kariyer Kapısı, Kamuilan SBB, Memurlar.net, Resmî Gazete, İlan.gov.tr)\n\n` +
+      `📊 <b>Taranan Toplam İlan:</b> <b>${rawJobs.length} adet</b>\n` +
+      `🎯 <b>Mevcut Uygun İlan:</b> <b>${allSuitable.length} adet</b>\n` +
+      `   ⚡ <b>EEM Mühendisliği:</b> <b>${eemCount}</b> ilan\n` +
+      `   🌐 <b>Tüm Lisans (4001):</b> <b>${lisansCount}</b> ilan\n` +
+      `🆕 <b>Bu Taramada Yeni Bulunan:</b> <b>${newlyMatchedJobs.length} adet</b>\n\n` +
+      (newlyMatchedJobs.length > 0
+        ? `✨ <i>Yeni bulunan ${newlyMatchedJobs.length} ilanın detaylı bildirim kartları yukarıda iletilmiştir.</i>\n\n`
+        : `ℹ️ <i>Tüm resmî kaynaklar kontrol edildi; şu an yeni eklenen uygun ilan bulunmuyor.</i>\n\n`) +
+      `💡 <i>İlanları filtrelemek veya incelemek için aşağıdaki butonları kullanabilirsiniz:</i>`;
+
+    const summaryButtons = {
+      inline_keyboard: [
+        [
+          { text: `📋 İlan Listesi (${allSuitable.length})`, callback_data: 'action_list_all' },
+          { text: `⚡ Sadece EEM (${eemCount})`, callback_data: 'filter_eem' }
+        ],
+        [
+          { text: `🌐 Tüm Lisans 4001 (${lisansCount})`, callback_data: 'filter_4001' },
+          { text: `🔄 Şimdi Tekrar Tara`, callback_data: 'action_refresh_scan' }
+        ]
+      ]
+    };
+
+    try {
+      console.log(`📢 Tarama tamamlandı bilgisi iletiliyor -> Chat ID: ${triggeredChatId}`);
+      await sendTelegramReminder(token, triggeredChatId, summaryMsg, summaryButtons);
+      console.log('✅ Tarama bitti bildirimi başarıyla iletildi.');
+    } catch (err) {
+      console.error('Tarama bitti bildirimi iletilemedi:', err.message);
+    }
+  }
 }
 
 if (require.main === module) {
