@@ -1,7 +1,7 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 07.12.2026 19:01:11  
-> **Taranan Toplam Aday İlan:** 0  
+> **Son Güncelleme:** 07.12.2026 22:09:54  
+> **Taranan Toplam Aday İlan:** 250  
 > **Başvurulabilecek Uygun İlan:** 9  
 
 ## 📋 Hızlı Bakış Tablosu
@@ -10,13 +10,13 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Ankara Yıldırım Beyazıt Üniversitesi Rektörlüğü** | Sözleşmeli Bilişim Personeli (Sistem Uzmanı - 3 Katı) | 1 Kişi (Ankara) | KPSSP3 %70 + YDS %30 (KPSS ibraz etmeyenin puanı 70 kabul edilir) | 23.11.2026 - 07.12.2026 (Saat 13:00) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=a75fb51f-19e0-4d1e-95fe-1e52774310c2) |
 | **Mersin Üniversitesi Rektörlüğü** | Sözleşmeli Bilişim Personeli (Sistem Yöneticisi - 3 Katı) | 1 Kişi (Mersin) | KPSSP3 %70 + YDS %30 (KPSS ibraz etmeyenin puanı 70 kabul edilir) | 26.11.2026 - 10.12.2026 (Saat 23:59) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=6119f52b-afb3-478d-aeb0-23fda9009aa5) |
+| **İÇİŞLERİ BAKANLIĞI** | Mühendis (Elektrik-Elektronik) & Programcı (Toplam 1.170 Personel) | Mühendis (EEM) ve Programcı Kadroları (Toplam 1.170 Personel) | KPSSP3 puan türünden en az 60 ve üzerinde puan almış olmak | 07 - 11 Aralık 2026 | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=667b7787-181b-4063-af99-0f8f07ba1293) |
 | **Doğa Koruma ve Milli Parklar Genel Müdürlüğü** | Mühendis (Elektrik-Elektronik) | Taşra Teşkilatı (62 Mühendis kadrosu dahilinde) | 2026 KPSS (B) Lisans KPSSP3 en az 70 puan | 04.12.2026 (10:00) - 13.12.2026 (23:59) | [İlana Git](https://ilan.memurlar.net/ilan/87158/doga-koruma-ve-milli-parklar-genel-mudurlugu-406-sozlesmeli-personel-alacak.html) |
 | **Yalova Üniversitesi Rektörlüğü** | Araştırma Görevlisi (Elektrik-Elektronik Mühendisliği) | 1 Kişi (Mühendislik Fakültesi) | ALES en az 70 puan (KPSS aranmaz) | 02.12.2026 - 16.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-19.pdf) |
 | **Karayolları Genel Müdürlüğü** | Elektrik Elektronik Mühendisi (Lisans) | 2 Kişi (Genel Müdürlük - Ankara) | 2026 KPSS (B) grubu KPSSP3 en az 70 puan | 03.12.2026 - 17.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-8.pdf) |
 | **Dicle Kalkınma Ajansı** | Uzman Personel (Mühendislik / EEM) | 2 Kişi (Mardin, Batman, Siirt, Şırnak) | KPSS şartı aranmamaktadır (YDS esas) | 04.12.2026 - 18.12.2026 (Saat 23:59) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=a3e4111c-40ee-4316-a6a6-21435e3ac024) |
 | **T.C. Cumhurbaşkanlığı Savunma Sanayii Başkanlığı** | Proje Bazlı Sözleşmeli Personel (Uzman / Mühendis) | 26 Kişi (Ankara / Çankaya) | KPSS şartı aranmamaktadır (Sınav ve ihtisas mülakatı esas) | 20.11.2026 - 21.12.2026 (Saat 23:59) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=41353f9d-7dda-4b65-b2ba-de6bf8e72f54) |
 | **Sermaye Piyasası Kurulu Başkanlığı** | Yurt Dışına Gönderilecek SPK Personeli (Mühendis / Uzman) | 9 Kişi (Yüksek Lisans ve Staj) | SPK bünyesindeki mevcut personeli kapsamaktadır | 01.12.2026 - 14.05.2027 (Saat 23:59) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=9d784f37-317c-4daf-82c0-bbc483288d9f) |
-| **Karayolları Genel Müdürlüğü** | Müfettiş Yardımcısı | Belirtilmemiş | Belirtilmemiş | Belirtilmemiş | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=4799e236-0689-457d-bc93-4f3117dd773f) |
 
 ---
 
@@ -58,7 +58,25 @@
 
 ---
 
-### 3. Doğa Koruma ve Milli Parklar Genel Müdürlüğü
+### 3. İÇİŞLERİ BAKANLIĞI
+
+- **Pozisyon:** Mühendis (Elektrik-Elektronik) & Programcı (Toplam 1.170 Personel)
+- **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
+- **Kontenjan:** Mühendis (EEM) ve Programcı Kadroları (Toplam 1.170 Personel)
+- **KPSS Şartı:** KPSSP3 puan türünden en az 60 ve üzerinde puan almış olmak
+- **Yaş Sınırı:** Son başvuru tarihi itibarıyla 18 yaşını doldurmuş olmak
+- **Yabancı Dil:** Programcı için en az (D) düzeyi İngilizce YDS; Mühendis kadrosu için yabancı dil şartı aranmamaktadır
+- **Özel Şartlar / Tecrübe:** Kamu kurum ve kuruluşlarında ilgili pozisyonda halen görev yapıyor olmamak ve 1 yıllık bekleme süresini doldurmuş olmak
+- **Başvuru Tarihleri:** 07 - 11 Aralık 2026
+- **Başvuru Yeri / Şekli:** e-Devlet Kariyer Kapısı Kamu İşe Alım (https://www.turkiye.gov.tr/icisleri-bakanligi-personel-sinav-basvurusu)
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlan metninde yer alan Mühendis (Elektrik-Elektronik) pozisyonu için Elektrik Mühendisliği, Elektronik Mühendisliği, Mikroelektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektrik ve Elektronik Mühendisliği veya Elektronik ve Haberleşme Mühendisliği mezuniyeti şartı bulunmaktadır. Ayrıca Programcı pozisyonuna da EEM mezunları başvurabilmektedir.
+- **Önemli Notlar:** Başvurular 7-11 Aralık 2026 tarihleri arasında e-Devlet üzerinden alınacaktır. Adaylar en fazla 30 adet yer/pozisyon tercihi yapabilir. KPSS puanı sırasına göre 4 katı aday sözlü sınava çağrılacaktır.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://kariyerkapisi.gov.tr/IlanDetay?i=667b7787-181b-4063-af99-0f8f07ba1293)**
+
+---
+
+### 4. Doğa Koruma ve Milli Parklar Genel Müdürlüğü
 
 - **Pozisyon:** Mühendis (Elektrik-Elektronik)
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
@@ -76,7 +94,7 @@
 
 ---
 
-### 4. Yalova Üniversitesi Rektörlüğü
+### 5. Yalova Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Araştırma Görevlisi (Elektrik-Elektronik Mühendisliği)
 - **Kaynak:** T.C. Resmî Gazete
@@ -94,7 +112,7 @@
 
 ---
 
-### 5. Karayolları Genel Müdürlüğü
+### 6. Karayolları Genel Müdürlüğü
 
 - **Pozisyon:** Elektrik Elektronik Mühendisi (Lisans)
 - **Kaynak:** T.C. Resmî Gazete
@@ -112,7 +130,7 @@
 
 ---
 
-### 6. Dicle Kalkınma Ajansı
+### 7. Dicle Kalkınma Ajansı
 
 - **Pozisyon:** Uzman Personel (Mühendislik / EEM)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
@@ -130,7 +148,7 @@
 
 ---
 
-### 7. T.C. Cumhurbaşkanlığı Savunma Sanayii Başkanlığı
+### 8. T.C. Cumhurbaşkanlığı Savunma Sanayii Başkanlığı
 
 - **Pozisyon:** Proje Bazlı Sözleşmeli Personel (Uzman / Mühendis)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
@@ -148,7 +166,7 @@
 
 ---
 
-### 8. Sermaye Piyasası Kurulu Başkanlığı
+### 9. Sermaye Piyasası Kurulu Başkanlığı
 
 - **Pozisyon:** Yurt Dışına Gönderilecek SPK Personeli (Mühendis / Uzman)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
@@ -163,24 +181,6 @@
 - **Önemli Notlar:** 12005 sayılı Cumhurbaşkanlığı Kararı kapsamında yürütülmektedir.
 
 👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://kariyerkapisi.gov.tr/IlanDetay?i=9d784f37-317c-4daf-82c0-bbc483288d9f)**
-
----
-
-### 9. Karayolları Genel Müdürlüğü
-
-- **Pozisyon:** Müfettiş Yardımcısı
-- **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
-- **Kontenjan:** Belirtilmemiş
-- **KPSS Şartı:** Belirtilmemiş
-- **Yaş Sınırı:** Belirtilmemiş
-- **Yabancı Dil:** Belirtilmemiş
-- **Özel Şartlar / Tecrübe:** Belirtilmemiş
-- **Başvuru Tarihleri:** Belirtilmemiş
-- **Başvuru Yeri / Şekli:** https://kariyerkapisi.gov.tr/IlanDetay?i=4799e236-0689-457d-bc93-4f3117dd773f
-- **Yapay Zeka Uygunluk Değerlendirmesi:** Karayolları Genel Müdürlüğü Müfettiş Yardımcılığı giriş sınavı, genel olarak mühendislik fakültelerinin ilgili bölümlerinden (Elektrik, Elektrik-Elektronik Mühendisliği dahil) mezun adayların başvurusuna açık olabilen kariyer meslek kadrolarındandır.
-- **Önemli Notlar:** Detaylı şartlar ve başvuru tarihleri için Kariyer Kapısı üzerindeki ilan metni incelenmelidir.
-
-👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://kariyerkapisi.gov.tr/IlanDetay?i=4799e236-0689-457d-bc93-4f3117dd773f)**
 
 ---
 
