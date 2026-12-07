@@ -93,12 +93,12 @@ async function scrapeKariyerKapisi() {
           const allTitlesText = toTrLower(`${item.ilanBaslik} ${altIlanUnvanlari.join(' ')}`);
           const fullContentLower = toTrLower(fullContent);
           
-          const hasEngineering = /(mühendis|elektrik|elektronik|haberleşme|teknik|bilişim|programcı|çözümleyici|ar-ge|uzman yardımcısı|kalkınma ajansı)/.test(allTitlesText) ||
-                                 /(elektrik|elektronik|haberleşme|mühendisliği|mühendis)/.test(fullContentLower);
+          const hasEngineeringOr4001 = /(mühendis|elektrik|elektronik|haberleşme|teknik|bilişim|programcı|çözümleyici|ar-ge|uzman yardımcısı|kalkınma ajansı|4001|tüm lisans|herhangi bir lisans|genel lisans|zabıt|k[aâ]tip|büro personeli|yurt yönetim|muhafaza memuru|muayene memuru|pomem)/.test(allTitlesText) ||
+                                       /(elektrik|elektronik|haberleşme|mühendisliği|mühendis|4001|herhangi bir lisans|tüm lisans mezun)/.test(fullContentLower);
           
-          // Eğer başlık genel bir alım ise (bakanlık/kurum sözleşmeli personel alımı) ve metin çekildiyse, metinde elektrik/mühendislik ara
+          // Eğer başlık genel bir alım ise (bakanlık/kurum sözleşmeli personel alımı) ve metin çekildiyse, metinde elektrik/mühendislik veya 4001/tüm lisans ara
           const isGeneralRecruitment = /(sözleşmeli personel|personel alım|kamu personeli|sınav duyurusu|merkez ve taşra|4\/b)/.test(allTitlesText);
-          const shouldEvaluate = hasEngineering || (isGeneralRecruitment && /(elektrik|elektronik|haberleşme|mühendis|bilişim)/.test(fullContentLower));
+          const shouldEvaluate = hasEngineeringOr4001 || (isGeneralRecruitment && /(elektrik|elektronik|haberleşme|mühendis|bilişim|4001|herhangi bir lisans|tüm lisans)/.test(fullContentLower));
 
           if (!shouldEvaluate) {
             // Tamamen alakasız kadroları (şoför, temizlik, hekim vb.) veritabanına taranmış olarak kaydet ve AI kotasını harcama
@@ -110,7 +110,7 @@ async function scrapeKariyerKapisi() {
               link: `https://kariyerkapisi.gov.tr/IlanDetay?i=${item.guid}`,
               date: `${item.basTarih?.slice(0, 10) || ''} - ${item.bitTarih?.slice(0, 10) || ''}`,
               isSuitable: false,
-              aiResult: { uygunMu: false, uygunlukNedeni: 'İlan kadroları arasında elektrik veya mühendislik unvanı bulunmamaktadır.', kurumAdi: item.kurumAdi }
+              aiResult: { uygunMu: false, uygunlukNedeni: 'İlan kadroları arasında EEM veya Tüm Lisans (4001) unvanı bulunmamaktadır.', kurumAdi: item.kurumAdi }
             });
             continue;
           }
