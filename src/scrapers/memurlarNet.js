@@ -38,7 +38,9 @@ async function scrapeMemurlarNet() {
       `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('büro personeli')}&SearchLocation=title&IsExpired=false`,
       `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('4001')}&SearchLocation=all&IsExpired=false`,
       `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('Adalet')}&SearchLocation=title&IsExpired=false`,
-      `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('muhafaza')}&SearchLocation=title&IsExpired=false`
+      `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('muhafaza')}&SearchLocation=title&IsExpired=false`,
+      `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('zabıta')}&SearchLocation=title&IsExpired=false`,
+      `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('itfaiye')}&SearchLocation=title&IsExpired=false`
     ];
 
     const candidates = [];
@@ -60,8 +62,16 @@ async function scrapeMemurlarNet() {
 
         $('a[href^="/ilan/"]').each((_, el) => {
           const href = $(el).attr('href');
-          let title = $(el).text().replace(/\s+/g, ' ').trim();
-          title = title.replace(/^\d{2}\/\d{2}\/\d{4}\s*-\s*\d{2}\/\d{2}\/\d{4}\s*-\s*/, '').trim();
+          let rawTitle = $(el).text().replace(/\s+/g, ' ').trim();
+          
+          // Eski tarihli arşiv ilanlarını (2018, 2020, 2021, 2024 vb.) başlık ve satırdan doğrudan ele
+          const hasOldYear = /(201[0-9]|202[0-5])/.test(rawTitle);
+          const hasCurrentYear = /(202[6-9]|203[0-9])/.test(rawTitle);
+          if (hasOldYear && !hasCurrentYear) {
+            return;
+          }
+
+          let title = rawTitle.replace(/^\d{2}\/\d{2}\/\d{4}\s*-\s*\d{2}\/\d{2}\/\d{4}\s*-\s*/, '').trim();
 
           if (href && title && !candidates.some(c => c.href === href)) {
             candidates.push({
@@ -84,14 +94,15 @@ async function scrapeMemurlarNet() {
     console.log(`🔍 [Memurlar.net] İncelenecek YENİ ilan sayısı: ${newCandidates.length}`);
 
     // Hariç tutulacak bariz bedeni unvanlar (temizlik, şoför, aşçı, işçi vb.)
-    const excludePatterns = /(temizlik görevlisi|güvenlik görevlisi|aşçı|şoför|garson|hasta bakıcı|bahçıvan|beden işçisi|bulaşıkçı|\bzabıta memuru\b|itfaiye eri|işçi alacak)/;
+    // NOT: Zabıta ve İtfaiye lisans alımları hariç tutulmaz!
+    const excludePatterns = /(temizlik görevlisi|güvenlik görevlisi|aşçı|şoför|garson|hasta bakıcı|bahçıvan|beden işçisi|bulaşıkçı|boyacı|sıvacı|kaynakçı|işçi alacak)/;
 
     for (const item of newCandidates) {
       const id = 'memurlar_' + item.href.split('/').pop().replace('.html', '');
       const titleLower = toTrLower(item.title);
 
-      // Katip, büro personeli, mühendis, 4001 gibi memuriyet unvanları korunur
-      const isProtectedTitle = /(katip|kâtip|büro personeli|mühendis|uzman|denetçi|muhafaza|yurt yönetim|4001)/.test(titleLower);
+      // Katip, büro personeli, mühendis, 4001, zabıta, itfaiye gibi memuriyet unvanları korunur
+      const isProtectedTitle = /(katip|kâtip|büro personeli|mühendis|uzman|denetçi|muhafaza|yurt yönetim|4001|zabıta|itfaiye)/.test(titleLower);
 
       if (!isProtectedTitle && excludePatterns.test(titleLower)) {
         storage.addOrUpdateIlan({
@@ -129,7 +140,24 @@ async function scrapeMemurlarNet() {
 
       // Metinde teknik/mühendislik/elektrik veya 4001/tüm lisans anahtar kelimesi var mı?
       const contentLower = toTrLower(content);
-      const hasKeywords = /(elektrik|elektronik|haberleşme|mühendis|uzman|bilişim|teknik|araştırma görevlisi|öğretim görevlisi|4001|tüm lisans|herhangi bir lisans|genel lisans|zabıt|k[aâ]tip|büro personeli|yurt yönetim|muhafaza memuru|muayene memuru|pomem)/.test(contentLower);
+
+      // Tarih kontrolü: Eğer ilan detay metninde yalnızca eski yıllar (2018, 2020, 2021 vb.) varsa kesinlikle atla!
+      const contentHasOldYear = /(201[0-9]|202[0-5])/.test(content);
+      const contentHasCurrentYear = /(202[6-9]|203[0-9])/.test(content);
+      if (contentHasOldYear && !contentHasCurrentYear) {
+        storage.addOrUpdateIlan({
+          id,
+          source: 'Memurlar.Net (ilan.memurlar.net)',
+          title: item.title,
+          link: item.href,
+          date: 'İlan detayında',
+          isSuitable: false,
+          aiResult: { uygunMu: false, uygunlukNedeni: 'İlanın son başvuru tarihi geçmiş (eski tarihli arşiv ilanı).' }
+        });
+        continue;
+      }
+
+      const hasKeywords = /(elektrik|elektronik|haberleşme|mühendis|uzman|bilişim|teknik|araştırma görevlisi|öğretim görevlisi|4001|tüm lisans|herhangi bir lisans|genel lisans|zabıt|k[aâ]tip|büro personeli|yurt yönetim|muhafaza memuru|muayene memuru|pomem|zabıta|itfaiye)/.test(contentLower);
 
       if (!hasKeywords) {
         // Tamamen alakasız kadroları (sağlık, tıp, ilahiyat vb.) kaydet ve yapay zekayı yorma
