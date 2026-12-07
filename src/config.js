@@ -66,7 +66,12 @@ module.exports = {
     'vhki',
     'veri hazırlama',
     'pomem',
-    'lisans mezun'
+    'lisans mezun',
+    'zabıta',
+    'zabıta memuru',
+    'itfaiye',
+    'itfaiye eri',
+    'itfaiyeci'
   ],
 
   // Hariç tutulacak kelimeler
