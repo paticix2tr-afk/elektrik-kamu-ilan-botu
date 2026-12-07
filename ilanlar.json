@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-07T13:01:26.082Z",
+  "lastRun": "2026-12-07T15:01:23.092Z",
   "subscribers": [
     "5204394626"
   ],
@@ -6372,6 +6372,38 @@
       "notifiedTelegram": false,
       "shortId": "e7b3eb5f6a",
       "createdAt": "2026-12-07T09:01:15.533Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_konya-sehir-hizmetleri-194-isci-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Konya Şehir Hizmetleri 194 İşçi Alacak",
+      "link": "https://ilan.memurlar.net/ilan/66164/konya-sehir-hizmetleri-194-isci-alacak.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Mühendislik alanı dışındaki unvan (temizlik/şoför/işçi vb.)."
+      },
+      "shortId": "70b1d065d9",
+      "createdAt": "2026-12-07T15:00:39.872Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_istanbul-bilisim-ve-akilli-kent-teknolojileri-2-isci-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "İstanbul Bilişim ve Akıllı Kent Teknolojileri 2 İşçi Alacak",
+      "link": "https://ilan.memurlar.net/ilan/65311/istanbul-bilisim-ve-akilli-kent-teknolojileri-2-isci-alacak.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Mühendislik alanı dışındaki unvan (temizlik/şoför/işçi vb.)."
+      },
+      "shortId": "4cd076f118",
+      "createdAt": "2026-12-07T15:00:39.878Z",
+      "notifiedTelegram": false,
       "notifiedChatIds": []
     }
   ],
