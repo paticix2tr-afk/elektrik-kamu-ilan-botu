@@ -33,7 +33,7 @@ module.exports = {
     '4629',
   ],
 
-  // Genel Mühendislik ve Uzmanlık Filtresi
+  // Genel Mühendislik ve Uzmanlık Filtresi (Büyük alımların kaçmaması için)
   broadKeywords: [
     'mühendis',
     'uzman yardımcısı',
@@ -44,7 +44,13 @@ module.exports = {
     'çözümleyici',
     'ar-ge',
     'bilişim',
-    'kalkınma ajansı'
+    'bilişim personeli',
+    'kalkınma ajansı',
+    'sözleşmeli personel',
+    'kamu personeli',
+    'personel alım',
+    'merkez ve taşra',
+    '4/b'
   ],
 
   // Hariç tutulacak kelimeler
