@@ -118,11 +118,11 @@ async function scrapeResmiGazete(daysToCheck = 10) {
             continue;
           }
 
-          // Elektrik / Elektronik / Mühendislik veya genel mühendislik adayı mı?
-          const hasEngineeringKeywords = /(elektrik|elektronik|haberleşme|mühendis|uzman yardımcısı|bilişim|araştırma görevlisi)/.test(textLower);
+          // Elektrik / Elektronik / Mühendislik veya 4001 / Tüm Lisans adayı mı?
+          const hasTargetKeywords = /(elektrik|elektronik|haberleşme|mühendis|uzman yardımcısı|bilişim|araştırma görevlisi|4001|tüm lisans|herhangi bir lisans|genel lisans|zabıt|k[aâ]tip|büro personeli|yurt yönetim|muhafaza memuru|pomem)/.test(textLower);
 
-          if (!hasEngineeringKeywords) {
-            // Sağlık, tıp, hukuk gibi tamamen alakasız kadroları kaydet ve yapay zekayı yorma
+          if (!hasTargetKeywords) {
+            // Sağlık, tıp, ilahiyat gibi tamamen alakasız kadroları kaydet ve yapay zekayı yorma
             storage.addOrUpdateIlan({
               id,
               source: 'T.C. Resmî Gazete',
@@ -130,7 +130,7 @@ async function scrapeResmiGazete(daysToCheck = 10) {
               link: item.url,
               date: displayDate,
               isSuitable: false,
-              aiResult: { uygunMu: false, uygunlukNedeni: 'İlan içeriğinde elektrik veya mühendislik kadrosu bulunmamaktadır.' }
+              aiResult: { uygunMu: false, uygunlukNedeni: 'İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır.' }
             });
             continue;
           }
