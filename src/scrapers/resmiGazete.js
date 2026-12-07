@@ -20,7 +20,7 @@ function formatDate(d) {
 /**
  * Son N günün tarih dizisini döndürür
  */
-function getRecentDates(days = 3) {
+function getRecentDates(days = 10) {
   const dates = [];
   const now = new Date();
   for (let i = 0; i < days; i++) {
@@ -39,7 +39,7 @@ function getRecentDates(days = 3) {
 /**
  * Resmî Gazete 'Çeşitli İlanlar' sayfasından personel ilanlarını toplar
  */
-async function scrapeResmiGazete(daysToCheck = 3) {
+async function scrapeResmiGazete(daysToCheck = 10) {
   console.log(`🔍 [Resmî Gazete] Son ${daysToCheck} günün ilanları taranıyor...`);
   const jobs = [];
   const dates = getRecentDates(daysToCheck);
