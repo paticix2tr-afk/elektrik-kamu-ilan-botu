@@ -55,11 +55,12 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+          git config pull.rebase false
           git add ilanlar.json ozet_rapor.md rapor.html
           if git diff --staged --quiet; then
             echo "Herhangi bir değişiklik tespit edilmedi."
           else
             git commit -m "Automated: Güncel kamu ilanları veritabanı ve raporları güncellendi [skip ci]" || true
-            git pull --no-edit -s recursive -X ours origin main || git pull origin main --rebase || true
+            git pull origin main --strategy-option=ours --no-edit || true
             git push origin main || echo "Push tamamlandı veya uzak sunucu zaten güncel"
           fi
