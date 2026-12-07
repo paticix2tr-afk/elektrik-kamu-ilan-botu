@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-07T19:41:00.799Z",
+  "lastRun": "2026-12-07T19:41:11.100Z",
   "subscribers": [
     "5204394626"
   ],
@@ -6666,6 +6666,38 @@
         "5204394626"
       ],
       "notifiedAt": "2026-12-07T19:41:01.587Z"
+    },
+    {
+      "id": "memurlar_kisisel-verileri-koruma-kurumu-naklen-uzman-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Kişisel Verileri Koruma Kurumu Naklen Uzman Alacak",
+      "link": "https://ilan.memurlar.net/ilan/41854/kisisel-verileri-koruma-kurumu-naklen-uzman-alacak.html",
+      "date": "İlan detayında",
+      "content": "Kişisel Verileri Koruma Kurumu Naklen Uzman Alacak\n\nKişisel Verileri Koruma Kurumu Naklen Uzman Alacak Kişisel verileri koruma kurumu naklen uzman alacak. Başvurular 30 Nisan'a kadar alınacak. İlan Giriş : 21 Nisan 2018 00:05, Son Güncelleme : 24 Nisan 2018 17:46 Yazdır Yorumlar (1) Abone Ol Kişisel verileri koruma kurumu naklen uzman alacak. Başvurular 30 Nisan'a kadar alınacak. Naklen Kişisel Verileri Koruma Uzmanı Alımı İlanı 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun Geçici 2'nci maddesinde, \"GEÇİCİ MADDE 2- (1) En az dört yıllık lisans öğrenimi veren siyasal bilgiler, iktisadi ve idari bilimler, iktisat, hukuk ve işletme fakültelerinden, mühendislik fakültelerinin elektronik, elektrik-elektronik, elektronik ve haberleşme, bilgisayar, bilişim sistemleri mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen yurt içi ve yurt dışındaki yükseköğrenim kurumlarından mezun olanlardan; mesleğe özel yarışma sınavı ile girilen ve belirli süreli meslek içi eğitimden ve özel bir yeterlik sınavından sonra 657 sayılı Kanunun 36 ncı maddesinin \"Ortak Hükümler\" başlıklı bölümünün (A) fıkrasının (11) numaralı bendinde belirtilen unvanlara ilişkin kurumların merkez teşkilatlarına ait kadrolara atanmış ve bu kadrolarda aylıksız izin süreleri hariç en az iki yıl bulunmuş olanlar ile öğretim üyesi kadrolarında bulunanlar, Yabancı Dil Bilgisi Seviye Tespit Sınavından en az yetmiş puan almış olmak ve atama tarihi itibarıyla kırk yaşından gün almamış olmak kaydıyla, bu maddenin yürürlüğe girdiği tarihten itibaren bir yıl içinde Kişisel Verileri Koruma Uzmanı olarak atanabilirler. Bu şekilde atanacakların sayısı on beşi geçemez.\" hükmü yer almaktadır. Bu doğrultuda, anılan maddede belirtilen şartları haiz olanlar arasından Kurumumuza naklen Kişisel Verileri Koruma Uzmanı alınacaktır.Anılan hüküm kapsamında; Kişisel Verileri Koruma Kurumu'na naklen atanmak üzere başvuruda bulunmak isteyenlerin aşağıda istenen belgelerle birlikte 30/04/2018 tarihi mesai saati bitimine (17:30) kadar Kurumumuza başvurmaları gerekmektedir. (Posta ile yapılan başvurularda, postada yaşanan gecikmeler dikkate alınmayacaktır.) İSTENEN BELGELER 1. Özgeçmiş (İstenilen formatta hazırlanarak imzalı bir şekilde gönderilecektir). 2. Nüfus Cüzdanı / T.C.Kimlik Kartı fotokopisi. 3. Diploma fotokopisi (Üniversite / Yüksek Lisans / Doktora).4. Yabancı Dil Sınav sonuç belgesi (Son 5 yıl içerisinde alınmış olmak). 5. Kurumundan alınacak hizmet belgesi. 6. Dilekçe. document.addEventListener('DOMContentLoaded', function () { var news = Erciyes.DownloadJSON(\"https://data.memurlar.net/v5/job/stats.json.aspx?id=41854&update=true\"); }, false);",
+      "kurumAdi": "Kişisel Verileri Koruma Kurumu",
+      "aiResult": {
+        "uygunMu": true,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan metninde mühendislik fakültelerinin elektronik, elektrik-elektronik, elektronik ve haberleşme mühendisliği bölümlerinden mezun olanların Kişisel Verileri Koruma Uzmanı kadrosuna başvurabileceği belirtilmiştir.",
+        "kurumAdi": "Kişisel Verileri Koruma Kurumu",
+        "pozisyonAdi": "Kişisel Verileri Koruma Uzmanı",
+        "kontenjan": "15",
+        "kpssSarti": "Belirtilmemiş",
+        "yasSiniri": "Atama tarihi itibarıyla kırk yaşından gün almamış olmak",
+        "yabanciDil": "Yabancı Dil Bilgisi Seviye Tespit Sınavından en az yetmiş puan",
+        "tecrubeVeSertifika": "657 sayılı Kanunun 36 ncı maddesinin (A) fıkrasının (11) numaralı bendinde belirtilen unvanlara ilişkin kurumların merkez teşkilatlarına ait kadrolara atanmış ve bu kadrolarda aylıksız izin süreleri hariç en az iki yıl bulunmuş olmak",
+        "basvuruTarihleri": "30 Nisan 2018 tarihine kadar",
+        "basvuruYeri": "Kişisel Verileri Koruma Kurumu",
+        "onemliNotlar": "Naklen alım ilanıdır, özel yarışma sınavı ile girilen kadrolarda en az 2 yıl çalışma şartı aranmaktadır."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "e5fc5b87a1",
+      "createdAt": "2026-12-07T19:41:11.100Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "notifiedAt": "2026-12-07T19:41:11.969Z"
     }
   ],
   "reminders": [
@@ -6711,7 +6743,9 @@
     "memurlar_icisleri-bakanligi-1-170-sozlesmeli-personel-alacak",
     "f7689e62f6",
     "memurlar_savunma-sanayii-baskanligi-26-sozlesmeli-personel-alacak",
-    "6ff1fcdebf"
+    "6ff1fcdebf",
+    "memurlar_kisisel-verileri-koruma-kurumu-naklen-uzman-alacak",
+    "e5fc5b87a1"
   ],
   "notifiedJobs": [
     {
@@ -6833,6 +6867,14 @@
       "id": "memurlar_savunma-sanayii-baskanligi-26-sozlesmeli-personel-alacak",
       "shortId": "6ff1fcdebf",
       "sentAt": "2026-12-07T19:41:01.587Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "memurlar_kisisel-verileri-koruma-kurumu-naklen-uzman-alacak",
+      "shortId": "e5fc5b87a1",
+      "sentAt": "2026-12-07T19:41:11.969Z",
       "recipients": [
         "5204394626"
       ]
