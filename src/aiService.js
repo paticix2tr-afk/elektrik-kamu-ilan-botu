@@ -77,6 +77,7 @@ HEDEF ADAY PROFİLLERİ:
      * Bakanlıklar/Üniversiteler/Kurumlar (4/B Sözleşmeli): Büro Personeli (Herhangi bir lisans mezunu şartı arananlar)
      * Gençlik ve Spor Bakanlığı (GSB): Yurt Yönetim Personeli (Lisans)
      * Ticaret Bakanlığı: Muayene Memuru (Lisans), Gümrük Muhafaza Memuru (Lisans)
+     * Belediyeler ve İdareler: Zabıta Memuru (Lisans - 4001), İtfaiye Eri (Lisans - 4001)
      * İçişleri Bakanlığı / EGM: POMEM (Polis Meslek Eğitim Merkezleri - Lisans), Büro Personeli
      * MSB / TSK / Jandarma: Sözleşmeli Subay / Astsubay (Lisans)
      * Çeşitli Kurumlar: VHKİ (Veri Hazırlama ve Kontrol İşletmeni - Lisans), Santral Memuru, Ambar Memuru, Genel İdare Memuru (Lisans)
@@ -93,7 +94,8 @@ ${(ilanContent || '').slice(0, 50000)}
 
 KESİN UYGUNLUK KURALLARI:
 1. UYGUN DEĞİL (uygunMu: false):
-   - Önlisans (2 yıllık MYO, 3001 vb.) veya Ortaöğretim (Lise, 2001 vb.) düzeyindeki kadrolar KESİNLİKLE UYGUN DEĞİLDİR (Örneğin sadece lise mezunu zabıt katibi veya sadece önlisans büro personeli).
+   - TARİH VE SÜRE KONTROLÜ (ÇOK ÖNEMLİ): Bugünün yılı 2026'dır. Eğer ilanın son başvuru tarihi geçmişse veya ilan 2026 yılından önceki eski bir tarihe aitse (örneğin 2018, 2020, 2021, 2024 vb.), KESİNLİKLE uygunMu: false olmalı ve uygunlukNedeni olarak 'İlanın başvuru süresi geçmiş (eski tarihli arşiv ilanı).' yazılmalıdır. (Örnek: Mevlana Kalkınma Ajansı 2021 ilanı gibi eski arşiv ilanları asla uygun olamaz).
+   - Önlisans (2 yıllık MYO, 3001 vb.) veya Ortaöğretim (Lise, 2001 vb.) düzeyindeki kadrolar KESİNLİKLE UYGUN DEĞİLDİR (Örneğin sadece lise mezunu zabıta memuru veya sadece lise zabıt katibi).
    - Temizlik, güvenlik görevlisi, aşçı, şoför, garson, hasta bakıcı, bahçıvan, beden işçisi, boyacı, sıvacı gibi bedeni işçilik/hizmetli kadroları KESİNLİKLE UYGUN DEĞİLDİR.
    - Başka spesifik lisans bölümlerine özel olup EEM mezunlarının BAŞVURAMAYACAĞI kadrolar (Örn: SADECE Hukuk, SADECE İktisat/İşletme, SADECE Tıp/Hemşirelik, SADECE Makine/İnşaat/Ziraat Mühendisliği vb.) KESİNLİKLE UYGUN DEĞİLDİR.
 2. UYGUN (uygunMu: true):
@@ -243,8 +245,8 @@ function analyzeWithHeuristics(ilanTitle, ilanContent, explicitKurum = '') {
 
   // 2. Tüm Lisans Mezunları / 4001 İfadeleri
   const has4001Explicit = /(4001\b|herhangi bir lisans|tüm lisans mezun|fakültelerin herhangi bir lisans|dört yıllık yükseköğretim|4 yıllık lisans program)/i.test(fullText);
-  const hasKatipOrBuroLisans = /(zabıt k[aâ]tip|icra k[aâ]tip|yurt yönetim personeli|muhafaza memuru|pomem|büro personeli)/i.test(fullText) &&
-                               /(lisans|fakülte|kpssp3|4 yıllık)/i.test(fullText);
+  const hasKatipOrBuroLisans = /(zabıt k[aâ]tip|icra k[aâ]tip|yurt yönetim personeli|muhafaza memuru|pomem|büro personeli|zabıta memuru|itfaiye eri|zabıta|itfaiye)/i.test(fullText) &&
+                               /(lisans|fakülte|kpssp3|4 yıllık|4001)/i.test(fullText);
 
   // 3. Önlisans / Tekniker / Teknisyen / İşçi tespiti
   const isTechnicianOrAssociate = /(tekniker|teknisyen|önlisans|ön lisans|meslek yüksekokul|3373|9043|2001|2061)/i.test(fullText);
@@ -298,6 +300,10 @@ function analyzeWithHeuristics(ilanTitle, ilanContent, explicitKurum = '') {
       pozisyonAdi = 'Büro Personeli (Lisans - 4001)';
     } else if (/pomem|polis/i.test(fullText)) {
       pozisyonAdi = 'POMEM Polis Memuru (Lisans - 4001)';
+    } else if (/zabıta/i.test(fullText)) {
+      pozisyonAdi = 'Zabıta Memuru (Lisans - 4001)';
+    } else if (/itfaiye/i.test(fullText)) {
+      pozisyonAdi = 'İtfaiye Eri (Lisans - 4001)';
     } else {
       pozisyonAdi = 'Memur / Büro Personeli (Tüm Lisans - 4001)';
     }
@@ -422,11 +428,25 @@ async function evaluateJob(ilanTitle, ilanContent, source, explicitKurum = '') {
     const fullCheckText = `${result.uygunlukNedeni || ''} ${result.pozisyonAdi || ''}`.toLowerCase();
     if (/(elektrik|elektronik|mühendis|bilişim|çözümleyici|programcı)/i.test(fullCheckText)) {
       result.kadroTuru = 'EEM';
-    } else if (/(4001|tüm lisans|herhangi bir lisans|katip|kâtibi|büro personeli|yurt yönetim|muhafaza)/i.test(fullCheckText)) {
+    } else if (/(4001|tüm lisans|herhangi bir lisans|katip|kâtibi|büro personeli|yurt yönetim|muhafaza|zabıta|itfaiye)/i.test(fullCheckText)) {
       result.kadroTuru = 'TUM_LISANS_4001';
     } else {
       result.kadroTuru = 'EEM';
     }
+  }
+
+  // 7. Kesin Tarih ve Süre Doğrulaması (Eski tarihli arşiv ilanlarının kesin elenmesi)
+  const fullDateSource = `${result.basvuruTarihleri || ''} ${ilanTitle || ''} ${ilanContent ? ilanContent.slice(0, 1500) : ''}`;
+  const storage = require('./storage');
+  const dates = storage.extractDates(fullDateSource);
+  const turkeyDateStr = storage.getTurkeyDateStr ? storage.getTurkeyDateStr() : new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Istanbul' });
+
+  const hasOldYears = /(201[0-9]|202[0-5])/.test(fullDateSource);
+  const hasCurrentOrFutureYears = /(202[6-9]|203[0-9])/.test(fullDateSource);
+
+  if ((dates.endDate && dates.endDate < turkeyDateStr) || (hasOldYears && !hasCurrentOrFutureYears)) {
+    result.uygunMu = false;
+    result.uygunlukNedeni = 'İlanın son başvuru tarihi geçmiş veya eski tarihli arşiv ilanıdır.';
   }
 
   // 7. Lisans Güvenlik Filtresi (Tekniker/Önlisans kesin eleme garantisi)
