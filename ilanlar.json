@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-07T08:52:20.046Z",
+  "lastRun": "2026-12-07T09:01:15.939Z",
   "subscribers": [
     "5204394626"
   ],
@@ -6344,6 +6344,34 @@
       "notifiedTelegram": false,
       "shortId": "53adcbe5b4",
       "createdAt": "2026-12-07T08:52:19.642Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "kk_7022fcd3-a485-44ee-ab68-bb56896925a1",
+      "source": "Kariyer Kapısı (cbiko.gov.tr)",
+      "title": "ANKARA KALKINMA AJANSI - Personel Alımı",
+      "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=7022fcd3-a485-44ee-ab68-bb56896925a1",
+      "date": "Fri, 25 Dec 2026 08:00:00 +0300",
+      "content": "ANKARA KALKINMA AJANSI - Personel Alımı\n\nAçıklama: ANKARA KALKINMA AJANSI - Personel Alımı\n\nBaşvuru Bağlantısı: https://kariyerkapisi.gov.tr/IlanDetay?i=7022fcd3-a485-44ee-ab68-bb56896925a1",
+      "kurumAdi": "Ankara Kalkınma Ajansı",
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Kalkınma ajansları personel alım ilanları genellikle İktisat, İşletme, Kamu Yönetimi, Uluslararası İlişkiler, Mühendislik vb. çeşitli lisans bölümlerinden uzman yardımcısı alabilmektedir; ancak bu ilan metninde detaylı branş ve mezuniyet şartları belirtilmediği veya EEM mezunlarına yönelik spesifik bir kadro doğrulanmadığı için uygunluk tespit edilememiştir.",
+        "kurumAdi": "Ankara Kalkınma Ajansı",
+        "pozisyonAdi": "Personel Alımı",
+        "kontenjan": "Belirtilmemiş",
+        "kpssSarti": "Belirtilmemiş",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Belirtilmemiş",
+        "tecrubeVeSertifika": "Belirtilmemiş",
+        "basvuruTarihleri": "Belirtilmemiş",
+        "basvuruYeri": "https://kariyerkapisi.gov.tr/IlanDetay?i=7022fcd3-a485-44ee-ab68-bb56896925a1",
+        "onemliNotlar": "Detaylı bilgi için Kariyer Kapısı üzerindeki ilan metninin incelenmesi gerekmektedir."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "e7b3eb5f6a",
+      "createdAt": "2026-12-07T09:01:15.533Z",
       "notifiedChatIds": []
     }
   ],
