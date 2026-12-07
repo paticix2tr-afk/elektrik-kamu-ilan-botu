@@ -39,7 +39,7 @@ async function runBot() {
   }
 
   if (!sourceFilter || sourceFilter === 'resmigazete') {
-    const rg = await scrapeResmiGazete(3);
+    const rg = await scrapeResmiGazete(10);
     rawJobs.push(...rg);
   }
 
