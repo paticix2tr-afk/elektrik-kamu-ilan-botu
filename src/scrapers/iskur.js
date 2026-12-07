@@ -102,10 +102,10 @@ async function scrapeIskur() {
           const lowerTitle = toTrLower(title);
           const lowerContent = toTrLower(fullContent);
 
-          const hasEngineering = /(mühendis|elektrik|elektronik|haberleşme|teknik|bilişim|programcı|çözümleyici|ar-ge|uzman yardımcısı|kontrolör)/.test(lowerTitle) ||
-                                 /(elektrik|elektronik|haberleşme|mühendisliği|mühendis)/.test(lowerContent);
+          const hasEngineeringOr4001 = /(mühendis|elektrik|elektronik|haberleşme|teknik|bilişim|programcı|çözümleyici|ar-ge|uzman yardımcısı|kontrolör|4001|tüm lisans|herhangi bir lisans|genel lisans|zabıt|k[aâ]tip|büro personeli|yurt yönetim|muhafaza memuru|pomem)/.test(lowerTitle) ||
+                                       /(elektrik|elektronik|haberleşme|mühendisliği|mühendis|4001|tüm lisans|herhangi bir lisans)/.test(lowerContent);
 
-          if (!hasEngineering) {
+          if (!hasEngineeringOr4001) {
             storage.addOrUpdateIlan({
               id: id,
               source: 'İŞKUR Kamu',
@@ -114,7 +114,7 @@ async function scrapeIskur() {
               link: link,
               date: dateText,
               isSuitable: false,
-              aiResult: { uygunMu: false, uygunlukNedeni: 'İlan başlığında elektrik veya mühendislik unvanı yer almamaktadır.', kurumAdi: kurumAdi }
+              aiResult: { uygunMu: false, uygunlukNedeni: 'İlan başlığında EEM veya Tüm Lisans (4001) unvanı yer almamaktadır.', kurumAdi: kurumAdi }
             });
             return;
           }
