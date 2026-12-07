@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-07T07:01:19.441Z",
+  "lastRun": "2026-12-07T08:52:20.046Z",
   "subscribers": [
     "5204394626"
   ],
@@ -6136,6 +6136,214 @@
       "notifiedTelegram": false,
       "shortId": "380bafef17",
       "createdAt": "2026-12-07T07:01:19.034Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_27aeb56c058f",
+      "source": "İŞKUR Kamu",
+      "kurumAdi": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü",
+      "title": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü Sözleşmeli Personel Alım İlanı 13.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/jf2etkix/doğa-koruma-ve-milli-parklar-genel-mueduerlueğue-soezleşmeli-personel-alım-ilanı-13122026.pdf",
+      "date": "13.12.2026 23:55",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında elektrik veya mühendislik unvanı yer almamaktadır.",
+        "kurumAdi": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü"
+      },
+      "shortId": "3a7d012f5a",
+      "createdAt": "2026-12-07T08:51:43.907Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_ecf507fe7efa",
+      "source": "İŞKUR Kamu",
+      "kurumAdi": "Karayolları Genel Müdürlüğü Müfettiş Yardımcılığı",
+      "title": "Karayolları Genel Müdürlüğü Müfettiş Yardımcılığı Sınav İlanı 18.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/pg4nbkwf/karayolları-genel-mueduerlueğue-muefettiş-yardımcılığı-sınav-ilanı-18122026.pdf",
+      "date": "18.12.2026 23:55",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında elektrik veya mühendislik unvanı yer almamaktadır.",
+        "kurumAdi": "Karayolları Genel Müdürlüğü Müfettiş Yardımcılığı"
+      },
+      "shortId": "445f6e67fb",
+      "createdAt": "2026-12-07T08:51:43.915Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_43f1ef08cd08",
+      "source": "İŞKUR Kamu",
+      "kurumAdi": "Tarım ve Orman Bakanlığı Tarım ve Orman Uzman Yardımcılığı",
+      "title": "Tarım ve Orman Bakanlığı Tarım ve Orman Uzman Yardımcılığı Sınav İlanı  31.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/s23lea3x/tarım-ve-orman-bakanlığı-tarım-ve-orman-uzman-yardımcılığı-sınav-ilanı-31122026.pdf",
+      "date": "31.12.2026 23:55",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında elektrik veya mühendislik unvanı yer almamaktadır.",
+        "kurumAdi": "Tarım ve Orman Bakanlığı Tarım ve Orman Uzman Yardımcılığı"
+      },
+      "shortId": "83d984375d",
+      "createdAt": "2026-12-07T08:51:43.925Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_c4808f1aab57",
+      "source": "İŞKUR Kamu",
+      "kurumAdi": "Ankara Kalkınma Ajansı",
+      "title": "Ankara Kalkınma Ajansı Personel Alım İlanı 11.01.2027",
+      "link": "https://www.iskur.gov.tr/medya/s0zhpsfw/ankara-kalkınma-ajansı-personel-alım-ilanı-11012027.pdf",
+      "date": "11.01.2027 18:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında elektrik veya mühendislik unvanı yer almamaktadır.",
+        "kurumAdi": "Ankara Kalkınma Ajansı"
+      },
+      "shortId": "545828d247",
+      "createdAt": "2026-12-07T08:51:43.930Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_cb6c793e158a",
+      "source": "İŞKUR Kamu",
+      "kurumAdi": "Bolu Gerede Belediyesi Zabıta",
+      "title": "Bolu Gerede Belediyesi Zabıta Memuru Alım İlanı 08.01.2027",
+      "link": "https://www.iskur.gov.tr/medya/4iki3qfl/bolu-gerede-belediyesi-zabıta-memuru-alım-ilanı-08012027.pdf",
+      "date": "08.01.2027 17:30",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında elektrik veya mühendislik unvanı yer almamaktadır.",
+        "kurumAdi": "Bolu Gerede Belediyesi Zabıta"
+      },
+      "shortId": "91483a1b65",
+      "createdAt": "2026-12-07T08:51:49.157Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2316219",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA REKTÖRLÜĞÜ",
+      "title": "T.C. İstanbul Üniversitesi Cerrahpaşa Rektörlüğü Sözleşmeli Personel Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2316219/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-t-c-istanbul-universitesi-cerrahpasa-rektorlugu-sozlesmeli-personel-alim-ilani",
+      "date": "05.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde elektrik veya mühendislik kadrosu yer almamaktadır.",
+        "kurumAdi": "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA REKTÖRLÜĞÜ"
+      },
+      "shortId": "15bf87115b",
+      "createdAt": "2026-12-07T08:52:18.485Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2316216",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "YEDİTEPE ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Yeditepe Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2316216/kamu-akademik-personel-akademik-personel-alimlari-yeditepe universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
+      "date": "07.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde elektrik veya mühendislik kadrosu yer almamaktadır.",
+        "kurumAdi": "YEDİTEPE ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "aa82efa345",
+      "createdAt": "2026-12-07T08:52:18.490Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2316209",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "YEDİTEPE ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Yeditepe Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2316209/kamu-akademik-personel-akademik-personel-alimlari-yeditepe universitesi rektorlugunden-ogretim-elemani-alim-ilani",
+      "date": "07.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde elektrik veya mühendislik kadrosu yer almamaktadır.",
+        "kurumAdi": "YEDİTEPE ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "7ba89d7f90",
+      "createdAt": "2026-12-07T08:52:18.496Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2316208",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "KAPADOKYA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Kapadokya Üniversitesi Rektörlüğü Araştırma Görevlisi Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2316208/kamu-akademik-personel-akademik-personel-alimlari-kapadokya-universitesi-rektorlugu-arastirma-gorevlisi-alim-ilani",
+      "date": "07.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde elektrik veya mühendislik kadrosu yer almamaktadır.",
+        "kurumAdi": "KAPADOKYA ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "aa61a2c422",
+      "createdAt": "2026-12-07T08:52:18.503Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2316203",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "AKDENİZ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Akdeniz Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2316203/kamu-akademik-personel-akademik-personel-alimlari-akdeniz-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+      "date": "07.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde elektrik veya mühendislik kadrosu yer almamaktadır.",
+        "kurumAdi": "AKDENİZ ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "bd7f23665b",
+      "createdAt": "2026-12-07T08:52:18.510Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "kk_6d916fc5-05d8-4480-b0ba-fde8bce2c571",
+      "source": "Kariyer Kapısı (cbiko.gov.tr)",
+      "title": "KÜLTÜR VE TURİZM BAKANLIĞI - 20 KÜLTÜR VE TURİZM UZMAN YARDIMCILIĞI YARIŞMA SINAV DUYURUSU",
+      "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=6d916fc5-05d8-4480-b0ba-fde8bce2c571",
+      "date": "Wed, 09 Dec 2026 00:00:00 +0300",
+      "content": "KÜLTÜR VE TURİZM BAKANLIĞI - 20 KÜLTÜR VE TURİZM UZMAN YARDIMCILIĞI YARIŞMA SINAV DUYURUSU\n\nAçıklama: KÜLTÜR VE TURİZM BAKANLIĞI - 20 KÜLTÜR VE TURİZM UZMAN YARDIMCILIĞI YARIŞMA SINAV DUYURUSU\n\nBaşvuru Bağlantısı: https://kariyerkapisi.gov.tr/IlanDetay?i=6d916fc5-05d8-4480-b0ba-fde8bce2c571",
+      "kurumAdi": "Kültür ve Turizm Bakanlığı",
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan Kültür ve Turizm Uzman Yardımcılığı kadrosu için olup, alım yapılacak alanlar arasında Elektrik-Elektronik Mühendisliği veya ilgili mühendislik dalları yer almamaktadır. İlan genel idari veya sosyal bilimler alanlarından mezun adaylara yöneliktir.",
+        "kurumAdi": "Kültür ve Turizm Bakanlığı",
+        "pozisyonAdi": "Kültür ve Turizm Uzman Yardımcısı",
+        "kontenjan": "20",
+        "kpssSarti": "Belirtilmemiş",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Belirtilmemiş",
+        "tecrubeVeSertifika": "Belirtilmemiş",
+        "basvuruTarihleri": "Belirtilmemiş",
+        "basvuruYeri": "https://kariyerkapisi.gov.tr/IlanDetay?i=6d916fc5-05d8-4480-b0ba-fde8bce2c571",
+        "onemliNotlar": "EEM lisans mezunları bu ilana başvuru yapamamaktadır."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "53adcbe5b4",
+      "createdAt": "2026-12-07T08:52:19.642Z",
       "notifiedChatIds": []
     }
   ],
