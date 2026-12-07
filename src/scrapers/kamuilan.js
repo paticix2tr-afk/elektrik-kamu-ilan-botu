@@ -39,7 +39,7 @@ async function scrapeKamuilan() {
       const title = $(el).text().replace(/\s+/g, ' ').trim();
 
       if (rawHref && title) {
-        const fullUrl = new URL(rawHref, 'https://kamuilan.sbb.gov.tr/').href;
+        const fullUrl = rawHref.startsWith('http') ? rawHref : 'https://kamuilan.sbb.gov.tr/' + rawHref.replace(/^\//, '');
         if (!candidates.some(c => c.url === fullUrl)) {
           candidates.push({ url: fullUrl, title });
         }
@@ -82,10 +82,12 @@ async function scrapeKamuilan() {
       try {
         const pdfRes = await fetch(item.url, {
           headers: {
-            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',
+            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
             'Referer': 'https://kamuilan.sbb.gov.tr/',
-            'Cookie': sessionCookie
-          }
+            'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,application/pdf,*/*;q=0.8',
+            'Accept-Language': 'tr-TR,tr;q=0.9'
+          },
+          signal: AbortSignal.timeout(10000)
         });
 
         if (pdfRes.ok) {
