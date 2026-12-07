@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-07T05:00:59.213Z",
+  "lastRun": "2026-12-07T07:01:08.261Z",
   "subscribers": [
     "5204394626"
   ],
@@ -5868,6 +5868,163 @@
       "shortId": "d918df22cb",
       "createdAt": "2026-12-07T01:01:16.406Z",
       "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2316170",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "MUCUR BELEDİYE BAŞKANLIĞI",
+      "title": "Düzeltme İlanı (Mucur Belediye Başkanlığı)",
+      "link": "https://www.ilan.gov.tr/ilan/2316170/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-duzeltme-ilani-mucur-belediye-baskanligi-",
+      "date": "05.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde elektrik veya mühendislik kadrosu yer almamaktadır.",
+        "kurumAdi": "MUCUR BELEDİYE BAŞKANLIĞI"
+      },
+      "shortId": "f94e61e40d",
+      "createdAt": "2026-12-07T07:01:05.713Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2316169",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "İSTANBUL BEYKENT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "İstanbul Beykent Üniversitesi Rektörlüğü Araştırma Görevlisi Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2316169/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugu-arastirma-gorevlisi-alim-ilani",
+      "date": "06.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde elektrik veya mühendislik kadrosu yer almamaktadır.",
+        "kurumAdi": "İSTANBUL BEYKENT ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "1497010cab",
+      "createdAt": "2026-12-07T07:01:05.973Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2316165",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "İSTANBUL BEYKENT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "İstanbul Beykent Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2316165/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+      "date": "06.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde elektrik veya mühendislik kadrosu yer almamaktadır.",
+        "kurumAdi": "İSTANBUL BEYKENT ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "f19617fa73",
+      "createdAt": "2026-12-07T07:01:05.980Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2316160",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "GEREDE BELEDİYE BAŞKANLIĞI",
+      "title": "Gerede Belediye Başkanlığı Zabıta Memuru Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2316160/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gerede-belediye-baskanligi-zabita-memuru-alim-ilani",
+      "date": "05.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde elektrik veya mühendislik kadrosu yer almamaktadır.",
+        "kurumAdi": "GEREDE BELEDİYE BAŞKANLIĞI"
+      },
+      "shortId": "33eae41b7e",
+      "createdAt": "2026-12-07T07:01:06.139Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2316154",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "ADANA ALPARSLAN TÜRKEŞ BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2316154/kamu-akademik-personel-akademik-personel-alimlari-adana-alparslan-turkes-bilim-ve-teknoloji-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+      "date": "06.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde elektrik veya mühendislik kadrosu yer almamaktadır.",
+        "kurumAdi": "ADANA ALPARSLAN TÜRKEŞ BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "519675d71d",
+      "createdAt": "2026-12-07T07:01:06.407Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2316148",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "ANKARA KALKINMA AJANSI",
+      "title": "Ankara Kalkınma Ajansı Personel Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2316148/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ankara-kalkinma-ajansi-personel-alim-ilani",
+      "date": "05.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde elektrik veya mühendislik kadrosu yer almamaktadır.",
+        "kurumAdi": "ANKARA KALKINMA AJANSI"
+      },
+      "shortId": "8214ae043e",
+      "createdAt": "2026-12-07T07:01:06.571Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2316143",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ",
+      "title": "Karayolları Genel Müdürlüğünden Müfettiş Yardımcısı Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2316143/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-karayollari genel mudurlugunden-mufettis-yardimcisi-alim-ilani",
+      "date": "07.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde elektrik veya mühendislik kadrosu yer almamaktadır.",
+        "kurumAdi": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ"
+      },
+      "shortId": "264a5fbcfc",
+      "createdAt": "2026-12-07T07:01:06.831Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "kk_4799e236-0689-457d-bc93-4f3117dd773f",
+      "source": "Kariyer Kapısı (cbiko.gov.tr)",
+      "title": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ - MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAVI",
+      "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=4799e236-0689-457d-bc93-4f3117dd773f",
+      "date": "Mon, 07 Dec 2026 09:00:00 +0300",
+      "content": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ - MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAVI\n\nAçıklama: KARAYOLLARI GENEL MÜDÜRLÜĞÜ - MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAVI\n\nBaşvuru Bağlantısı: https://kariyerkapisi.gov.tr/IlanDetay?i=4799e236-0689-457d-bc93-4f3117dd773f",
+      "kurumAdi": "Karayolları Genel Müdürlüğü",
+      "aiResult": {
+        "uygunMu": true,
+        "uygunlukNedeni": "Karayolları Genel Müdürlüğü Müfettiş Yardımcılığı giriş sınavı, genel olarak mühendislik fakültelerinin ilgili bölümlerinden (Elektrik, Elektrik-Elektronik Mühendisliği dahil) mezun adayların başvurusuna açık olabilen kariyer meslek kadrolarındandır.",
+        "kurumAdi": "Karayolları Genel Müdürlüğü",
+        "pozisyonAdi": "Müfettiş Yardımcısı",
+        "kontenjan": "Belirtilmemiş",
+        "kpssSarti": "Belirtilmemiş",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Belirtilmemiş",
+        "tecrubeVeSertifika": "Belirtilmemiş",
+        "basvuruTarihleri": "Belirtilmemiş",
+        "basvuruYeri": "https://kariyerkapisi.gov.tr/IlanDetay?i=4799e236-0689-457d-bc93-4f3117dd773f",
+        "onemliNotlar": "Detaylı şartlar ve başvuru tarihleri için Kariyer Kapısı üzerindeki ilan metni incelenmelidir."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "1ac0a06588",
+      "createdAt": "2026-12-07T07:01:08.261Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "notifiedAt": "2026-12-07T07:01:09.162Z"
     }
   ],
   "reminders": [
@@ -5920,7 +6077,9 @@
     "kk_41353f9d-7dda-4b65-b2ba-de6bf8e72f54",
     "48fee8b3d6",
     "kk_9d784f37-317c-4daf-82c0-bbc483288d9f",
-    "3039cfd494"
+    "3039cfd494",
+    "kk_4799e236-0689-457d-bc93-4f3117dd773f",
+    "1ac0a06588"
   ],
   "notifiedJobs": [
     {
@@ -6010,6 +6169,14 @@
       "kurumAdi": "Sermaye Piyasası Kurulu Başkanlığı",
       "title": "SERMAYE PİYASASI KURULU BAŞKANLIĞI - YETİŞTİRİLMEK AMACIYLA 2027 YILINDA YURT DIŞINA GÖNDERİLECEK SPK PERSONELİ DUYURUSU",
       "sentAt": "2026-12-04T13:15:20.194Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "kk_4799e236-0689-457d-bc93-4f3117dd773f",
+      "shortId": "1ac0a06588",
+      "sentAt": "2026-12-07T07:01:09.161Z",
       "recipients": [
         "5204394626"
       ]
