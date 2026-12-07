@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-07T19:49:01.272Z",
+  "lastRun": "2026-12-07T20:07:04.553Z",
   "subscribers": [
     "5204394626"
   ],
@@ -8353,6 +8353,38 @@
       "shortId": "380bafef17",
       "createdAt": "2026-12-07T19:49:00.862Z",
       "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_sanliurfa-eyyubiye-belediyesi-9-zabita-memuru-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Şanlıurfa Eyyübiye Belediyesi 9 Zabıta Memuru Alacak",
+      "link": "https://ilan.memurlar.net/ilan/86838/sanliurfa-eyyubiye-belediyesi-9-zabita-memuru-alacak.html",
+      "date": "İlan detayında",
+      "content": "Şanlıurfa Eyyübiye Belediyesi 9 Zabıta Memuru Alacak\n\nAna sayfaKPSS-B İlanlarıAna sayfaMahalli İlanlar Şanlıurfa Eyyübiye Belediyesi 9 Zabıta Memuru Alacak Şanlıurfa Eyyübiye Belediyesi 9 Zabıta Memuru Alacak. Son başvuru tarihi 10 Aralık 2026 Kaynak : Yerel yönetimler İlan Giriş : 29 Ekim 2026 00:15, Son Güncelleme : 29 Ekim 2026 00:13 Yazdır Yorumlar (0) Abone Ol document.addEventListener('DOMContentLoaded', function () { var news = Erciyes.DownloadJSON(\"https://data.memurlar.net/v5/job/stats.json.aspx?id=86838&update=true\"); }, false);",
+      "kurumAdi": "Şanlıurfa Eyyübiye Belediyesi",
+      "aiResult": {
+        "uygunMu": true,
+        "kadroTuru": "TUM_LISANS_4001",
+        "uygunlukNedeni": "İlan, belediyelerin lisans mezunu adayların da başvurabildiği (4001 nitelik kodu kapsamında değerlendirilen) Zabıta Memuru alımını içermektedir.",
+        "kurumAdi": "Şanlıurfa Eyyübiye Belediyesi",
+        "pozisyonAdi": "Zabıta Memuru (Lisans)",
+        "kontenjan": "9",
+        "kpssSarti": "KPSSP3 puan şartı aranmaktadır",
+        "yasSiniri": "İlgili yönetmelik yaş şartları",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "Ehliyet ve boy/kilo şartları gibi zabıta yönetmeliğindeki özel şartlar",
+        "basvuruTarihleri": "Son başvuru tarihi 10 Aralık 2026",
+        "basvuruYeri": "Şanlıurfa Eyyübiye Belediyesi",
+        "onemliNotlar": "Zabıta memurluğu alımlarında boy ve kilo şartı ile mülakat sınavı bulunmaktadır."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "c50fac9ba1",
+      "createdAt": "2026-12-07T20:07:04.551Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "notifiedAt": "2026-12-07T20:07:05.385Z"
     }
   ],
   "reminders": [
@@ -8416,7 +8448,9 @@
     "rg_20261130_20261130_4_7_pdf",
     "3de73e6132",
     "rg_20261130_20261130_4_8_pdf",
-    "97d43bcc5b"
+    "97d43bcc5b",
+    "memurlar_sanliurfa-eyyubiye-belediyesi-9-zabita-memuru-alacak",
+    "c50fac9ba1"
   ],
   "notifiedJobs": [
     {
@@ -8610,6 +8644,14 @@
       "id": "rg_20261130_20261130_4_8_pdf",
       "shortId": "97d43bcc5b",
       "sentAt": "2026-12-07T19:47:02.362Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "memurlar_sanliurfa-eyyubiye-belediyesi-9-zabita-memuru-alacak",
+      "shortId": "c50fac9ba1",
+      "sentAt": "2026-12-07T20:07:05.385Z",
       "recipients": [
         "5204394626"
       ]
