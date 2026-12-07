@@ -6,6 +6,15 @@ on:
     - cron: '20 */2 * * *'
   # GitHub arayüzünden tek tıkla, Vercel cron ile veya Telegram botundan elle de çalıştırılabilir:
   workflow_dispatch:
+    inputs:
+      triggered_by_chat_id:
+        description: 'Telegram Chat ID to notify upon completion'
+        required: false
+        default: ''
+      trigger_source:
+        description: 'Trigger Source'
+        required: false
+        default: 'manual'
 
 permissions:
   contents: write
@@ -34,6 +43,8 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TRIGGERED_BY_CHAT_ID: ${{ github.event.inputs.triggered_by_chat_id }}
+          TRIGGER_SOURCE: ${{ github.event.inputs.trigger_source }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ secrets.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
           AI_PROVIDER: ${{ secrets.AI_PROVIDER || 'gemini' }}
