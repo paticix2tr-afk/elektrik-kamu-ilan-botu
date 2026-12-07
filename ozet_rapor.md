@@ -1,15 +1,13 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 07.12.2026 20:07:16  
-> **Taranan Toplam Aday İlan:** 3  
-> **Başvurulabilecek Uygun İlan:** 18  
+> **Son Güncelleme:** 07.12.2026 21:01:26  
+> **Taranan Toplam Aday İlan:** 1  
+> **Başvurulabilecek Uygun İlan:** 16  
 
 ## 📋 Hızlı Bakış Tablosu
 
 | Kurum | Pozisyon | Kontenjan | KPSS Şartı | Son Başvuru | Bağlantı |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Ankara Yıldırım Beyazıt Üniversitesi Rektörlüğü** | Sözleşmeli Bilişim Personeli (Sistem Uzmanı - 3 Katı) | 1 Kişi (Ankara) | KPSSP3 %70 + YDS %30 (KPSS ibraz etmeyenin puanı 70 kabul edilir) | 23.11.2026 - 07.12.2026 (Saat 13:00) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=a75fb51f-19e0-4d1e-95fe-1e52774310c2) |
-| **Gebze Teknik Üniversitesi** | Profesör (Elektronik Mühendisliği - Elektromanyetik Alanlar ve Mikrodalga Tekniği) | 1 | KPSS şartı aranmıyor (Akademik kadro) | Resmi Gazete yayım tarihinden itibaren 15 gün | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261207-4-5.pdf) |
 | **Mersin Üniversitesi Rektörlüğü** | Sözleşmeli Bilişim Personeli (Sistem Yöneticisi - 3 Katı) | 1 Kişi (Mersin) | KPSSP3 %70 + YDS %30 (KPSS ibraz etmeyenin puanı 70 kabul edilir) | 26.11.2026 - 10.12.2026 (Saat 23:59) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=6119f52b-afb3-478d-aeb0-23fda9009aa5) |
 | **Şanlıurfa Eyyübiye Belediyesi** | Zabıta Memuru (Lisans) | 9 | KPSSP3 puan şartı aranmaktadır | Son başvuru tarihi 10 Aralık 2026 | [İlana Git](https://ilan.memurlar.net/ilan/86838/sanliurfa-eyyubiye-belediyesi-9-zabita-memuru-alacak.html) |
 | **İÇİŞLERİ BAKANLIĞI** | Mühendis (Elektrik-Elektronik) & Programcı (Toplam 1.170 Personel) | Mühendis (EEM) ve Programcı Kadroları (Toplam 1.170 Personel) | KPSSP3 puan türünden en az 60 ve üzerinde puan almış olmak | 07 - 11 Aralık 2026 | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=667b7787-181b-4063-af99-0f8f07ba1293) |
@@ -31,43 +29,7 @@
 
 ## 🔍 Detaylı İlan ve Başvuru Şartları Analizi
 
-### 1. Ankara Yıldırım Beyazıt Üniversitesi Rektörlüğü
-
-- **Pozisyon:** Sözleşmeli Bilişim Personeli (Sistem Uzmanı - 3 Katı)
-- **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
-- **Kontenjan:** 1 Kişi (Ankara)
-- **KPSS Şartı:** KPSSP3 %70 + YDS %30 (KPSS ibraz etmeyenin puanı 70 kabul edilir)
-- **Yaş Sınırı:** 657 sayılı Kanunun 48/A maddesindeki genel şartlar
-- **Yabancı Dil:** YDS veya eşdeğeri (Belge ibraz etmeyenin puanı 0 sayılır)
-- **Özel Şartlar / Tecrübe:** 4 yıllık Bilgisayar, Elektrik, Elektronik, EEM mezunu olmak, en az 5 yıl mesleki tecrübe
-- **Başvuru Tarihleri:** 23.11.2026 - 07.12.2026 (Saat 13:00)
-- **Başvuru Yeri / Şekli:** Kariyer Kapısı Kamu İşe Alım (isealimkariyerkapisi.cbiko.gov.tr)
-- **Yapay Zeka Uygunluk Değerlendirmesi:** Bilgi İşlem Daire Başkanlığında tam zamanlı istihdam edilmek üzere 4 yıllık Elektrik/Elektronik Mühendisliği mezunlarının başvurabileceği Sistem Uzmanı kadrosudur.
-- **Önemli Notlar:** KPSS ve YDS puanına göre yapılacak sıralamada en yüksek puanlı ilk 10 aday sözlü sınava çağrılacaktır.
-
-👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://kariyerkapisi.gov.tr/IlanDetay?i=a75fb51f-19e0-4d1e-95fe-1e52774310c2)**
-
----
-
-### 2. Gebze Teknik Üniversitesi
-
-- **Pozisyon:** Profesör (Elektronik Mühendisliği - Elektromanyetik Alanlar ve Mikrodalga Tekniği)
-- **Kaynak:** T.C. Resmî Gazete
-- **Kontenjan:** 1
-- **KPSS Şartı:** KPSS şartı aranmıyor (Akademik kadro)
-- **Yaş Sınırı:** Belirtilmemiş
-- **Yabancı Dil:** İngilizce ders verebiliyor olmak
-- **Özel Şartlar / Tecrübe:** Elektrik-Elektronik Mühendisliği alanında doçent unvanına sahip olmak, elektromanyetik saçılma problemleri konusunda çalışmalar yapmış olmak, SCI-E dergilerde yayın yapmış olmak.
-- **Başvuru Tarihleri:** Resmi Gazete yayım tarihinden itibaren 15 gün
-- **Başvuru Yeri / Şekli:** GTÜ Personel Atama ve Yükseltme Sistemi (PAYS) / Personel Dairesi Başkanlığı
-- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanda Mühendislik Fakültesi Elektronik Mühendisliği Anabilim Dalı için Elektrik-Elektronik Mühendisliği alanında doçent unvanına sahip olmak şartıyla Profesör kadrosu açılmıştır.
-- **Önemli Notlar:** Başvurular PAYS üzerinden yapılmakta olup, başvuru dilekçesinin ıslak imzalı olarak ilgili birime ulaştırılması gerekmektedir.
-
-👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261207-4-5.pdf)**
-
----
-
-### 3. Mersin Üniversitesi Rektörlüğü
+### 1. Mersin Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Sözleşmeli Bilişim Personeli (Sistem Yöneticisi - 3 Katı)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
@@ -85,7 +47,7 @@
 
 ---
 
-### 4. Şanlıurfa Eyyübiye Belediyesi
+### 2. Şanlıurfa Eyyübiye Belediyesi
 
 - **Pozisyon:** Zabıta Memuru (Lisans)
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
@@ -103,7 +65,7 @@
 
 ---
 
-### 5. İÇİŞLERİ BAKANLIĞI
+### 3. İÇİŞLERİ BAKANLIĞI
 
 - **Pozisyon:** Mühendis (Elektrik-Elektronik) & Programcı (Toplam 1.170 Personel)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
@@ -121,7 +83,7 @@
 
 ---
 
-### 6. Gaziosmanpaşa Belediyesi
+### 4. Gaziosmanpaşa Belediyesi
 
 - **Pozisyon:** Zabıta Memuru (Lisans)
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
@@ -139,7 +101,7 @@
 
 ---
 
-### 7. Doğa Koruma ve Milli Parklar Genel Müdürlüğü
+### 5. Doğa Koruma ve Milli Parklar Genel Müdürlüğü
 
 - **Pozisyon:** Mühendis (Elektrik-Elektronik)
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
@@ -157,7 +119,7 @@
 
 ---
 
-### 8. Selçuk Üniversitesi
+### 6. Selçuk Üniversitesi
 
 - **Pozisyon:** Sözleşmeli Bilişim Personeli
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
@@ -175,7 +137,7 @@
 
 ---
 
-### 9. Türkiye Bilimler Akademisi Başkanlığı
+### 7. Türkiye Bilimler Akademisi Başkanlığı
 
 - **Pozisyon:** TÜBA Uzmanı (Lisans Mezunları / Fen ve Mühendislik Bilimleri)
 - **Kaynak:** T.C. Resmî Gazete
@@ -193,7 +155,7 @@
 
 ---
 
-### 10. Nuh Naci Yazgan Üniversitesi
+### 8. Nuh Naci Yazgan Üniversitesi
 
 - **Pozisyon:** Öğretim Görevlisi (Elektrik)
 - **Kaynak:** T.C. Resmî Gazete
@@ -211,7 +173,7 @@
 
 ---
 
-### 11. Türk-Alman Üniversitesi Rektörlüğü
+### 9. Türk-Alman Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Sözleşmeli Bilişim Personeli (Kıdemli Ağ ve Güvenlik Uzmanı, Kıdemli Yazılım Geliştirme Uzmanı, Yazılım Geliştirme Uzmanı, Sistem Uzmanı)
 - **Kaynak:** T.C. Resmî Gazete
@@ -229,7 +191,7 @@
 
 ---
 
-### 12. Burdur Mehmet Akif Ersoy Üniversitesi Rektörlüğü
+### 10. Burdur Mehmet Akif Ersoy Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Öğretim Görevlisi (Ders Vermekle Görevli)
 - **Kaynak:** T.C. Resmî Gazete
@@ -247,7 +209,7 @@
 
 ---
 
-### 13. Haliç Üniversitesi
+### 11. Haliç Üniversitesi
 
 - **Pozisyon:** Öğretim Görevlisi / Dr. Öğretim Üyesi (Mühendislik alanları)
 - **Kaynak:** T.C. Resmî Gazete
@@ -265,7 +227,7 @@
 
 ---
 
-### 14. Yalova Üniversitesi Rektörlüğü
+### 12. Yalova Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Araştırma Görevlisi (Elektrik-Elektronik Mühendisliği)
 - **Kaynak:** T.C. Resmî Gazete
@@ -283,7 +245,7 @@
 
 ---
 
-### 15. Karayolları Genel Müdürlüğü
+### 13. Karayolları Genel Müdürlüğü
 
 - **Pozisyon:** Elektrik Elektronik Mühendisi (Lisans)
 - **Kaynak:** T.C. Resmî Gazete
@@ -301,7 +263,7 @@
 
 ---
 
-### 16. Dicle Kalkınma Ajansı
+### 14. Dicle Kalkınma Ajansı
 
 - **Pozisyon:** Uzman Personel (Mühendislik / EEM)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
@@ -319,7 +281,7 @@
 
 ---
 
-### 17. T.C. Cumhurbaşkanlığı Savunma Sanayii Başkanlığı
+### 15. T.C. Cumhurbaşkanlığı Savunma Sanayii Başkanlığı
 
 - **Pozisyon:** Proje Bazlı Sözleşmeli Personel (Uzman / Mühendis)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
@@ -337,7 +299,7 @@
 
 ---
 
-### 18. Sermaye Piyasası Kurulu Başkanlığı
+### 16. Sermaye Piyasası Kurulu Başkanlığı
 
 - **Pozisyon:** Yurt Dışına Gönderilecek SPK Personeli (Mühendis / Uzman)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
