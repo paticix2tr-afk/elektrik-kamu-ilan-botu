@@ -70,6 +70,146 @@ async function syncRemoteDatabase(force = false) {
   return cachedRemoteDb || loadDatabase();
 }
 
+
+function normalizeKurumName(name = '') {
+  return String(name)
+    .toLowerCase()
+    .replace(/ı/g, 'i')
+    .replace(/ğ/g, 'g')
+    .replace(/ü/g, 'u')
+    .replace(/ş/g, 's')
+    .replace(/ö/g, 'o')
+    .replace(/ç/g, 'c')
+    .replace(/\b(t\.?c\.?|rektorlugu|mudurlugu|genel|baskanligi|bakanligi|kalkinma|ajansi|universitesi|belediyesi|ilan|personel|sozlesmeli|alacak|memur)\b/g, '')
+    .replace(/[^a-z0-9]/g, '')
+    .trim();
+}
+
+function getSourceScore(source = '') {
+  const s = String(source).toLowerCase();
+  if (s.includes('kariyer kap')) return 100;
+  if (s.includes('resm')) return 90;
+  if (s.includes('kamuilan')) return 80;
+  if (s.includes('ilan.gov.tr')) return 70;
+  if (s.includes('işkur') || s.includes('iskur')) return 60;
+  if (s.includes('memurlar')) return 50;
+  return 40;
+}
+
+function isJobExpired(job, customTodayStr = null) {
+  if (!job) return false;
+  const todayStr = customTodayStr || getTurkeyDateStr();
+
+  // 1. Explicit AI flag or previous expiration
+  if (job.aiResult?.sonTarihGecti === true) return true;
+  if (job.isExpired === true && job.isSuitable === false) return true;
+
+  // 2. Strict historical year detection in dates and title
+  const dateSource = (job.aiResult?.basvuruTarihleri || '') + ' ' + 
+                     (job.date || '') + ' ' + 
+                     (job.basvuruTarihleri || '') + ' ' + 
+                     (job.title || '');
+  
+  const oldYearMatch = dateSource.match(/\b(201[0-9]|202[0-5])\b/);
+  const currentOrFutureYearMatch = dateSource.match(/\b(202[6-9]|203[0-9])\b/);
+  if (oldYearMatch && !currentOrFutureYearMatch) {
+    return true;
+  }
+
+  // 3. Extracted deadline comparison
+  const dates = extractDates(dateSource);
+  if (dates && dates.endDate && dates.endDate < todayStr) {
+    return true;
+  }
+
+  // 4. URL / ID historical year check
+  const linkOrId = (job.link || '') + ' ' + (job.id || '');
+  const oldYearInUrl = linkOrId.match(/\b(201[0-9]|202[0-5])\b/);
+  const newYearInUrl = linkOrId.match(/\b(202[6-9])\b/);
+  if (oldYearInUrl && !newYearInUrl && !linkOrId.includes('2026')) {
+    return true;
+  }
+
+  return false;
+}
+
+function deduplicateJobs(jobsList) {
+  if (!Array.isArray(jobsList)) return jobsList;
+
+  const suitableJobs = jobsList.filter(j => j.isSuitable && !j.isExpired);
+
+  for (let i = 0; i < suitableJobs.length; i++) {
+    const jobA = suitableJobs[i];
+    if (jobA.isDuplicate || !jobA.isSuitable) continue;
+
+    const kurumA = normalizeKurumName(jobA.aiResult?.kurumAdi || jobA.kurumAdi || jobA.title);
+    const dateSourceA = (jobA.aiResult?.basvuruTarihleri || '') + ' ' + (jobA.date || '');
+    const datesA = extractDates(dateSourceA);
+
+    for (let j = i + 1; j < suitableJobs.length; j++) {
+      const jobB = suitableJobs[j];
+      if (jobB.isDuplicate || !jobB.isSuitable) continue;
+
+      const kurumB = normalizeKurumName(jobB.aiResult?.kurumAdi || jobB.kurumAdi || jobB.title);
+      const dateSourceB = (jobB.aiResult?.basvuruTarihleri || '') + ' ' + (jobB.date || '');
+      const datesB = extractDates(dateSourceB);
+
+      const kurumMatch = (kurumA === kurumB) || 
+                         (kurumA.length >= 6 && kurumB.length >= 6 && (kurumA.includes(kurumB) || kurumB.includes(kurumA)));
+
+      if (kurumMatch) {
+        const dateMatch = (datesA.endDate && datesB.endDate && datesA.endDate === datesB.endDate) ||
+                          (!datesA.endDate && !datesB.endDate) ||
+                          (datesA.endDate && datesB.endDate && Math.abs(new Date(datesA.endDate) - new Date(datesB.endDate)) <= 86400000 * 2);
+
+        const numbersA = (jobA.title.match(/\d+/g) || []).join('');
+        const numbersB = (jobB.title.match(/\d+/g) || []).join('');
+        const contentMatch = numbersA && numbersB && numbersA === numbersB;
+
+        if (dateMatch || contentMatch) {
+          const scoreA = getSourceScore(jobA.source);
+          const scoreB = getSourceScore(jobB.source);
+          const primary = scoreA >= scoreB ? jobA : jobB;
+          const secondary = scoreA >= scoreB ? jobB : jobA;
+
+          secondary.isDuplicate = true;
+          secondary.isSuitable = false;
+          secondary.duplicateOf = primary.id;
+
+          // Merge notification flags so we don't re-notify
+          if (secondary.notifiedTelegram) {
+            primary.notifiedTelegram = true;
+          }
+          if (Array.isArray(secondary.notifiedChatIds)) {
+            primary.notifiedChatIds = Array.from(new Set([...(primary.notifiedChatIds || []), ...secondary.notifiedChatIds]));
+          }
+        }
+      }
+    }
+  }
+
+  return jobsList;
+}
+
+function sanitizeDatabase(db) {
+  if (!db || !Array.isArray(db.ilanlar)) return db;
+
+  const todayStr = getTurkeyDateStr();
+
+  // 1. Filter out expired jobs
+  for (const job of db.ilanlar) {
+    if (isJobExpired(job, todayStr)) {
+      job.isSuitable = false;
+      job.isExpired = true;
+    }
+  }
+
+  // 2. Deduplicate cross-source duplicates
+  deduplicateJobs(db.ilanlar);
+
+  return db;
+}
+
 function loadDatabase() {
   let db = null;
   if (cachedRemoteDb && cachedRemoteDb.ilanlar && cachedRemoteDb.ilanlar.length > 0) {
@@ -268,6 +408,11 @@ function addOrUpdateIlan(ilan) {
       notifiedChatIds: [] 
     });
   }
+  if (isJobExpired(fullIlan)) {
+    fullIlan.isSuitable = false;
+    fullIlan.isExpired = true;
+  }
+  deduplicateJobs(db.ilanlar);
   db.lastRun = new Date().toISOString();
   saveDatabase(db);
 }
@@ -317,11 +462,15 @@ function getSuitableJobs(options = {}) {
   const includeExpired = options.includeExpired || false;
   const todayStr = getTurkeyDateStr();
   const db = loadDatabase();
+  
+  // First ensure in-memory database is sanitized
+  sanitizeDatabase(db);
+
   const seen = new Set();
   const result = [];
 
   for (const item of (db.ilanlar || [])) {
-    if (item.isSuitable) {
+    if (item.isSuitable && !item.isDuplicate) {
       const norm = normalizeTitle(item.title);
       if (!seen.has(norm)) {
         seen.add(norm);
@@ -329,13 +478,13 @@ function getSuitableJobs(options = {}) {
 
         const dateSource = (item.aiResult?.basvuruTarihleri || '') + ' ' + (item.date || '') + ' ' + (item.basvuruTarihleri || '');
         const dates = extractDates(dateSource);
-        const isExpired = dates.endDate && dates.endDate < todayStr;
+        const expired = isJobExpired(item, todayStr) || (dates.endDate && dates.endDate < todayStr);
 
-        if (!isExpired || includeExpired) {
+        if (!expired || includeExpired) {
           result.push({
             ...item,
             extractedDates: dates,
-            isExpired: !!isExpired
+            isExpired: !!expired
           });
         }
       }
@@ -672,6 +821,10 @@ function markReminderNotified(id, type = null) {
 }
 
 module.exports = {
+  isJobExpired,
+  deduplicateJobs,
+  sanitizeDatabase,
+  normalizeKurumName,
   getShortId,
   getTurkeyDateStr,
   getTurkeyTimeStr,
