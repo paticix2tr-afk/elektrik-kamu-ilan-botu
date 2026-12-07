@@ -31,6 +31,10 @@ module.exports = {
     '4611',
     '4619',
     '4629',
+    '4001',
+    'tüm lisans',
+    'herhangi bir lisans',
+    'genel lisans',
   ],
 
   // Genel Mühendislik ve Uzmanlık Filtresi (Büyük alımların kaçmaması için)
@@ -50,7 +54,19 @@ module.exports = {
     'kamu personeli',
     'personel alım',
     'merkez ve taşra',
-    '4/b'
+    '4/b',
+    'zabıt katibi',
+    'zabıt kâtibi',
+    'icra katibi',
+    'icra kâtibi',
+    'büro personeli',
+    'yurt yönetim',
+    'muhafaza memuru',
+    'muayene memuru',
+    'vhki',
+    'veri hazırlama',
+    'pomem',
+    'lisans mezun'
   ],
 
   // Hariç tutulacak kelimeler
@@ -63,7 +79,10 @@ module.exports = {
     'hasta bakıcı',
     'bahçıvan',
     'beden işçisi',
-    'bulaşıkçı'
+    'bulaşıkçı',
+    'boyacı',
+    'sıvacı',
+    'kaynakçı'
   ],
 
   // Çıktı Dosyaları
