@@ -392,7 +392,8 @@
       "createdAt": "2026-12-03T21:24:21.473Z",
       "notifiedTelegram": false,
       "updatedAt": "2026-12-03T21:24:26.829Z",
-      "kurumAdi": "TOBB Ekonomi ve Teknoloji Üniversitesi Rektörlüğü"
+      "kurumAdi": "TOBB Ekonomi ve Teknoloji Üniversitesi Rektörlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261204_20261204_4_18_pdf",
@@ -419,7 +420,8 @@
       "shortId": "364de3a2e1",
       "createdAt": "2026-12-03T21:24:21.898Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Alanya Üniversitesi Rektörlüğü"
+      "kurumAdi": "Alanya Üniversitesi Rektörlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261204_20261204_4_22_pdf",
@@ -446,7 +448,8 @@
       "shortId": "4341ab8e2c",
       "createdAt": "2026-12-03T21:24:22.329Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Batman Üniversitesi Rektörlüğü"
+      "kurumAdi": "Batman Üniversitesi Rektörlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261204_20261204_4_23_pdf",
@@ -473,7 +476,8 @@
       "shortId": "f60f7b9fd3",
       "createdAt": "2026-12-03T21:24:22.755Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Giresun Üniversitesi Rektörlüğü"
+      "kurumAdi": "Giresun Üniversitesi Rektörlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261204_20261204_4_25_pdf",
@@ -500,7 +504,8 @@
       "shortId": "bfc0630a56",
       "createdAt": "2026-12-03T21:24:23.185Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Karamanoğlu Mehmetbey Üniversitesi Rektörlüğü"
+      "kurumAdi": "Karamanoğlu Mehmetbey Üniversitesi Rektörlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261203_20261203_4_8_pdf",
@@ -589,7 +594,8 @@
       "shortId": "4946d7b1eb",
       "createdAt": "2026-12-03T21:24:25.963Z",
       "notifiedTelegram": false,
-      "kurumAdi": "İstanbul Gedik Üniversitesi Rektörlüğü"
+      "kurumAdi": "İstanbul Gedik Üniversitesi Rektörlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261203_20261203_4_14_pdf",
@@ -616,7 +622,8 @@
       "shortId": "82df170b7a",
       "createdAt": "2026-12-03T21:24:26.399Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Kırşehir İli Mucur Belediye Başkanlığı"
+      "kurumAdi": "Kırşehir İli Mucur Belediye Başkanlığı",
+      "isExpired": true
     },
     {
       "id": "rg_20261203_20261203_4_18_pdf",
@@ -643,7 +650,8 @@
       "shortId": "96c8db2594",
       "createdAt": "2026-12-03T21:24:27.278Z",
       "notifiedTelegram": false,
-      "kurumAdi": "İstanbul Medeniyet Üniversitesi Rektörlüğü"
+      "kurumAdi": "İstanbul Medeniyet Üniversitesi Rektörlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261203_20261203_4_19_pdf",
@@ -670,7 +678,8 @@
       "shortId": "41318aa145",
       "createdAt": "2026-12-03T21:24:27.737Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Mersin Üniversitesi Rektörlüğü"
+      "kurumAdi": "Mersin Üniversitesi Rektörlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261202_20261202_4_18_pdf",
@@ -727,7 +736,8 @@
       "shortId": "2518214705",
       "createdAt": "2026-12-03T21:24:28.660Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı"
+      "kurumAdi": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı",
+      "isExpired": true
     },
     {
       "id": "rg_20261202_20261202_4_17_pdf",
@@ -754,7 +764,8 @@
       "shortId": "7b8ec56a48",
       "createdAt": "2026-12-03T21:24:29.145Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Çukurova Üniversitesi Rektörlüğü"
+      "kurumAdi": "Çukurova Üniversitesi Rektörlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261202_20261202_4_19_pdf",
@@ -1385,7 +1396,8 @@
       "shortId": "0799eeb8ca",
       "createdAt": "2026-12-04T11:18:37.772Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Milli Emlak Genel Müdürlüğü"
+      "kurumAdi": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Milli Emlak Genel Müdürlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261204_20261204_4_2_pdf",
@@ -1411,7 +1423,8 @@
       "shortId": "287fe4618d",
       "createdAt": "2026-12-04T11:18:38.098Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Yerel Yönetimler Genel Müdürlüğü"
+      "kurumAdi": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Yerel Yönetimler Genel Müdürlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261204_20261204_4_3_pdf",
@@ -1437,7 +1450,8 @@
       "shortId": "f7e33b90d0",
       "createdAt": "2026-12-04T11:18:38.164Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Enerji ve Tabii Kaynaklar Bakanlığı Boru Hatları ile Petrol Taşıma A.Ş. Genel Müdürlüğü"
+      "kurumAdi": "Enerji ve Tabii Kaynaklar Bakanlığı Boru Hatları ile Petrol Taşıma A.Ş. Genel Müdürlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261204_20261204_4_4_pdf",
@@ -1463,7 +1477,8 @@
       "shortId": "e488e74c26",
       "createdAt": "2026-12-04T11:18:38.271Z",
       "notifiedTelegram": false,
-      "kurumAdi": "İçişleri Bakanlığı İller İdaresi Genel Müdürlüğü"
+      "kurumAdi": "İçişleri Bakanlığı İller İdaresi Genel Müdürlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261204_20261204_4_5_pdf",
@@ -1489,7 +1504,8 @@
       "shortId": "bbdd94a7e5",
       "createdAt": "2026-12-04T11:18:38.361Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Milli Eğitim Bakanlığı Destek Hizmetleri Genel Müdürlüğü"
+      "kurumAdi": "Milli Eğitim Bakanlığı Destek Hizmetleri Genel Müdürlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261204_20261204_4_6_pdf",
@@ -1515,7 +1531,8 @@
       "shortId": "d2723d22fc",
       "createdAt": "2026-12-04T11:18:38.463Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Milli Eğitim Bakanlığı Temel Eğitim Genel Müdürlüğü"
+      "kurumAdi": "Milli Eğitim Bakanlığı Temel Eğitim Genel Müdürlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261204_20261204_4_7_pdf",
@@ -1541,7 +1558,8 @@
       "shortId": "171f4dd88e",
       "createdAt": "2026-12-04T11:18:38.533Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Tarım ve Orman Bakanlığı"
+      "kurumAdi": "Tarım ve Orman Bakanlığı",
+      "isExpired": true
     },
     {
       "id": "rg_20261204_20261204_4_8_pdf",
@@ -1567,7 +1585,8 @@
       "shortId": "26270ebe70",
       "createdAt": "2026-12-04T11:18:38.614Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Tarım ve Orman Bakanlığı Devlet Su İşleri Genel Müdürlüğü"
+      "kurumAdi": "Tarım ve Orman Bakanlığı Devlet Su İşleri Genel Müdürlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261204_20261204_4_9_pdf",
@@ -1593,7 +1612,8 @@
       "shortId": "d4565b406d",
       "createdAt": "2026-12-04T11:18:38.673Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Ulaştırma ve Altyapı Bakanlığı TCDD İşletmesi Genel Müdürlüğü"
+      "kurumAdi": "Ulaştırma ve Altyapı Bakanlığı TCDD İşletmesi Genel Müdürlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261204_20261204_4_10_pdf",
@@ -1619,7 +1639,8 @@
       "shortId": "b496b7ce1b",
       "createdAt": "2026-12-04T11:18:38.744Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Anadolu Üniversitesi Rektörlüğü"
+      "kurumAdi": "Anadolu Üniversitesi Rektörlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261204_20261204_4_11_pdf",
@@ -1645,7 +1666,8 @@
       "shortId": "4389276f57",
       "createdAt": "2026-12-04T11:18:38.812Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Nevşehir Hacı Bektaş Veli Üniversitesi Rektörlüğü"
+      "kurumAdi": "Nevşehir Hacı Bektaş Veli Üniversitesi Rektörlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261204_20261204_4_12_pdf",
@@ -1671,7 +1693,8 @@
       "shortId": "44a99afb54",
       "createdAt": "2026-12-04T11:18:38.884Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Adalet Bakanlığı"
+      "kurumAdi": "Adalet Bakanlığı",
+      "isExpired": true
     },
     {
       "id": "rg_20261204_20261204_4_14_pdf",
@@ -1697,7 +1720,8 @@
       "shortId": "402adc0916",
       "createdAt": "2026-12-04T11:18:39.016Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Mersin Üniversitesi Rektörlüğü"
+      "kurumAdi": "Mersin Üniversitesi Rektörlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261204_20261204_4_15_pdf",
@@ -1723,7 +1747,8 @@
       "shortId": "ffa5698177",
       "createdAt": "2026-12-04T11:18:39.083Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Tabiat Varlıklarını Koruma Genel Müdürlüğü"
+      "kurumAdi": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Tabiat Varlıklarını Koruma Genel Müdürlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261204_20261204_4_16_pdf",
@@ -1749,7 +1774,8 @@
       "shortId": "a6aaaa9e99",
       "createdAt": "2026-12-04T11:18:39.370Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Tarım ve Orman Bakanlığı Doğa Koruma ve Millî Parklar Genel Müdürlüğü"
+      "kurumAdi": "Tarım ve Orman Bakanlığı Doğa Koruma ve Millî Parklar Genel Müdürlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261204_20261204_4_17_pdf",
@@ -1775,7 +1801,8 @@
       "shortId": "1f4d52c2eb",
       "createdAt": "2026-12-04T11:18:39.572Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Kuzey Anadolu Kalkınma Ajansından"
+      "kurumAdi": "Kuzey Anadolu Kalkınma Ajansından",
+      "isExpired": true
     },
     {
       "id": "rg_20261204_20261204_4_19_pdf",
@@ -1801,7 +1828,8 @@
       "shortId": "57cce085cb",
       "createdAt": "2026-12-04T11:18:39.656Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Haliç Üniversitesi Rektörlüğü"
+      "kurumAdi": "Haliç Üniversitesi Rektörlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261204_20261204_4_20_pdf",
@@ -1827,7 +1855,8 @@
       "shortId": "4d8b0ad5eb",
       "createdAt": "2026-12-04T11:18:39.775Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Selçuk Üniversitesi Rektörlüğü"
+      "kurumAdi": "Selçuk Üniversitesi Rektörlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261204_20261204_4_21_pdf",
@@ -1853,7 +1882,8 @@
       "shortId": "6bd10ab0a3",
       "createdAt": "2026-12-04T11:18:39.885Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Bahçeşehir Üniversitesi Rektörlüğü"
+      "kurumAdi": "Bahçeşehir Üniversitesi Rektörlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261204_20261204_4_24_pdf",
@@ -1879,7 +1909,8 @@
       "shortId": "263824a37b",
       "createdAt": "2026-12-04T11:18:40.122Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Karadeniz Teknik Üniversitesi Rektörlüğü"
+      "kurumAdi": "Karadeniz Teknik Üniversitesi Rektörlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261204_20261204_4_26_pdf",
@@ -1905,7 +1936,8 @@
       "shortId": "959a636bc0",
       "createdAt": "2026-12-04T11:18:40.352Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Kültür ve Turizm Bakanlığı"
+      "kurumAdi": "Kültür ve Turizm Bakanlığı",
+      "isExpired": true
     },
     {
       "id": "rg_20261204_20261204_4_27_pdf",
@@ -1931,7 +1963,8 @@
       "shortId": "a3e8fc7964",
       "createdAt": "2026-12-04T11:18:40.424Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Türkiye Cumhuriyet Merkez Bankasından"
+      "kurumAdi": "Türkiye Cumhuriyet Merkez Bankasından",
+      "isExpired": true
     },
     {
       "id": "rg_20261203_20261203_4_1_pdf",
@@ -1957,7 +1990,8 @@
       "shortId": "6d8d42ac28",
       "createdAt": "2026-12-04T11:18:40.546Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Bartın Üniversitesi Rektörlüğü"
+      "kurumAdi": "Bartın Üniversitesi Rektörlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261203_20261203_4_2_pdf",
@@ -1983,7 +2017,8 @@
       "shortId": "85199d8c29",
       "createdAt": "2026-12-04T11:18:40.865Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Yerel Yönetimler Genel Müdürlüğü"
+      "kurumAdi": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Yerel Yönetimler Genel Müdürlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261203_20261203_4_3_pdf",
@@ -2009,7 +2044,8 @@
       "shortId": "8ead34d0c8",
       "createdAt": "2026-12-04T11:18:41.631Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Milli Emlak Genel Müdürlüğü"
+      "kurumAdi": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Milli Emlak Genel Müdürlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261203_20261203_4_4_pdf",
@@ -2035,7 +2071,8 @@
       "shortId": "e0e58a85d0",
       "createdAt": "2026-12-04T11:18:41.701Z",
       "notifiedTelegram": false,
-      "kurumAdi": "İçişleri Bakanlığı Jandarma Genel Komutanlığından"
+      "kurumAdi": "İçişleri Bakanlığı Jandarma Genel Komutanlığından",
+      "isExpired": true
     },
     {
       "id": "rg_20261203_20261203_4_5_pdf",
@@ -2061,7 +2098,8 @@
       "shortId": "d722db97e6",
       "createdAt": "2026-12-04T11:18:41.760Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Milli Eğitim Bakanlığı Ortaöğretim Genel Müdürlüğü"
+      "kurumAdi": "Milli Eğitim Bakanlığı Ortaöğretim Genel Müdürlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261203_20261203_4_6_pdf",
@@ -2087,7 +2125,8 @@
       "shortId": "8a5eabf31a",
       "createdAt": "2026-12-04T11:18:41.842Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Ondokuz Mayıs Üniversitesi Rektörlüğü"
+      "kurumAdi": "Ondokuz Mayıs Üniversitesi Rektörlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261203_20261203_4_7_pdf",
@@ -2113,7 +2152,8 @@
       "shortId": "1c457681b1",
       "createdAt": "2026-12-04T11:18:41.916Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Adalet Bakanlığı"
+      "kurumAdi": "Adalet Bakanlığı",
+      "isExpired": true
     },
     {
       "id": "rg_20261203_20261203_4_9_pdf",
@@ -2139,7 +2179,8 @@
       "shortId": "aea250ebe4",
       "createdAt": "2026-12-04T11:18:41.978Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Ankara Üniversitesi Rektörlüğü"
+      "kurumAdi": "Ankara Üniversitesi Rektörlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261203_20261203_4_10_pdf",
@@ -2165,7 +2206,8 @@
       "shortId": "8c73491002",
       "createdAt": "2026-12-04T11:18:42.048Z",
       "notifiedTelegram": false,
-      "kurumAdi": "İzmir İli Bergama Belediye Başkanlığı"
+      "kurumAdi": "İzmir İli Bergama Belediye Başkanlığı",
+      "isExpired": true
     },
     {
       "id": "rg_20261203_20261203_4_11_pdf",
@@ -2191,7 +2233,8 @@
       "shortId": "cecee69f6c",
       "createdAt": "2026-12-04T11:18:42.151Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Uşak Üniversitesi Rektörlüğü"
+      "kurumAdi": "Uşak Üniversitesi Rektörlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261203_20261203_4_16_pdf",
@@ -2217,7 +2260,8 @@
       "shortId": "7978542d6e",
       "createdAt": "2026-12-04T11:18:42.352Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Ankara Hacı Bayram Veli Üniversitesi Rektörlüğü"
+      "kurumAdi": "Ankara Hacı Bayram Veli Üniversitesi Rektörlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261203_20261203_4_17_pdf",
@@ -2243,7 +2287,8 @@
       "shortId": "0ef9287f61",
       "createdAt": "2026-12-04T11:18:42.602Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Bandırma Onyedi Eylül Üniversitesi Rektörlüğü"
+      "kurumAdi": "Bandırma Onyedi Eylül Üniversitesi Rektörlüğü",
+      "isExpired": true
     },
     {
       "id": "rg_20261203_20261203_4_20_pdf",
@@ -2269,7 +2314,8 @@
       "shortId": "2cf60c88d9",
       "createdAt": "2026-12-04T11:18:43.000Z",
       "notifiedTelegram": false,
-      "kurumAdi": "Kültür ve Turizm Bakanlığı"
+      "kurumAdi": "Kültür ve Turizm Bakanlığı",
+      "isExpired": true
     },
     {
       "id": "rg_20261202_20261202_4_1_pdf",
@@ -2284,7 +2330,8 @@
       },
       "shortId": "c527f6140b",
       "createdAt": "2026-12-04T12:54:23.228Z",
-      "notifiedTelegram": false
+      "notifiedTelegram": false,
+      "isExpired": true
     },
     {
       "id": "rg_20261202_20261202_4_3_pdf",
@@ -2299,7 +2346,8 @@
       },
       "shortId": "128c8f3ff9",
       "createdAt": "2026-12-04T12:54:25.138Z",
-      "notifiedTelegram": false
+      "notifiedTelegram": false,
+      "isExpired": true
     },
     {
       "id": "rg_20261202_20261202_4_4_pdf",
@@ -2314,7 +2362,8 @@
       },
       "shortId": "7b757b4be9",
       "createdAt": "2026-12-04T12:54:25.322Z",
-      "notifiedTelegram": false
+      "notifiedTelegram": false,
+      "isExpired": true
     },
     {
       "id": "rg_20261202_20261202_4_5_pdf",
@@ -2329,7 +2378,8 @@
       },
       "shortId": "0271a1a82d",
       "createdAt": "2026-12-04T12:54:27.530Z",
-      "notifiedTelegram": false
+      "notifiedTelegram": false,
+      "isExpired": true
     },
     {
       "id": "rg_20261202_20261202_4_6_pdf",
@@ -2344,7 +2394,8 @@
       },
       "shortId": "b4a782cdcd",
       "createdAt": "2026-12-04T12:54:27.860Z",
-      "notifiedTelegram": false
+      "notifiedTelegram": false,
+      "isExpired": true
     },
     {
       "id": "rg_20261202_20261202_4_7_pdf",
@@ -2359,7 +2410,8 @@
       },
       "shortId": "29b4e18f24",
       "createdAt": "2026-12-04T12:54:28.037Z",
-      "notifiedTelegram": false
+      "notifiedTelegram": false,
+      "isExpired": true
     },
     {
       "id": "rg_20261202_20261202_4_8_pdf",
@@ -2374,7 +2426,8 @@
       },
       "shortId": "367d1e562b",
       "createdAt": "2026-12-04T12:54:28.210Z",
-      "notifiedTelegram": false
+      "notifiedTelegram": false,
+      "isExpired": true
     },
     {
       "id": "rg_20261202_20261202_4_9_pdf",
@@ -2389,7 +2442,8 @@
       },
       "shortId": "30ea674dd1",
       "createdAt": "2026-12-04T12:54:28.388Z",
-      "notifiedTelegram": false
+      "notifiedTelegram": false,
+      "isExpired": true
     },
     {
       "id": "rg_20261202_20261202_4_10_pdf",
@@ -2404,7 +2458,8 @@
       },
       "shortId": "d46e8b1e47",
       "createdAt": "2026-12-04T12:54:28.565Z",
-      "notifiedTelegram": false
+      "notifiedTelegram": false,
+      "isExpired": true
     },
     {
       "id": "rg_20261202_20261202_4_11_pdf",
@@ -2419,7 +2474,8 @@
       },
       "shortId": "31616f3a4a",
       "createdAt": "2026-12-04T12:54:29.249Z",
-      "notifiedTelegram": false
+      "notifiedTelegram": false,
+      "isExpired": true
     },
     {
       "id": "rg_20261202_20261202_4_12_pdf",
@@ -2434,7 +2490,8 @@
       },
       "shortId": "2ad542e1f7",
       "createdAt": "2026-12-04T12:54:29.778Z",
-      "notifiedTelegram": false
+      "notifiedTelegram": false,
+      "isExpired": true
     },
     {
       "id": "rg_20261202_20261202_4_14_pdf",
@@ -2449,7 +2506,8 @@
       },
       "shortId": "3adef49579",
       "createdAt": "2026-12-04T12:54:29.952Z",
-      "notifiedTelegram": false
+      "notifiedTelegram": false,
+      "isExpired": true
     },
     {
       "id": "rg_20261202_20261202_4_15_pdf",
@@ -2464,7 +2522,8 @@
       },
       "shortId": "d2446d17ee",
       "createdAt": "2026-12-04T12:54:30.133Z",
-      "notifiedTelegram": false
+      "notifiedTelegram": false,
+      "isExpired": true
     },
     {
       "id": "rg_20261202_20261202_4_20_pdf",
@@ -2479,7 +2538,8 @@
       },
       "shortId": "cbb79de923",
       "createdAt": "2026-12-04T12:54:30.478Z",
-      "notifiedTelegram": false
+      "notifiedTelegram": false,
+      "isExpired": true
     },
     {
       "id": "kk_2b5ee2d8-3958-4fd1-a3cb-219bcb7b536d",
@@ -2973,7 +3033,8 @@
       "isSuitable": false,
       "notifiedTelegram": false,
       "shortId": "50d3b33b4f",
-      "createdAt": "2026-12-04T12:55:54.608Z"
+      "createdAt": "2026-12-04T12:55:54.608Z",
+      "isExpired": true
     },
     {
       "id": "kk_8dbcb0dd-73ab-4367-9f0c-52780d781b6d",
@@ -3687,7 +3748,8 @@
       "isSuitable": false,
       "notifiedTelegram": false,
       "shortId": "dfa15462ae",
-      "createdAt": "2026-12-04T12:58:13.668Z"
+      "createdAt": "2026-12-04T12:58:13.668Z",
+      "isExpired": true
     },
     {
       "id": "memurlar_turkiye-bilimler-akademisi-baskanligi-5-isci-alacak",
@@ -3815,7 +3877,8 @@
       "shortId": "b3193c4e58",
       "createdAt": "2026-12-04T20:34:54.352Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_97993cd7eae9",
@@ -3833,7 +3896,8 @@
       "shortId": "df51ac33b8",
       "createdAt": "2026-12-04T20:34:54.359Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_705953b70b37",
@@ -4427,7 +4491,8 @@
       "shortId": "fac46cbed7",
       "createdAt": "2026-12-04T20:35:02.528Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2314368",
@@ -4445,7 +4510,8 @@
       "shortId": "50f34e7e5f",
       "createdAt": "2026-12-04T20:35:02.889Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2314232",
@@ -4463,7 +4529,8 @@
       "shortId": "0db17809fa",
       "createdAt": "2026-12-04T20:35:03.134Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2314231",
@@ -4481,7 +4548,8 @@
       "shortId": "db8ec74a64",
       "createdAt": "2026-12-04T20:35:03.141Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2314224",
@@ -4499,7 +4567,8 @@
       "shortId": "f3d47910d8",
       "createdAt": "2026-12-04T20:35:03.147Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2314203",
@@ -4517,7 +4586,8 @@
       "shortId": "125b73e741",
       "createdAt": "2026-12-04T20:35:03.153Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2314191",
@@ -4535,7 +4605,8 @@
       "shortId": "7cdc1be9c0",
       "createdAt": "2026-12-04T20:35:03.158Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2314178",
@@ -4553,7 +4624,8 @@
       "shortId": "955adbe5a9",
       "createdAt": "2026-12-04T20:35:03.164Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2314172",
@@ -4571,7 +4643,8 @@
       "shortId": "970acc958d",
       "createdAt": "2026-12-04T20:35:03.170Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2314170",
@@ -4589,7 +4662,8 @@
       "shortId": "9dc93bbab6",
       "createdAt": "2026-12-04T20:35:03.321Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2312531",
@@ -4607,7 +4681,8 @@
       "shortId": "ad1448c03e",
       "createdAt": "2026-12-04T20:35:03.492Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2312517",
@@ -4625,7 +4700,8 @@
       "shortId": "e875fef9f6",
       "createdAt": "2026-12-04T20:35:03.539Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2312500",
@@ -4643,7 +4719,8 @@
       "shortId": "86776bb649",
       "createdAt": "2026-12-04T20:35:03.545Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2309962",
@@ -4679,7 +4756,8 @@
       "shortId": "2d7ac742da",
       "createdAt": "2026-12-04T20:35:03.557Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2312495",
@@ -4697,7 +4775,8 @@
       "shortId": "0ca27dc2e5",
       "createdAt": "2026-12-04T20:35:03.563Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2312494",
@@ -4715,7 +4794,8 @@
       "shortId": "753cddcf58",
       "createdAt": "2026-12-04T20:35:03.570Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_909b6c969b6e",
@@ -4743,7 +4823,8 @@
       "notifiedTelegram": false,
       "shortId": "04d35934d9",
       "createdAt": "2026-12-04T20:41:06.578Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_8307c092f31f",
@@ -4799,7 +4880,8 @@
       "notifiedTelegram": false,
       "shortId": "2c60f7fbab",
       "createdAt": "2026-12-04T20:41:09.933Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2314171",
@@ -4855,7 +4937,8 @@
       "notifiedTelegram": false,
       "shortId": "d3fb354fe5",
       "createdAt": "2026-12-04T20:41:16.578Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "memurlar_istanbul-zeytinburnu-belediyesi-30-zabita-memuru-alacak",
@@ -4888,7 +4971,8 @@
       "shortId": "d072c5a783",
       "createdAt": "2026-12-05T03:38:58.739Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261205_20261205_4_2_pdf",
@@ -4904,7 +4988,8 @@
       "shortId": "aee6dcddf3",
       "createdAt": "2026-12-05T03:38:58.978Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261205_20261205_4_3_pdf",
@@ -4920,7 +5005,8 @@
       "shortId": "ab658cff43",
       "createdAt": "2026-12-05T03:39:00.082Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261205_20261205_4_4_pdf",
@@ -4936,7 +5022,8 @@
       "shortId": "1c98aa17ea",
       "createdAt": "2026-12-05T03:39:00.480Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261205_20261205_4_5_pdf",
@@ -4952,7 +5039,8 @@
       "shortId": "cd69354bdf",
       "createdAt": "2026-12-05T03:39:00.656Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261205_20261205_4_6_pdf",
@@ -4968,7 +5056,8 @@
       "shortId": "26ed594344",
       "createdAt": "2026-12-05T03:39:01.045Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261205_20261205_4_7_pdf",
@@ -4984,7 +5073,8 @@
       "shortId": "340f393645",
       "createdAt": "2026-12-05T03:39:01.603Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261205_20261205_4_8_pdf",
@@ -5000,7 +5090,8 @@
       "shortId": "22df3492c2",
       "createdAt": "2026-12-05T03:39:01.834Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261205_20261205_4_9_pdf",
@@ -5016,7 +5107,8 @@
       "shortId": "64d072f602",
       "createdAt": "2026-12-05T03:39:02.002Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261205_20261205_4_10_pdf",
@@ -5032,7 +5124,8 @@
       "shortId": "769e3f2916",
       "createdAt": "2026-12-05T03:39:02.183Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261205_20261205_4_10_1_pdf",
@@ -5048,7 +5141,8 @@
       "shortId": "14c4c2398e",
       "createdAt": "2026-12-05T03:39:02.356Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261205_20261205_4_11_pdf",
@@ -5064,7 +5158,8 @@
       "shortId": "5b66259feb",
       "createdAt": "2026-12-05T03:39:02.572Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261205_20261205_4_12_pdf",
@@ -5080,7 +5175,8 @@
       "shortId": "922d356dbb",
       "createdAt": "2026-12-05T03:39:02.750Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261205_20261205_4_13_pdf",
@@ -5096,7 +5192,8 @@
       "shortId": "253687e9cd",
       "createdAt": "2026-12-05T03:39:03.161Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261205_20261205_4_15_pdf",
@@ -5112,7 +5209,8 @@
       "shortId": "ecf5f25f5c",
       "createdAt": "2026-12-05T03:39:03.562Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261205_20261205_4_16_pdf",
@@ -5128,7 +5226,8 @@
       "shortId": "e43b7937ae",
       "createdAt": "2026-12-05T03:39:03.973Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261205_20261205_4_17_pdf",
@@ -5144,7 +5243,8 @@
       "shortId": "748376d460",
       "createdAt": "2026-12-05T03:39:05.199Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "memurlar_safranbolu-belediyesi-1-sozlesmeli-alacak",
@@ -5256,7 +5356,8 @@
       "notifiedTelegram": false,
       "shortId": "e113db747a",
       "createdAt": "2026-12-05T03:40:04.572Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261205_20261205_4_14_pdf",
@@ -5312,7 +5413,8 @@
       "notifiedTelegram": false,
       "shortId": "08f1cff9d7",
       "createdAt": "2026-12-05T13:18:20.931Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "memurlar_eti-maden-isletmesi-genel-mudurlugu-13-engelli-ve-eski-hukumlu-isci-alacak",
@@ -5610,7 +5712,8 @@
       "shortId": "03b570130a",
       "createdAt": "2026-12-07T19:38:34.440Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261206_20261206_4_3_pdf",
@@ -5626,7 +5729,8 @@
       "shortId": "185fcd9665",
       "createdAt": "2026-12-07T19:38:34.838Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261206_20261206_4_4_pdf",
@@ -5642,7 +5746,8 @@
       "shortId": "50cf069a63",
       "createdAt": "2026-12-07T19:38:35.702Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261201_20261201_4_1_pdf",
@@ -5658,7 +5763,8 @@
       "shortId": "4f4ad09582",
       "createdAt": "2026-12-07T19:38:37.510Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261201_20261201_4_2_pdf",
@@ -5674,7 +5780,8 @@
       "shortId": "d566a6272e",
       "createdAt": "2026-12-07T19:38:37.692Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261201_20261201_4_3_pdf",
@@ -5690,7 +5797,8 @@
       "shortId": "12e56e4b6c",
       "createdAt": "2026-12-07T19:38:37.872Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261201_20261201_4_5_pdf",
@@ -5706,7 +5814,8 @@
       "shortId": "824809cb27",
       "createdAt": "2026-12-07T19:38:38.248Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261201_20261201_4_6_pdf",
@@ -5722,7 +5831,8 @@
       "shortId": "57c3a4a7aa",
       "createdAt": "2026-12-07T19:38:38.442Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261201_20261201_4_7_pdf",
@@ -5738,7 +5848,8 @@
       "shortId": "183025fe5f",
       "createdAt": "2026-12-07T19:38:38.667Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261201_20261201_4_8_pdf",
@@ -5754,7 +5865,8 @@
       "shortId": "2130280231",
       "createdAt": "2026-12-07T19:38:38.857Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261201_20261201_4_12_pdf",
@@ -5770,7 +5882,8 @@
       "shortId": "94b6aceb06",
       "createdAt": "2026-12-07T19:38:40.661Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261130_20261130_4_10_pdf",
@@ -5786,7 +5899,8 @@
       "shortId": "069729d3b2",
       "createdAt": "2026-12-07T19:38:43.045Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261130_20261130_4_12_pdf",
@@ -5802,7 +5916,8 @@
       "shortId": "f14e93a70f",
       "createdAt": "2026-12-07T19:38:44.127Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261129_20261129_4_1_pdf",
@@ -5818,7 +5933,8 @@
       "shortId": "ee1a6fa576",
       "createdAt": "2026-12-07T19:38:44.797Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261129_20261129_4_3_pdf",
@@ -5834,7 +5950,8 @@
       "shortId": "5b951b94b4",
       "createdAt": "2026-12-07T19:38:45.151Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261129_20261129_4_5_pdf",
@@ -5850,7 +5967,8 @@
       "shortId": "c42128c351",
       "createdAt": "2026-12-07T19:38:46.093Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261129_20261129_4_6_pdf",
@@ -5866,7 +5984,8 @@
       "shortId": "4fd8c48218",
       "createdAt": "2026-12-07T19:38:46.306Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261129_20261129_4_10_pdf",
@@ -5882,7 +6001,8 @@
       "shortId": "e964d3ed32",
       "createdAt": "2026-12-07T19:38:47.735Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261128_20261128_4_1_pdf",
@@ -5898,7 +6018,8 @@
       "shortId": "1a693dfb71",
       "createdAt": "2026-12-07T19:38:48.074Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261128_20261128_4_2_pdf",
@@ -5914,7 +6035,8 @@
       "shortId": "ca0d22fb0c",
       "createdAt": "2026-12-07T19:38:48.265Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261128_20261128_4_4_pdf",
@@ -5930,7 +6052,8 @@
       "shortId": "ae489d460d",
       "createdAt": "2026-12-07T19:38:48.619Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261128_20261128_4_5_pdf",
@@ -5946,7 +6069,8 @@
       "shortId": "1bdd35bcb3",
       "createdAt": "2026-12-07T19:38:48.821Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261128_20261128_4_7_pdf",
@@ -5962,7 +6086,8 @@
       "shortId": "d508557798",
       "createdAt": "2026-12-07T19:38:49.198Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261128_20261128_4_8_pdf",
@@ -5978,7 +6103,8 @@
       "shortId": "038146a3fc",
       "createdAt": "2026-12-07T19:38:49.385Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261128_20261128_4_11_pdf",
@@ -5994,7 +6120,8 @@
       "shortId": "9c4b93ff72",
       "createdAt": "2026-12-07T19:38:49.934Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261128_20261128_4_12_pdf",
@@ -6010,7 +6137,8 @@
       "shortId": "c4157f8d3a",
       "createdAt": "2026-12-07T19:38:50.122Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_27aeb56c058f",
@@ -6100,7 +6228,8 @@
       "shortId": "15bf87115b",
       "createdAt": "2026-12-07T19:39:21.116Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2316216",
@@ -6190,7 +6319,8 @@
       "shortId": "f94e61e40d",
       "createdAt": "2026-12-07T19:39:21.159Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2316169",
@@ -6208,7 +6338,8 @@
       "shortId": "1497010cab",
       "createdAt": "2026-12-07T19:39:21.423Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2316165",
@@ -6226,7 +6357,8 @@
       "shortId": "f19617fa73",
       "createdAt": "2026-12-07T19:39:21.430Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2316154",
@@ -6244,7 +6376,8 @@
       "shortId": "519675d71d",
       "createdAt": "2026-12-07T19:39:21.933Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2316148",
@@ -6262,7 +6395,8 @@
       "shortId": "8214ae043e",
       "createdAt": "2026-12-07T19:39:22.111Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2316143",
@@ -6566,14 +6700,16 @@
         "basvuruYeri": "https://kariyerkapisi.gov.tr/isealim",
         "onemliNotlar": "Adaylar ilan edilen pozisyonlardan en fazla iki tanesi için başvuruda bulunabileceklerdir."
       },
-      "isSuitable": true,
+      "isSuitable": false,
       "notifiedTelegram": true,
       "shortId": "c7e7f9305e",
       "createdAt": "2026-12-07T19:40:39.378Z",
       "notifiedChatIds": [
         "5204394626"
       ],
-      "notifiedAt": "2026-12-07T19:40:40.375Z"
+      "notifiedAt": "2026-12-07T19:40:40.375Z",
+      "isDuplicate": true,
+      "duplicateOf": "rg_20261130_20261130_4_5_pdf"
     },
     {
       "id": "memurlar_gelir-idaresi-baskanligi-138-sozlesmeli-personel-alacak",
@@ -6627,14 +6763,16 @@
         "basvuruYeri": "e-Devlet üzerinden İçişleri Bakanlığı Aday Profil Bilgileri Düzenleme ve Sınav Başvuru linki aracılığıyla elektronik ortamda",
         "onemliNotlar": "Adaylar en fazla 30 adet yer ve/veya pozisyon unvanı için tercihte bulunabilir. Yerleştirme sözlü sınav sonucuna göre yapılacaktır."
       },
-      "isSuitable": true,
+      "isSuitable": false,
       "notifiedTelegram": true,
       "shortId": "f7689e62f6",
       "createdAt": "2026-12-07T19:40:55.942Z",
       "notifiedChatIds": [
         "5204394626"
       ],
-      "notifiedAt": "2026-12-07T19:40:56.816Z"
+      "notifiedAt": "2026-12-07T19:40:56.816Z",
+      "isDuplicate": true,
+      "duplicateOf": "kk_667b7787-181b-4063-af99-0f8f07ba1293"
     },
     {
       "id": "memurlar_savunma-sanayii-baskanligi-26-sozlesmeli-personel-alacak",
@@ -6659,14 +6797,16 @@
         "basvuruYeri": "e-Devlet üzerinden Savunma Sanayii Başkanlığı - Kariyer Kapısı (https://kariyerkapisi.gov.tr/isealim)",
         "onemliNotlar": "Başvurular elektronik ortamda yapılacak olup, giriş sınavı sözlü sınav şeklinde yapılacaktır."
       },
-      "isSuitable": true,
+      "isSuitable": false,
       "notifiedTelegram": true,
       "shortId": "6ff1fcdebf",
       "createdAt": "2026-12-07T19:41:00.799Z",
       "notifiedChatIds": [
         "5204394626"
       ],
-      "notifiedAt": "2026-12-07T19:41:01.587Z"
+      "notifiedAt": "2026-12-07T19:41:01.587Z",
+      "isDuplicate": true,
+      "duplicateOf": "kk_41353f9d-7dda-4b65-b2ba-de6bf8e72f54"
     },
     {
       "id": "memurlar_kisisel-verileri-koruma-kurumu-naklen-uzman-alacak",
@@ -6691,14 +6831,15 @@
         "basvuruYeri": "Kişisel Verileri Koruma Kurumu",
         "onemliNotlar": "Naklen alım ilanıdır, özel yarışma sınavı ile girilen kadrolarda en az 2 yıl çalışma şartı aranmaktadır."
       },
-      "isSuitable": true,
+      "isSuitable": false,
       "notifiedTelegram": true,
       "shortId": "e5fc5b87a1",
       "createdAt": "2026-12-07T19:41:11.100Z",
       "notifiedChatIds": [
         "5204394626"
       ],
-      "notifiedAt": "2026-12-07T19:41:11.969Z"
+      "notifiedAt": "2026-12-07T19:41:11.969Z",
+      "isExpired": true
     },
     {
       "id": "memurlar_hakimler-ve-savcilar-kurulu-8-memur-alacak",
@@ -7161,14 +7302,15 @@
         "basvuruYeri": "ajanssinavbasvuru.sanayi.gov.tr",
         "onemliNotlar": "Başvurular sadece elektronik ortamda kabul edilecektir. Seçim sözlü/yarışma sınavı ile yapılacaktır."
       },
-      "isSuitable": true,
+      "isSuitable": false,
       "notifiedTelegram": true,
       "shortId": "94671fbcbc",
       "createdAt": "2026-12-07T19:45:01.041Z",
       "notifiedChatIds": [
         "5204394626"
       ],
-      "notifiedAt": "2026-12-07T19:45:01.802Z"
+      "notifiedAt": "2026-12-07T19:45:01.802Z",
+      "isExpired": true
     },
     {
       "id": "memurlar_zafer-kalkinma-ajansi-2-uzman-personel-alacak",
@@ -7493,7 +7635,8 @@
       "notifiedTelegram": false,
       "shortId": "ade2ba45f6",
       "createdAt": "2026-12-07T19:46:20.631Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261130_20261130_4_2_pdf",
@@ -7522,7 +7665,8 @@
       "notifiedTelegram": false,
       "shortId": "7c7853ae79",
       "createdAt": "2026-12-07T19:46:26.434Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261130_20261130_4_3_pdf",
@@ -7551,7 +7695,8 @@
       "notifiedTelegram": false,
       "shortId": "ef307b1cf1",
       "createdAt": "2026-12-07T19:46:36.938Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261130_20261130_4_4_pdf",
@@ -7795,7 +7940,8 @@
       "notifiedTelegram": false,
       "shortId": "f13cd42e6c",
       "createdAt": "2026-12-07T19:47:17.668Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261129_20261129_4_2_pdf",
@@ -7824,7 +7970,8 @@
       "notifiedTelegram": false,
       "shortId": "3bf1091b82",
       "createdAt": "2026-12-07T19:47:28.899Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261129_20261129_4_4_pdf",
@@ -7882,7 +8029,8 @@
       "notifiedTelegram": false,
       "shortId": "94d53beabb",
       "createdAt": "2026-12-07T19:47:51.127Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261129_20261129_4_8_pdf",
@@ -7940,7 +8088,8 @@
       "notifiedTelegram": false,
       "shortId": "6d67775b20",
       "createdAt": "2026-12-07T19:48:02.459Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261128_20261128_4_3_pdf",
@@ -7998,7 +8147,8 @@
       "notifiedTelegram": false,
       "shortId": "01fba96e10",
       "createdAt": "2026-12-07T19:48:12.814Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261128_20261128_4_9_pdf",
@@ -8143,7 +8293,8 @@
       "notifiedTelegram": false,
       "shortId": "33eae41b7e",
       "createdAt": "2026-12-07T19:48:41.302Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2316155",
