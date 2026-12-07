@@ -63,12 +63,27 @@ function extractCleanKurum(title = '', explicitKurum = '') {
 function buildPrompt(ilanTitle = '', ilanContent = '', source = '') {
   return `Sen Türkiye'deki kamu kurumları, bakanlıklar, üniversiteler ve belediyelerin personel alım ilanlarını analiz eden uzman bir kariyer danışmanısın.
 
-HEDEF ADAY PROFİLİ:
-- 4 YILLIK LİSANS MEZUNU: Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği (EEM) veya Elektronik ve Haberleşme Mühendisliği.
-- KPSS Nitelik Kodları: 4611, 4619, 4629, 4639 (LİSANS).
+HEDEF ADAY PROFİLLERİ:
+1. ELEKTRİK-ELEKTRONİK MÜHENDİSLİĞİ (EEM) LİSANS:
+   - 4 Yıllık Lisans: Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği (EEM), Elektronik ve Haberleşme Mühendisliği mezunları.
+   - Nitelik Kodları: 4611, 4619, 4629, 4639.
+   - Kadrolar: Mühendis, Çözümleyici, Programcı, Bilişim Personeli, Uzman/Müfettiş Yardımcısı, Teknik Görevli, Ar-Ge vb.
+
+2. TÜM LİSANS MEZUNLARI (4001 NİTELİK KODU & GENEL 4 YILLIK FAKÜLTE MEZUNLARI):
+   - 4001 Nitelik Kodu: "Herhangi bir lisans programından mezun olmak".
+   - Bölüm ayrımı gözetmeksizin TÜM 4 YILLIK LİSANS mezunlarının KPSSP3 puanıyla başvurabildiği genel kadrolar.
+   - Örnek Pozisyonlar:
+     * Adalet Bakanlığı: Zabıt Kâtibi (Lisans), İcra Kâtibi (Lisans), Cezaevi Kâtibi (Lisans), Mübaşir (Lisans)
+     * Bakanlıklar/Üniversiteler/Kurumlar (4/B Sözleşmeli): Büro Personeli (Herhangi bir lisans mezunu şartı arananlar)
+     * Gençlik ve Spor Bakanlığı (GSB): Yurt Yönetim Personeli (Lisans)
+     * Ticaret Bakanlığı: Muayene Memuru (Lisans), Gümrük Muhafaza Memuru (Lisans)
+     * İçişleri Bakanlığı / EGM: POMEM (Polis Meslek Eğitim Merkezleri - Lisans), Büro Personeli
+     * MSB / TSK / Jandarma: Sözleşmeli Subay / Astsubay (Lisans)
+     * Çeşitli Kurumlar: VHKİ (Veri Hazırlama ve Kontrol İşletmeni - Lisans), Santral Memuru, Ambar Memuru, Genel İdare Memuru (Lisans)
+     * Tüm lisans mezunlarına açık genel Uzman Yardımcılığı veya Denetçi Yardımcılığı kadroları.
 
 GÖREV:
-Aşağıdaki kamu iş ilanını detaylıca incele ve yukarıdaki LİSANS EEM mezunlarının başvurabileceği bir kadro olup olmadığını belirle.
+Aşağıdaki kamu iş ilanını detaylıca incele ve Elektrik-Elektronik Mühendisliği mezunlarının başvurabileceği bir kadro (EEM kadrosu VEYA Tüm Lisans Mezunlarına Açık 4001 kadrosu) olup olmadığını belirle.
 
 İLAN BAŞLIĞI: ${ilanTitle || ''}
 KAYNAK: ${source || ''}
@@ -78,31 +93,33 @@ ${(ilanContent || '').slice(0, 50000)}
 
 KESİN UYGUNLUK KURALLARI:
 1. UYGUN DEĞİL (uygunMu: false):
-   - Önlisans (2 yıllık MYO), Tekniker kadroları (Elektrik Teknikeri, 3373, 9043 vb.) KESİNLİKLE UYGUN DEĞİLDİR.
-   - Lise/Meslek Lisesi, Teknisyen veya Usta kadroları (Elektrik Teknisyeni vb.) KESİNLİKLE UYGUN DEĞİLDİR.
-   - Sürekli İşçi, Geçici İşçi kadroları (Elektrikçi, Bakımcı vb.) KESİNLİKLE UYGUN DEĞİLDİR.
-   - Sadece Makine, İnşaat, Harita, Bilgisayar (EEM kabul etmeyen), Hukuk, İktisat, Sağlık vb. alanlar KESİNLİKLE UYGUN DEĞİLDİR.
+   - Önlisans (2 yıllık MYO, 3001 vb.) veya Ortaöğretim (Lise, 2001 vb.) düzeyindeki kadrolar KESİNLİKLE UYGUN DEĞİLDİR (Örneğin sadece lise mezunu zabıt katibi veya sadece önlisans büro personeli).
+   - Temizlik, güvenlik görevlisi, aşçı, şoför, garson, hasta bakıcı, bahçıvan, beden işçisi, boyacı, sıvacı gibi bedeni işçilik/hizmetli kadroları KESİNLİKLE UYGUN DEĞİLDİR.
+   - Başka spesifik lisans bölümlerine özel olup EEM mezunlarının BAŞVURAMAYACAĞI kadrolar (Örn: SADECE Hukuk, SADECE İktisat/İşletme, SADECE Tıp/Hemşirelik, SADECE Makine/İnşaat/Ziraat Mühendisliği vb.) KESİNLİKLE UYGUN DEĞİLDİR.
 2. UYGUN (uygunMu: true):
-   - YALNIZCA ilanda LİSANS düzeyinde "Elektrik Mühendisi", "Elektronik Mühendisi", "Elektrik-Elektronik Mühendisi", "Elektronik ve Haberleşme Mühendisi" unvanı varsa VEYA EEM mezunlarının başvurabildiği Lisans Uzman Yardımcısı / Bilişim Personeli / Müfettiş Yardımcısı kadrosu varsa true olmalıdır.
+   - İlanda Lisans düzeyinde Elektrik/Elektronik/EEM Mühendisliği kadrosu varsa -> true (kadroTuru: "EEM").
+   - İlanda "Herhangi bir lisans programından mezun olmak" / "4001" nitelik koduyla veya bölüm fark etmeksizin tüm lisans mezunlarına açık pozisyon varsa (Lisans Zabıt Katibi, Lisans Büro Personeli, Yurt Yönetim vb.) -> true (kadroTuru: "TUM_LISANS_4001").
+   - İlanda hem EEM kadrosu hem de 4001 kadrosu birlikte varsa -> true (kadroTuru: "EEM_VE_4001").
 3. KURUM ADI:
-   - İlanı yayımlayan kurumun RESMİ ve TEMİZ adını yaz (Örn: "Doğa Koruma ve Milli Parklar Genel Müdürlüğü", "Karayolları Genel Müdürlüğü", "Necmettin Erbakan Üniversitesi").
+   - İlanı yayımlayan kurumun RESMİ ve TEMİZ adını yaz (Örn: "Adalet Bakanlığı", "İçişleri Bakanlığı", "Karayolları Genel Müdürlüğü", "Necmettin Erbakan Üniversitesi").
    - Başındaki saat (örn. 00:15), sonundaki tarihler (örn. (03.12.2026)) veya personel sayısı ("406 Sözleşmeli Personel Alacak") gibi fazlalıkları KESİNLİKLE EKLEME!
 
 Çıktıyı SADECE ve KESİNLİKLE aşağıdaki JSON formatında ver, başına veya sonuna markdown (\`\`\`json) ekleme:
 
 {
   "uygunMu": true veya false,
-  "uygunlukNedeni": "EEM Lisans mezununun başvurabileceği kadro ve net gerekçe",
+  "kadroTuru": "EEM" veya "TUM_LISANS_4001" veya "EEM_VE_4001",
+  "uygunlukNedeni": "Hangi kadronun açıldığı ve mezuniyet şartı gerekçesi",
   "kurumAdi": "Temiz ve net kurum adı",
-  "pozisyonAdi": "Başvurulabilecek lisans pozisyonu (örn: Mühendis, Uzman Yardımcısı)",
+  "pozisyonAdi": "Başvurulabilecek pozisyon (örn: Elektrik-Elektronik Mühendisi, Zabıt Kâtibi (Lisans), Büro Personeli (4001))",
   "kontenjan": "Kontenjan sayısı (örn: 2 veya Belirtilmemiş)",
   "kpssSarti": "KPSS lisans puan türü ve taban puanı (örn: KPSSP3 en az 70 puan)",
   "yasSiniri": "Yaş şartı (örn: 35 yaşını doldurmamış olmak)",
-  "yabanciDil": "YDS veya eşdeğer dil şartı",
+  "yabanciDil": "YDS veya eşdeğer dil şartı (varsa puan, yoksa 'Aranmıyor')",
   "tecrubeVeSertifika": "Özel şartlar, tecrübe yılı veya sertifikalar",
   "basvuruTarihleri": "Başvuru başlangıç ve son başvuru tarihi",
   "basvuruYeri": "Başvuru adresi veya linki",
-  "onemliNotlar": "Sınav şekli veya kritik detay"
+  "onemliNotlar": "Sınav şekli veya kritik detay (Örn: Klavye uygulama sınavı vardır)"
 }`;
 }
 
@@ -214,7 +231,7 @@ async function analyzeWithOllama(prompt) {
 }
 
 /**
- * Kural Tabanlı Akıllı Ön Eleme ve Analiz (Yalnızca Lisans EEM hedefler)
+ * Kural Tabanlı Akıllı Ön Eleme ve Analiz (EEM Lisans ve Tüm Lisans 4001 hedefler)
  */
 function analyzeWithHeuristics(ilanTitle, ilanContent, explicitKurum = '') {
   const fullText = (ilanTitle + '\n' + ilanContent).toLowerCase();
@@ -224,18 +241,29 @@ function analyzeWithHeuristics(ilanTitle, ilanContent, explicitKurum = '') {
   const hasLisansEem = /(elektrik[-\s]?elektronik mühendis|elektrik mühendis|elektronik mühendis|elektronik ve haberleşme mühendis|4611|4619|4629|4639)/i.test(fullText);
   const hasLisansContext = /(lisans|mühendislik fakülte)/i.test(fullText) && /(elektrik|elektronik)/i.test(fullText) && /(mühendis|uzman yardımc)/i.test(fullText);
 
-  // 2. Önlisans / Tekniker / Teknisyen tespiti
-  const isTechnicianOrAssociate = /(tekniker|teknisyen|önlisans|ön lisans|meslek yüksekokul|3373|9043|2001|2061)/i.test(fullText);
+  // 2. Tüm Lisans Mezunları / 4001 İfadeleri
+  const has4001Explicit = /(4001\b|herhangi bir lisans|tüm lisans mezun|fakültelerin herhangi bir lisans|dört yıllık yükseköğretim|4 yıllık lisans program)/i.test(fullText);
+  const hasKatipOrBuroLisans = /(zabıt k[aâ]tip|icra k[aâ]tip|yurt yönetim personeli|muhafaza memuru|pomem|büro personeli)/i.test(fullText) &&
+                               /(lisans|fakülte|kpssp3|4 yıllık)/i.test(fullText);
 
-  // 3. Sadece Doktora / Profesör / Doçent şartı içeren Öğretim Üyeliği kadroları (Lisans mezunu başvuramaz)
+  // 3. Önlisans / Tekniker / Teknisyen / İşçi tespiti
+  const isTechnicianOrAssociate = /(tekniker|teknisyen|önlisans|ön lisans|meslek yüksekokul|3373|9043|2001|2061)/i.test(fullText);
+  const isLabor = /(temizlik görevlisi|güvenlik görevlisi|aşçı|şoför|beden işçisi|bulaşıkçı)/i.test(fullText) &&
+                  !/(mühendis|zabıt k[aâ]tip|büro personeli|uzman yardımc)/i.test(fullText);
+
+  // 4. Sadece Doktora / Profesör / Doçent şartı içeren Öğretim Üyeliği kadroları
   const isOnlyProfOrDocent = /(öğretim üyesi|profesör|doçent|doktor öğretim üyesi)/i.test(fullText) && 
                              !/(mühendis\b|mühendisi|uzman yardımc|araştırma görevlisi|öğretim görevlisi)/i.test(fullText);
 
-  // Uygunluk Kararı: Yalnızca Lisans EEM varsa uygun
   let uygunMu = false;
+  let kadroTuru = 'EEM';
   let uygunlukNedeni = '';
+  let pozisyonAdi = 'Elektrik-Elektronik Mühendisi (Lisans)';
 
-  if (isOnlyProfOrDocent) {
+  if (isLabor) {
+    uygunMu = false;
+    uygunlukNedeni = 'Yalnızca hizmetli/bedeni işçi kadrosudur (Lisans memuriyet kadrosu değildir).';
+  } else if (isOnlyProfOrDocent) {
     uygunMu = false;
     uygunlukNedeni = 'Yalnızca doktora ve akademik unvan (Prof./Doç./Dr. Öğr. Üyesi) şartı aranan kadrodur (Lisans mezuniyeti yeterli değildir).';
   } else if (hasLisansEem || hasLisansContext) {
@@ -244,24 +272,41 @@ function analyzeWithHeuristics(ilanTitle, ilanContent, explicitKurum = '') {
       uygunlukNedeni = 'İlanda yalnızca önlisans/tekniker/teknisyen düzeyinde elektrik kadrosu bulunuyor (Lisans EEM şartı yok).';
     } else {
       uygunMu = true;
+      kadroTuru = has4001Explicit ? 'EEM_VE_4001' : 'EEM';
       uygunlukNedeni = 'Elektrik / Elektronik / Elektrik-Elektronik Mühendisliği 4 yıllık lisans kadrosu (4611/4619/4629) tespit edildi.';
+      if (/(araştırma görevlisi|öğretim görevlisi|öğretim elemanı)/i.test(fullText)) {
+        pozisyonAdi = 'Araştırma / Öğretim Görevlisi (EEM Lisans)';
+      } else if (/uzman yardımc/i.test(fullText)) {
+        pozisyonAdi = 'Uzman Yardımcısı (EEM Lisans)';
+      } else {
+        pozisyonAdi = 'Elektrik-Elektronik Mühendisi (Lisans)';
+      }
+    }
+  } else if (has4001Explicit || hasKatipOrBuroLisans) {
+    uygunMu = true;
+    kadroTuru = 'TUM_LISANS_4001';
+    uygunlukNedeni = 'Herhangi bir 4 yıllık lisans mezununun (4001) başvurabileceği memuriyet kadrosu tespit edildi.';
+    if (/zabıt k[aâ]tip/i.test(fullText)) {
+      pozisyonAdi = 'Zabıt Kâtibi (Lisans - 4001)';
+    } else if (/icra k[aâ]tip/i.test(fullText)) {
+      pozisyonAdi = 'İcra Kâtibi (Lisans - 4001)';
+    } else if (/yurt yönetim/i.test(fullText)) {
+      pozisyonAdi = 'Yurt Yönetim Personeli (Lisans - 4001)';
+    } else if (/muhafaza memuru|muayene memuru/i.test(fullText)) {
+      pozisyonAdi = 'Gümrük Muhafaza / Muayene Memuru (Lisans - 4001)';
+    } else if (/büro personeli/i.test(fullText)) {
+      pozisyonAdi = 'Büro Personeli (Lisans - 4001)';
+    } else if (/pomem|polis/i.test(fullText)) {
+      pozisyonAdi = 'POMEM Polis Memuru (Lisans - 4001)';
+    } else {
+      pozisyonAdi = 'Memur / Büro Personeli (Tüm Lisans - 4001)';
     }
   } else if (isTechnicianOrAssociate) {
     uygunMu = false;
-    uygunlukNedeni = 'İlandaki kadrolar önlisans (tekniker) veya meslek lisesi (teknisyen) düzeyindedir. Lisans mühendislik şartı bulunmamaktadır.';
+    uygunlukNedeni = 'İlandaki kadrolar önlisans (tekniker) veya meslek lisesi (teknisyen) düzeyindedir. Lisans şartı bulunmamaktadır.';
   } else {
     uygunMu = false;
-    uygunlukNedeni = 'İlan genelinde Elektrik-Elektronik Mühendisliği lisans mezuniyeti şartı tespit edilemedi.';
-  }
-
-  // Pozisyon unvanı belirleme
-  let pozisyonAdi = 'Elektrik-Elektronik Mühendisi (Lisans)';
-  if (/(araştırma görevlisi|öğretim görevlisi|öğretim elemanı)/i.test(fullText)) {
-    pozisyonAdi = 'Araştırma / Öğretim Görevlisi (EEM Lisans)';
-  } else if (/uzman yardımc/i.test(fullText)) {
-    pozisyonAdi = 'Uzman Yardımcısı (EEM Lisans)';
-  } else if (/mühendis/i.test(fullText)) {
-    pozisyonAdi = 'Elektrik-Elektronik Mühendisi (Lisans)';
+    uygunlukNedeni = 'İlan genelinde EEM veya Tüm Lisans (4001) mezuniyeti şartı tespit edilemedi.';
   }
 
   // KPSS / Sınav puanı tespiti
@@ -295,8 +340,8 @@ function analyzeWithHeuristics(ilanTitle, ilanContent, explicitKurum = '') {
 
   // Kontenjan tespiti
   let kontenjan = '1 Kişi';
-  const qMatch = ilanTitle.match(/(\d+)\s*(?:adet|uzman|personel|mühendis)/i) ||
-                 fullText.match(/(\d+)\s*(?:adet\s*)?mühendis/i) ||
+  const qMatch = ilanTitle.match(/(\d+)\s*(?:adet|uzman|personel|mühendis|katip|k[aâ]tip)/i) ||
+                 fullText.match(/(\d+)\s*(?:adet\s*)?(?:mühendis|personel|katip)/i) ||
                  fullText.match(/kontenjan[^\d]*(\d+)/i);
   if (qMatch) {
     kontenjan = `${qMatch[1]} Kişi`;
@@ -311,6 +356,7 @@ function analyzeWithHeuristics(ilanTitle, ilanContent, explicitKurum = '') {
 
   return {
     uygunMu: uygunMu,
+    kadroTuru: kadroTuru,
     uygunlukNedeni: uygunlukNedeni,
     kurumAdi: kurum,
     pozisyonAdi: uygunMu ? pozisyonAdi : 'Mühendislik / İlgili Pozisyon',
@@ -320,7 +366,7 @@ function analyzeWithHeuristics(ilanTitle, ilanContent, explicitKurum = '') {
     yabanciDil: /yds|yökdil/i.test(fullText) ? 'YDS veya eşdeğer dil şartı' : 'Yabancı dil şartı aranmamaktadır',
     tecrubeVeSertifika: 'Özel tecrübe şartı aranmamaktadır',
     basvuruTarihleri: basvuruTarihleri,
-    basvuruYeri: 'Kariyer Kapısı Kamu İşe Alım (isealimkariyerkapisi.cbiko.gov.tr)',
+    basvuruYeri: 'Kariyer Kapısı / İlgili Kurum Resmî Başvuru Kanalı',
     onemliNotlar: 'Resmi ilan kılavuzunu inceleyiniz.'
   };
 }
@@ -371,14 +417,26 @@ async function evaluateJob(ilanTitle, ilanContent, source, explicitKurum = '') {
   // 5. Kurum Adı Sanitizasyonu: Yapay zeka veya kuraldan dönen kurum adını temizle
   result.kurumAdi = extractCleanKurum(result.kurumAdi || ilanTitle, explicitKurum);
 
-  // 6. Lisans Güvenlik Filtresi (Tekniker/Önlisans kesin eleme garantisi)
-  const fullCheckText = `${result.uygunlukNedeni || ''} ${result.pozisyonAdi || ''}`.toLowerCase();
-  const mentionsTech = /(tekniker|teknisyen|önlisans|ön lisans|meslek yüksekokul|3373|9043|ortaöğretim|lise)/i.test(fullCheckText);
-  const mentionsEngineer = /(mühendis|uzman yardımc|denetçi|müfettiş|ar-ge|bilişim personeli)/i.test(fullCheckText);
+  // 6. Kadro Türü Belirleme / Garantiye Alma
+  if (!result.kadroTuru) {
+    const fullCheckText = `${result.uygunlukNedeni || ''} ${result.pozisyonAdi || ''}`.toLowerCase();
+    if (/(elektrik|elektronik|mühendis|bilişim|çözümleyici|programcı)/i.test(fullCheckText)) {
+      result.kadroTuru = 'EEM';
+    } else if (/(4001|tüm lisans|herhangi bir lisans|katip|kâtibi|büro personeli|yurt yönetim|muhafaza)/i.test(fullCheckText)) {
+      result.kadroTuru = 'TUM_LISANS_4001';
+    } else {
+      result.kadroTuru = 'EEM';
+    }
+  }
 
-  if (result.uygunMu && mentionsTech && !mentionsEngineer) {
+  // 7. Lisans Güvenlik Filtresi (Tekniker/Önlisans kesin eleme garantisi)
+  const fullCheckText = `${result.uygunlukNedeni || ''} ${result.pozisyonAdi || ''} ${ilanTitle || ''}`.toLowerCase();
+  const mentionsTech = /(tekniker|teknisyen|önlisans|ön lisans|meslek yüksekokul|3373|9043|ortaöğretim|lise)/i.test(fullCheckText);
+  const mentionsBachelorValid = /(lisans|mühendis|uzman yardımc|denetçi|müfettiş|ar-ge|bilişim personeli|zabıt k[aâ]tip|icra k[aâ]tip|4001|fakülte)/i.test(fullCheckText);
+
+  if (result.uygunMu && mentionsTech && !mentionsBachelorValid) {
     result.uygunMu = false;
-    result.uygunlukNedeni = 'Önlisans veya Tekniker pozisyonu olduğu için elendi (Yalnızca 4 yıllık Lisans Elektrik/Elektronik Mühendisliği hedeflenmektedir).';
+    result.uygunlukNedeni = 'Yalnızca Önlisans veya Ortaöğretim pozisyonu olduğu için elendi (4 yıllık Lisans şartı aranmaktadır).';
   }
 
   return result;
