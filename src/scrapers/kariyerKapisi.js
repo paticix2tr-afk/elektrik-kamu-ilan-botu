@@ -40,14 +40,20 @@ async function scrapeKariyerKapisi() {
           // Yeni ilan: Alt pozisyonları ve detayları çek
           let altIlanMetni = '';
           let altIlanUnvanlari = [];
+          const customHeaders = {
+            'Content-Type': 'application/json',
+            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
+            'Origin': 'https://kariyerkapisi.gov.tr',
+            'Referer': `https://kariyerkapisi.gov.tr/IlanDetay?i=${item.guid}`,
+            'Accept': 'application/json, text/plain, */*'
+          };
+
           try {
             const altRes = await fetch('https://api.kariyerkapisi.gov.tr/api/altilan/GetAltIlanInfoByIlanIdPublic', {
               method: 'POST',
-              headers: {
-                'Content-Type': 'application/json',
-                'User-Agent': 'Mozilla/5.0'
-              },
-              body: JSON.stringify({ ilanGuid: item.guid })
+              headers: customHeaders,
+              body: JSON.stringify({ ilanGuid: item.guid }),
+              signal: AbortSignal.timeout(5000)
             });
 
             if (altRes.ok) {
@@ -64,32 +70,37 @@ async function scrapeKariyerKapisi() {
             console.warn(`[Kariyer Kapısı] Alt ilan çekilemedi (${item.guid}):`, altErr.message);
           }
 
-          // Ana ilan metnini çek
+          // Ana ilan metnini çek (Headers ile 503 engeli aşılır)
           let anaIlanMetni = '';
           try {
             const prevRes = await fetch('https://api.kariyerkapisi.gov.tr/api/ilan/GetIlanPreviewPublic', {
               method: 'POST',
-              headers: {
-                'Content-Type': 'application/json',
-                'User-Agent': 'Mozilla/5.0'
-              },
-              body: JSON.stringify({ ilanGuid: item.guid })
+              headers: customHeaders,
+              body: JSON.stringify({ ilanGuid: item.guid }),
+              signal: AbortSignal.timeout(8000)
             });
             if (prevRes.ok) {
               const prevData = await prevRes.json();
               anaIlanMetni = (prevData.ilanMetni || '').replace(/\[[^\]]+\]/g, ' ').replace(/\s+/g, ' ').trim();
             }
-          } catch (pErr) {}
+          } catch (pErr) {
+            console.warn(`[Kariyer Kapısı] Ana ilan metni çekilemedi (${item.guid}):`, pErr.message);
+          }
 
           const fullContent = `KURUM: ${item.kurumAdi}\nBİRİM: ${item.birimAdi}\nİLAN BAŞLIĞI: ${item.ilanBaslik}\nTÜRÜ: ${item.ilanTuru}\nTARİHLER: ${item.basTarih} - ${item.bitTarih}\n\nALT KADROLAR / UNVANLAR:\n${altIlanUnvanlari.join('\n')}\n\nDETAYLI POZİSYON BİLGİLERİ:\n${altIlanMetni}\n\nGENEL İLAN METNİ:\n${anaIlanMetni}`;
 
-          // İlanda veya alt kadrolarda mühendislik/teknik/elektrik/bilişim unvanı var mı? (Türkçe karakter duyarlı)
+          // İlanda veya alt kadrolarda mühendislik/teknik/elektrik/bilişim unvanı veya genel personel alımı var mı?
           const allTitlesText = toTrLower(`${item.ilanBaslik} ${altIlanUnvanlari.join(' ')}`);
           const fullContentLower = toTrLower(fullContent);
+          
           const hasEngineering = /(mühendis|elektrik|elektronik|haberleşme|teknik|bilişim|programcı|çözümleyici|ar-ge|uzman yardımcısı|kalkınma ajansı)/.test(allTitlesText) ||
                                  /(elektrik|elektronik|haberleşme|mühendisliği|mühendis)/.test(fullContentLower);
+          
+          // Eğer başlık genel bir alım ise (bakanlık/kurum sözleşmeli personel alımı) ve metin çekildiyse, metinde elektrik/mühendislik ara
+          const isGeneralRecruitment = /(sözleşmeli personel|personel alım|kamu personeli|sınav duyurusu|merkez ve taşra|4\/b)/.test(allTitlesText);
+          const shouldEvaluate = hasEngineering || (isGeneralRecruitment && /(elektrik|elektronik|haberleşme|mühendis|bilişim)/.test(fullContentLower));
 
-          if (!hasEngineering) {
+          if (!shouldEvaluate) {
             // Tamamen alakasız kadroları (şoför, temizlik, hekim vb.) veritabanına taranmış olarak kaydet ve AI kotasını harcama
             storage.addOrUpdateIlan({
               id: id,
