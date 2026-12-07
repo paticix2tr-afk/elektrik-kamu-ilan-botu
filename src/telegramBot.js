@@ -324,25 +324,39 @@ const mainMenu = Markup.keyboard([
   ['❓ Yardım']
 ]).resize();
 
-async function triggerCloudScan() {
+async function triggerCloudScan(chatId = '') {
   try {
     const pat = process.env.GITHUB_PAT || process.env.GH_TOKEN || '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';
     if (pat) {
-      await fetch('https://api.github.com/repos/paticix2tr-afk/elektrik-kamu-ilan-botu/actions/workflows/scheduled-bot.yml/dispatches', {
+      const body = {
+        ref: 'main'
+      };
+      if (chatId) {
+        body.inputs = {
+          triggered_by_chat_id: String(chatId),
+          trigger_source: 'telegram_button'
+        };
+      }
+      const res = await fetch('https://api.github.com/repos/paticix2tr-afk/elektrik-kamu-ilan-botu/actions/workflows/scheduled-bot.yml/dispatches', {
         method: 'POST',
         headers: {
           'Authorization': `token ${pat}`,
           'Accept': 'application/vnd.github.v3+json',
-          'User-Agent': 'TelegramBot'
+          'User-Agent': 'TelegramBot',
+          'Content-Type': 'application/json'
         },
-        body: JSON.stringify({ ref: 'main' })
+        body: JSON.stringify(body)
       });
+      console.log(`Cloud scan dispatched (status ${res.status}), target chatId: ${chatId || 'none'}`);
     }
-  } catch (err) {}
+  } catch (err) {
+    console.warn('triggerCloudScan error:', err.message);
+  }
 }
 
-async function executeScanAndNotify(bot) {
+async function executeScanAndNotify(bot, targetChatId = null) {
   const token = config.telegram.token;
+  const startTime = Date.now();
   await storage.syncRemoteDatabase(true);
 
   const rawJobs = [];
@@ -388,6 +402,52 @@ async function executeScanAndNotify(bot) {
 
   const allSuitable = storage.getSuitableJobs();
   saveReports(allSuitable, rawJobs.length);
+
+  if (targetChatId && bot) {
+    const turkeyTime = storage.getTurkeyTimeStr(currentDb.lastRun);
+    const elapsedSec = Math.max(1, Math.round((Date.now() - startTime) / 1000));
+    let eemCount = 0;
+    let lisansCount = 0;
+    for (const job of allSuitable) {
+      const kt = job.aiResult?.kadroTuru;
+      if (kt === 'TUM_LISANS_4001') lisansCount++;
+      else if (kt === 'EEM_VE_4001') { eemCount++; lisansCount++; }
+      else eemCount++;
+    }
+
+    const summaryMsg =
+      `✅ <b>TARAMA BAŞARIYLA TAMAMLANDI!</b>\n\n` +
+      `🕒 <b>Tamamlanma Saati (TSİ):</b> <b>${turkeyTime}</b>\n` +
+      `⏱️ <b>Geçen Süre:</b> <b>${elapsedSec} saniye</b>\n` +
+      `📡 <b>Kaynaklar:</b> 6 Resmî Kurum (İŞKUR, Kariyer Kapısı, Kamuilan SBB, Memurlar.net, Resmî Gazete, İlan.gov.tr)\n\n` +
+      `📊 <b>Taranan Toplam İlan:</b> <b>${rawJobs.length} adet</b>\n` +
+      `🎯 <b>Mevcut Uygun İlan:</b> <b>${allSuitable.length} adet</b>\n` +
+      `   ⚡ <b>EEM Mühendisliği:</b> <b>${eemCount}</b> ilan\n` +
+      `   🌐 <b>Tüm Lisans (4001):</b> <b>${lisansCount}</b> ilan\n` +
+      `🆕 <b>Bu Taramada Yeni Bulunan:</b> <b>${newlyMatchedJobs.length} adet</b>\n\n` +
+      (newlyMatchedJobs.length > 0
+        ? `✨ <i>Yeni bulunan ${newlyMatchedJobs.length} ilanın bildirimleri gönderilmiştir.</i>\n\n`
+        : `ℹ️ <i>Tüm resmî kaynaklar kontrol edildi; yeni eklenen uygun ilan bulunmuyor.</i>\n\n`) +
+      `💡 <i>İlanları incelemek için menüyü veya aşağıdaki butonları kullanabilirsiniz:</i>`;
+
+    const summaryButtons = Markup.inlineKeyboard([
+      [
+        Markup.button.callback(`📋 İlan Listesi (${allSuitable.length})`, 'action_list_all'),
+        Markup.button.callback(`⚡ Sadece EEM (${eemCount})`, 'filter_eem')
+      ],
+      [
+        Markup.button.callback(`🌐 Tüm Lisans 4001 (${lisansCount})`, 'filter_4001'),
+        Markup.button.callback(`🔄 Şimdi Tekrar Tara`, 'action_refresh_scan')
+      ]
+    ]);
+
+    try {
+      await bot.telegram.sendMessage(targetChatId, summaryMsg, { parse_mode: 'HTML', ...summaryButtons });
+    } catch (e) {
+      console.error('Target chat notification error:', e.message);
+    }
+  }
+
   return newlyMatchedJobs;
 }
 
@@ -491,17 +551,32 @@ function initBotHandlers(bot) {
     const suitable = storage.getSuitableJobs();
     const turkeyNow = storage.getTurkeyTimeStr();
 
+    let eemCount = 0;
+    let lisansCount = 0;
+    for (const j of suitable) {
+      const kt = j.aiResult?.kadroTuru;
+      if (kt === 'TUM_LISANS_4001') lisansCount++;
+      else if (kt === 'EEM_VE_4001') { eemCount++; lisansCount++; }
+      else eemCount++;
+    }
+
     await ctx.replyWithHTML(
       `🚀 <b>Otomatik Tarama Bulutta Başlatıldı!</b>\n\n` +
-      `🕒 <b>İşlem Saati (TSİ):</b> <b>${turkeyNow}</b>\n` +
-      `☁️ <b>Çalışma Modu:</b> GitHub Actions Bulut Sunucusu\n` +
-      `📡 <b>Taranan Kaynaklar:</b> İŞKUR, Kariyer Kapısı, İlan.gov.tr, SBB, Memurlar.net, Resmî Gazete\n\n` +
-      `🎯 <b>Mevcut Uygun İlan:</b> <b>${suitable.length}</b> adet\n\n` +
-      `⏱️ <i>Tüm 6 resmî kaynak taranıyor ve yapay zeka ile analiz ediliyor (~35 sn). Yeni bir ilan bulunduğunda bot size anında detaylı bildirim iletecektir!</i>\n` +
-      `💡 <i>İlan listesini görmek için <b>📋 Aktif İlanlar</b> butonunu kullanabilirsiniz.</i>`
+      `🕒 <b>Başlangıç Saati (TSİ):</b> <b>${turkeyNow}</b>\n` +
+      `☁️ <b>Çalışma Modu:</b> GitHub Actions Yüksek Hızlı Bulut Sunucusu\n` +
+      `📡 <b>Taranan 6 Resmî Kaynak:</b>\n` +
+      `• İŞKUR (Kamu & Meslek İlanları)\n` +
+      `• Kariyer Kapısı (CBİKO)\n` +
+      `• Kamuilan (SBB)\n` +
+      `• Memurlar.net (Tüm İlanlar)\n` +
+      `• Resmî Gazete (Son Sayılar)\n` +
+      `• İlan.gov.tr (Akademik & Kamu)\n\n` +
+      `🎯 <b>Mevcut Uygun İlan:</b> <b>${suitable.length} adet</b> (⚡ ${eemCount} EEM • 🌐 ${lisansCount} 4001)\n\n` +
+      `⏳ <i>Tüm 6 resmî kaynak taranıyor ve yapay zeka ile hem EEM hem de Tüm Lisans (4001) şartları inceleniyor (~35-40 sn)...</i>\n\n` +
+      `🔔 <b>Tarama bittiğinde bu sohbetten anında detaylı sonuç raporu iletilecektir.</b>`
     );
 
-    triggerCloudScan().catch((err) => console.warn('triggerCloudScan error:', err.message));
+    triggerCloudScan(ctx.chat.id).catch((err) => console.warn('triggerCloudScan error:', err.message));
   });
 
   // Filtre callback'leri
@@ -623,16 +698,14 @@ function initBotHandlers(bot) {
 
   // Yenile / Tara Butonu
   bot.action('action_refresh_scan', async (ctx) => {
-    await ctx.answerCbQuery('🔄 İlanlar güncelleniyor...');
-    triggerCloudScan().catch(() => {});
-    await storage.syncRemoteDatabase(true);
-    const suitable = storage.getSuitableJobs();
-    const menu = buildJobsListMenu(suitable, 'all');
-    try {
-      await ctx.editMessageText(menu.text, { parse_mode: 'HTML', ...menu.keyboard });
-    } catch (e) {
-      await ctx.replyWithHTML(menu.text, menu.keyboard);
-    }
+    await ctx.answerCbQuery('🔄 Canlı tarama başlatıldı! Bittiğinde sonuç iletilecektir.');
+    triggerCloudScan(ctx.chat.id).catch(() => {});
+    await ctx.replyWithHTML(
+      `🚀 <b>Canlı Tarama Başlatıldı!</b>\n\n` +
+      `🕒 <b>Başlangıç Saati (TSİ):</b> <b>${storage.getTurkeyTimeStr()}</b>\n` +
+      `📡 6 resmî kaynak taranıyor ve yapay zeka ile inceleniyor.\n\n` +
+      `🔔 <b>Tarama tamamlandığında detaylı sonuç raporu bu sohbete gönderilecektir.</b>`
+    );
   });
 
   bot.action(['action_list_all', 'action_open_filter'], async (ctx) => {
