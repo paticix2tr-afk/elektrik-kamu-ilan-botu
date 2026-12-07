@@ -176,7 +176,7 @@ async function runCronScan() {
   const kk = await scrapeKariyerKapisi();
   const kamu = await scrapeKamuilan();
   const mem = await scrapeMemurlarNet();
-  const rg = await scrapeResmiGazete(3);
+  const rg = await scrapeResmiGazete(10);
   const iskur = await scrapeIskur();
   const ilanGov = await scrapeIlanGovTr();
   rawJobs.push(...kk, ...kamu, ...mem, ...rg, ...iskur, ...ilanGov);
@@ -276,4 +276,4 @@ if (require.main === module) {
   runCronScan().catch(console.error);
 }
 
-module.exports = { runCronScan };
+module.exports = { runCronScan, formatJobMessage, sendTelegramMessage };
