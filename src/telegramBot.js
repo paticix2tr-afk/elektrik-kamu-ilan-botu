@@ -204,9 +204,20 @@ function formatJobDetail(job, chatId = null) {
     }
   }
 
-  return `⚡ <b>İLAN DETAYI</b>\n\n` +
+  let headerTitle = '⚡ <b>İLAN DETAYI</b>';
+  let kadroText = '⚡ <b>Kadro Türü:</b> Elektrik-Elektronik Mühendisliği (EEM)';
+  if (ai.kadroTuru === 'TUM_LISANS_4001') {
+    headerTitle = '🌐 <b>İLAN DETAYI (TÜM LİSANS - 4001)</b>';
+    kadroText = '🌐 <b>Kadro Türü:</b> Tüm Lisans Mezunları (4001 / Genel Lisans)';
+  } else if (ai.kadroTuru === 'EEM_VE_4001') {
+    headerTitle = '⚡🌐 <b>İLAN DETAYI (EEM & 4001 LİSANS)</b>';
+    kadroText = '⚡🌐 <b>Kadro Türü:</b> EEM & Tüm Lisans (4001)';
+  }
+
+  return `${headerTitle}\n\n` +
          `🏛️ <b>Kurum:</b> <b>${kurum}</b>\n` +
          `💼 <b>Pozisyon:</b> ${escapeHtml(pozisyon)}\n` +
+         `${kadroText}\n` +
          `👥 <b>Kontenjan:</b> <b>${escapeHtml(kontenjan)}</b>\n\n` +
          `🎯 <b>KPSS / Sınav Şartı:</b> ${escapeHtml(kpss)}\n` +
          `${yds.statusHtml}\n` +
@@ -250,20 +261,33 @@ function buildJobsListMenu(jobs, filterType = 'all') {
     filtered = jobs.filter(j => !getYdsStatusInfo(j.aiResult).isYdsRequired);
   } else if (filterType === 'withyds') {
     filtered = jobs.filter(j => getYdsStatusInfo(j.aiResult).isYdsRequired);
+  } else if (filterType === 'eem') {
+    filtered = jobs.filter(j => (j.aiResult?.kadroTuru || 'EEM') === 'EEM' || j.aiResult?.kadroTuru === 'EEM_VE_4001');
+  } else if (filterType === '4001') {
+    filtered = jobs.filter(j => j.aiResult?.kadroTuru === 'TUM_LISANS_4001' || j.aiResult?.kadroTuru === 'EEM_VE_4001');
   }
 
   const total = jobs.length;
+  const eemCount = jobs.filter(j => (j.aiResult?.kadroTuru || 'EEM') === 'EEM' || j.aiResult?.kadroTuru === 'EEM_VE_4001').length;
+  const lisans4001Count = jobs.filter(j => j.aiResult?.kadroTuru === 'TUM_LISANS_4001' || j.aiResult?.kadroTuru === 'EEM_VE_4001').length;
   const noYdsCount = jobs.filter(j => !getYdsStatusInfo(j.aiResult).isYdsRequired).length;
 
-  let headerText = `📋 <b>GÜNCEL ELEKTRİK-ELEKTRONİK KAMU İLANLARI</b>\n\n`;
-  headerText += `Şu anda sistemde <b>${total}</b> aktif ilan var (🟢 <b>${noYdsCount}</b> YDS Şartsız).\n\n`;
+  let headerText = `📋 <b>GÜNCEL KAMU PERSONEL İLANLARI</b>\n\n`;
+  headerText += `Şu anda sistemde <b>${total}</b> aktif ilan var (⚡ <b>${eemCount}</b> EEM • 🌐 <b>${lisans4001Count}</b> 4001 Lisans • 🟢 <b>${noYdsCount}</b> YDS Şartsız).\n\n`;
   headerText += `İncelemek istediğiniz ilanın butonuna dokununuz:\n`;
 
   const inlineKeyboard = [];
 
+  // 1. Satır: Kadro Türü Filtreleri
   inlineKeyboard.push([
-    { text: filterType === 'all' ? '🔘 Tümü (' + total + ')' : '⚪ Tümü (' + total + ')', callback_data: 'filter_all' },
-    { text: filterType === 'noyds' ? '🔘 🟢 YDS Yok (' + noYdsCount + ')' : '⚪ 🟢 YDS Yok (' + noYdsCount + ')', callback_data: 'filter_noyds' },
+    { text: filterType === 'all' ? `🔘 Tümü (${total})` : `⚪ Tümü (${total})`, callback_data: 'filter_all' },
+    { text: filterType === 'eem' ? `🔘 ⚡ EEM (${eemCount})` : `⚪ ⚡ EEM (${eemCount})`, callback_data: 'filter_eem' },
+    { text: filterType === '4001' ? `🔘 🌐 4001 (${lisans4001Count})` : `⚪ 🌐 4001 (${lisans4001Count})`, callback_data: 'filter_4001' }
+  ]);
+
+  // 2. Satır: Dil Şartı Filtresi
+  inlineKeyboard.push([
+    { text: filterType === 'noyds' ? `🔘 🟢 YDS Yok (${noYdsCount})` : `⚪ 🟢 YDS Yok (${noYdsCount})`, callback_data: 'filter_noyds' },
     { text: filterType === 'withyds' ? '🔘 🟡 YDS Var' : '⚪ 🟡 YDS Var', callback_data: 'filter_withyds' }
   ]);
 
@@ -273,12 +297,13 @@ function buildJobsListMenu(jobs, filterType = 'all') {
     filtered.slice(0, 15).forEach((job, idx) => {
       const ai = job.aiResult || {};
       const kurumFull = (ai.kurumAdi || job.kurumAdi || job.title).replace(/^\s*\d{1,2}[:.]\d{2}\s*/, '').trim();
-      const kurum = kurumFull.length > 18 ? kurumFull.slice(0, 17) + '…' : kurumFull;
-      const poz = (ai.pozisyonAdi || 'Mühendis').slice(0, 16);
+      const kurum = kurumFull.length > 17 ? kurumFull.slice(0, 16) + '…' : kurumFull;
+      const poz = (ai.pozisyonAdi || 'Mühendis').slice(0, 15);
       const yds = getYdsStatusInfo(ai);
       const shortId = job.shortId || storage.getShortId(job.id);
+      const kadroIcon = (ai.kadroTuru === 'TUM_LISANS_4001') ? '🌐' : '⚡';
 
-      const btnText = `${idx + 1}. [${yds.badge.split(' ')[0]}] ${kurum} - ${poz}`;
+      const btnText = `${idx + 1}. [${kadroIcon}][${yds.badge.split(' ')[0]}] ${kurum} - ${poz}`;
       inlineKeyboard.push([{ text: btnText, callback_data: `job_${shortId}` }]);
     });
   }
@@ -292,7 +317,8 @@ function buildJobsListMenu(jobs, filterType = 'all') {
 }
 
 const mainMenu = Markup.keyboard([
-  ['📋 İlan Listesi', '🟢 YDS Şartsızlar'],
+  ['📋 İlan Listesi', '⚡ Sadece EEM'],
+  ['🌐 Tüm Lisans (4001)', '🟢 YDS Şartsızlar'],
   ['🔔 Hatırlatıcılarım', '🔄 Şimdi Tara'],
   ['⚙️ Bot Durumu', '📡 Kaynak Durumları'],
   ['❓ Yardım']
@@ -400,6 +426,22 @@ function initBotHandlers(bot) {
     await ctx.replyWithHTML(menu.text, menu.keyboard);
   });
 
+  // Sadece EEM
+  bot.hears(['⚡ Sadece EEM', '⚡ EEM İlanları', '/eem'], async (ctx) => {
+    await storage.syncRemoteDatabase();
+    const suitable = storage.getSuitableJobs();
+    const menu = buildJobsListMenu(suitable, 'eem');
+    await ctx.replyWithHTML(menu.text, menu.keyboard);
+  });
+
+  // Tüm Lisans (4001)
+  bot.hears(['🌐 Tüm Lisans (4001)', '🌐 4001 Lisans', '/4001', '/lisans'], async (ctx) => {
+    await storage.syncRemoteDatabase();
+    const suitable = storage.getSuitableJobs();
+    const menu = buildJobsListMenu(suitable, '4001');
+    await ctx.replyWithHTML(menu.text, menu.keyboard);
+  });
+
   // Hatırlatıcılarım
   bot.hears(['🔔 Hatırlatıcılarım', '/hatirlaticilar'], async (ctx) => {
     await storage.syncRemoteDatabase();
@@ -467,6 +509,24 @@ function initBotHandlers(bot) {
     await ctx.answerCbQuery();
     const suitable = storage.getSuitableJobs();
     const menu = buildJobsListMenu(suitable, 'all');
+    try {
+      await ctx.editMessageText(menu.text, { parse_mode: 'HTML', ...menu.keyboard });
+    } catch (e) {}
+  });
+
+  bot.action('filter_eem', async (ctx) => {
+    await ctx.answerCbQuery();
+    const suitable = storage.getSuitableJobs();
+    const menu = buildJobsListMenu(suitable, 'eem');
+    try {
+      await ctx.editMessageText(menu.text, { parse_mode: 'HTML', ...menu.keyboard });
+    } catch (e) {}
+  });
+
+  bot.action('filter_4001', async (ctx) => {
+    await ctx.answerCbQuery();
+    const suitable = storage.getSuitableJobs();
+    const menu = buildJobsListMenu(suitable, '4001');
     try {
       await ctx.editMessageText(menu.text, { parse_mode: 'HTML', ...menu.keyboard });
     } catch (e) {}
