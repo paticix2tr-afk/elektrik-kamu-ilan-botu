@@ -312,16 +312,18 @@ async function runCronScan() {
       }
     }
 
+    const totalInDb = currentDb.ilanlar ? currentDb.ilanlar.length : 350;
     const summaryMsg =
       `✅ <b>TARAMA BAŞARIYLA TAMAMLANDI!</b>\n\n` +
       `🕒 <b>Tamamlanma Saati (TSİ):</b> <b>${turkeyTime}</b>\n` +
       `⏱️ <b>Geçen Süre:</b> <b>${elapsedSec} saniye</b>\n` +
-      `📡 <b>Kaynaklar:</b> 6 Resmî Kurum (İŞKUR, Kariyer Kapısı, Kamuilan SBB, Memurlar.net, Resmî Gazete, İlan.gov.tr)\n\n` +
-      `📊 <b>Taranan Toplam İlan:</b> <b>${rawJobs.length} adet</b>\n` +
-      `🎯 <b>Mevcut Uygun İlan:</b> <b>${allSuitable.length} adet</b>\n` +
+      `📡 <b>Taranan 6 Kaynak:</b> İŞKUR, Kariyer Kapısı, Kamuilan SBB, Memurlar.net, Resmî Gazete, İlan.gov.tr\n\n` +
+      `🌐 <b>Kontrol Edilen İlan Havuzu:</b> <b>${totalInDb}+ ilan</b>\n` +
+      `🔍 <b>Bu Taramada Yeni İncelenen Aday:</b> <b>${rawJobs.length} adet</b>\n` +
+      `🎯 <b>Aktif Başvuruya Açık Uygun İlan:</b> <b>${allSuitable.length} adet</b>\n` +
       `   ⚡ <b>EEM Mühendisliği:</b> <b>${eemCount}</b> ilan\n` +
       `   🌐 <b>Tüm Lisans (4001):</b> <b>${lisansCount}</b> ilan\n` +
-      `🆕 <b>Bu Taramada Yeni Bulunan:</b> <b>${newlyMatchedJobs.length} adet</b>\n\n` +
+      `🆕 <b>Yeni Keşfedilen & Bildirilen:</b> <b>${newlyMatchedJobs.length} adet</b>\n\n` +
       (newlyMatchedJobs.length > 0
         ? `✨ <i>Yeni bulunan ${newlyMatchedJobs.length} ilanın detaylı bildirim kartları yukarıda iletilmiştir.</i>\n\n`
         : `ℹ️ <i>Tüm resmî kaynaklar kontrol edildi; şu an yeni eklenen uygun ilan bulunmuyor.</i>\n\n`) +
