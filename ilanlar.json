@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-07T23:01:41.126Z",
+  "lastRun": "2026-12-08T01:01:21.582Z",
   "subscribers": [
     "5204394626"
   ],
@@ -8720,6 +8720,259 @@
       "shortId": "6f0ea46e11",
       "createdAt": "2026-12-07T23:01:38.953Z",
       "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261208_20261208_4_1_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Yerel Yönetimler Genel Müdürlüğünden: (08.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4-1.pdf",
+      "date": "08.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "0d7d554805",
+      "createdAt": "2026-12-08T01:00:36.075Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261208_20261208_4_2_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "İçişleri Bakanlığı Jandarma Genel Komutanlığından: (08.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4-2.pdf",
+      "date": "08.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "178f505886",
+      "createdAt": "2026-12-08T01:00:36.308Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261208_20261208_4_3_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Milli Eğitim Bakanlığı Destek Hizmetleri Genel Müdürlüğünden: (08.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4-3.pdf",
+      "date": "08.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "9bcb174475",
+      "createdAt": "2026-12-08T01:00:38.371Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261208_20261208_4_4_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Milli Eğitim Bakanlığı İnşaat ve Emlak Genel Müdürlüğünden: (08.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4-4.pdf",
+      "date": "08.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "9673c747b2",
+      "createdAt": "2026-12-08T01:00:39.343Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261208_20261208_4_5_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Adalet Bakanlığı Hukuk İşleri Genel Müdürlüğünden: (08.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4-5.pdf",
+      "date": "08.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "4d5ca21f48",
+      "createdAt": "2026-12-08T01:00:39.614Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261208_20261208_4_6_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Giresun Üniversitesi Rektörlüğünden: (08.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4-6.pdf",
+      "date": "08.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "8daa2a63cf",
+      "createdAt": "2026-12-08T01:00:39.841Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261208_20261208_4_7_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Mersin Üniversitesi Rektörlüğünden (08.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4-7.pdf",
+      "date": "08.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "c3dcfe17c4",
+      "createdAt": "2026-12-08T01:00:40.044Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261208_20261208_4_8_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Adalet Bakanlığından: (08.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4-8.pdf",
+      "date": "08.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "418e124499",
+      "createdAt": "2026-12-08T01:00:40.228Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261208_20261208_4_14_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Kütahya Sağlık Bilimleri Üniversitesi Rektörlüğünden: (08.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4-14.pdf",
+      "date": "08.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "55e186a1bc",
+      "createdAt": "2026-12-08T01:00:41.391Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261208_20261208_4_15_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Sivas Bilim ve Teknoloji Üniversitesi Rektörlüğünden: (08.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4-15.pdf",
+      "date": "08.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "cfc3452d1d",
+      "createdAt": "2026-12-08T01:00:42.141Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261208_20261208_4_16_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Piri Reis Üniversitesi Rektörlüğünden: (08.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4-16.pdf",
+      "date": "08.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "9f97ee2fae",
+      "createdAt": "2026-12-08T01:00:42.832Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261208_20261208_4_18_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Kültür ve Turizm Bakanlığından: (08.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4-18.pdf",
+      "date": "08.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "59c605f441",
+      "createdAt": "2026-12-08T01:00:43.949Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261208_20261208_4_9_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Alanya Alaaddin Keykubat Üniversitesi Rektörlüğünden: (08.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4-9.pdf",
+      "date": "08.12.2026",
+      "content": "RESMÎ GAZETE PERSONEL ALIM İLANI\nKurum: Alanya Alaaddin Keykubat Üniversitesi Rektörlüğünden:\nTarih: 08.12.2026\nLink: https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4-9.pdf\n\nİLAN METNİ:\n\n\n \nAlanya Alaaddin Keykubat Üniversitesi Rektörlüğünden: \nSÖZLEŞMELİ PERSONEL ALIM İLANI \nÜniversitemize  bağlı  birimlerde  çalıştırılmak  ve  giderleri  özel  bütçeden  karşılanmak \nkaydıyla,  657  sayılı  Devlet  Memurları  Kanunu’nun  4’üncü  maddesinin  (B)  fıkrası  uyarınca \nistihdam edilmek üzere, 06.06.1978 tarihli ve 7/15754 sayılı Bakanlar Kurulu Kararı ile yürürlüğe \nkonulan “Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar”da yer alan Ek-2’inci maddenin (b) \nfıkrası gereğince yazılı ve/veya sözlü sınav yapılmaksızın, KPSS (B) grubu puan sıralaması esas \nalınmak suretiyle aşağıda belirtilen pozisyonlara sözleşmeli personel alınacaktır. \nBaşvuru Başlayış Tarihi  : 08/12/2026 \nBaşvuru Bitiş Tarihi    : 22/12/2026 (Saat 13:00 da sona erecektir) \nÜNVAN \nKODU \nUNVANI \nKPSS \nPUAN \nTÜRÜ \nADET   ARANILAN NİTELİKLER/GÖREV TANIMI \nPSO1    Psikolog \n2026 \nKPSS \nP3 \n1 \n- Yükseköğretim Kurumlarının Psikoloji Lisans \nMezunu Olmak. Belgelendirmek Şartıyla Sağlık \nBakanlığı tarafından Klinik Psikolog Olarak Tescilli \nOlmak, \n- 2026 Yılı Kamu Personeli Seçme Sınavından En Az \nYetmiş (70) Puan Almış Olmak, \n- Sağlık Kültür ve Spor Daire Başkanlığında \nGörevlendirilecektir. \nMÜH01   Mühendis \n2026 \nKPSS \nP3 \n1 \n- Yükseköğretim Kurumlarının Makine Mühendisliği, \nMakine ve İmalat Mühendisliği, Makine ve Malzeme \nMühendisliği Lisans Programlarının Birinden Mezun \nOlmak, \n- Son Başvuru Tarihi İtibariyle 35 Yaşını Doldurmamış \nOlmak, \n- 2026 Yılı Kamu Personeli Seçme Sınavından En Az \nYetmiş (70) Puan Almış Olmak, \n- Görevini Devamlı Yapmasına Engel Teşkil Edecek \nSağlık Problemi Bulunmamak. \nTK01    Tekniker \n2026 \nKPSS \nP93 \n1 \n- Yükseköğretim Kurumlarının Biyomedikal Cihaz \nTeknolojisi, Biyomedikal Bilimler Ön Lisans \nProgramından Mezun Olmak, \n- Son Başvuru Tarihi İtibariyle 35 Yaşını Doldurmamış \nOlmak, \n- 2026 Yılı Kamu Personeli Seçme Sınavından En Az \nAltmış (60) Puan Almış Olmak, \n- Görevini Devamlı Yapmasına Engel Teşkil Edecek \nSağlık Problemi Bulunmamak, \n- Yükseköğretim Kurumlarında Örgün Öğretim \nÖğrencisi Olarak Kaydı Bulunmamak. (Açık Öğretim \nHariç) \n\n \nST01 \nSağlık \nTeknikeri \n2026 \nKPSS \nP93 \n6 \n- Yükseköğretim Kurumlarının Ağız ve Diş Sağlığı Ön \nLisans Programından Mezun Olmak, \n- Son Başvuru Tarihi İtibariyle 35 Yaşını Doldurmamış \nOlmak, \n- 2026 Yılı Kamu Personeli Seçme Sınavından En Az \nAltmış (60) Puan Almış Olmak, \n- Görevini Devamlı Yapmasına Engel Teşkil Edecek \nSağlık Problemi Bulunmamak, \n- Yükseköğretim Kurumlarında Örgün Öğretim \nÖğrencisi Olarak Kaydı Bulunmamak. (Açık Öğretim \nHariç) \nST02 \nSağlık \nTeknikeri \n2026 \nKPSS \nP93 \n2 \n- Yükseköğretim Kurumlarının Tıbbi Laboratuvar \nTeknikleri, Sağlık Laboratuvarı, Tıbbi Laboratuvar, Tıbbi \nLaboratuvar Teknikerliği, Tıbbi Laboratuvar Teknolojisi \nÖn Lisans Programından Mezun Olmak, \n- Son Başvuru Tarihi İtibariyle 35 Yaşını Doldurmamış \nOlmak, \n- 2026 Yılı Kamu Personeli Seçme Sınavından En Az \nAltmış (60) Puan Almış Olmak, \n- Görevini Devamlı Yapmasına Engel Teşkil Edecek \nSağlık Problemi Bulunmamak, \n- Yükseköğretim Kurumlarında Örgün Öğretim \nÖğrencisi Olarak Kaydı Bulunmamak. (Açık Öğretim \nHariç) \nST03 \nSağlık \nTeknikeri \n2026 \nKPSS \nP93 \n1 \n- Yükseköğretim Kurumlarının İlk ve Acil Yardım, Acil \nBakım Teknikerliği, Acil Tıp Teknikerliği, Acil Yardım, \nAcil Yardım Teknikerliği, Ambulans ve Acil Bakım \nTeknikerliği, Ambulans ve Acil Yardım, Paramedik Ön \nLisans Programından Mezun Olmak, \n- Son Başvuru Tarihi İtibariyle 35 Yaşını Doldurmamış \nOlmak, \n- Görevini Devamlı Yapmasına Engel Teşkil Edecek \nSağlık Problemi Bulunmamak, \n- 2026 Yılı Kamu Personeli Seçme Sınavından En Az \nAltmış (60) Puan Almış Olmak, \n- Yükseköğretim Kurumlarında Örgün Öğretim \nÖğrencisi Olarak Kaydı Bulunmamak. (Açık Öğretim \nHariç) \nBR01 \nBüro \nPersoneli \n2026 \nKPSS \nP3 \n5 \n- Kamu Yönetimi, Uluslararası İlişkiler, İktisat, İşletme, \nMaliye, Çalışma Ekonomisi ve Endüstri İlişkileri, Siyaset \nBilimi ve Kamu Yönetimi Bölümlerinin Herhangi \nBirinden Lisans Mezunu Olmak. \n- 2026 Yılı Kamu Personeli Seçme Sınavından En Az \nAltmış (60) Puan Almış Olmak. \n- Yükseköğretim Kurumlarında Örgün Öğretim \nÖğrencisi Olarak Kaydı Bulunmamak. (Açık Öğretim \nHariç) \n\n \nBR02 \nBüro \nPersoneli \n2026 \nKPSS \nP3 \n1 \n- Kamu Yönetimi, Uluslararası İlişkiler, İktisat, İşletme, \nMaliye, Çalışma Ekonomisi ve Endüstri İlişkileri, Siyaset \nBilimi ve Kamu Yönetimi Bölümlerinin Herhangi \nBirinden Lisans Mezunu Olmak. \n- 2026 Yılı Kamu Personeli Seçme Sınavından En Az \nAltmış (60) Puan Almış Olmak. \n- Yükseköğretim Kurumlarında Örgün Öğretim \nÖğrencisi Olarak Kaydı Bulunmamak. (Açık Öğretim \nHariç) \n- Akseki Meslek Yüksekokulunda Görevlendirilecektir. \nDP01 \nDestek \nPersoneli \n(Temizlik) \n(Kadın) \n2026 \nKPSS \nP94 \n5 \n- Herhangi Bir Ortaöğretim Kurumundan Mezun \nOlmak, \n- 2026 Yılı Kamu Personeli Seçme Sınavından En Az \nAltmış (60) Puan Almış Olmak, \n- Bu Pozisyona İlişkin Diğer Koşullar, Aranan Özel \nŞartlar Kısmında Belirtilmiştir. \n- Üst Öğrenim Mezunu Olmamak veya Yükseköğretim \nKurumlarında Aktif/Pasif Örgün Eğitim Öğrencisi Kaydı \nBulunmamak. \nTÜM POZİSYONLAR İÇİN ARANAN GENEL ŞARTLAR \n1.  Türkiye Cumhuriyeti vatandaşı olmak. \n2.  Yukarıdaki  tabloda  belirtilen  şartlar  ile  birlikte  657  sayılı  Devlet  Memurları \nKanunu’nun 48 inci maddesinde belirtilen genel şartları taşımak. \n3.  Erkek adaylar için askerlikle ilişiği bulunmamak. \n4.  Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak. \n5.  Güvenlik soruşturması ve/veya arşiv araştırması olumlu olmak. \n6.  Belirtilen unvanlarda görevini devamlı yapmasına engel olabilecek genel sağlık sorunu \nbulunmamak. \n7.  657  sayılı  Devlet  Memurları  Kanunu’nun  4/B  maddesinin  “Bu  şekilde  istihdam \nedilenler,  hizmet  sözleşmesi  esaslarına  aykırı  hareket  etmesi  nedeniyle  kurumlarınca \nsözleşmelerinin  feshedilmesi  veya  sözleşme  dönemi  içerisinde  Cumhurbaşkanı  kararı  ile \nbelirlenen istisnalar hariç sözleşmeyi tek taraflı feshetmeleri halinde fesih tarihinden, sözleşmeyi \nyenilememeleri hâlinde sözleşmenin bitiminden itibaren bir yıl geçmedikçe kurumların sözleşmeli \npersonel pozisyonlarında istihdam edilemezler.” hükmüne uygun olmak. \n8.  Başvuracak  adayların  başvurduğu  nitelik  kodunun  karşısında yer  alan  aranılan \nniteliklerin tamamını taşıyor olması ve bunu belgelendirmeleri gerekmektedir. \n9.  Çeşitli  Kanun  Hükmünde  Kararnameler  ile  kamu  görevinden  çıkarılanlar  ilana \nbaşvuruda bulunamaz. \n10. Rektörlüğümüz  gerekli  durumlarda  ilanın  her  aşamasında  iptal  ve/veya  değişiklik \nyapmak hakkına sahiptir. \n11. Her aday yalnızca bir pozisyon için başvuru yapabilecek olup, birden fazla pozisyon \niçin başvuruda bulunan adayların bütün başvuruları geçersiz sayılacaktır. \n12. e-Devlet’ten barkodlu belge oluşturularak alınacak belgelerin başvuru tarihleri içinde \nalınmış olması gerekmektedir. Diğer türlü ibraz edilecek belgelerin sisteme asıllarının yüklenmesi \nesastır. Belgelerin noter ya da Resmi Kurumlarca onaylanmış suretleri de kabul edilecektir. \n13. Kurumumuzda  normal  mesai  saatleri  08.30-17.30  olup  vardiyalı  çalıştırılacak \npersonel  için  mesai  saatleri  24 saat  esaslı  ve  dönüşümlü  çalışma  şeklinde  uygulanmaktadır. \n\n \nAdayların istihdama hak kazanmaları durumunda, kendilerine uygulanacak mesai saatleri içinde \nders  sebebiyle  görev  yerlerinden  ayrılmalarına  izin  verilmeyeceğinden  herhangi  bir  kurumda \nörgün öğrenim öğrencisi olan adayların başvuru yaparken bu durumu göz önünde bulundurmaları \ngerekmektedir. \n14. İstihdama  hak  kazanıp  göreve  başlatılan  personelin  dört  yıl  süreyle  herhangi  bir \nsebeple  kurumlar  arası  naklen  geçici  (ataması)  yasal  olarak  mümkün  olmadığından  başvuru \nyapacak adayların bu durumu göz önünde bulundurmaları gerekmektedir. \nDESTEK PERSONELİ POZİSYONU İÇİN ARANAN ÖZEL ŞARTLAR \n1.  657  sayılı  Devlet  Memurları  Kanunu’nda  tesis  edilen  yardımcı  hizmetler  sınıfı \nkapsamına giren “hizmetli” kadrosuna ait tüm görevleri ve Üniversitemiz birimlerinin açık ve \nkapalı alanlarının temizlik işleri, eşya ve evrak taşıma, dağıtım ve taşıma, yemek servisi yapma, \nbahçe bakımı ve düzenlenmesi gibi çeşitli hizmetleri yerine getirebilecek şartları sağlamak. \n2.  Üniversite birimleri arasındaki lojistik ve eşya taşıma hizmetlerinde çalışmaya engel \nsağlık sorunu bulunmamak. \n3.  Üniversiteye  bağlı  yerleşkelerde  gece  ve  gündüz,  hafta  içi ve  hafta  sonu  vardiyalı \nsistemde çalışmaya engel durumu bulunmamak. \n4.  Üniversitemiz  farklı  birimlerinde  temizlik  hizmetlerinde  ihtiyaca  binaen \ngörevlendirilecektir. \nBAŞVURU ŞEKLİ: \n1.  Başvurular  e-Devlet  kapısı  Alanya  Alaaddin  Keykubat  Üniversitesi-Kariyer  Kapısı \nKamu işe alım hizmeti veya “Kariyer Kapısı” https://kariyerkapisi.gov.tr/isealim internet adresi \nüzerinden 08/12/2026-22/12/2026 tarihleri arasında elektronik ortamda yapılacaktır. Başvurular, \nbaşlangıç  tarihinde  saat  09:00  itibarıyla  başlayıp  bitiş  tarihinde  saat  13:00'te  sona  erecektir. \nElektronik  ortamda  yaşanabilecek  teknik  aksaklıklar  ve  yoğunluk  riski  göz  önünde \nbulundurularak, başvuruların son güne bırakılmaması gerekmektedir. Başvuruların Kariyer Kapısı \nplatformu üzerinden eksiksiz ve hatasız bir şekilde tamamlanması sorumluluğu tamamen adaya \naittir.  Sistem  genelinde  meydana  gelebilecek  ve  belgelenen  teknik  kesintiler  haricinde  süre \nuzatımı  yapılmayacak  olup,  sistem  genelinde  meydana  gelebilecek  ve  belgelenen  teknik \nkesintilerde idare tarafından son başvuru gününün bitimine kadar ek süre tanınabilir. Şahsen veya \nposta ile yapılacak başvurular dikkate alınmayacaktır. \n2.  Yukarıda belirtilen başvuru yöntemi haricinde şahsen, posta yoluyla veya diğer yollarla \nyapılan müracaatlar kabul edilmeyecektir. \n3.  Adaylar ilanda belirtilen sözleşmeli personel pozisyonlarına 2026 yılı KPSS (B) grubu \npuan türlerinden kendisine uygun olanı (Lisans mezunları için 2026 KPSS (B) Grubu KPSS P3 \npuanı esas alınacaktır. Ön Lisans mezunları için 2026 KPSS (B) Grubu KPSS P93 puanı esas \nalınacaktır. Ortaöğretim mezunları için 2026 KPSS (B) Grubu KPSS P94 puanı esas alınacaktır. \nAdaylar için KPSS puan türü ve asgari puan şartları ilan metninde mevcuttur.) esas alınarak \nbaşvuru yapabilecektir. \n4.  Başvuru sürecinde adaylara ait kimlik, iletişim, fotoğraf, adli sicil, mezuniyet, askerlik, \nikametgah ve KPSS bilgileri, e-Devlet kapısı üzerinden temin edilmektedir. Bu bilgilerde hata \nveya eksiklik olması halinde adayların, başvuru öncesinde gerekli güncellemeleri yapmaları yahut \nilgili kurumlardan yaptırmaları gerekmektedir. \n5.  Mezuniyet  bilgileri  sistemden  çekilmeyen  veya  hatalı/eksik olan  adaylar,  “Beyan” \nbaşlığı  altında  tanımlı  alanlarda  talep  edilen  bilgi  ve  belge  girişlerini  gerçekleştirerek  ilgili \naşamayı tamamlayacaklardır. \n6.  Başvuru için gerekli olup, sistemden temin edilemeyen diğer\n bilgi ve belgeler, adaylar \ntarafından diğer bilgi ve belgeler başlıkları altında tamamlanan ilgili alanlara yüklenecektir. \n7.  Adaylar,  ilan  süresi  içinde  “Başvuru  ekranı  üzerinden  başvurularının  tamamlanıp \ntamamlanmadığını kontrol edebilir; gerektiğinde bilgi/belge ekleme ya da çıkarma işlemlerini \ngerçekleştirebilirler. \n\n \n8.  Başvuru işlemlerinin süresi içinde, eksiksiz ve ilanda belirtilen usullere uygun şekilde \ntamamlanması ile gerekli tüm bilgi ve belgelerin sisteme yüklenmesi adayın sorumluluğundadır. \nİstenen kriterlere uygun başvuru yapmayan adayların başvuruları geçersiz sayılacak ve bu adaylar \nherhangi bir hak talebinde bulunamayacaktır. \n9.  Adayların  sistem  üzerinden  yapacakları  beyanlar  ile  ibraz  ettikleri  belgelerden \nkaynaklanabilecek sorumluluklar kendilerine aittir. Atamaları yapılmış olsa dahi iptal edilecektir. \nBAŞVURU SIRASINDA İSTENİLEN BELGELER \n1.  KPSS 2026 (B) Grubu Sonuç Belgesi (Sistemden çekilir) \n2.  Diploma veya Mezuniyet Belgesi (Sistemden çekilir veya aday tarafından yüklenir) \n3.  Adli Sicil Belgesi (Sistemden çekilir) \n4.  SGK Hizmet Dökümü (Aday tarafından yüklenir) \n5.  Erkek adaylar için Askerlik Durum Belgesi (Sistemden çekilir) \n6.  İkametgâh Belgesi (Sistemden çekilir veya aday tarafından yüklenir) \n7.  İlanda yer alan bölümler dışındaki bölümlerden veya yurtdışındaki üniversitelerin denk \nbölümlerinden  mezun  olup,  başvuru yapabilen  adayların  başvuruların  değerlendirmeye \nalınabilmesi  için,  e-devlet  başvurusu  sırasında  “Diğer  Belgeleriniz”  aşaması  altında  bulunan \n“Denklik Gösterir Belge” alanına ilgili dokümanı mutlaka yüklemeleri gerekmektedir. \nBAŞVURULARIN DEĞERLENDİRİLMESİ VE SONUÇLARI: \n1.  Başvuru sonunda yazılı ve/veya sözlü sınav yapılmayacaktır. Lisans mezunları için \n2026 KPSS (B) Grubu KPSS (P3) puanı, Ön Lisans mezunları için 2026 KPSS (B) Grubu KPSS \n(P93) puanı, Ortaöğretim mezunları için 2026 KPSS (B) Grubu KPSS (P94) puanı sıralaması esas \nalınarak sözleşme yapmaya hak kazananların isim listesi ve istenilen gerekli belgeler Alanya \nAlaaddin Keykubat Üniversitesi Rektörlüğü Personel Daire Başkanlığı’nın http://personel.alanya.edu.tr/ \nweb  adresinden  ilan  edilecektir.  Ayrıca  adaylar  sonuç  bilgilerine  Kariyer  Kapısı  İşe  Alım \nPlatformu üzerinden ulaşabilecektir. \n2.  Değerlendirilmeler  KPSS  puan  sıralamasına  göre  yapılacak  olup,  adayların  KPSS \npuanlarının eşit olması durumunda diploma tarihi itibariyle önce mezun olmuş olan, bunun da \naynı  olması  halinde  yaşı  büyük  olan  adaya  öncelik  tanınacaktır.  Bunlarında  eşit  olması \ndurumunda kura usulü ile belirlenecek adayın yerleştirme işlemleri yapılacaktır. \n3.  Asıl olarak atanmaya hak kazanan adayların başvuru yapmadığı veya adayın şartları \ntaşımadığının tespit edilmesi halinde yerine ilan edilen yedek adaylardan her kadro sayısı için Üç \n(3) yedek aday belirlenecek olup, puan sırasına göre çağrılarak atama yapılacaktır. \n4.  Yedek  olarak  atanmaya  hak  kazanan  adaylar  asıl  adayların  taşıdığı  şartları  yerine \ngetirmelidir. \n5.  Müracaat sonunda gerçeğe aykırı belge ya da beyanda bulunan adaylar hakkında yasal \nişlem yapılacak olup, atamaları yapılmış ise iptal edilecektir. İdaremiz tarafından kendilerine bir \nbedel ödenmiş ise bu bedel yasal faizi ile tazmin edilecektir. \n6.  Yazılı  ve/veya  sözlü  sınav  yapılmaksızın  KPSS  (B)  gurubu  puan  sıralaması  esas \nalınmak  suretiyle  atanmaya  hak  kazanan  ve  http://personel.alanya.edu.tr/  web  adresinde  ilan \nedilen adayın göreve başlatılabilmesi için sonuçların ilanından itibaren en geç on beş (15) gün \niçerisinde  Personel  Daire  Başkanlığı  İdari  Personel  Şube  Müdürlüğüne  şahsen  başvurması \ngerekmektedir. \n7.  Asıl veya Yedek olarak atanmaya hak kazanan adaylar hakkında atama işlemlerine esas \nolmak  üzere  07.04.2021  tarihli 7315  sayılı  Güvenlik  Soruşturması  ve  Arşiv  Araştırması \nKanunu’nun 3’üncü maddesi gereği Arşiv Araştırması ve Güvenlik \nSoruşturması yapılacaktır. \n8.  İlanda bulunmayan hükümler için genel mevzuat hükümleri uygulanır. \n9.  Bu ilan tebliğ mahiyetinde olacağından ilgililere ayrıca tebligat yapılmayacaktır. \n      12598/1-1\n ",
+      "kurumAdi": "Alanya Alaaddin Keykubat Üniversitesi Rektörlüğü",
+      "aiResult": {
+        "uygunMu": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlanda Elektrik-Elektronik Mühendisliği mezunlarının başvurabileceği bir kadro bulunmamaktadır. Mühendislik kadrosu yalnızca Makine Mühendisliği ve ilgili alanlara ayrılmıştır, Büro Personeli kadrosu ise İİBF bölümlerini kapsamaktadır.",
+        "kurumAdi": "Alanya Alaaddin Keykubat Üniversitesi Rektörlüğü",
+        "pozisyonAdi": "Uygun Pozisyon Bulunmuyor",
+        "kontenjan": "Belirtilmemiş",
+        "kpssSarti": "Belirtilmemiş",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "Belirtilmemiş",
+        "basvuruTarihleri": "08/12/2026 - 22/12/2026",
+        "basvuruYeri": "Kariyer Kapısı (https://kariyerkapisi.gov.tr/isealim)",
+        "onemliNotlar": "EEM mezunları için uygun ilan değildir."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "b951d0a094",
+      "createdAt": "2026-12-08T01:01:19.841Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261208_20261208_4_10_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Bursa Teknik Üniversitesi Rektörlüğünden: (08.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4-10.pdf",
+      "date": "08.12.2026",
+      "content": "RESMÎ GAZETE PERSONEL ALIM İLANI\nKurum: Bursa Teknik Üniversitesi Rektörlüğünden:\nTarih: 08.12.2026\nLink: https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4-10.pdf\n\nİLAN METNİ:\n\n\n \nBursa Teknik Üniversitesi Rektörlüğünden: \nÖĞRETİM ÜYESİ ALIM İLANI \nÜniversitemizin aşağıda belirtilen birimlerine, 657 sayılı Devlet Memurları Kanunu’nun \n48. Maddesi, 2547 ve 2914 sayılı Kanun ve bu kanunlara dayalı olarak çıkarılan ilgili yönetmelik \nhükümleri ile “Bursa Teknik Üniversitesi Öğretim Üyeliğine Yükseltilme ve Atanma Yönergesi” \ndoğrultusunda Öğretim Üyesi alınacaktır. Başvuru süresi ilanın Resmî Gazete’de yayımlandığı \ntarih itibariyle başlar 15 inci günü saat 23:59 da sona erer. Başvurular https://basvuru.btu.edu.tr \nadresinden yapılacak olup şahsen ya da posta yoluyla yapılacak başvurular kabul edilmeyecektir.  \nBaşvuru Başlama Tarihi  : 08 Aralık 2026 \nBaşvuru Bitiş Tarihi    : 22 Aralık 2026 \nİlan \nNo \nFakülte \nBölüm \nAnabilim Dalı \nÜnvanı  K/D  AdÖzel Şartlar \nA26-\n03/01 \nMühendislik ve Doğa Bilimleri  \nBiyomühendislik  \nBiyomühendislik \nDoktor \nÖğretim \nÜyesi \n4   1 \nBiyomühendislik lisans mezunu olmak, \ndoktorasını Biyoteknoloji anabilim \ndalında yapmış olmak, Biyopolimer \nSentezi ve Modifikasyonu, Mikrobiyal \nKo-Kültür Sistemler ve Mikrobiyal \nKalsifikasyon konularında çalışmalar \nyapmış olmak. \nA26-\n03/02 \nMühendislik ve Doğa Bilimleri \nİnşaat Mühendisliği \nGeoteknik \nDoçent   1   1 \nDoktorasını Geoteknik anabilim dalında \nyapmış olmak, doçentliğini Yer \nBilimleri ve Mühendisliği alanında almış \nolmak, Zeminlerde Sismik Soğrulma, \nZeminlerde Geopolimerizasyon ve \nHeyelan Duyarlılığı konularında \nçalışmalar yapmış olmak. \nA26-\n03/03 \nMühendislik ve Doğa Bilimleri \nİnşaat Mühendisliği  \nYapı Malzemesi \nDoktor \nÖğretim \nÜyesi \n4   1 \nİnşaat Mühendisliği lisans mezunu \nolmak, doktorasını Yapı Malzemesi \nalanında yapmış olmak, Hibrit Potasyum \nAktivatörleri, Kolemanitte Hava \nSürüklenmesi ve Grafen Oksitli Jüt \nkonularında çalışmalar yapmış olmak. \nA26-\n03/04 \nMühendislik ve Doğa Bilimleri  \nKimya Mühendisliği \nKimya Mühendisliği \nDoktor \nÖğretim \nÜyesi \n4   1 \nKimya Mühendisliği lisans mezunu \nolmak, doktorasını Kimya Mühendisliği \nanabilim dalında yapmış olmak, \nNanoakışkanlar, İki-Fazlı Akışta Isı \nTransferi ve Karışımların \nTermodinamiği konularında çalışmalar \nyapmış olmak. \nA26-\n03/05 \nMühendislik ve Doğa Bilimleri  \nMakine Mühendisliği  \nTermodinamik \nDoktor \nÖğretim \nÜyesi \n4   1 \nMakine Mühendisliği lisans mezunu \nolmak, doktorasını Makine Mühendisliği \nanabilim dalında yapmış olmak, \nElektronik Sistem Termal Yönetimi, \nAkışkan-Yapı Etkileşimi ve İstatistiksel \nIsıl Optimizasyon konularında \nçalışmalar yapmış olmak. \n\n \nA26-\n03/06 \nMühendislik ve Doğa Bilimleri  \nMekatronik Mühendisliği  \nKontrol Sistemleri \nDoktor \nÖğretim \nÜyesi \n4   1 \nMekatronik Mühendisliği lisans mezunu \nolmak, doktorasını Mekatronik \nMühendisliği, Elektrik-Elektronik \nMühendisliği veya Elektronik ve \nHaberleşme Mühendisliği anabilim \ndalında yapmış olmak, Biyolojik Sinyal \nİşleme, İnsan Kas/Motor Hareketleri ve \nHareket Algılama konularında \nçalışmalar yapmış olmak. \nA26-\n03/07 \nMühendislik ve Doğa Bilimleri  \nPolimer Malzeme Mühendisliği  \nPolimer Malzeme Mühendisliği \nDoçent   1   1 \nDoktorasını Malzeme Bilimi ve \nMühendisliği alanında yapmış olmak, \ndoçentliğini Malzeme ve Metalurji \nMühendisliği alanında almış olmak, \nPolimerlerin Triboelektrik Özellikleri, \nPlazma Polimerizasyonu ve Kendini \nYenileyen Polimerler konularında \nçalışmalar yapmış olmak. İngilizce ders \nverme yeterliliğine sahip olmak. \nA26-\n03/08 \nMühendislik ve Doğa Bilimleri  \nYapay Zeka ve Makine Öğrenmesi  \nYapay Zeka ve Makine Öğrenmesi \nDoktor \nÖğretim \nÜyesi \n5   1 \nMekatronik  Mühendisliği  lisans \nmezunu olmak, doktorasını Mekatronik \nMühendisliği veya Elektrik-Elektronik \nMühendisliği anabilim dalında yapmış \nolmak, Yapay Zeka, Otonom Depolama, \nMobil Robotlarda Görüntü İşleme ve \nYanaşma  Algoritmalarının \nOptimizasyonu konularında çalışmalar \nyapmış olmak. \nA26-\n03/09 \nİnsan ve Toplum Bilimleri  \nUluslararası İlişkiler  \nUluslararası Hukuk \nProfesör   1    \nDoktorasını Uluslararası İlişkiler \nanabilim dalında yapmış olmak, \ndoçentliğini Uluslararası İlişkiler \nalanında almış olmak, Geleneksel ve \nYeni Nesil Güvenlik Tehditleri, \nİstihbarat Çalışmaları ve Siber İstihbarat \nkonularında çalışmalar yapmış olmak. \nA26-\n03/10 \nİnsan ve Toplum Bilimleri  \nSosyoloji \nUygulamalı Sosyoloji \nProfesör   1   1 \nDoçentliğini Sosyoloji alanında almış \nolmak. Engellilik, Göç ve Siber Suçlar \nkonularında çalışmalar yapmış olmak. \nA26-\n03/11 \nDenizcilik \nGemi İnşaatı ve Gemi Makineleri \nMühendisliği \nGemi İnşaatı \nDoçent   3   1 \nMakine Mühendisliği lisans mezunu \nolmak, doktorasını Makine Mühendisliği \nalanında yapmış olmak, Doçentliğini \nMakine Mühendisliği alanında almış \nolmak, Denizcilikte Emniyet ve Risk \nAnalizi, Malzeme Korozyonu ve \nBozunması ve Üretim Teknolojileri \nkonularında çalışmalar yapmış olmak. \nNOTLAR: \n1. Profesör ve doçent kadroları daimi statüdedir. \n2. Rektörlük, gerekli gördüğü takdirde ilanın her aşamasını iptal edebilir. \n3.  Adayların  tümünü  ilgilendiren,  başvuru  ve  atama  sürecindeki  bilgilendirmeler \nhttps://idari.btu.edu.tr/pdb adresinden yapılacak olup ayrıca yazılı bildirim yapılmayacaktır. \nİlan olunur. 12513/1-1 \n\n \nBursa Teknik Üniversitesi Rektörlüğünden: \nARAŞTIRMA GÖREVLİSİ ALIM İLANI \nÜniversitemiz birimlerine 657 sayılı Kanunun 48 inci, 2547 sayılı Kanunun 50/d maddesi \nile “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak \nMerkezi  Sınav  ile  Giriş  Sınavlarına  İlişkin  Usul  ve  Esaslar  Hakkındaki  Yönetmeliğin  ilgili \nhükümleri  uyarınca  Araştırma  Görevlisi  alınacaktır.  Başvurular https://basvuru.btu.edu.tr \nadresinden  yapılacak  olup  şahsen  ya  da  posta  yoluyla  başvurular  kabul  edilmeyecektir.  Son \nbaşvuru  tarihinde  saat  23:59’da  başvuru  sistemi  otomatik  olarak  kapanacaktır.  Başvuracak \nadayların ilgili mevzuatta ve ilanda belirtilen şartları taşımaları gerekmektedir. İlanda belirtilen \nbilgiler kadro ilanına başvurmak için asgari koşul olup kadroya atanma hakkını sağlamaz.  \nSINAV TAKVİMİ \nDuyuru başlama tarihi 08 Aralık 2026 Sınav giriş tarih ve saati 07 Ocak 2027 Saat: 10.00 \nSon başvuru tarihi ve saati   22 Aralık 2026 Saat: 23:59   Sonuç açıklama tarihi 15 Ocak 2027 \nÖn değerlendirme tarihi    30 Aralık 2026 Sonuçların ilan edileceği adres   www.btu.edu.tr \n \nİLAN \nNO \nFAKÜLTE / \nBÖLÜM / \nABD ADI \nKADRO \nÜNVANI \nKD \nALES \nPUAN \nTÜRÜ \nADET ÖZEL ŞARTLAR \nB26-\n02/01 \nMühendislik ve Doğa Bilimleri  \nElektrik-Elektronik Mühendisliği  \nElektronik \nAraştırma \nGörevlisi \n6   SAY     1 \nElektronik Mühendisliği, Elektrik-\nElektronik Mühendisliği, Elektronik ve \nHaberleşme Mühendisliği veya Kontrol \nve Otomasyon Mühendisliği lisans \nmezunu olmak, Elektronik Mühendisliği, \nElektrik-Elektronik Mühendisliği, \nElektronik ve Haberleşme Mühendisliği \nveya Kontrol ve Otomasyon \nMühendisliği anabilim dalında tezli \nyüksek lisans yapıyor olmak. \nB26-\n02/02 \nMühendislik ve Doğa Bilimleri  \nVeri Bilimi ve Analitiği  \nVeri Bilimi ve Analitiği \nAraştırma \nGörevlisi \n6   SAY     1 \nBilgisayar Mühendisliği, Yazılım \nMühendisliği, Matematik Mühendisliği, \nMatematik veya İstatistik lisans mezunu \nolmak, Bilgisayar Mühendisliği, Siber \nGüvenlik, Veri Bilimi ve Analitiği, \nYapay Zeka ve Veri Bilimi, Yapay Zeka \nve Makine Öğrenmesi, Endüstri \nMühendisliği, Matematik Mühendisliği, \nMatematik veya İstatistik alanında tezli \nyüksek lisans yapıyor olmak. \n\n \nB26-\n02/03 \nMühendislik ve Doğa Bilimleri  \nYapay Zeka ve Makine Öğrenmesi  \nYapay Zeka ve Makine Öğrenmesi \nAraştırma \nGörevlisi \n6   SAY     1 \nYapay Zeka Mühendisliği, Yapay Zeka \nve Veri Mühendisliği, Bilgisayar \nMühendisliği, Yazılım Mühendisliği, \nElektrik-Elektronik Mühendisliği veya \nYapay Zeka ve Makine Öğrenmesi lisans \nmezunu olmak, Yapay Zeka \nMühendisliği, Yapay Zeka ve Veri \nMühendisliği, Bilgisayar Mühendisliği, \nYazılım Mühendisliği, Elektrik-\nElektronik Mühendisliği, Yapay Zeka ve \nMakine Öğrenmesi veya Yapay Zeka \nanabilim dalında tezli yüksek lisans \nyapıyor olmak. \nBAŞVURU NOTLARI: \n1- Araştırma  Görevlisi  kadrolarına  başvuracak  adayların  Öğretim  Üyesi  Dışındaki \nÖğretim  Elemanı  Kadrolarına  Yapılacak  Atamalarda  Uygulanacak  Merkezi  Sınav  ile  Giriş \nSınavlarına  İlişkin  Usul  ve  Esaslar  Hakkında  Yönetmelik’  te  belirlenen  şartları  sağlamaları \ngerekir. ALES’ten en az 70, Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil \nsınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan \nalmış olmak gerekir. Merkezi sınav muafiyetinden yararlanmayı talep edenlerin ön değerlendirme \nve nihai değerlendirme aşamalarında ALES puanı 70 olarak kabul edilir. \n2- Ön  değerlendirme  ve  sonuçlar  https://idari.btu.edu.tr/pdb  adresinde  ilan  edilecektir. \nÜniversitemizin  web  adresinde  yayınlanacak  duyurular  tebligat  niteliğinde  olup  ayrıca  yazılı \ntebligat yapılmayacaktır. \n3- e-Devletten  alınan  okunaklı  karekodlu  diploma  ve  öğrenci  belgeleri  başvurularda \nkullanılabilir ancak atanmaya hak kazanan adaylar bu belgelerin aslını veya onaylısını teslim \netmek zorundadır. \n4- Rektörlük;  sınav  takviminde  zorunlu  hallerde  değişiklik  yapma  hakkını  saklı  tutar, \ngerekli görülmesi halinde ilanın her aşaması iptal edilebilir. \n5- Atanmaya  hak  kazanan  adaydan,  atanmasına  ilişkin  istenecek  diğer  belgeler  sonuç \naçıklama tarihinde duyurulacaktır. \n6- Araştırma Görevlisi için başvuran adayların, Lisansüstü Eğitim Öğretim Yönetmeliğinin \n35 inci maddesinin 6 ncı fıkrası “Tezsiz yüksek lisans programları hariç, aynı anda birden fazla \nlisansüstü programa kayıt yaptıramaz ve devam edilemez” hükmü gereğince sadece ilgili programda \nöğrencilik şartı aranmaktadır. Aksi takdirde başvurusu geçersiz sayılacaktır. \n7- Başvuru vb. konularla ilgili iletişim bilgilerine Üniversitemizin web sayfası üzerinden \nulaşılabilir. \nİlan olunur. \n      12514/1-1\n ",
+      "kurumAdi": "Bursa Teknik Üniversitesi",
+      "aiResult": {
+        "uygunMu": true,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "Bursa Teknik Üniversitesi bünyesinde Elektrik-Elektronik Mühendisliği lisans mezunlarının başvurabileceği Araştırma Görevlisi ve Öğretim Üyesi kadroları bulunmaktadır.",
+        "kurumAdi": "Bursa Teknik Üniversitesi",
+        "pozisyonAdi": "Araştırma Görevlisi ve Doktor Öğretim Üyesi",
+        "kontenjan": "Belirtilmemiş",
+        "kpssSarti": "ALES En az 70 puan (SAY)",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "En az 50 puan (YÖK tarafından kabul edilen merkezi yabancı dil sınavı)",
+        "tecrubeVeSertifika": "Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği veya Kontrol ve Otomasyon Mühendisliği lisans mezunu olmak, ilgili alanda tezli yüksek lisans yapıyor veya doktorasını tamamlamış olmak.",
+        "basvuruTarihleri": "08 Aralık 2026 - 22 Aralık 2026 (Saat 23:59)",
+        "basvuruYeri": "https://basvuru.btu.edu.tr",
+        "onemliNotlar": "Başvurular online olarak yapılacaktır. Şahsen veya posta ile başvurular kabul edilmemektedir."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "035136631b",
+      "createdAt": "2026-12-08T01:01:21.581Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "notifiedAt": "2026-12-08T01:01:22.479Z"
     }
   ],
   "reminders": [
@@ -8787,7 +9040,9 @@
     "memurlar_sanliurfa-eyyubiye-belediyesi-9-zabita-memuru-alacak",
     "c50fac9ba1",
     "memurlar_gaziosmanpasa-belediyesi-36-zabita-memuru-alacak",
-    "6070aa6922"
+    "6070aa6922",
+    "rg_20261208_20261208_4_10_pdf",
+    "035136631b"
   ],
   "notifiedJobs": [
     {
@@ -8997,6 +9252,14 @@
       "id": "memurlar_gaziosmanpasa-belediyesi-36-zabita-memuru-alacak",
       "shortId": "6070aa6922",
       "sentAt": "2026-12-07T20:07:14.455Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "rg_20261208_20261208_4_10_pdf",
+      "shortId": "035136631b",
+      "sentAt": "2026-12-08T01:01:22.479Z",
       "recipients": [
         "5204394626"
       ]
