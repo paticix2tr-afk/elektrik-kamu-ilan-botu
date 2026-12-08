@@ -1,8 +1,8 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 07.12.2026 23:01:41  
-> **Taranan Toplam Aday İlan:** 82  
-> **Başvurulabilecek Uygun İlan:** 16  
+> **Son Güncelleme:** 08.12.2026 01:01:31  
+> **Taranan Toplam Aday İlan:** 7  
+> **Başvurulabilecek Uygun İlan:** 17  
 
 ## 📋 Hızlı Bakış Tablosu
 
@@ -23,6 +23,7 @@
 | **Karayolları Genel Müdürlüğü** | Elektrik Elektronik Mühendisi (Lisans) | 2 Kişi (Genel Müdürlük - Ankara) | 2026 KPSS (B) grubu KPSSP3 en az 70 puan | 03.12.2026 - 17.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-8.pdf) |
 | **Dicle Kalkınma Ajansı** | Uzman Personel (Mühendislik / EEM) | 2 Kişi (Mardin, Batman, Siirt, Şırnak) | KPSS şartı aranmamaktadır (YDS esas) | 04.12.2026 - 18.12.2026 (Saat 23:59) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=a3e4111c-40ee-4316-a6a6-21435e3ac024) |
 | **T.C. Cumhurbaşkanlığı Savunma Sanayii Başkanlığı** | Proje Bazlı Sözleşmeli Personel (Uzman / Mühendis) | 26 Kişi (Ankara / Çankaya) | KPSS şartı aranmamaktadır (Sınav ve ihtisas mülakatı esas) | 20.11.2026 - 21.12.2026 (Saat 23:59) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=41353f9d-7dda-4b65-b2ba-de6bf8e72f54) |
+| **Bursa Teknik Üniversitesi** | Araştırma Görevlisi ve Doktor Öğretim Üyesi | Belirtilmemiş | ALES En az 70 puan (SAY) | 08 Aralık 2026 - 22 Aralık 2026 (Saat 23:59) | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4-10.pdf) |
 | **Sermaye Piyasası Kurulu Başkanlığı** | Yurt Dışına Gönderilecek SPK Personeli (Mühendis / Uzman) | 9 Kişi (Yüksek Lisans ve Staj) | SPK bünyesindeki mevcut personeli kapsamaktadır | 01.12.2026 - 14.05.2027 (Saat 23:59) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=9d784f37-317c-4daf-82c0-bbc483288d9f) |
 
 ---
@@ -299,7 +300,25 @@
 
 ---
 
-### 16. Sermaye Piyasası Kurulu Başkanlığı
+### 16. Bursa Teknik Üniversitesi
+
+- **Pozisyon:** Araştırma Görevlisi ve Doktor Öğretim Üyesi
+- **Kaynak:** T.C. Resmî Gazete
+- **Kontenjan:** Belirtilmemiş
+- **KPSS Şartı:** ALES En az 70 puan (SAY)
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** En az 50 puan (YÖK tarafından kabul edilen merkezi yabancı dil sınavı)
+- **Özel Şartlar / Tecrübe:** Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği veya Kontrol ve Otomasyon Mühendisliği lisans mezunu olmak, ilgili alanda tezli yüksek lisans yapıyor veya doktorasını tamamlamış olmak.
+- **Başvuru Tarihleri:** 08 Aralık 2026 - 22 Aralık 2026 (Saat 23:59)
+- **Başvuru Yeri / Şekli:** https://basvuru.btu.edu.tr
+- **Yapay Zeka Uygunluk Değerlendirmesi:** Bursa Teknik Üniversitesi bünyesinde Elektrik-Elektronik Mühendisliği lisans mezunlarının başvurabileceği Araştırma Görevlisi ve Öğretim Üyesi kadroları bulunmaktadır.
+- **Önemli Notlar:** Başvurular online olarak yapılacaktır. Şahsen veya posta ile başvurular kabul edilmemektedir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4-10.pdf)**
+
+---
+
+### 17. Sermaye Piyasası Kurulu Başkanlığı
 
 - **Pozisyon:** Yurt Dışına Gönderilecek SPK Personeli (Mühendis / Uzman)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
