@@ -1,6 +1,7 @@
 const https = require('https');
 const crypto = require('crypto');
 const cheerio = require('cheerio');
+const pdfParse = require('pdf-parse');
 const storage = require('../storage');
 
 const BASE_URL = 'https://www.iskur.gov.tr';
@@ -70,6 +71,7 @@ async function scrapeIskur() {
 
         const $city = cheerio.load(cityRes.html);
 
+        const rows = [];
         $city('.clickable-row').each((_, row) => {
           const $row = $city(row);
           const cols = $row.find('td');
@@ -77,17 +79,21 @@ async function scrapeIskur() {
           const title = cols.eq(1).text().trim();
           const fileUrl = $row.attr('data-file-url');
           const link = fileUrl ? (fileUrl.startsWith('http') ? fileUrl : `${BASE_URL}${fileUrl}`) : cityUrl;
+          if (title) {
+            rows.push({ dateText, title, link, fileUrl });
+          }
+        });
 
-          if (!title) return;
-
+        for (const rowItem of rows) {
+          const { dateText, title, link, fileUrl } = rowItem;
           const hash = crypto.createHash('md5').update(title + link).digest('hex').slice(0, 12);
           const id = `iskur_${hash}`;
 
-          if (seenIds.has(id)) return;
+          if (seenIds.has(id)) continue;
           seenIds.add(id);
 
           if (storage.isAlreadyProcessed(id, title)) {
-            return;
+            continue;
           }
 
           // Kurum adını başlıktan çıkar veya ayıkla
@@ -97,13 +103,69 @@ async function scrapeIskur() {
             kurumAdi = matchKurum[1].trim();
           }
 
-          const fullContent = `KURUM: ${kurumAdi}\nİL: ${city.name}\nBAŞLIK: ${title}\nSON BAŞVURU: ${dateText}\nRESMİ BELGE: ${link}\nKAYNAK: İŞKUR Kamu Memur Alım İlanları`;
+          let fullContent = `KURUM: ${kurumAdi}\nİL: ${city.name}\nBAŞLIK: ${title}\nSON BAŞVURU: ${dateText}\nRESMİ BELGE: ${link}\nKAYNAK: İŞKUR Kamu Memur Alım İlanları`;
+
+          // PDF metnini indirip ayıklamayı dene
+          let pdfText = '';
+          if (link && link.toLowerCase().includes('.pdf')) {
+            try {
+              const pdfRes = await fetch(link, { headers: HEADERS, signal: AbortSignal.timeout(10000) });
+              if (pdfRes.ok) {
+                const pdfBuf = Buffer.from(await pdfRes.arrayBuffer());
+                const parsedPdf = await pdfParse(pdfBuf);
+                if (parsedPdf && parsedPdf.text) {
+                  pdfText = parsedPdf.text.trim();
+                  fullContent += `\n\nRESMİ İLAN METNİ (PDF):\n${pdfText.slice(0, 30000)}`;
+                }
+              }
+            } catch (pErr) {
+              // PDF çekilemezse devam et
+            }
+          }
 
           const lowerTitle = toTrLower(title);
           const lowerContent = toTrLower(fullContent);
 
-          const hasEngineeringOr4001 = /(mühendis|elektrik|elektronik|haberleşme|teknik|bilişim|programcı|çözümleyici|ar-ge|uzman yardımcısı|kontrolör|4001|tüm lisans|herhangi bir lisans|genel lisans|zabıt|k[aâ]tip|büro personeli|yurt yönetim|muhafaza memuru|pomem)/.test(lowerTitle) ||
-                                       /(elektrik|elektronik|haberleşme|mühendisliği|mühendis|4001|tüm lisans|herhangi bir lisans)/.test(lowerContent);
+          // 1. Önlisans / Lise kesin elemesi:
+          const isOnlyAssociate = /(önlisans|ön lisans|kpssp93|meslek yüksekokul|ortaöğretim|kpssp94)/.test(lowerContent) &&
+                                  !/(lisans mezun|mühendislik fakülte|kpssp3|4 yıllık|4611|4619|4629)/.test(lowerContent);
+          if (isOnlyAssociate) {
+            storage.addOrUpdateIlan({
+              id,
+              source: 'İŞKUR Kamu',
+              kurumAdi,
+              title,
+              link,
+              date: dateText,
+              isSuitable: false,
+              aiResult: { uygunMu: false, uygunlukNedeni: 'İlan içeriğinde yalnızca önlisans (KPSSP93/MYO) şartı yer almaktadır.', kurumAdi }
+            });
+            continue;
+          }
+
+          // 2. Mühendislik veya Teyitli 4001 kontrolü:
+          const hasEem = /(elektrik[-\s]?elektronik|elektrik mühendis|elektronik mühendis|haberleşme mühendis|4611|4619|4629)/.test(lowerContent) ||
+                         /(elektrik|elektronik|haberleşme)/.test(lowerTitle);
+          const hasExplicit4001 = /(4001\b|herhangi bir lisans|tüm lisans mezun|fakültelerin herhangi bir lisans|bölüm fark etmeksizin)/.test(lowerContent) ||
+                                  /(zabıt k[aâ]tip|icra k[aâ]tip|yurt yönetim)/.test(lowerTitle);
+
+          // Eğer ilan zabıta/itfaiye veya belediye memuru ise, ve ne EEM ne de açıkça 4001 teyit edilememişse:
+          const isMunicipalJob = /(zabıta|itfaiye)/.test(lowerTitle) || /(zabıta|itfaiye)/.test(lowerContent);
+          if (isMunicipalJob && !hasEem && !hasExplicit4001) {
+            storage.addOrUpdateIlan({
+              id,
+              source: 'İŞKUR Kamu',
+              kurumAdi,
+              title,
+              link,
+              date: dateText,
+              isSuitable: false,
+              aiResult: { uygunMu: false, uygunlukNedeni: 'Belediye ilanında Elektrik-Elektronik Mühendisliği veya metin üzerinden teyitli 4001 (tüm lisans) şartı bulunmamaktadır.', kurumAdi }
+            });
+            continue;
+          }
+
+          const hasEngineeringOr4001 = hasEem || hasExplicit4001 || /(mühendis|bilişim|programcı|çözümleyici|ar-ge|uzman yardımcısı)/.test(lowerTitle);
 
           if (!hasEngineeringOr4001) {
             storage.addOrUpdateIlan({
@@ -114,9 +176,9 @@ async function scrapeIskur() {
               link: link,
               date: dateText,
               isSuitable: false,
-              aiResult: { uygunMu: false, uygunlukNedeni: 'İlan başlığında EEM veya Tüm Lisans (4001) unvanı yer almamaktadır.', kurumAdi: kurumAdi }
+              aiResult: { uygunMu: false, uygunlukNedeni: 'İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.', kurumAdi: kurumAdi }
             });
-            return;
+            continue;
           }
 
           results.push({
@@ -128,7 +190,7 @@ async function scrapeIskur() {
             date: dateText,
             content: fullContent
           });
-        });
+        }
 
         // Sunucuyu yormamak için kısa bekleme
         await new Promise(r => setTimeout(r, 150));
