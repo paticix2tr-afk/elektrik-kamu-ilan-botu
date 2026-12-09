@@ -51,7 +51,6 @@ async function handler(req, res) {
 
     if (req.method === 'POST') {
       try {
-        await storage.syncRemoteDatabase();
         const b = getBot();
         let body = req.body;
         if (!body) {

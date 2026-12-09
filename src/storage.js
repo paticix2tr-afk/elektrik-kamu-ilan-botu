@@ -18,6 +18,7 @@ try {
 
 let cachedRemoteDb = null;
 let lastRemoteFetch = 0;
+let isSyncing = false;
 
 function getShortId(id) {
   if (!id) return '';
@@ -38,9 +39,13 @@ function getTurkeyTimeStr(date = new Date()) {
 
 async function syncRemoteDatabase(force = false) {
   const now = Date.now();
-  if (!force && cachedRemoteDb && (now - lastRemoteFetch < 15000)) {
+  if (!force && cachedRemoteDb && (now - lastRemoteFetch < 300000)) {
     return cachedRemoteDb;
   }
+  if (isSyncing) {
+    return cachedRemoteDb || loadDatabase();
+  }
+  isSyncing = true;
   try {
     const pat = GITHUB_PAT;
     if (pat) {
@@ -66,6 +71,8 @@ async function syncRemoteDatabase(force = false) {
     }
   } catch (e) {
     console.warn('GitHub senkronizasyon uyarısı:', e.message);
+  } finally {
+    isSyncing = false;
   }
   return cachedRemoteDb || loadDatabase();
 }
