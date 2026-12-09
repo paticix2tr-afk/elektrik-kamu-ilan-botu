@@ -567,8 +567,7 @@ function initBotHandlers(bot) {
 
   // Hatırlatıcılarım Buton Callback'i (sohbet içindeki inline buton)
   bot.action('action_my_reminders', async (ctx) => {
-    await ctx.answerCbQuery();
-    await storage.syncRemoteDatabase();
+    await ctx.answerCbQuery().catch(() => {});
     const chatId = ctx.chat.id.toString();
     const view = renderRemindersView(chatId);
     try {
@@ -614,7 +613,7 @@ function initBotHandlers(bot) {
 
   // Filtre callback'leri
   bot.action('filter_all', async (ctx) => {
-    await ctx.answerCbQuery();
+    await ctx.answerCbQuery().catch(() => {});
     const suitable = storage.getSuitableJobs();
     const menu = buildJobsListMenu(suitable, 'all');
     try {
@@ -623,7 +622,7 @@ function initBotHandlers(bot) {
   });
 
   bot.action('filter_eem', async (ctx) => {
-    await ctx.answerCbQuery();
+    await ctx.answerCbQuery().catch(() => {});
     const suitable = storage.getSuitableJobs();
     const menu = buildJobsListMenu(suitable, 'eem');
     try {
@@ -632,7 +631,7 @@ function initBotHandlers(bot) {
   });
 
   bot.action('filter_4001', async (ctx) => {
-    await ctx.answerCbQuery();
+    await ctx.answerCbQuery().catch(() => {});
     const suitable = storage.getSuitableJobs();
     const menu = buildJobsListMenu(suitable, '4001');
     try {
@@ -641,7 +640,7 @@ function initBotHandlers(bot) {
   });
 
   bot.action('filter_noyds', async (ctx) => {
-    await ctx.answerCbQuery();
+    await ctx.answerCbQuery().catch(() => {});
     const suitable = storage.getSuitableJobs();
     const menu = buildJobsListMenu(suitable, 'noyds');
     try {
@@ -650,7 +649,7 @@ function initBotHandlers(bot) {
   });
 
   bot.action('filter_withyds', async (ctx) => {
-    await ctx.answerCbQuery();
+    await ctx.answerCbQuery().catch(() => {});
     const suitable = storage.getSuitableJobs();
     const menu = buildJobsListMenu(suitable, 'withyds');
     try {
@@ -659,12 +658,22 @@ function initBotHandlers(bot) {
   });
 
   // İlan Detay Callback (Aktif filtre parametresi destekli)
-  bot.action(/^job_([a-zA-Z0-9_-]+)(?::([a-zA-Z0-9_-]+))?$/, async (ctx) => {
-    const jobIdentifier = ctx.match[1];
-    const currentFilter = ctx.match[2] || 'all';
-    await ctx.answerCbQuery();
-    const job = storage.findJob(jobIdentifier);
+  bot.action(/^job_(.+)$/, async (ctx) => {
+    await ctx.answerCbQuery().catch(() => {});
+    const raw = ctx.match[1];
+    let jobIdentifier = raw;
+    let currentFilter = 'all';
+    const knownFilters = ['all', 'eem', '4001', 'noyds', 'withyds'];
+    const lastColon = raw.lastIndexOf(':');
+    if (lastColon !== -1) {
+      const candidate = raw.slice(lastColon + 1);
+      if (knownFilters.includes(candidate)) {
+        jobIdentifier = raw.slice(0, lastColon);
+        currentFilter = candidate;
+      }
+    }
 
+    const job = storage.findJob(jobIdentifier);
     if (!job) {
       return ctx.replyWithHTML('❌ İlan bulunamadı veya süresi dolmuş olabilir.');
     }
@@ -680,18 +689,29 @@ function initBotHandlers(bot) {
   });
 
   // Hatırlatıcı Kur (Filtre korumalı)
-  bot.action(/^remind_([a-zA-Z0-9_-]+)(?::([a-zA-Z0-9_-]+))?$/, async (ctx) => {
-    const jobIdentifier = ctx.match[1];
-    const currentFilter = ctx.match[2] || 'all';
-    const job = storage.findJob(jobIdentifier);
+  bot.action(/^remind_(.+)$/, async (ctx) => {
+    await ctx.answerCbQuery('🔔 Hatırlatıcı işleniyor...').catch(() => {});
+    const raw = ctx.match[1];
+    let jobIdentifier = raw;
+    let currentFilter = 'all';
+    const knownFilters = ['all', 'eem', '4001', 'noyds', 'withyds'];
+    const lastColon = raw.lastIndexOf(':');
+    if (lastColon !== -1) {
+      const candidate = raw.slice(lastColon + 1);
+      if (knownFilters.includes(candidate)) {
+        jobIdentifier = raw.slice(0, lastColon);
+        currentFilter = candidate;
+      }
+    }
 
+    const job = storage.findJob(jobIdentifier);
     if (!job) {
-      await ctx.answerCbQuery('❌ İlan bulunamadı veya süresi dolmuş.');
+      await ctx.answerCbQuery('❌ İlan bulunamadı veya süresi dolmuş.').catch(() => {});
       return;
     }
 
     storage.addReminder(ctx.chat.id, job);
-    await ctx.answerCbQuery('🔔 Başvuru hatırlatıcısı başarıyla kuruldu!');
+    await ctx.answerCbQuery('🔔 Başvuru hatırlatıcısı başarıyla kuruldu!').catch(() => {});
 
     const detailText = formatJobDetail(job, ctx.chat.id);
     const detailButtons = buildJobDetailButtons(job, ctx.chat.id, currentFilter);
@@ -702,11 +722,23 @@ function initBotHandlers(bot) {
   });
 
   // Hatırlatıcı Kapat (Filtre korumalı)
-  bot.action(/^unremind_([a-zA-Z0-9_-]+)(?::([a-zA-Z0-9_-]+))?$/, async (ctx) => {
-    const jobIdentifier = ctx.match[1];
-    const currentFilter = ctx.match[2] || 'all';
+  bot.action(/^unremind_(.+)$/, async (ctx) => {
+    await ctx.answerCbQuery('🔕 Hatırlatıcı kapatılıyor...').catch(() => {});
+    const raw = ctx.match[1];
+    let jobIdentifier = raw;
+    let currentFilter = 'all';
+    const knownFilters = ['all', 'eem', '4001', 'noyds', 'withyds'];
+    const lastColon = raw.lastIndexOf(':');
+    if (lastColon !== -1) {
+      const candidate = raw.slice(lastColon + 1);
+      if (knownFilters.includes(candidate)) {
+        jobIdentifier = raw.slice(0, lastColon);
+        currentFilter = candidate;
+      }
+    }
+
     storage.removeReminder(ctx.chat.id, jobIdentifier);
-    await ctx.answerCbQuery('🔕 Hatırlatıcı kapatıldı.');
+    await ctx.answerCbQuery('🔕 Hatırlatıcı kapatıldı.').catch(() => {});
 
     const job = storage.findJob(jobIdentifier);
     if (job) {
@@ -728,13 +760,18 @@ function initBotHandlers(bot) {
   bot.action(/^applied_(.+)$/, async (ctx) => {
     const identifier = ctx.match[1];
     storage.markReminderApplied(identifier);
-    await ctx.answerCbQuery('🎉 Tebrikler! Başvurunuz kaydedildi.');
+    await ctx.answerCbQuery('🎉 Tebrikler! Başvurunuz kaydedildi.').catch(() => {});
     await ctx.replyWithHTML('🎉 <b>Tebrikler!</b> Başvurunuz başarıyla kaydedildi ve bu ilanın günlük hatırlatıcıları kapatıldı. Sınav/mülakat sürecinde başarılar dileriz!');
+  });
+
+  // Henüz Başvurmadım Butonu
+  bot.action(/^notapplied_(.+)$/, async (ctx) => {
+    await ctx.answerCbQuery('⏳ Anlaşıldı. Başvuru süreci yaklaştıkça hatırlatmaya devam edeceğim.').catch(() => {});
   });
 
   // Yenile / Tara Butonu
   bot.action('action_refresh_scan', async (ctx) => {
-    await ctx.answerCbQuery('🔄 Canlı tarama başlatıldı! Bittiğinde sonuç iletilecektir.');
+    await ctx.answerCbQuery('🔄 Canlı tarama başlatıldı! Bittiğinde sonuç iletilecektir.').catch(() => {});
     triggerCloudScan(ctx.chat.id).catch(() => {});
     await ctx.replyWithHTML(
       `🚀 <b>Canlı Tarama Başlatıldı!</b>\n\n` +
@@ -745,8 +782,7 @@ function initBotHandlers(bot) {
   });
 
   bot.action(['action_list_all', 'action_open_filter'], async (ctx) => {
-    await ctx.answerCbQuery();
-    await storage.syncRemoteDatabase(true);
+    await ctx.answerCbQuery().catch(() => {});
     const suitable = storage.getSuitableJobs();
     const menu = buildJobsListMenu(suitable, 'all');
     try {
@@ -758,8 +794,7 @@ function initBotHandlers(bot) {
 
   bot.action(/^action_list_([a-zA-Z0-9_-]+)$/, async (ctx) => {
     const filterType = ctx.match[1] || 'all';
-    await ctx.answerCbQuery();
-    await storage.syncRemoteDatabase(true);
+    await ctx.answerCbQuery().catch(() => {});
     const suitable = storage.getSuitableJobs();
     const menu = buildJobsListMenu(suitable, filterType);
     try {
@@ -854,6 +889,20 @@ function initBotHandlers(bot) {
       `ℹ️ Yeni bir ilan yayımlandığında bot size otomatik bildirim atacaktır.`;
 
     await ctx.replyWithHTML(helpMsg, mainMenu);
+  });
+
+  // Herhangi bir eşleşmeyen callback_query için genel yakalayıcı (buton asla sonsuz dönmesin)
+  bot.on('callback_query', async (ctx) => {
+    console.warn('Unhandled callback query received:', ctx.callbackQuery?.data);
+    await ctx.answerCbQuery().catch(() => {});
+  });
+
+  // Global bot error handler
+  bot.catch((err, ctx) => {
+    console.error('Telegraf global bot error:', err.message);
+    if (ctx && ctx.answerCbQuery) {
+      ctx.answerCbQuery().catch(() => {});
+    }
   });
 }
 
