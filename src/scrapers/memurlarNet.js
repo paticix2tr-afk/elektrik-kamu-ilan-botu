@@ -157,7 +157,56 @@ async function scrapeMemurlarNet() {
         continue;
       }
 
-      const hasKeywords = /(elektrik|elektronik|haberleşme|mühendis|uzman|bilişim|teknik|araştırma görevlisi|öğretim görevlisi|4001|tüm lisans|herhangi bir lisans|genel lisans|zabıt|k[aâ]tip|büro personeli|yurt yönetim|muhafaza memuru|muayene memuru|pomem|zabıta|itfaiye)/.test(contentLower);
+      // Önlisans / Ortaöğretim kesin elemesi
+      const isOnlyAssociate = /(önlisans|ön lisans|kpssp93|meslek yüksekokul|ortaöğretim|kpssp94)/.test(contentLower) &&
+                              !/(lisans mezun|mühendislik fakülte|kpssp3|4 yıllık|4611|4619|4629)/.test(contentLower);
+      if (isOnlyAssociate) {
+        storage.addOrUpdateIlan({
+          id,
+          source: 'Memurlar.Net (ilan.memurlar.net)',
+          title: item.title,
+          link: item.href,
+          date: 'İlan detayında',
+          isSuitable: false,
+          aiResult: { uygunMu: false, uygunlukNedeni: 'İlan içeriğinde yalnızca önlisans/ortaöğretim şartı yer almaktadır.' }
+        });
+        continue;
+      }
+
+      // Zabıta / İtfaiye / Belediye Memuru Özel Kontrolü
+      const isMunicipalJob = /(zabıta|itfaiye)/.test(contentLower) || /(zabıta|itfaiye)/.test(titleLower);
+      const hasVerified4001 = /(4001\b|herhangi bir lisans|tüm lisans mezun|fakültelerin herhangi bir lisans|bölüm fark etmeksizin)/.test(contentLower);
+      const hasVerifiedEem = /(elektrik[-\s]?elektronik|elektrik mühendis|elektronik mühendis|haberleşme|4611|4619|4629)/.test(contentLower);
+
+      if (isMunicipalJob && !hasVerified4001 && !hasVerifiedEem) {
+        storage.addOrUpdateIlan({
+          id,
+          source: 'Memurlar.Net (ilan.memurlar.net)',
+          title: item.title,
+          link: item.href,
+          date: 'İlan detayında',
+          isSuitable: false,
+          aiResult: { uygunMu: false, uygunlukNedeni: 'Belediye ilanında Elektrik-Elektronik Mühendisliği veya metin üzerinden teyitli 4001 (tüm lisans) şartı bulunmamaktadır.' }
+        });
+        continue;
+      }
+
+      // Spesifik diğer branşlar (İnşaat, Çevre, Kamu Yönetimi vb.) aranıp EEM ve 4001 bulunmaması
+      const mentionsOtherBranches = /(inşaat mühendis|makine mühendis|çevre mühendis|ziraat mühendis|orman mühendis|maden mühendis|harita mühendis|veteriner|kamu yönetimi|siyaset bilimi|maliye)/.test(contentLower);
+      if (mentionsOtherBranches && !hasVerifiedEem && !hasVerified4001) {
+        storage.addOrUpdateIlan({
+          id,
+          source: 'Memurlar.Net (ilan.memurlar.net)',
+          title: item.title,
+          link: item.href,
+          date: 'İlan detayında',
+          isSuitable: false,
+          aiResult: { uygunMu: false, uygunlukNedeni: 'İlanda diğer spesifik branşlar aranmakta olup Elektrik-Elektronik veya genel 4001 lisans şartı bulunmamaktadır.' }
+        });
+        continue;
+      }
+
+      const hasKeywords = /(elektrik|elektronik|haberleşme|mühendis|uzman|bilişim|teknik|araştırma görevlisi|öğretim görevlisi|4001|tüm lisans|herhangi bir lisans|genel lisans|zabıt|k[aâ]tip|büro personeli|yurt yönetim|muhafaza memuru|muayene memuru|pomem)/.test(contentLower);
 
       if (!hasKeywords) {
         // Tamamen alakasız kadroları (sağlık, tıp, ilahiyat vb.) kaydet ve yapay zekayı yorma
