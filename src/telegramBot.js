@@ -232,7 +232,7 @@ function formatJobDetail(job, chatId = null) {
          `${aciklama}${notlar}\n`;
 }
 
-function buildJobDetailButtons(job, chatId = null) {
+function buildJobDetailButtons(job, chatId = null, currentFilter = 'all') {
   const keyboard = [];
   const isPdf = job.link && job.link.endsWith('.pdf');
   const label = isPdf ? '📄 Resmî PDF Belgesini Aç' : '🌐 Resmî İlana / Başvuruya Git';
@@ -243,14 +243,24 @@ function buildJobDetailButtons(job, chatId = null) {
 
   const shortId = job.shortId || storage.getShortId(job.id);
   const isReminded = chatId ? storage.hasReminder(chatId, job) : false;
+  const filterSuffix = (currentFilter && currentFilter !== 'all') ? `:${currentFilter}` : '';
 
   if (isReminded) {
-    keyboard.push([{ text: '🔕 Hatırlatıcıyı Kapat', callback_data: `unremind_${shortId}` }]);
+    keyboard.push([{ text: '🔕 Hatırlatıcıyı Kapat', callback_data: `unremind_${shortId}${filterSuffix}` }]);
   } else {
-    keyboard.push([{ text: '🔔 Başvuru Hatırlatıcısı Kur', callback_data: `remind_${shortId}` }]);
+    keyboard.push([{ text: '🔔 Başvuru Hatırlatıcısı Kur', callback_data: `remind_${shortId}${filterSuffix}` }]);
   }
 
-  keyboard.push([{ text: '🔙 İlan Listesine Dön', callback_data: 'action_list_all' }]);
+  const backFilter = currentFilter || 'all';
+  const filterLabels = {
+    'all': '🔙 İlan Listesine Dön',
+    'eem': '🔙 ⚡ EEM Listesine Dön',
+    '4001': '🔙 🌐 4001 Listesine Dön',
+    'noyds': '🔙 🟢 YDS Şartsızlara Dön',
+    'withyds': '🔙 🟡 YDS Listesine Dön'
+  };
+  const backText = filterLabels[backFilter] || '🔙 İlan Listesine Dön';
+  keyboard.push([{ text: backText, callback_data: `filter_${backFilter}` }]);
   return Markup.inlineKeyboard(keyboard);
 }
 
@@ -302,9 +312,10 @@ function buildJobsListMenu(jobs, filterType = 'all') {
       const yds = getYdsStatusInfo(ai);
       const shortId = job.shortId || storage.getShortId(job.id);
       const kadroIcon = (ai.kadroTuru === 'TUM_LISANS_4001') ? '🌐' : '⚡';
+      const filterSuffix = (filterType && filterType !== 'all') ? `:${filterType}` : '';
 
       const btnText = `${idx + 1}. [${kadroIcon}][${yds.badge.split(' ')[0]}] ${kurum} - ${poz}`;
-      inlineKeyboard.push([{ text: btnText, callback_data: `job_${shortId}` }]);
+      inlineKeyboard.push([{ text: btnText, callback_data: `job_${shortId}${filterSuffix}` }]);
     });
   }
 
@@ -453,6 +464,48 @@ async function executeScanAndNotify(bot, targetChatId = null) {
   return newlyMatchedJobs;
 }
 
+function renderRemindersView(chatId) {
+  const reminders = storage.getUserReminders(chatId);
+
+  if (reminders.length === 0) {
+    return {
+      text: '🔔 <b>Kayıtlı Aktif Hatırlatıcınız Yok</b>\n\n' +
+            'İlan detayındaki <b>"🔔 Başvuru Hatırlatıcısı Kur"</b> butonuna basarak başvuru sürecini kaçırmamak için hatırlatma ekleyebilirsiniz.',
+      keyboard: Markup.inlineKeyboard([
+        [{ text: '📋 İlan Listesine Git', callback_data: 'filter_all' }]
+      ])
+    };
+  }
+
+  let text = `🔔 <b>AKTİF BAŞVURU HATIRLATICILARINIZ (${reminders.length})</b>\n\n`;
+  const buttons = [];
+  const todayStr = storage.getTurkeyDateStr();
+
+  reminders.forEach((r, idx) => {
+    let kalanGun = '';
+    if (r.endDate) {
+      const diffDays = Math.round((new Date(r.endDate + 'T00:00:00Z') - new Date(todayStr + 'T00:00:00Z')) / (1000 * 60 * 60 * 24));
+      if (diffDays === 0) kalanGun = ' 🚨 <b>(BUGÜN SON GÜN!)</b>';
+      else if (diffDays === 1) kalanGun = ' ⚠️ <b>(YARIN SON GÜN!)</b>';
+      else if (diffDays > 1) kalanGun = ` ⏳ <i>(${diffDays} gün kaldı)</i>`;
+      else if (diffDays < 0) kalanGun = ' ❌ <i>(Süresi doldu)</i>';
+    }
+
+    text += `${idx + 1}. 🏛️ <b>${escapeHtml(r.kurumAdi)}</b>\n`;
+    text += `   💼 ${escapeHtml(r.pozisyonAdi || 'Mühendis')}\n`;
+    text += `   ⏳ Son Başvuru: <b>${escapeHtml(r.endDate || r.basvuruTarihleri)}</b>${kalanGun}\n\n`;
+
+    const shortId = r.shortId || storage.getShortId(r.jobId || r.id);
+    buttons.push([
+      { text: `✅ Başvurdum: ${r.kurumAdi.slice(0, 14)}`, callback_data: `applied_${shortId}` },
+      { text: `🔕 Kapat`, callback_data: `unremind_${shortId}` }
+    ]);
+  });
+
+  buttons.push([{ text: '🔙 İlan Listesine Dön', callback_data: 'filter_all' }]);
+  return { text, keyboard: Markup.inlineKeyboard(buttons) };
+}
+
 function initBotHandlers(bot) {
   // /start
   bot.start(async (ctx) => {
@@ -508,43 +561,21 @@ function initBotHandlers(bot) {
   bot.hears(['🔔 Hatırlatıcılarım', '/hatirlaticilar'], async (ctx) => {
     await storage.syncRemoteDatabase();
     const chatId = ctx.chat.id.toString();
-    const reminders = storage.getUserReminders(chatId);
+    const view = renderRemindersView(chatId);
+    await ctx.replyWithHTML(view.text, view.keyboard);
+  });
 
-    if (reminders.length === 0) {
-      return ctx.replyWithHTML(
-        '🔔 <b>Kayıtlı Aktif Hatırlatıcınız Yok</b>\n\n' +
-        'İlan detayındaki <b>"🔔 Başvuru Hatırlatıcısı Kur"</b> butonuna basarak başvuru sürecini kaçırmamak için hatırlatma ekleyebilirsiniz.',
-        mainMenu
-      );
+  // Hatırlatıcılarım Buton Callback'i (sohbet içindeki inline buton)
+  bot.action('action_my_reminders', async (ctx) => {
+    await ctx.answerCbQuery();
+    await storage.syncRemoteDatabase();
+    const chatId = ctx.chat.id.toString();
+    const view = renderRemindersView(chatId);
+    try {
+      await ctx.editMessageText(view.text, { parse_mode: 'HTML', ...view.keyboard });
+    } catch (e) {
+      await ctx.replyWithHTML(view.text, view.keyboard);
     }
-
-    let text = `🔔 <b>AKTİF BAŞVURU HATIRLATICILARINIZ (${reminders.length})</b>\n\n`;
-    const buttons = [];
-    const todayStr = storage.getTurkeyDateStr();
-
-    reminders.forEach((r, idx) => {
-      let kalanGun = '';
-      if (r.endDate) {
-        const diffDays = Math.round((new Date(r.endDate + 'T00:00:00Z') - new Date(todayStr + 'T00:00:00Z')) / (1000 * 60 * 60 * 24));
-        if (diffDays === 0) kalanGun = ' 🚨 <b>(BUGÜN SON GÜN!)</b>';
-        else if (diffDays === 1) kalanGun = ' ⚠️ <b>(YARIN SON GÜN!)</b>';
-        else if (diffDays > 1) kalanGun = ` ⏳ <i>(${diffDays} gün kaldı)</i>`;
-        else if (diffDays < 0) kalanGun = ' ❌ <i>(Süresi doldu)</i>';
-      }
-
-      text += `${idx + 1}. 🏛️ <b>${escapeHtml(r.kurumAdi)}</b>\n`;
-      text += `   💼 ${escapeHtml(r.pozisyonAdi || 'Mühendis')}\n`;
-      text += `   ⏳ Son Başvuru: <b>${escapeHtml(r.endDate || r.basvuruTarihleri)}</b>${kalanGun}\n\n`;
-
-      const shortId = r.shortId || storage.getShortId(r.jobId || r.id);
-      buttons.push([
-        { text: `✅ Başvurdum: ${r.kurumAdi.slice(0, 14)}`, callback_data: `applied_${shortId}` },
-        { text: `🔕 Kapat`, callback_data: `unremind_${shortId}` }
-      ]);
-    });
-
-    buttons.push([{ text: '🔙 İlan Listesine Dön', callback_data: 'action_list_all' }]);
-    await ctx.replyWithHTML(text, Markup.inlineKeyboard(buttons));
   });
 
   // Şimdi Tara
@@ -627,9 +658,10 @@ function initBotHandlers(bot) {
     } catch (e) {}
   });
 
-  // İlan Detay Callback
-  bot.action(/^job_(.+)$/, async (ctx) => {
+  // İlan Detay Callback (Aktif filtre parametresi destekli)
+  bot.action(/^job_([a-zA-Z0-9_-]+)(?::([a-zA-Z0-9_-]+))?$/, async (ctx) => {
     const jobIdentifier = ctx.match[1];
+    const currentFilter = ctx.match[2] || 'all';
     await ctx.answerCbQuery();
     const job = storage.findJob(jobIdentifier);
 
@@ -638,7 +670,7 @@ function initBotHandlers(bot) {
     }
 
     const detailText = formatJobDetail(job, ctx.chat.id);
-    const detailButtons = buildJobDetailButtons(job, ctx.chat.id);
+    const detailButtons = buildJobDetailButtons(job, ctx.chat.id, currentFilter);
 
     try {
       await ctx.editMessageText(detailText, { parse_mode: 'HTML', ...detailButtons, disable_web_page_preview: true });
@@ -647,9 +679,10 @@ function initBotHandlers(bot) {
     }
   });
 
-  // Hatırlatıcı Kur
-  bot.action(/^remind_(.+)$/, async (ctx) => {
+  // Hatırlatıcı Kur (Filtre korumalı)
+  bot.action(/^remind_([a-zA-Z0-9_-]+)(?::([a-zA-Z0-9_-]+))?$/, async (ctx) => {
     const jobIdentifier = ctx.match[1];
+    const currentFilter = ctx.match[2] || 'all';
     const job = storage.findJob(jobIdentifier);
 
     if (!job) {
@@ -661,29 +694,30 @@ function initBotHandlers(bot) {
     await ctx.answerCbQuery('🔔 Başvuru hatırlatıcısı başarıyla kuruldu!');
 
     const detailText = formatJobDetail(job, ctx.chat.id);
-    const detailButtons = buildJobDetailButtons(job, ctx.chat.id);
+    const detailButtons = buildJobDetailButtons(job, ctx.chat.id, currentFilter);
 
     try {
       await ctx.editMessageText(detailText, { parse_mode: 'HTML', ...detailButtons, disable_web_page_preview: true });
     } catch (e) {}
   });
 
-  // Hatırlatıcı Kapat
-  bot.action(/^unremind_(.+)$/, async (ctx) => {
+  // Hatırlatıcı Kapat (Filtre korumalı)
+  bot.action(/^unremind_([a-zA-Z0-9_-]+)(?::([a-zA-Z0-9_-]+))?$/, async (ctx) => {
     const jobIdentifier = ctx.match[1];
+    const currentFilter = ctx.match[2] || 'all';
     storage.removeReminder(ctx.chat.id, jobIdentifier);
     await ctx.answerCbQuery('🔕 Hatırlatıcı kapatıldı.');
 
     const job = storage.findJob(jobIdentifier);
     if (job) {
       const detailText = formatJobDetail(job, ctx.chat.id);
-      const detailButtons = buildJobDetailButtons(job, ctx.chat.id);
+      const detailButtons = buildJobDetailButtons(job, ctx.chat.id, currentFilter);
       try {
         await ctx.editMessageText(detailText, { parse_mode: 'HTML', ...detailButtons, disable_web_page_preview: true });
       } catch (e) {}
     } else {
       const suitable = storage.getSuitableJobs();
-      const menu = buildJobsListMenu(suitable, 'all');
+      const menu = buildJobsListMenu(suitable, currentFilter);
       try {
         await ctx.editMessageText(menu.text, { parse_mode: 'HTML', ...menu.keyboard });
       } catch (e) {}
@@ -715,6 +749,19 @@ function initBotHandlers(bot) {
     await storage.syncRemoteDatabase(true);
     const suitable = storage.getSuitableJobs();
     const menu = buildJobsListMenu(suitable, 'all');
+    try {
+      await ctx.editMessageText(menu.text, { parse_mode: 'HTML', ...menu.keyboard });
+    } catch (e) {
+      await ctx.replyWithHTML(menu.text, menu.keyboard);
+    }
+  });
+
+  bot.action(/^action_list_([a-zA-Z0-9_-]+)$/, async (ctx) => {
+    const filterType = ctx.match[1] || 'all';
+    await ctx.answerCbQuery();
+    await storage.syncRemoteDatabase(true);
+    const suitable = storage.getSuitableJobs();
+    const menu = buildJobsListMenu(suitable, filterType);
     try {
       await ctx.editMessageText(menu.text, { parse_mode: 'HTML', ...menu.keyboard });
     } catch (e) {
@@ -838,4 +885,13 @@ if (require.main === module) {
   startTelegramBot();
 }
 
-module.exports = { createBot, startTelegramBot, executeScanAndNotify, initBotHandlers, formatJobDetail, getYdsStatusInfo };
+module.exports = {
+  createBot,
+  startTelegramBot,
+  executeScanAndNotify,
+  initBotHandlers,
+  formatJobDetail,
+  getYdsStatusInfo,
+  buildJobDetailButtons,
+  buildJobsListMenu
+};
