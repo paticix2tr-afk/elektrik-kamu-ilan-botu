@@ -64,10 +64,11 @@ function buildPrompt(ilanTitle = '', ilanContent = '', source = '') {
   return `Sen Türkiye'deki kamu kurumları, bakanlıklar, üniversiteler ve belediyelerin personel alım ilanlarını analiz eden uzman bir kariyer danışmanısın.
 
 HEDEF ADAY PROFİLLERİ:
-1. ELEKTRİK-ELEKTRONİK MÜHENDİSLİĞİ (EEM) LİSANS:
+1. ELEKTRİK-ELEKTRONİK MÜHENDİSLİĞİ (EEM) & MÜHENDİSLİK FAKÜLTESİ LİSANS:
    - 4 Yıllık Lisans: Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği (EEM), Elektronik ve Haberleşme Mühendisliği mezunları.
+   - GENİŞ KAPSAMLI FAKÜLTE MEZUNİYETİ: İlanda kadro unvanı ne olursa olsun (Zabıta Memuru, İtfaiye Eri, Müfettiş/Uzman Yardımcısı, Kontrolör, Büro Personeli, Mühendis vb.) özel şartlarda "Mühendislik Fakültesi", "Mühendislik ve Mimarlık Fakültesi", "Elektrik ve Elektronik Fakültesi" veya "Fakültelerin Elektrik/Elektronik bölümleri" mezuniyeti isteniyorsa, Elektrik-Elektronik Mühendisleri bu kadrolara başvurabildiği için KESİNLİKLE UYGUNDUR (uygunMu: true, kadroTuru: "EEM").
    - Nitelik Kodları: 4611, 4619, 4629, 4639.
-   - Kadrolar: Mühendis, Çözümleyici, Programcı, Bilişim Personeli, Uzman/Müfettiş Yardımcısı, Teknik Görevli, Ar-Ge vb.
+   - Kadrolar: Mühendis, Çözümleyici, Programcı, Bilişim Personeli, Uzman/Müfettiş Yardımcısı, Teknik Görevli, Zabıta Memuru (EEM/Müh. Fakültesi mezunu), Ar-Ge vb.
 
 2. TÜM LİSANS MEZUNLARI (4001 NİTELİK KODU & BÖLÜM AYRIMSIZ GENEL LİSANS KADROLARI):
    - 4001 Nitelik Kodu Kuralı: "Herhangi bir lisans programından mezun olmak".
@@ -78,11 +79,18 @@ HEDEF ADAY PROFİLLERİ:
      * Ticaret Bakanlığı: Muayene Memuru (Lisans), Gümrük Muhafaza Memuru (Lisans - 4001)
      * EGM / Polis Akademisi: POMEM (Polis Meslek Eğitim Merkezleri - Lisans mezunları)
      * MSB / TSK: Sözleşmeli Subay (Tüm Lisans mezunlarına açık genel sınıflar)
-   
-   ⚠️ KRİTİK UYARI - ZABITA / İTFAİYE / BÜRO PERSONELİ / BELEDİYE İLANLARI:
-     * "Zabıta Memuru", "İtfaiye Eri", "Büro Personeli", "Memur" veya "Uzman Yardımcısı" pozisyonları ASLA OTOMATİK OLARAK 4001 DEĞİLDİR!
-     * Belediyeler ve kamu kurumları çoğunlukla bu kadrolara sadece ÖNLİSANS (2 yıllık) ya da İNŞAAT MÜHENDİSLİĞİ, ÇEVRE MÜHENDİSLİĞİ, KAMU YÖNETİMİ, İKTİSAT vb. belirli bölümlerden alım yapmaktadır!
-     * Bir belediye zabıta/itfaiye veya büro personeli ilanının 4001 sayılabilmesi için ilanda AÇIKÇA ve KESİNLİKLE "4001", "herhangi bir lisans programından mezun olmak" veya "bölüm fark etmeksizin tüm lisans" yazması ŞARTTIR.
+
+⚠️ KRİTİK KURAL - ÇOKLU EĞİTİM DÜZEYİ İÇEREN BÜYÜK ALIMLAR:
+Büyük kamu alımlarında (İçişleri Bakanlığı, Sağlık Bakanlığı, Üniversiteler, Belediyeler vb.) aynı ilanda aynı anda Lisans, Önlisans ve Ortaöğretim kadroları bulunabilir.
+- İlan metninde veya başlığında "önlisans", "lise", "ortaöğretim", "KPSSP93", "KPSSP94" geçiyor diye ilanı ASLA toptan eleme!
+- İlanın içinde Lisans düzeyinde Elektrik-Elektronik Mühendisliği, Mühendislik / Mühendislik-Mimarlık Fakültesi VEYA Tüm Lisans (4001) mezunlarının başvurabileceği EN AZ BİR pozisyon var mı diye bak.
+- Eğer ilan genelinde böyle en az bir Lisans kadrosu yer alıyorsa bu ilan KESİNLİKLE UYGUNDUR (uygunMu: true).
+- Yalnızca ve yalnızca ilandaki BÜTÜN kadrolar Önlisans/Lise ise (hiçbir lisans EEM/4001 kadrosu yoksa) uygunMu: false ver.
+
+⚠️ KRİTİK KURAL - ZABITA / İTFAİYE / BÜRO PERSONELİ / BELEDİYE İLANLARI:
+- Eğer belediye zabıta/itfaiye veya personel kadrosu için "Elektrik-Elektronik Mühendisi", "Mühendislik Fakültesi" veya "Mühendislik ve Mimarlık Fakültesi" mezuniyeti istiyorsa KESİNLİKLE UYGUNDUR (kadroTuru: "EEM").
+- Eğer açıkça "4001" veya "herhangi bir lisans programından mezun olmak" şartı varsa KESİNLİKLE UYGUNDUR (kadroTuru: "TUM_LISANS_4001").
+- Ancak sadece Önlisans mezunları alınıyorsa VEYA sadece İnşaat, Çevre, Kamu Yönetimi gibi EEM dışı spesifik bölümler aranıyorsa uygunMu: false olmalıdır.
 
 GÖREV:
 Aşağıdaki kamu iş ilanını detaylıca incele ve Elektrik-Elektronik Mühendisliği mezunlarının başvurabileceği bir kadro (EEM kadrosu VEYA Tüm Lisans Mezunlarına Açık 4001 kadrosu) olup olmadığını belirle.
@@ -95,13 +103,13 @@ ${(ilanContent || '').slice(0, 50000)}
 
 KESİN UYGUNLUK VE ELEME KURALLARI:
 1. KESİNLİKLE UYGUN DEĞİL (uygunMu: false):
-   - ÖNLİSANS VE LİSE (KESİN ELEME): İlan önlisans (2 yıllık MYO, KPSSP93, 3001 vb.) veya ortaöğretim (lise, KPSSP94, 2001 vb.) düzeyinde ise KESİNLİKLE UYGUN DEĞİLDİR (Örneğin Zeytinburnu Belediyesi önlisans zabıta alımı gibi ilanlar).
-   - DİĞER BÖLÜMLERİN LİSTELENDİĞİ İLANLAR (KESİN ELEME): İlanda İnşaat Mühendisliği, Makine Mühendisliği, Çevre Mühendisliği, Ziraat Mühendisliği, Kamu Yönetimi, İşletme, İktisat, Hukuk vb. spesifik bölümler aranıyor ve Elektrik-Elektronik Mühendisliği bulunmuyorsa, ayrıca metinde "herhangi bir lisans" ibaresi yoksa KESİNLİKLE UYGUN DEĞİLDİR (Örneğin Gaziosmanpaşa Belediyesi zabıta alımı gibi ilanlar).
+   - YALNIZCA ÖNLİSANS VE LİSE ALIMI: İlan YALNIZCA önlisans (2 yıllık MYO, KPSSP93, 3001 vb.) veya ortaöğretim (lise, KPSSP94, 2001 vb.) düzeyinde ise ve hiçbir Lisans EEM/4001 kadrosu içermiyorsa KESİNLİKLE UYGUN DEĞİLDİR (Örneğin Zeytinburnu Belediyesi önlisans zabıta alımı gibi).
+   - DİĞER BÖLÜMLERİN LİSTELENDİĞİ İLANLAR (KESİN ELEME): İlanda İnşaat Mühendisliği, Makine Mühendisliği, Çevre Mühendisliği, Ziraat Mühendisliği, Kamu Yönetimi, İşletme, İktisat, Hukuk vb. spesifik bölümler aranıyor; fakat Elektrik-Elektronik, Mühendislik Fakültesi veya 4001 genel lisans şartı bulunmuyorsa KESİNLİKLE UYGUN DEĞİLDİR (Örneğin Gaziosmanpaşa Belediyesi zabıta alımı gibi).
    - EKSİK VEYA BELİRSİZ İLAN METNİ (KESİN ELEME): Eğer ilan metninde mezuniyet şartları açıkça yer almıyorsa (tablo resim/belge olduğu için okunamıyorsa veya harici PDF içeriği yoksa), KESİNLİKLE TAHMİN YAPMA VE 4001 OLDUĞUNU VARSAYMA! Bilgi teyit edilemiyorsa doğrudan uygunMu: false dön!
    - ESKİ ARŞİV İLANLARI (KESİN ELEME): Bugünün yılı 2026'dır. Başvuru süresi geçmiş veya 2026 yılından önceki eski tarihli ilanlar KESİNLİKLE uygunMu: false olmalıdır.
    - Bedeni işçilik ve hizmetli kadroları (temizlik, güvenlik, şoför, aşçı vb.) KESİNLİKLE UYGUN DEĞİLDİR.
 2. UYGUN (uygunMu: true):
-   - İlanda Lisans düzeyinde Elektrik / Elektronik / Elektrik-Elektronik / Elektronik ve Haberleşme Mühendisliği kadrosu varsa -> true (kadroTuru: "EEM").
+   - İlanda Lisans düzeyinde Elektrik / Elektronik / Elektrik-Elektronik / Elektronik ve Haberleşme Mühendisliği veya Mühendislik / Mühendislik-Mimarlık Fakültesi mezuniyeti aranıyorsa -> true (kadroTuru: "EEM").
    - İlanda metin üzerinden açıkça teyit edilmiş "4001" nitelik kodu veya "Herhangi bir lisans programından mezun olmak" şartı varsa -> true (kadroTuru: "TUM_LISANS_4001").
    - İlanda hem EEM kadrosu hem de teyitli 4001 kadrosu birlikte varsa -> true (kadroTuru: "EEM_VE_4001").
 3. KURUM ADI:
@@ -241,9 +249,10 @@ function analyzeWithHeuristics(ilanTitle, ilanContent, explicitKurum = '') {
   const fullText = (ilanTitle + '\n' + ilanContent).toLowerCase();
   const kurum = extractCleanKurum(ilanTitle, explicitKurum);
 
-  // 1. Lisans EEM Mühendislik İfadeleri
+  // 1. Lisans EEM ve Mühendislik Fakültesi İfadeleri
   const hasLisansEem = /(elektrik[-\s]?elektronik mühendis|elektrik mühendis|elektronik mühendis|elektronik ve haberleşme mühendis|4611|4619|4629|4639)/i.test(fullText);
-  const hasLisansContext = /(lisans|mühendislik fakülte)/i.test(fullText) && /(elektrik|elektronik)/i.test(fullText) && /(mühendis|uzman yardımc)/i.test(fullText);
+  const hasEngineeringFaculty = /(mühendislik\s*(?:ve\s*mimarlık|-mimarlık)?\s*fakültesi|mühendislik\s*fakülteler|elektrik[-\s]?elektronik\s*fakültesi|mühendislik\s*lisans)/i.test(fullText);
+  const hasLisansContext = ((/(lisans|mühendislik fakülte|fakülte)/i.test(fullText) && /(elektrik|elektronik)/i.test(fullText) && /(mühendis|uzman yardımc|zabıta|kontrolör|memur)/i.test(fullText)) || hasEngineeringFaculty);
 
   // 2. Tüm Lisans Mezunları / 4001 İfadeleri (Sadece açık ve teyitli şartlar)
   const has4001Explicit = /(4001\b|herhangi bir lisans|tüm lisans mezun|fakültelerin herhangi bir lisans|dört yıllık yükseköğretim|4 yıllık lisans program|bölüm fark etmeksizin)/i.test(fullText);
@@ -251,11 +260,13 @@ function analyzeWithHeuristics(ilanTitle, ilanContent, explicitKurum = '') {
   const hasDefinite4001Position = /(zabıt\s*k[a\u00e2]ti[pb]|icra\s*k[a\u00e2]ti[pb]|k[a\u00e2]ti[pb]|yurt yönetim|muhafaza memur|pomem)/i.test(fullText) &&
                                  /(lisans|fakülte|kpssp3|4 yıllık)/i.test(fullText);
 
-  // 3. Spesifik diğer branşlar (EEM olmayan ve 4001 olmayan)
-  const hasSpecificOtherBranches = /(inşaat mühendis|makine mühendis|çevre mühendis|ziraat mühendis|orman mühendis|maden mühendis|harita mühendis|veteriner|kamu yönetimi|siyaset bilimi|işletme|iktisat|maliye|hukuk fakültesi)/i.test(fullText);
+  // 3. Spesifik diğer branşlar (EEM olmayan, Fakülte kapsamına girmeyen ve 4001 olmayan)
+  const hasSpecificOtherBranches = /(inşaat mühendis|çevre mühendis|ziraat mühendis|orman mühendis|maden mühendis|harita mühendis|veteriner|kamu yönetimi|siyaset bilimi|maliye)/i.test(fullText);
 
-  // 4. Önlisans / Tekniker / Teknisyen / İşçi tespiti
+  // 4. Önlisans / Tekniker / Teknisyen / İşçi tespiti (Çoklu eğitim düzeyi korumalı)
+  const hasBachelorLevel = /(lisans|fakülte|kpssp3|4 yıllık|dört yıllık|mühendis)/i.test(fullText);
   const isTechnicianOrAssociate = /(tekniker|teknisyen|önlisans|ön lisans|meslek yüksekokul|3373|9043|2001|2061)/i.test(fullText);
+  const isOnlyAssociateOrLabor = isTechnicianOrAssociate && !hasBachelorLevel;
   const isLabor = /(temizlik görevlisi|güvenlik görevlisi|aşçı|şoför|beden işçisi|bulaşıkçı)/i.test(fullText) &&
                   !/(mühendis|zabıt\s*k[a\u00e2]ti[pb]|k[a\u00e2]ti[pb]|büro personeli|uzman yardımc)/i.test(fullText);
 
@@ -274,21 +285,28 @@ function analyzeWithHeuristics(ilanTitle, ilanContent, explicitKurum = '') {
   } else if (isOnlyProfOrDocent) {
     uygunMu = false;
     uygunlukNedeni = 'Yalnızca doktora ve akademik unvan (Prof./Doç./Dr. Öğr. Üyesi) şartı aranan kadrodur (Lisans mezuniyeti yeterli değildir).';
-  } else if (hasSpecificOtherBranches && !hasLisansEem && !has4001Explicit) {
+  } else if (isOnlyAssociateOrLabor) {
     uygunMu = false;
-    uygunlukNedeni = 'İlanda diğer spesifik lisans branşları aranmakta olup Elektrik-Elektronik veya genel 4001 lisans şartı bulunmamaktadır.';
+    uygunlukNedeni = 'İlandaki kadrolar yalnızca önlisans (tekniker/MYO) veya meslek lisesi (teknisyen) düzeyindedir. Lisans şartı bulunmamaktadır.';
+  } else if (hasSpecificOtherBranches && !hasLisansEem && !hasEngineeringFaculty && !has4001Explicit) {
+    uygunMu = false;
+    uygunlukNedeni = 'İlanda diğer spesifik lisans branşları aranmakta olup Elektrik-Elektronik, Mühendislik Fakültesi veya genel 4001 lisans şartı bulunmamaktadır.';
   } else if (hasLisansEem || hasLisansContext) {
-    if (isTechnicianOrAssociate && !hasLisansEem) {
+    if (isOnlyAssociateOrLabor) {
       uygunMu = false;
       uygunlukNedeni = 'İlanda yalnızca önlisans/tekniker/teknisyen düzeyinde elektrik kadrosu bulunuyor (Lisans EEM şartı yok).';
     } else {
       uygunMu = true;
       kadroTuru = has4001Explicit ? 'EEM_VE_4001' : 'EEM';
-      uygunlukNedeni = 'Elektrik / Elektronik / Elektrik-Elektronik Mühendisliği 4 yıllık lisans kadrosu (4611/4619/4629) tespit edildi.';
+      uygunlukNedeni = hasEngineeringFaculty
+        ? 'Mühendislik / Mühendislik ve Mimarlık Fakültesi lisans mezunlarının başvurabileceği kadro tespit edildi.'
+        : 'Elektrik / Elektronik / Elektrik-Elektronik Mühendisliği 4 yıllık lisans kadrosu (4611/4619/4629) tespit edildi.';
       if (/(araştırma görevlisi|öğretim görevlisi|öğretim elemanı)/i.test(fullText)) {
         pozisyonAdi = 'Araştırma / Öğretim Görevlisi (EEM Lisans)';
       } else if (/uzman yardımc/i.test(fullText)) {
         pozisyonAdi = 'Uzman Yardımcısı (EEM Lisans)';
+      } else if (/zabıta/i.test(fullText)) {
+        pozisyonAdi = 'Zabıta Memuru (EEM / Mühendislik Lisans)';
       } else {
         pozisyonAdi = 'Elektrik-Elektronik Mühendisi (Lisans)';
       }
@@ -462,10 +480,10 @@ async function evaluateJob(ilanTitle, ilanContent, source, explicitKurum = '') {
   if (result.uygunMu) {
     const combinedLower = `${ilanTitle || ''}\n${ilanContent || ''}\n${result.pozisyonAdi || ''}\n${result.uygunlukNedeni || ''}`.toLowerCase();
     
-    // A. Önlisans / Lise kontrolü:
-    // Eğer ilanın içeriğinde veya başlığında yalnızca önlisans veya ortaöğretim aranıyorsa elenir
+    // A. Yalnızca Önlisans / Lise kontrolü:
+    // Eğer ilanın genelinde hiçbir Lisans/Mühendislik kanıtı yoksa ve sadece önlisans/ortaöğretim varsa elenir
     const hasAssociateOrTech = /(önlisans|ön lisans|kpssp93|meslek yüksekokul|ortaöğretim|kpssp94)/i.test(combinedLower);
-    const hasBachelorProof = /(lisans mezun|mühendislik fakülte|kpssp3|4 yıllık|fakültelerin|4611|4619|4629)/i.test(combinedLower);
+    const hasBachelorProof = /(lisans|mühendislik fakülte|kpssp3|4 yıllık|dört yıllık|fakültelerin|4611|4619|4629)/i.test(combinedLower);
     
     if (hasAssociateOrTech && !hasBachelorProof) {
       result.uygunMu = false;
@@ -473,26 +491,31 @@ async function evaluateJob(ilanTitle, ilanContent, source, explicitKurum = '') {
     }
 
     // B. Belediye Zabıta / İtfaiye / Büro Personeli / Memur Kontrolü:
-    // Zabıta/İtfaiye/Memur alımı ise, METİNDE AÇIKÇA '4001' veya 'herhangi bir lisans' VEYA 'elektrik/elektronik' bulunmalıdır.
+    // Zabıta/İtfaiye/Memur alımı ise, METİNDE AÇIKÇA:
+    // 1) '4001' veya 'herhangi bir lisans', VEYA
+    // 2) 'elektrik/elektronik', VEYA
+    // 3) 'mühendislik fakültesi' / 'mühendislik ve mimarlık fakültesi' bulunmalıdır!
     const isMunicipalOrGeneralOfficer = /(zabıta|itfaiye eri|itfaiye memuru)/i.test(combinedLower);
     if (result.uygunMu && isMunicipalOrGeneralOfficer) {
       const hasVerified4001 = /(4001\b|herhangi bir lisans|tüm lisans mezun|fakültelerin herhangi bir lisans|bölüm fark etmeksizin|tüm lisans program)/i.test(combinedLower);
       const hasVerifiedEem = /(elektrik[-\s]?elektronik|elektrik mühendis|elektronik mühendis|haberleşme|4611|4619|4629)/i.test(combinedLower);
+      const hasVerifiedFaculty = /(mühendislik\s*(?:ve\s*mimarlık|-mimarlık)?\s*fakültesi|mühendislik\s*fakülteler|elektrik[-\s]?elektronik\s*fakültesi)/i.test(combinedLower);
       
-      if (!hasVerified4001 && !hasVerifiedEem) {
+      if (!hasVerified4001 && !hasVerifiedEem && !hasVerifiedFaculty) {
         result.uygunMu = false;
-        result.uygunlukNedeni = 'Belediye/Kurum ilanında Elektrik-Elektronik Mühendisliği veya metin üzerinden doğrulanmış 4001 (tüm lisans mezunları) şartı bulunmamaktadır.';
+        result.uygunlukNedeni = 'Belediye ilanında Elektrik-Elektronik Mühendisliği, Mühendislik Fakültesi veya metin üzerinden doğrulanmış 4001 (tüm lisans mezunları) şartı bulunmamaktadır.';
       }
     }
 
-    // C. Spesifik diğer mühendislik / İİBF bölümlerinin aranıp EEM'nin aranmadığı durumlar:
-    const mentionsOtherBranches = /(inşaat mühendis|makine mühendis|çevre mühendis|ziraat mühendis|orman mühendis|maden mühendis|harita mühendis|veteriner|kamu yönetimi|siyaset bilimi|maliye)/i.test(combinedLower);
+    // C. Spesifik diğer mühendislik / İİBF bölümlerinin aranıp EEM veya Fakülte şartının aranmadığı durumlar:
+    const mentionsOtherBranches = /(inşaat mühendis|çevre mühendis|ziraat mühendis|orman mühendis|maden mühendis|harita mühendis|veteriner|kamu yönetimi|siyaset bilimi|maliye)/i.test(combinedLower);
     const mentionsEemBranch = /(elektrik[-\s]?elektronik|elektrik mühendis|elektronik mühendis|haberleşme mühendis|4611|4619|4629|4639)/i.test(combinedLower);
+    const mentionsFaculty = /(mühendislik\s*(?:ve\s*mimarlık|-mimarlık)?\s*fakültesi|mühendislik\s*fakülteler|elektrik[-\s]?elektronik\s*fakültesi)/i.test(combinedLower);
     const mentionsExplicit4001 = /(4001\b|herhangi bir lisans|tüm lisans mezun|fakültelerin herhangi bir lisans|bölüm fark etmeksizin)/i.test(combinedLower);
 
-    if (result.uygunMu && mentionsOtherBranches && !mentionsEemBranch && !mentionsExplicit4001) {
+    if (result.uygunMu && mentionsOtherBranches && !mentionsEemBranch && !mentionsFaculty && !mentionsExplicit4001) {
       result.uygunMu = false;
-      result.uygunlukNedeni = 'İlanda diğer spesifik branşlar (İnşaat, Çevre, Kamu Yönetimi vb.) aranmakta olup Elektrik-Elektronik Mühendisliği veya 4001 genel lisans şartı bulunmamaktadır.';
+      result.uygunlukNedeni = 'İlanda diğer spesifik branşlar (İnşaat, Çevre, Kamu Yönetimi vb.) aranmakta olup Elektrik-Elektronik Mühendisliği, Mühendislik Fakültesi veya 4001 genel lisans şartı bulunmamaktadır.';
     }
   }
 
