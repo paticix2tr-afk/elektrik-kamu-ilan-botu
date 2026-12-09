@@ -1,8 +1,8 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 09.12.2026 01:03:31  
-> **Taranan Toplam Aday İlan:** 2  
-> **Başvurulabilecek Uygun İlan:** 17  
+> **Son Güncelleme:** 09.12.2026 03:01:41  
+> **Taranan Toplam Aday İlan:** 5  
+> **Başvurulabilecek Uygun İlan:** 18  
 
 ## 📋 Hızlı Bakış Tablosu
 
@@ -24,6 +24,7 @@
 | **Dicle Kalkınma Ajansı** | Uzman Personel (Mühendislik / EEM) | 2 Kişi (Mardin, Batman, Siirt, Şırnak) | KPSS şartı aranmamaktadır (YDS esas) | 04.12.2026 - 18.12.2026 (Saat 23:59) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=a3e4111c-40ee-4316-a6a6-21435e3ac024) |
 | **T.C. Cumhurbaşkanlığı Savunma Sanayii Başkanlığı** | Proje Bazlı Sözleşmeli Personel (Uzman / Mühendis) | 26 Kişi (Ankara / Çankaya) | KPSS şartı aranmamaktadır (Sınav ve ihtisas mülakatı esas) | 20.11.2026 - 21.12.2026 (Saat 23:59) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=41353f9d-7dda-4b65-b2ba-de6bf8e72f54) |
 | **Bursa Teknik Üniversitesi** | Araştırma Görevlisi ve Doktor Öğretim Üyesi | Belirtilmemiş | ALES En az 70 puan (SAY) | 08 Aralık 2026 - 22 Aralık 2026 (Saat 23:59) | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4-10.pdf) |
+| **İnönü Üniversitesi Rektörlüğü** | Öğretim Görevlisi (Elektrik Programı) | 1 | ALES'ten en az 70 puan (Sayısal) | 09.12.2026 - 23.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4-10.pdf) |
 | **Sermaye Piyasası Kurulu Başkanlığı** | Yurt Dışına Gönderilecek SPK Personeli (Mühendis / Uzman) | 9 Kişi (Yüksek Lisans ve Staj) | SPK bünyesindeki mevcut personeli kapsamaktadır | 01.12.2026 - 14.05.2027 (Saat 23:59) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=9d784f37-317c-4daf-82c0-bbc483288d9f) |
 
 ---
@@ -318,7 +319,25 @@
 
 ---
 
-### 17. Sermaye Piyasası Kurulu Başkanlığı
+### 17. İnönü Üniversitesi Rektörlüğü
+
+- **Pozisyon:** Öğretim Görevlisi (Elektrik Programı)
+- **Kaynak:** T.C. Resmî Gazete
+- **Kontenjan:** 1
+- **KPSS Şartı:** ALES'ten en az 70 puan (Sayısal)
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** YDS, YÖKDİL veya eşdeğerinden en az 50 puan
+- **Özel Şartlar / Tecrübe:** Elektrik-elektronik mühendisliği lisans ve tezli yüksek lisans mezunu olmak. Yükseköğretim kurumlarında en az dört yıl ders verme deneyimine sahip olup elektrik makinaları alanında çalışmaları olmak.
+- **Başvuru Tarihleri:** 09.12.2026 - 23.12.2026
+- **Başvuru Yeri / Şekli:** Kadronun bulunduğu ilgili birimlere şahsen veya posta ile
+- **Yapay Zeka Uygunluk Değerlendirmesi:** Malatya OSB Meslek Yüksekokulu Elektrik Programı Öğretim Görevlisi kadrosu için Elektrik-Elektronik Mühendisliği lisans mezunu olma şartı aranmaktadır.
+- **Önemli Notlar:** Başvurular şahsen veya posta ile yapılacaktır. Adaylar sadece bir ana bilim dalına/programa müracaat edebilirler.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4-10.pdf)**
+
+---
+
+### 18. Sermaye Piyasası Kurulu Başkanlığı
 
 - **Pozisyon:** Yurt Dışına Gönderilecek SPK Personeli (Mühendis / Uzman)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
