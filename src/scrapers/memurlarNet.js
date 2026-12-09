@@ -157,9 +157,9 @@ async function scrapeMemurlarNet() {
         continue;
       }
 
-      // Önlisans / Ortaöğretim kesin elemesi
-      const isOnlyAssociate = /(önlisans|ön lisans|kpssp93|meslek yüksekokul|ortaöğretim|kpssp94)/.test(contentLower) &&
-                              !/(lisans mezun|mühendislik fakülte|kpssp3|4 yıllık|4611|4619|4629)/.test(contentLower);
+      // Önlisans / Ortaöğretim kesin elemesi (Çoklu kadro korumalı)
+      const hasBachelorProof = /(lisans mezun|lisans|mühendislik\s*(?:ve\s*mimarlık|-mimarlık)?\s*fakülte|kpssp3|4 yıllık|dört yıllık|4611|4619|4629)/.test(contentLower);
+      const isOnlyAssociate = /(önlisans|ön lisans|kpssp93|meslek yüksekokul|ortaöğretim|kpssp94)/.test(contentLower) && !hasBachelorProof;
       if (isOnlyAssociate) {
         storage.addOrUpdateIlan({
           id,
@@ -168,7 +168,7 @@ async function scrapeMemurlarNet() {
           link: item.href,
           date: 'İlan detayında',
           isSuitable: false,
-          aiResult: { uygunMu: false, uygunlukNedeni: 'İlan içeriğinde yalnızca önlisans/ortaöğretim şartı yer almaktadır.' }
+          aiResult: { uygunMu: false, uygunlukNedeni: 'İlan içeriğinde yalnızca önlisans/ortaöğretim şartı yer almakta, lisans kadrosu bulunmamaktadır.' }
         });
         continue;
       }
@@ -177,8 +177,9 @@ async function scrapeMemurlarNet() {
       const isMunicipalJob = /(zabıta|itfaiye)/.test(contentLower) || /(zabıta|itfaiye)/.test(titleLower);
       const hasVerified4001 = /(4001\b|herhangi bir lisans|tüm lisans mezun|fakültelerin herhangi bir lisans|bölüm fark etmeksizin)/.test(contentLower);
       const hasVerifiedEem = /(elektrik[-\s]?elektronik|elektrik mühendis|elektronik mühendis|haberleşme|4611|4619|4629)/.test(contentLower);
+      const hasVerifiedFaculty = /(mühendislik\s*(?:ve\s*mimarlık|-mimarlık)?\s*fakültesi|mühendislik\s*fakülteler|elektrik[-\s]?elektronik\s*fakültesi)/.test(contentLower);
 
-      if (isMunicipalJob && !hasVerified4001 && !hasVerifiedEem) {
+      if (isMunicipalJob && !hasVerified4001 && !hasVerifiedEem && !hasVerifiedFaculty) {
         storage.addOrUpdateIlan({
           id,
           source: 'Memurlar.Net (ilan.memurlar.net)',
@@ -186,14 +187,14 @@ async function scrapeMemurlarNet() {
           link: item.href,
           date: 'İlan detayında',
           isSuitable: false,
-          aiResult: { uygunMu: false, uygunlukNedeni: 'Belediye ilanında Elektrik-Elektronik Mühendisliği veya metin üzerinden teyitli 4001 (tüm lisans) şartı bulunmamaktadır.' }
+          aiResult: { uygunMu: false, uygunlukNedeni: 'Belediye ilanında Elektrik-Elektronik Mühendisliği, Mühendislik Fakültesi veya metin üzerinden teyitli 4001 (tüm lisans) şartı bulunmamaktadır.' }
         });
         continue;
       }
 
-      // Spesifik diğer branşlar (İnşaat, Çevre, Kamu Yönetimi vb.) aranıp EEM ve 4001 bulunmaması
-      const mentionsOtherBranches = /(inşaat mühendis|makine mühendis|çevre mühendis|ziraat mühendis|orman mühendis|maden mühendis|harita mühendis|veteriner|kamu yönetimi|siyaset bilimi|maliye)/.test(contentLower);
-      if (mentionsOtherBranches && !hasVerifiedEem && !hasVerified4001) {
+      // Spesifik diğer branşlar (İnşaat, Çevre, Kamu Yönetimi vb.) aranıp EEM, Fakülte ve 4001 bulunmaması
+      const mentionsOtherBranches = /(inşaat mühendis|çevre mühendis|ziraat mühendis|orman mühendis|maden mühendis|harita mühendis|veteriner|kamu yönetimi|siyaset bilimi|maliye)/.test(contentLower);
+      if (mentionsOtherBranches && !hasVerifiedEem && !hasVerifiedFaculty && !hasVerified4001) {
         storage.addOrUpdateIlan({
           id,
           source: 'Memurlar.Net (ilan.memurlar.net)',
@@ -201,7 +202,7 @@ async function scrapeMemurlarNet() {
           link: item.href,
           date: 'İlan detayında',
           isSuitable: false,
-          aiResult: { uygunMu: false, uygunlukNedeni: 'İlanda diğer spesifik branşlar aranmakta olup Elektrik-Elektronik veya genel 4001 lisans şartı bulunmamaktadır.' }
+          aiResult: { uygunMu: false, uygunlukNedeni: 'İlanda diğer spesifik branşlar aranmakta olup Elektrik-Elektronik, Mühendislik Fakültesi veya genel 4001 lisans şartı bulunmamaktadır.' }
         });
         continue;
       }
