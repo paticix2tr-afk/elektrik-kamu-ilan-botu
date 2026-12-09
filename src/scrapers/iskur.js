@@ -126,9 +126,9 @@ async function scrapeIskur() {
           const lowerTitle = toTrLower(title);
           const lowerContent = toTrLower(fullContent);
 
-          // 1. Önlisans / Lise kesin elemesi:
-          const isOnlyAssociate = /(önlisans|ön lisans|kpssp93|meslek yüksekokul|ortaöğretim|kpssp94)/.test(lowerContent) &&
-                                  !/(lisans mezun|mühendislik fakülte|kpssp3|4 yıllık|4611|4619|4629)/.test(lowerContent);
+          // 1. Önlisans / Lise kesin elemesi (Çoklu kadro korumalı):
+          const hasBachelorProof = /(lisans mezun|lisans|mühendislik\s*(?:ve\s*mimarlık|-mimarlık)?\s*fakülte|kpssp3|4 yıllık|dört yıllık|4611|4619|4629)/.test(lowerContent);
+          const isOnlyAssociate = /(önlisans|ön lisans|kpssp93|meslek yüksekokul|ortaöğretim|kpssp94)/.test(lowerContent) && !hasBachelorProof;
           if (isOnlyAssociate) {
             storage.addOrUpdateIlan({
               id,
@@ -138,20 +138,21 @@ async function scrapeIskur() {
               link,
               date: dateText,
               isSuitable: false,
-              aiResult: { uygunMu: false, uygunlukNedeni: 'İlan içeriğinde yalnızca önlisans (KPSSP93/MYO) şartı yer almaktadır.', kurumAdi }
+              aiResult: { uygunMu: false, uygunlukNedeni: 'İlan içeriğinde yalnızca önlisans/ortaöğretim şartı yer almakta, lisans kadrosu bulunmamaktadır.', kurumAdi }
             });
             continue;
           }
 
-          // 2. Mühendislik veya Teyitli 4001 kontrolü:
+          // 2. Mühendislik, Mühendislik Fakültesi veya Teyitli 4001 kontrolü:
           const hasEem = /(elektrik[-\s]?elektronik|elektrik mühendis|elektronik mühendis|haberleşme mühendis|4611|4619|4629)/.test(lowerContent) ||
                          /(elektrik|elektronik|haberleşme)/.test(lowerTitle);
+          const hasFaculty = /(mühendislik\s*(?:ve\s*mimarlık|-mimarlık)?\s*fakültesi|mühendislik\s*fakülteler|elektrik[-\s]?elektronik\s*fakültesi)/.test(lowerContent);
           const hasExplicit4001 = /(4001\b|herhangi bir lisans|tüm lisans mezun|fakültelerin herhangi bir lisans|bölüm fark etmeksizin)/.test(lowerContent) ||
                                   /(zabıt k[aâ]tip|icra k[aâ]tip|yurt yönetim)/.test(lowerTitle);
 
-          // Eğer ilan zabıta/itfaiye veya belediye memuru ise, ve ne EEM ne de açıkça 4001 teyit edilememişse:
+          // Eğer ilan zabıta/itfaiye veya belediye memuru ise, ve ne EEM/Fakülte ne de açıkça 4001 teyit edilememişse:
           const isMunicipalJob = /(zabıta|itfaiye)/.test(lowerTitle) || /(zabıta|itfaiye)/.test(lowerContent);
-          if (isMunicipalJob && !hasEem && !hasExplicit4001) {
+          if (isMunicipalJob && !hasEem && !hasFaculty && !hasExplicit4001) {
             storage.addOrUpdateIlan({
               id,
               source: 'İŞKUR Kamu',
@@ -160,12 +161,12 @@ async function scrapeIskur() {
               link,
               date: dateText,
               isSuitable: false,
-              aiResult: { uygunMu: false, uygunlukNedeni: 'Belediye ilanında Elektrik-Elektronik Mühendisliği veya metin üzerinden teyitli 4001 (tüm lisans) şartı bulunmamaktadır.', kurumAdi }
+              aiResult: { uygunMu: false, uygunlukNedeni: 'Belediye ilanında Elektrik-Elektronik Mühendisliği, Mühendislik Fakültesi veya metin üzerinden teyitli 4001 (tüm lisans) şartı bulunmamaktadır.', kurumAdi }
             });
             continue;
           }
 
-          const hasEngineeringOr4001 = hasEem || hasExplicit4001 || /(mühendis|bilişim|programcı|çözümleyici|ar-ge|uzman yardımcısı)/.test(lowerTitle);
+          const hasEngineeringOr4001 = hasEem || hasFaculty || hasExplicit4001 || /(mühendis|bilişim|programcı|çözümleyici|ar-ge|uzman yardımcısı)/.test(lowerTitle);
 
           if (!hasEngineeringOr4001) {
             storage.addOrUpdateIlan({
