@@ -1,8 +1,8 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 09.12.2026 07:01:22  
+> **Son Güncelleme:** 09.12.2026 08:52:45  
 > **Taranan Toplam Aday İlan:** 3  
-> **Başvurulabilecek Uygun İlan:** 18  
+> **Başvurulabilecek Uygun İlan:** 19  
 
 ## 📋 Hızlı Bakış Tablosu
 
@@ -25,6 +25,7 @@
 | **T.C. Cumhurbaşkanlığı Savunma Sanayii Başkanlığı** | Proje Bazlı Sözleşmeli Personel (Uzman / Mühendis) | 26 Kişi (Ankara / Çankaya) | KPSS şartı aranmamaktadır (Sınav ve ihtisas mülakatı esas) | 20.11.2026 - 21.12.2026 (Saat 23:59) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=41353f9d-7dda-4b65-b2ba-de6bf8e72f54) |
 | **Bursa Teknik Üniversitesi** | Araştırma Görevlisi ve Doktor Öğretim Üyesi | Belirtilmemiş | ALES En az 70 puan (SAY) | 08 Aralık 2026 - 22 Aralık 2026 (Saat 23:59) | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4-10.pdf) |
 | **İnönü Üniversitesi Rektörlüğü** | Öğretim Görevlisi (Elektrik Programı) | 1 | ALES'ten en az 70 puan (Sayısal) | 09.12.2026 - 23.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4-10.pdf) |
+| **İstanbul Zeytinburnu Belediyesi Zabıta** | Zabıta Memuru (Lisans - 4001) | Belirtilmemiş | KPSSP3 puan şartı aranmaktadır | Son başvuru: 13.01.2027 17:00 | [İlana Git](https://www.iskur.gov.tr/medya/rypdmuls/istanbul-zeytinburnu-belediyesi-zabıta-memuru-alım-ilanı-13012026.pdf) |
 | **Sermaye Piyasası Kurulu Başkanlığı** | Yurt Dışına Gönderilecek SPK Personeli (Mühendis / Uzman) | 9 Kişi (Yüksek Lisans ve Staj) | SPK bünyesindeki mevcut personeli kapsamaktadır | 01.12.2026 - 14.05.2027 (Saat 23:59) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=9d784f37-317c-4daf-82c0-bbc483288d9f) |
 
 ---
@@ -337,7 +338,25 @@
 
 ---
 
-### 18. Sermaye Piyasası Kurulu Başkanlığı
+### 18. İstanbul Zeytinburnu Belediyesi Zabıta
+
+- **Pozisyon:** Zabıta Memuru (Lisans - 4001)
+- **Kaynak:** İŞKUR Kamu
+- **Kontenjan:** Belirtilmemiş
+- **KPSS Şartı:** KPSSP3 puan şartı aranmaktadır
+- **Yaş Sınırı:** İlgili yönetmelik yaş şartları
+- **Yabancı Dil:** Aranmıyor
+- **Özel Şartlar / Tecrübe:** Sürücü belgesi ve boy-kilo şartları gibi özel zabıta memurluğu şartları
+- **Başvuru Tarihleri:** Son başvuru: 13.01.2027 17:00
+- **Başvuru Yeri / Şekli:** İŞKUR Kamu / İstanbul Zeytinburnu Belediyesi
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanda Zabıta Memuru alımı yapılacağı belirtilmiş olup, lisans mezunlarına açık 4001 nitelik kodu/genel lisans şartı kapsamındadır.
+- **Önemli Notlar:** Zabıta memurluğu alımlarında boy, kilo ve yaş gibi fiziki şartlar ile mülakat sınavı bulunmaktadır.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.iskur.gov.tr/medya/rypdmuls/istanbul-zeytinburnu-belediyesi-zabıta-memuru-alım-ilanı-13012026.pdf)**
+
+---
+
+### 19. Sermaye Piyasası Kurulu Başkanlığı
 
 - **Pozisyon:** Yurt Dışına Gönderilecek SPK Personeli (Mühendis / Uzman)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
