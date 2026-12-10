@@ -232,7 +232,7 @@ function formatJobDetail(job, chatId = null) {
          `${aciklama}${notlar}\n`;
 }
 
-function buildJobDetailButtons(job, chatId = null, currentFilter = 'all') {
+function buildJobDetailButtons(job, chatId = null, currentFilter = 'all', page = 1) {
   const keyboard = [];
   const isPdf = job.link && job.link.endsWith('.pdf');
   const label = isPdf ? '📄 Resmî PDF Belgesini Aç' : '🌐 Resmî İlana / Başvuruya Git';
@@ -243,7 +243,9 @@ function buildJobDetailButtons(job, chatId = null, currentFilter = 'all') {
 
   const shortId = job.shortId || storage.getShortId(job.id);
   const isReminded = chatId ? storage.hasReminder(chatId, job) : false;
-  const filterSuffix = (currentFilter && currentFilter !== 'all') ? `:${currentFilter}` : '';
+  const pageNum = parseInt(page, 10) || 1;
+  const filterKey = currentFilter || 'all';
+  const filterSuffix = `:${filterKey}:${pageNum}`;
 
   if (isReminded) {
     keyboard.push([{ text: '🔕 Hatırlatıcıyı Kapat', callback_data: `unremind_${shortId}${filterSuffix}` }]);
@@ -251,7 +253,7 @@ function buildJobDetailButtons(job, chatId = null, currentFilter = 'all') {
     keyboard.push([{ text: '🔔 Başvuru Hatırlatıcısı Kur', callback_data: `remind_${shortId}${filterSuffix}` }]);
   }
 
-  const backFilter = currentFilter || 'all';
+  const backFilter = filterKey;
   const filterLabels = {
     'all': '🔙 İlan Listesine Dön',
     'eem': '🔙 ⚡ EEM Listesine Dön',
@@ -260,11 +262,12 @@ function buildJobDetailButtons(job, chatId = null, currentFilter = 'all') {
     'withyds': '🔙 🟡 YDS Listesine Dön'
   };
   const backText = filterLabels[backFilter] || '🔙 İlan Listesine Dön';
-  keyboard.push([{ text: backText, callback_data: `filter_${backFilter}` }]);
+  const pageParam = pageNum > 1 ? `:${pageNum}` : '';
+  keyboard.push([{ text: backText, callback_data: `filter_${backFilter}${pageParam}` }]);
   return Markup.inlineKeyboard(keyboard);
 }
 
-function buildJobsListMenu(jobs, filterType = 'all') {
+function buildJobsListMenu(jobs, filterType = 'all', page = 1) {
   let filtered = jobs;
 
   if (filterType === 'noyds') {
@@ -277,18 +280,31 @@ function buildJobsListMenu(jobs, filterType = 'all') {
     filtered = jobs.filter(j => j.aiResult?.kadroTuru === 'TUM_LISANS_4001' || j.aiResult?.kadroTuru === 'EEM_VE_4001');
   }
 
+  const PAGE_SIZE = 10;
   const total = jobs.length;
+  const filteredTotal = filtered.length;
+  const totalPages = Math.max(1, Math.ceil(filteredTotal / PAGE_SIZE));
+  const currentPage = Math.min(Math.max(1, parseInt(page, 10) || 1), totalPages);
+
+  const startIndex = (currentPage - 1) * PAGE_SIZE;
+  const pageJobs = filtered.slice(startIndex, startIndex + PAGE_SIZE);
+
   const eemCount = jobs.filter(j => (j.aiResult?.kadroTuru || 'EEM') === 'EEM' || j.aiResult?.kadroTuru === 'EEM_VE_4001').length;
   const lisans4001Count = jobs.filter(j => j.aiResult?.kadroTuru === 'TUM_LISANS_4001' || j.aiResult?.kadroTuru === 'EEM_VE_4001').length;
   const noYdsCount = jobs.filter(j => !getYdsStatusInfo(j.aiResult).isYdsRequired).length;
 
-  let headerText = `📋 <b>GÜNCEL KAMU PERSONEL İLANLARI</b>\n\n`;
+  let pageInfoText = '';
+  if (totalPages > 1) {
+    pageInfoText = ` <i>(Sayfa ${currentPage}/${totalPages} • ${startIndex + 1}-${Math.min(startIndex + PAGE_SIZE, filteredTotal)} arası)</i>`;
+  }
+
+  let headerText = `📋 <b>GÜNCEL KAMU PERSONEL İLANLARI</b>${pageInfoText}\n\n`;
   headerText += `Şu anda sistemde <b>${total}</b> aktif ilan var (⚡ <b>${eemCount}</b> EEM • 🌐 <b>${lisans4001Count}</b> 4001 Lisans • 🟢 <b>${noYdsCount}</b> YDS Şartsız).\n\n`;
   headerText += `İncelemek istediğiniz ilanın butonuna dokununuz:\n`;
 
   const inlineKeyboard = [];
 
-  // 1. Satır: Kadro Türü Filtreleri
+  // 1. Satır: Kadro Türü Filtreleri (filtre değiştirilince sayfa 1'e döner)
   inlineKeyboard.push([
     { text: filterType === 'all' ? `🔘 Tümü (${total})` : `⚪ Tümü (${total})`, callback_data: 'filter_all' },
     { text: filterType === 'eem' ? `🔘 ⚡ EEM (${eemCount})` : `⚪ ⚡ EEM (${eemCount})`, callback_data: 'filter_eem' },
@@ -304,7 +320,8 @@ function buildJobsListMenu(jobs, filterType = 'all') {
   if (filtered.length === 0) {
     headerText += `\n<i>Bu filtreye uygun ilan bulunamadı.</i>`;
   } else {
-    filtered.slice(0, 15).forEach((job, idx) => {
+    pageJobs.forEach((job, idx) => {
+      const realIndex = startIndex + idx + 1;
       const ai = job.aiResult || {};
       const kurumFull = (ai.kurumAdi || job.kurumAdi || job.title).replace(/^\s*\d{1,2}[:.]\d{2}\s*/, '').trim();
       const kurum = kurumFull.length > 17 ? kurumFull.slice(0, 16) + '…' : kurumFull;
@@ -312,11 +329,24 @@ function buildJobsListMenu(jobs, filterType = 'all') {
       const yds = getYdsStatusInfo(ai);
       const shortId = job.shortId || storage.getShortId(job.id);
       const kadroIcon = (ai.kadroTuru === 'TUM_LISANS_4001') ? '🌐' : '⚡';
-      const filterSuffix = (filterType && filterType !== 'all') ? `:${filterType}` : '';
+      const filterSuffix = `:${filterType}:${currentPage}`;
 
-      const btnText = `${idx + 1}. [${kadroIcon}][${yds.badge.split(' ')[0]}] ${kurum} - ${poz}`;
+      const btnText = `${realIndex}. [${kadroIcon}][${yds.badge.split(' ')[0]}] ${kurum} - ${poz}`;
       inlineKeyboard.push([{ text: btnText, callback_data: `job_${shortId}${filterSuffix}` }]);
     });
+
+    // Sayfalama Satırı (Toplam sayfa sayısı 1'den büyükse)
+    if (totalPages > 1) {
+      const pageRow = [];
+      if (currentPage > 1) {
+        pageRow.push({ text: `◀️ Önceki (${currentPage - 1}/${totalPages})`, callback_data: `page_${filterType}_${currentPage - 1}` });
+      }
+      pageRow.push({ text: `📄 ${currentPage} / ${totalPages} (${filteredTotal} İlan)`, callback_data: 'noop_page' });
+      if (currentPage < totalPages) {
+        pageRow.push({ text: `Sonraki (${currentPage + 1}/${totalPages}) ▶️`, callback_data: `page_${filterType}_${currentPage + 1}` });
+      }
+      inlineKeyboard.push(pageRow);
+    }
   }
 
   inlineKeyboard.push([
@@ -611,67 +641,65 @@ function initBotHandlers(bot) {
     triggerCloudScan(ctx.chat.id).catch((err) => console.warn('triggerCloudScan error:', err.message));
   });
 
-  // Filtre callback'leri
-  bot.action('filter_all', async (ctx) => {
-    await ctx.answerCbQuery().catch(() => {});
-    const suitable = storage.getSuitableJobs();
-    const menu = buildJobsListMenu(suitable, 'all');
-    try {
-      await ctx.editMessageText(menu.text, { parse_mode: 'HTML', ...menu.keyboard });
-    } catch (e) {}
-  });
-
-  bot.action('filter_eem', async (ctx) => {
-    await ctx.answerCbQuery().catch(() => {});
-    const suitable = storage.getSuitableJobs();
-    const menu = buildJobsListMenu(suitable, 'eem');
-    try {
-      await ctx.editMessageText(menu.text, { parse_mode: 'HTML', ...menu.keyboard });
-    } catch (e) {}
-  });
-
-  bot.action('filter_4001', async (ctx) => {
-    await ctx.answerCbQuery().catch(() => {});
-    const suitable = storage.getSuitableJobs();
-    const menu = buildJobsListMenu(suitable, '4001');
-    try {
-      await ctx.editMessageText(menu.text, { parse_mode: 'HTML', ...menu.keyboard });
-    } catch (e) {}
-  });
-
-  bot.action('filter_noyds', async (ctx) => {
-    await ctx.answerCbQuery().catch(() => {});
-    const suitable = storage.getSuitableJobs();
-    const menu = buildJobsListMenu(suitable, 'noyds');
-    try {
-      await ctx.editMessageText(menu.text, { parse_mode: 'HTML', ...menu.keyboard });
-    } catch (e) {}
-  });
-
-  bot.action('filter_withyds', async (ctx) => {
-    await ctx.answerCbQuery().catch(() => {});
-    const suitable = storage.getSuitableJobs();
-    const menu = buildJobsListMenu(suitable, 'withyds');
-    try {
-      await ctx.editMessageText(menu.text, { parse_mode: 'HTML', ...menu.keyboard });
-    } catch (e) {}
-  });
-
-  // İlan Detay Callback (Aktif filtre parametresi destekli)
-  bot.action(/^job_(.+)$/, async (ctx) => {
-    await ctx.answerCbQuery().catch(() => {});
-    const raw = ctx.match[1];
+  function parseJobActionPayload(raw) {
     let jobIdentifier = raw;
     let currentFilter = 'all';
+    let currentPage = 1;
     const knownFilters = ['all', 'eem', '4001', 'noyds', 'withyds'];
-    const lastColon = raw.lastIndexOf(':');
-    if (lastColon !== -1) {
-      const candidate = raw.slice(lastColon + 1);
-      if (knownFilters.includes(candidate)) {
-        jobIdentifier = raw.slice(0, lastColon);
-        currentFilter = candidate;
-      }
+
+    const parts = raw.split(':');
+    if (parts.length >= 3 && knownFilters.includes(parts[parts.length - 2])) {
+      currentPage = parseInt(parts[parts.length - 1], 10) || 1;
+      currentFilter = parts[parts.length - 2];
+      jobIdentifier = parts.slice(0, parts.length - 2).join(':');
+    } else if (parts.length >= 2 && knownFilters.includes(parts[parts.length - 1])) {
+      currentFilter = parts[parts.length - 1];
+      currentPage = 1;
+      jobIdentifier = parts.slice(0, parts.length - 1).join(':');
+    } else if (parts.length >= 2 && /^\d+$/.test(parts[parts.length - 1])) {
+      currentPage = parseInt(parts[parts.length - 1], 10) || 1;
+      jobIdentifier = parts.slice(0, parts.length - 1).join(':');
     }
+
+    return { jobIdentifier, currentFilter, currentPage };
+  }
+
+  // Filtre ve Sayfalama callback'leri (filter_all, filter_all:2, filter_eem:2 vb.)
+  bot.action(/^filter_([a-zA-Z0-9_-]+)(?::(\d+))?$/, async (ctx) => {
+    await ctx.answerCbQuery().catch(() => {});
+    const filterType = ctx.match[1] || 'all';
+    const page = parseInt(ctx.match[2], 10) || 1;
+    const suitable = storage.getSuitableJobs();
+    const menu = buildJobsListMenu(suitable, filterType, page);
+    try {
+      await ctx.editMessageText(menu.text, { parse_mode: 'HTML', ...menu.keyboard });
+    } catch (e) {
+      await ctx.replyWithHTML(menu.text, menu.keyboard);
+    }
+  });
+
+  // Sayfalama doğrudan Butonu: page_${filterType}_${page}
+  bot.action(/^page_([a-zA-Z0-9_-]+)_(\d+)$/, async (ctx) => {
+    await ctx.answerCbQuery().catch(() => {});
+    const filterType = ctx.match[1] || 'all';
+    const page = parseInt(ctx.match[2], 10) || 1;
+    const suitable = storage.getSuitableJobs();
+    const menu = buildJobsListMenu(suitable, filterType, page);
+    try {
+      await ctx.editMessageText(menu.text, { parse_mode: 'HTML', ...menu.keyboard });
+    } catch (e) {
+      await ctx.replyWithHTML(menu.text, menu.keyboard);
+    }
+  });
+
+  bot.action('noop_page', async (ctx) => {
+    await ctx.answerCbQuery('📄 Sayfa bilgisi').catch(() => {});
+  });
+
+  // İlan Detay Callback (Aktif filtre ve sayfa parametresi destekli)
+  bot.action(/^job_(.+)$/, async (ctx) => {
+    await ctx.answerCbQuery().catch(() => {});
+    const { jobIdentifier, currentFilter, currentPage } = parseJobActionPayload(ctx.match[1]);
 
     const job = storage.findJob(jobIdentifier);
     if (!job) {
@@ -679,7 +707,7 @@ function initBotHandlers(bot) {
     }
 
     const detailText = formatJobDetail(job, ctx.chat.id);
-    const detailButtons = buildJobDetailButtons(job, ctx.chat.id, currentFilter);
+    const detailButtons = buildJobDetailButtons(job, ctx.chat.id, currentFilter, currentPage);
 
     try {
       await ctx.editMessageText(detailText, { parse_mode: 'HTML', ...detailButtons, disable_web_page_preview: true });
@@ -688,21 +716,10 @@ function initBotHandlers(bot) {
     }
   });
 
-  // Hatırlatıcı Kur (Filtre korumalı)
+  // Hatırlatıcı Kur (Filtre ve sayfa korumalı)
   bot.action(/^remind_(.+)$/, async (ctx) => {
     await ctx.answerCbQuery('🔔 Hatırlatıcı işleniyor...').catch(() => {});
-    const raw = ctx.match[1];
-    let jobIdentifier = raw;
-    let currentFilter = 'all';
-    const knownFilters = ['all', 'eem', '4001', 'noyds', 'withyds'];
-    const lastColon = raw.lastIndexOf(':');
-    if (lastColon !== -1) {
-      const candidate = raw.slice(lastColon + 1);
-      if (knownFilters.includes(candidate)) {
-        jobIdentifier = raw.slice(0, lastColon);
-        currentFilter = candidate;
-      }
-    }
+    const { jobIdentifier, currentFilter, currentPage } = parseJobActionPayload(ctx.match[1]);
 
     const job = storage.findJob(jobIdentifier);
     if (!job) {
@@ -714,28 +731,17 @@ function initBotHandlers(bot) {
     await ctx.answerCbQuery('🔔 Başvuru hatırlatıcısı başarıyla kuruldu!').catch(() => {});
 
     const detailText = formatJobDetail(job, ctx.chat.id);
-    const detailButtons = buildJobDetailButtons(job, ctx.chat.id, currentFilter);
+    const detailButtons = buildJobDetailButtons(job, ctx.chat.id, currentFilter, currentPage);
 
     try {
       await ctx.editMessageText(detailText, { parse_mode: 'HTML', ...detailButtons, disable_web_page_preview: true });
     } catch (e) {}
   });
 
-  // Hatırlatıcı Kapat (Filtre korumalı)
+  // Hatırlatıcı Kapat (Filtre ve sayfa korumalı)
   bot.action(/^unremind_(.+)$/, async (ctx) => {
     await ctx.answerCbQuery('🔕 Hatırlatıcı kapatılıyor...').catch(() => {});
-    const raw = ctx.match[1];
-    let jobIdentifier = raw;
-    let currentFilter = 'all';
-    const knownFilters = ['all', 'eem', '4001', 'noyds', 'withyds'];
-    const lastColon = raw.lastIndexOf(':');
-    if (lastColon !== -1) {
-      const candidate = raw.slice(lastColon + 1);
-      if (knownFilters.includes(candidate)) {
-        jobIdentifier = raw.slice(0, lastColon);
-        currentFilter = candidate;
-      }
-    }
+    const { jobIdentifier, currentFilter, currentPage } = parseJobActionPayload(ctx.match[1]);
 
     storage.removeReminder(ctx.chat.id, jobIdentifier);
     await ctx.answerCbQuery('🔕 Hatırlatıcı kapatıldı.').catch(() => {});
@@ -743,13 +749,13 @@ function initBotHandlers(bot) {
     const job = storage.findJob(jobIdentifier);
     if (job) {
       const detailText = formatJobDetail(job, ctx.chat.id);
-      const detailButtons = buildJobDetailButtons(job, ctx.chat.id, currentFilter);
+      const detailButtons = buildJobDetailButtons(job, ctx.chat.id, currentFilter, currentPage);
       try {
         await ctx.editMessageText(detailText, { parse_mode: 'HTML', ...detailButtons, disable_web_page_preview: true });
       } catch (e) {}
     } else {
       const suitable = storage.getSuitableJobs();
-      const menu = buildJobsListMenu(suitable, currentFilter);
+      const menu = buildJobsListMenu(suitable, currentFilter, currentPage);
       try {
         await ctx.editMessageText(menu.text, { parse_mode: 'HTML', ...menu.keyboard });
       } catch (e) {}
