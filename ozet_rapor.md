@@ -1,7 +1,7 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 10.12.2026 01:01:38  
-> **Taranan Toplam Aday İlan:** 9  
+> **Son Güncelleme:** 10.12.2026 03:02:42  
+> **Taranan Toplam Aday İlan:** 74  
 > **Başvurulabilecek Uygun İlan:** 19  
 
 ## 📋 Hızlı Bakış Tablosu
@@ -24,8 +24,8 @@
 | **T.C. Cumhurbaşkanlığı Savunma Sanayii Başkanlığı** | Proje Bazlı Sözleşmeli Personel (Uzman / Mühendis) | 26 Kişi (Ankara / Çankaya) | KPSS şartı aranmamaktadır (Sınav ve ihtisas mülakatı esas) | 20.11.2026 - 21.12.2026 (Saat 23:59) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=41353f9d-7dda-4b65-b2ba-de6bf8e72f54) |
 | **Bursa Teknik Üniversitesi** | Araştırma Görevlisi ve Doktor Öğretim Üyesi | Belirtilmemiş | ALES En az 70 puan (SAY) | 08 Aralık 2026 - 22 Aralık 2026 (Saat 23:59) | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4-10.pdf) |
 | **İnönü Üniversitesi Rektörlüğü** | Öğretim Görevlisi (Elektrik Programı) | 1 | ALES'ten en az 70 puan (Sayısal) | 09.12.2026 - 23.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4-10.pdf) |
-| **Kocaeli Sağlık ve Teknoloji Üniversitesi** | Öğretim Görevlisi (Elektrik Pr.) | 1 | ALES/SAY en az 70 puan (Öğretim elemanı kadrosu) | 10 Aralık 2026 - 24 Aralık 2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-20.pdf) |
-| **Sinop Üniversitesi** | Öğretim Görevlisi (Hibrit ve Elektrikli Taşıtlar Teknolojisi) | 1 | ALES en az 70 puan (SAY) | 10/12/2026 - 24/12/2026 (Saat: 23.59) | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-21.pdf) |
+| **Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğü** | Öğretim Görevlisi (Elektrik Pr.) | 1 | ALES/SAY en az 70 puan | 10 Aralık 2026 - 24 Aralık 2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-20.pdf) |
+| **Sinop Üniversitesi** | Öğretim Görevlisi | 2 | ALES SAY en az 70 puan | 10.12.2026 - 24.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-21.pdf) |
 | **Sermaye Piyasası Kurulu Başkanlığı** | Yurt Dışına Gönderilecek SPK Personeli (Mühendis / Uzman) | 9 Kişi (Yüksek Lisans ve Staj) | SPK bünyesindeki mevcut personeli kapsamaktadır | 01.12.2026 - 14.05.2027 (Saat 23:59) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=9d784f37-317c-4daf-82c0-bbc483288d9f) |
 
 ---
@@ -320,19 +320,19 @@
 
 ---
 
-### 17. Kocaeli Sağlık ve Teknoloji Üniversitesi
+### 17. Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Öğretim Görevlisi (Elektrik Pr.)
 - **Kaynak:** T.C. Resmî Gazete
 - **Kontenjan:** 1
-- **KPSS Şartı:** ALES/SAY en az 70 puan (Öğretim elemanı kadrosu)
+- **KPSS Şartı:** ALES/SAY en az 70 puan
 - **Yaş Sınırı:** Belirtilmemiş
 - **Yabancı Dil:** Aranmıyor
-- **Özel Şartlar / Tecrübe:** İlgili alanda tezli yüksek lisansını yapmış olmak
+- **Özel Şartlar / Tecrübe:** Elektrik ve Elektronik Mühendisliği alanından Lisans mezunu olmak ve ilgili alanda tezli yüksek lisansını yapmış olmak.
 - **Başvuru Tarihleri:** 10 Aralık 2026 - 24 Aralık 2026
 - **Başvuru Yeri / Şekli:** Kocaeli Sağlık ve Teknoloji Üniversitesi Personel Daire Başkanlığı
-- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanda Gebze OSB Meslek Yüksekokulu Elektrik Pr. Öğretim Görevlisi kadrosu için 'Elektrik ve Elektronik Mühendisliği alanından Lisans mezunu olmak' şartı aranmaktadır.
-- **Önemli Notlar:** Ön değerlendirme ve giriş sınavı takvimi ilanda belirtilmiştir.
+- **Yapay Zeka Uygunluk Değerlendirmesi:** Gebze OSB Meslek Yüksekokulu Elektrik Programı Öğretim Görevlisi kadrosu için 'Elektrik ve Elektronik Mühendisliği alanından Lisans mezunu olmak' şartı aranmaktadır.
+- **Önemli Notlar:** Öğretim elemanı alım ilanı kapsamında şahsen veya posta ile başvuru yapılacaktır.
 
 👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-20.pdf)**
 
@@ -340,17 +340,17 @@
 
 ### 18. Sinop Üniversitesi
 
-- **Pozisyon:** Öğretim Görevlisi (Hibrit ve Elektrikli Taşıtlar Teknolojisi)
+- **Pozisyon:** Öğretim Görevlisi
 - **Kaynak:** T.C. Resmî Gazete
-- **Kontenjan:** 1
-- **KPSS Şartı:** ALES en az 70 puan (SAY)
+- **Kontenjan:** 2
+- **KPSS Şartı:** ALES SAY en az 70 puan
 - **Yaş Sınırı:** Belirtilmemiş
-- **Yabancı Dil:** Meslek yüksekokulları kadroları yabancı dil şartından muaftır
-- **Özel Şartlar / Tecrübe:** İlgili alanlardan birinde tezli yüksek lisans yapmış olmak ve alanında lisans sonrası 2 yıl çalışmış olmak
-- **Başvuru Tarihleri:** 10/12/2026 - 24/12/2026 (Saat: 23.59)
+- **Yabancı Dil:** MYO kadroları için Aranmıyor
+- **Özel Şartlar / Tecrübe:** Belirtilen alanların birinde tezli yüksek lisans yapmış olmak ve lisans sonrası alanında en az 2 yıl mesleki deneyim/çalışma sahibi olmak.
+- **Başvuru Tarihleri:** 10.12.2026 - 24.12.2026
 - **Başvuru Yeri / Şekli:** https://personelilan.sinop.edu.tr/
-- **Yapay Zeka Uygunluk Değerlendirmesi:** Sinop Üniversitesi Rektörlüğü tarafından yayımlanan öğretim elemanı alım ilanında, Meslek Yüksekokulu Elektrik ve Enerji Hibrit ve Elektrikli Taşıtlar Teknolojisi programı için Elektrik-Elektronik Mühendisliği, Elektronik Mühendisliği, Elektrik Mühendisliği veya Elektronik ve Haberleşme Mühendisliği lisans mezunu olup tezli yüksek lisans yapmış Öğretim Görevlisi (Ders Verecek) kadrosu yer almaktadır.
-- **Önemli Notlar:** Başvurular sadece çevrimiçi olarak kabul edilmekte olup, şahsen veya posta ile yapılan başvurular geçerli kabul edilmeyecektir.
+- **Yapay Zeka Uygunluk Değerlendirmesi:** Sinop Üniversitesi Meslek Yüksekokulu kadrolarında (Hibrit ve Elektrikli Taşıtlar Teknolojisi ile Oyun Geliştirme ve Programlama programları) Öğretim Görevlisi pozisyonu için Elektrik-Elektronik Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği veya Elektronik ve Haberleşme Mühendisliği lisans mezuniyeti şartı aranmaktadır.
+- **Önemli Notlar:** Başvurular sadece online kabul edilecek olup şahsen veya posta ile başvuru kabul edilmeyecektir. Ön değerlendirme 04.01.2027, Giriş Sınavı 11.01.2027 tarihinde yapılacaktır.
 
 👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-21.pdf)**
 
