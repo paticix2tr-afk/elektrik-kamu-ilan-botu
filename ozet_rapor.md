@@ -1,8 +1,8 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 10.12.2026 21:01:36  
-> **Taranan Toplam Aday İlan:** 2  
-> **Başvurulabilecek Uygun İlan:** 17  
+> **Son Güncelleme:** 10.12.2026 23:01:43  
+> **Taranan Toplam Aday İlan:** 50  
+> **Başvurulabilecek Uygun İlan:** 18  
 
 ## 📋 Hızlı Bakış Tablosu
 
@@ -24,6 +24,7 @@
 | **İnönü Üniversitesi Rektörlüğü** | Öğretim Görevlisi (Elektrik Programı) | 1 | ALES'ten en az 70 puan (Sayısal) | 09.12.2026 - 23.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4-10.pdf) |
 | **Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğü** | Öğretim Görevlisi (Elektrik Pr.) | 1 | ALES/SAY en az 70 puan | 10 Aralık 2026 - 24 Aralık 2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-20.pdf) |
 | **Sinop Üniversitesi** | Öğretim Görevlisi | 2 | ALES SAY en az 70 puan | 10.12.2026 - 24.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-21.pdf) |
+| **Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı (TİKA)** | Alan Uzmanı 4 (Mühendislik alanları) | 4 kişi | KPSS puanı aranmayacaktır | Son başvuru tarihi 25 Aralık 2026 | [İlana Git](https://ilan.memurlar.net/ilan/87211/turk-isbirligi-ve-koordinasyon-ajansi-20-sozlesmeli-personel-alacak.html) |
 | **Sermaye Piyasası Kurulu Başkanlığı** | Yurt Dışına Gönderilecek SPK Personeli (Mühendis / Uzman) | 9 Kişi (Yüksek Lisans ve Staj) | SPK bünyesindeki mevcut personeli kapsamaktadır | 01.12.2026 - 14.05.2027 (Saat 23:59) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=9d784f37-317c-4daf-82c0-bbc483288d9f) |
 
 ---
@@ -318,7 +319,25 @@
 
 ---
 
-### 17. Sermaye Piyasası Kurulu Başkanlığı
+### 17. Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı (TİKA)
+
+- **Pozisyon:** Alan Uzmanı 4 (Mühendislik alanları)
+- **Kaynak:** Memurlar.Net (ilan.memurlar.net)
+- **Kontenjan:** 4 kişi
+- **KPSS Şartı:** KPSS puanı aranmayacaktır
+- **Yaş Sınırı:** Son ön başvuru tarihi itibarıyla 18 yaşını doldurmuş olmak
+- **Yabancı Dil:** İngilizce, Rusça, Fransızca, İspanyolca veya Arapçadan en az 80 YDS/e-YDS puanı
+- **Özel Şartlar / Tecrübe:** Etüt ve proje, teknik şartname hazırlama, keşif ve metraj, altyapı ve üstyapı, yapım ve saha uygulamaları gibi alanlarda toplam en az 5 (beş) yıl mesleki tecrübe
+- **Başvuru Tarihleri:** Son başvuru tarihi 25 Aralık 2026
+- **Başvuru Yeri / Şekli:** e-Devlet Kapısı üzerinden TİKA - Kariyer Kapısı Kamu İşe Alım hizmeti veya kariyerkapisi.gov.tr adresi
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanda Alan Uzmanı 4 pozisyonu için Elektrik Mühendisliği, Elektrik ve Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği ve Elektronik Mühendisliği lisans programlarından mezun olma şartı yer almaktadır.
+- **Önemli Notlar:** Yazılı sınav (test ve kompozisyon) ve sözlü sınav yapılacaktır. KPSS şartı aranmamaktadır.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://ilan.memurlar.net/ilan/87211/turk-isbirligi-ve-koordinasyon-ajansi-20-sozlesmeli-personel-alacak.html)**
+
+---
+
+### 18. Sermaye Piyasası Kurulu Başkanlığı
 
 - **Pozisyon:** Yurt Dışına Gönderilecek SPK Personeli (Mühendis / Uzman)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
