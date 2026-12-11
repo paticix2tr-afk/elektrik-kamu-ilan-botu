@@ -628,15 +628,16 @@ function initBotHandlers(bot) {
       `🚀 <b>Otomatik Tarama Bulutta Başlatıldı!</b>\n\n` +
       `🕒 <b>Başlangıç Saati (TSİ):</b> <b>${turkeyNow}</b>\n` +
       `☁️ <b>Çalışma Modu:</b> GitHub Actions Yüksek Hızlı Bulut Sunucusu\n` +
-      `📡 <b>Taranan 6 Resmî Kaynak:</b>\n` +
+      `📡 <b>Taranan 7 Resmî Kaynak:</b>\n` +
       `• İŞKUR (Kamu & Meslek İlanları)\n` +
       `• Kariyer Kapısı (CBİKO)\n` +
       `• Kamuilan (SBB)\n` +
       `• Memurlar.net (Tüm İlanlar)\n` +
       `• Resmî Gazete (Son Sayılar)\n` +
-      `• İlan.gov.tr (Akademik & Kamu)\n\n` +
+      `• İlan.gov.tr (Akademik & Kamu)\n` +
+      `• Yerel Yönetimler GM (Belediyeler)\n\n` +
       `🎯 <b>Mevcut Uygun İlan:</b> <b>${suitable.length} adet</b> (⚡ ${eemCount} EEM • 🌐 ${lisansCount} 4001)\n\n` +
-      `⏳ <i>Tüm 6 resmî kaynak taranıyor ve yapay zeka ile hem EEM hem de Tüm Lisans (4001) şartları inceleniyor (~35-40 sn)...</i>\n\n` +
+      `⏳ <i>Tüm 7 resmî kaynak taranıyor ve yapay zeka ile hem EEM hem de Tüm Lisans (4001) şartları inceleniyor (~35-40 sn)...</i>\n\n` +
       `🔔 <b>Tarama bittiğinde bu sohbetten anında detaylı sonuç raporu iletilecektir.</b>`
     );
 
@@ -784,7 +785,7 @@ function initBotHandlers(bot) {
     await ctx.replyWithHTML(
       `🚀 <b>Canlı Tarama Başlatıldı!</b>\n\n` +
       `🕒 <b>Başlangıç Saati (TSİ):</b> <b>${storage.getTurkeyTimeStr()}</b>\n` +
-      `📡 6 resmî kaynak taranıyor ve yapay zeka ile inceleniyor.\n\n` +
+      `📡 7 resmî kaynak taranıyor ve yapay zeka ile inceleniyor.\n\n` +
       `🔔 <b>Tarama tamamlandığında detaylı sonuç raporu bu sohbete gönderilecektir.</b>`
     );
   });
@@ -842,7 +843,7 @@ function initBotHandlers(bot) {
 
   // 📡 Kaynak Durumları
   bot.hears(['📡 Kaynak Durumları', '📡 Kaynaklar', '/kaynaklar', '/health'], async (ctx) => {
-    const loadingMsg = await ctx.replyWithHTML('⏳ <b>Tüm kamu ilan kaynakları (İŞKUR, Kariyer Kapısı, İlan.gov.tr, SBB, Memurlar.net, Resmî Gazete) canlı kontrol ediliyor...</b>');
+    const loadingMsg = await ctx.replyWithHTML('⏳ <b>Tüm kamu ilan kaynakları (İŞKUR, Kariyer Kapısı, İlan.gov.tr, SBB, Memurlar.net, Resmî Gazete, Yerel Yönetimler GM) canlı kontrol ediliyor...</b>');
     try {
       const health = await checkAllSourcesHealth();
       const turkeyNow = storage.getTurkeyTimeStr();
