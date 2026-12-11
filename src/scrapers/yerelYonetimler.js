@@ -279,12 +279,11 @@ async function scrapeYerelYonetimler() {
       const hasEngineeringOr4001 = /(elektrik|elektronik|haberleşme|mühendisliği|mühendis|4001|tüm lisans|herhangi bir lisans|genel lisans)/.test(lowerFull) ||
                                    /(mühendis|teknik|bilişim|çözümleyici|programcı)/.test(lowerTitle);
 
-      // Önlisans / Ortaöğretim ayrımı kontrolü:
-      // Eğer ilanda sadece 'önlisans' veya 'p93' varsa ve hiç lisans veya EEM şartı yoksa
-      const isOnlyAssociateDegree = /(herhangi bir önlisans|önlisans programlarının|p93)/.test(lowerFull) &&
-                                    !/(lisans düzeyinde|herhangi bir lisans|elektrik|elektronik|mühendis)/.test(lowerFull);
+      // Çoklu kadro korumalı Lisans ve Önlisans/Ortaöğretim kontrolü:
+      const hasBachelorProof = /(lisans mezun|lisans|mühendislik\s*(?:ve\s*mimarlık|-mimarlık)?\s*fakülte|kpssp3|p3\b|4 yıllık|dört yıllık|4611|4619|4629)/.test(lowerFull);
+      const isOnlyAssociateOrHighSchool = /(önlisans|ön lisans|kpssp93|p93\b|meslek yüksekokul|ortaöğretim|kpssp94|p94\b)/.test(lowerFull) && !hasBachelorProof;
 
-      if (!hasEngineeringOr4001 || isOnlyAssociateDegree) {
+      if (!hasEngineeringOr4001 || isOnlyAssociateOrHighSchool) {
         storage.addOrUpdateIlan({
           id,
           source: 'Yerel Yönetimler GM',
@@ -295,8 +294,8 @@ async function scrapeYerelYonetimler() {
           isSuitable: false,
           aiResult: {
             uygunMu: false,
-            uygunlukNedeni: isOnlyAssociateDegree
-              ? 'İlan önlisans (P93) düzeyindedir, lisans (4001) veya EEM şartı içermemektedir.'
+            uygunlukNedeni: isOnlyAssociateOrHighSchool
+              ? 'İlan içeriğinde yalnızca önlisans/ortaöğretim şartı yer almakta, lisans kadrosu bulunmamaktadır.'
               : 'İlan içeriğinde Elektrik-Elektronik Mühendisliği veya Tüm Lisans (4001) kadrosu yer almamaktadır.',
             kurumAdi
           }
