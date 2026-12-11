@@ -1,15 +1,14 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 11.12.2026 12:39:19  
-> **Taranan Toplam Aday İlan:** 4  
-> **Başvurulabilecek Uygun İlan:** 19  
+> **Son Güncelleme:** 11.12.2026 13:07:57  
+> **Taranan Toplam Aday İlan:** 77  
+> **Başvurulabilecek Uygun İlan:** 18  
 
 ## 📋 Hızlı Bakış Tablosu
 
 | Kurum | Pozisyon | Kontenjan | KPSS Şartı | Son Başvuru | Bağlantı |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **İÇİŞLERİ BAKANLIĞI** | Mühendis (Elektrik-Elektronik) & Programcı (Toplam 1.170 Personel) | Mühendis (EEM) ve Programcı Kadroları (Toplam 1.170 Personel) | KPSSP3 puan türünden en az 60 ve üzerinde puan almış olmak | 07 - 11 Aralık 2026 | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=667b7787-181b-4063-af99-0f8f07ba1293) |
-| **Antalya Belek Üniversitesi** | Profesör (Yazılım Mühendisliği / Elektrik-Elektronik Mühendisliği) | 1 | Aranmıyor (Akademik Kadro) | 11.12.2026 - Belirtilmemiş | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-12.pdf) |
 | **Doğa Koruma ve Milli Parklar Genel Müdürlüğü** | Mühendis (Elektrik-Elektronik) | Taşra Teşkilatı (62 Mühendis kadrosu dahilinde) | 2026 KPSS (B) Lisans KPSSP3 en az 70 puan | 04.12.2026 (10:00) - 13.12.2026 (23:59) | [İlana Git](https://ilan.memurlar.net/ilan/87158/doga-koruma-ve-milli-parklar-genel-mudurlugu-406-sozlesmeli-personel-alacak.html) |
 | **Selçuk Üniversitesi** | Sözleşmeli Bilişim Personeli | 2 | KPSSP3 puanının %70'i ve YDS puanının %30'u baz alınacaktır (KPSS belgesi olmayan veya ibraz etmeyenlerin KPSS puanı 70 olarak hesaplanacaktır). | 27/11/2026 - 14/12/2026 | [İlana Git](https://ilan.memurlar.net/ilan/87101/selcuk-universitesi-2-sozlesmeli-personel-alacak.html) |
 | **Türkiye Bilimler Akademisi Başkanlığı** | TÜBA Uzmanı (Lisans Mezunları / Fen ve Mühendislik Bilimleri) | 5 | KPSS şartı aranmamaktadır (Ön değerlendirme lisans ortalaması, YDS ve mesleki deneyime göre yapılmaktadır). | 4/12/2026 – 14/12/2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261201-4-10.pdf) |
@@ -24,8 +23,8 @@
 | **Bursa Teknik Üniversitesi** | Araştırma Görevlisi ve Doktor Öğretim Üyesi | Belirtilmemiş | ALES En az 70 puan (SAY) | 08 Aralık 2026 - 22 Aralık 2026 (Saat 23:59) | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4-10.pdf) |
 | **İnönü Üniversitesi Rektörlüğü** | Öğretim Görevlisi (Elektrik Programı) | 1 | ALES'ten en az 70 puan (Sayısal) | 09.12.2026 - 23.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4-10.pdf) |
 | **Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğü** | Öğretim Görevlisi (Elektrik Pr.) | 1 | ALES/SAY en az 70 puan | 10 Aralık 2026 - 24 Aralık 2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-20.pdf) |
-| **Sinop Üniversitesi** | Öğretim Görevlisi | 2 | ALES SAY en az 70 puan | 10.12.2026 - 24.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-21.pdf) |
-| **Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı (TİKA)** | Alan Uzmanı 4 (Mühendislik alanları) | 4 kişi | KPSS puanı aranmayacaktır | Son başvuru tarihi 25 Aralık 2026 | [İlana Git](https://ilan.memurlar.net/ilan/87211/turk-isbirligi-ve-koordinasyon-ajansi-20-sozlesmeli-personel-alacak.html) |
+| **Sinop Üniversitesi** | Öğretim Görevlisi (Hibrit ve Elektrikli Taşıtlar Teknolojisi) | 1 | ALES'ten en az 70 puan (SAY) | 10/12/2026 - 24/12/2026 (Saat: 23.59) | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-21.pdf) |
+| **Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı** | Alan Uzmanı 4 (Mühendislik Branşları) | 4 kişi | KPSS puanı aranmayacaktır | Son başvuru tarihi 25 Aralık 2026 | [İlana Git](https://ilan.memurlar.net/ilan/87211/turk-isbirligi-ve-koordinasyon-ajansi-20-sozlesmeli-personel-alacak.html) |
 | **Sermaye Piyasası Kurulu Başkanlığı** | Yurt Dışına Gönderilecek SPK Personeli (Mühendis / Uzman) | 9 Kişi (Yüksek Lisans ve Staj) | SPK bünyesindeki mevcut personeli kapsamaktadır | 01.12.2026 - 14.05.2027 (Saat 23:59) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=9d784f37-317c-4daf-82c0-bbc483288d9f) |
 
 ---
@@ -50,25 +49,7 @@
 
 ---
 
-### 2. Antalya Belek Üniversitesi
-
-- **Pozisyon:** Profesör (Yazılım Mühendisliği / Elektrik-Elektronik Mühendisliği)
-- **Kaynak:** T.C. Resmî Gazete
-- **Kontenjan:** 1
-- **KPSS Şartı:** Aranmıyor (Akademik Kadro)
-- **Yaş Sınırı:** Belirtilmemiş
-- **Yabancı Dil:** YÖK tarafından kabul edilen merkezi yabancı dil sınavından puan almış olmak
-- **Özel Şartlar / Tecrübe:** Doçentliğini Elektrik Elektronik Mühendisliği alanında almış olmak
-- **Başvuru Tarihleri:** 11.12.2026 - Belirtilmemiş
-- **Başvuru Yeri / Şekli:** Antalya Belek Üniversitesi Rektörlüğü
-- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanda Mühendislik Mimarlık Fakültesi Yazılım Mühendisliği Profesör kadrosu için doçentliği Elektrik Elektronik Mühendisliği alanında almış olma şartı yer almaktadır.
-- **Önemli Notlar:** Akademik kadro alım ilanıdır.
-
-👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-12.pdf)**
-
----
-
-### 3. Doğa Koruma ve Milli Parklar Genel Müdürlüğü
+### 2. Doğa Koruma ve Milli Parklar Genel Müdürlüğü
 
 - **Pozisyon:** Mühendis (Elektrik-Elektronik)
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
@@ -86,7 +67,7 @@
 
 ---
 
-### 4. Selçuk Üniversitesi
+### 3. Selçuk Üniversitesi
 
 - **Pozisyon:** Sözleşmeli Bilişim Personeli
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
@@ -104,7 +85,7 @@
 
 ---
 
-### 5. Türkiye Bilimler Akademisi Başkanlığı
+### 4. Türkiye Bilimler Akademisi Başkanlığı
 
 - **Pozisyon:** TÜBA Uzmanı (Lisans Mezunları / Fen ve Mühendislik Bilimleri)
 - **Kaynak:** T.C. Resmî Gazete
@@ -122,7 +103,7 @@
 
 ---
 
-### 6. Nuh Naci Yazgan Üniversitesi
+### 5. Nuh Naci Yazgan Üniversitesi
 
 - **Pozisyon:** Öğretim Görevlisi (Elektrik)
 - **Kaynak:** T.C. Resmî Gazete
@@ -140,7 +121,7 @@
 
 ---
 
-### 7. Türk-Alman Üniversitesi Rektörlüğü
+### 6. Türk-Alman Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Sözleşmeli Bilişim Personeli (Kıdemli Ağ ve Güvenlik Uzmanı, Kıdemli Yazılım Geliştirme Uzmanı, Yazılım Geliştirme Uzmanı, Sistem Uzmanı)
 - **Kaynak:** T.C. Resmî Gazete
@@ -158,7 +139,7 @@
 
 ---
 
-### 8. Burdur Mehmet Akif Ersoy Üniversitesi Rektörlüğü
+### 7. Burdur Mehmet Akif Ersoy Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Öğretim Görevlisi (Ders Vermekle Görevli)
 - **Kaynak:** T.C. Resmî Gazete
@@ -176,7 +157,7 @@
 
 ---
 
-### 9. Haliç Üniversitesi
+### 8. Haliç Üniversitesi
 
 - **Pozisyon:** Öğretim Görevlisi / Dr. Öğretim Üyesi (Mühendislik alanları)
 - **Kaynak:** T.C. Resmî Gazete
@@ -194,7 +175,7 @@
 
 ---
 
-### 10. Yalova Üniversitesi Rektörlüğü
+### 9. Yalova Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Araştırma Görevlisi (Elektrik-Elektronik Mühendisliği)
 - **Kaynak:** T.C. Resmî Gazete
@@ -212,7 +193,7 @@
 
 ---
 
-### 11. Karayolları Genel Müdürlüğü
+### 10. Karayolları Genel Müdürlüğü
 
 - **Pozisyon:** Elektrik Elektronik Mühendisi (Lisans)
 - **Kaynak:** T.C. Resmî Gazete
@@ -230,7 +211,7 @@
 
 ---
 
-### 12. Dicle Kalkınma Ajansı
+### 11. Dicle Kalkınma Ajansı
 
 - **Pozisyon:** Uzman Personel (Mühendislik / EEM)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
@@ -248,7 +229,7 @@
 
 ---
 
-### 13. T.C. Cumhurbaşkanlığı Savunma Sanayii Başkanlığı
+### 12. T.C. Cumhurbaşkanlığı Savunma Sanayii Başkanlığı
 
 - **Pozisyon:** Proje Bazlı Sözleşmeli Personel (Uzman / Mühendis)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
@@ -266,7 +247,7 @@
 
 ---
 
-### 14. Bursa Teknik Üniversitesi
+### 13. Bursa Teknik Üniversitesi
 
 - **Pozisyon:** Araştırma Görevlisi ve Doktor Öğretim Üyesi
 - **Kaynak:** T.C. Resmî Gazete
@@ -284,7 +265,7 @@
 
 ---
 
-### 15. İnönü Üniversitesi Rektörlüğü
+### 14. İnönü Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Öğretim Görevlisi (Elektrik Programı)
 - **Kaynak:** T.C. Resmî Gazete
@@ -302,7 +283,7 @@
 
 ---
 
-### 16. Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğü
+### 15. Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Öğretim Görevlisi (Elektrik Pr.)
 - **Kaynak:** T.C. Resmî Gazete
@@ -310,53 +291,53 @@
 - **KPSS Şartı:** ALES/SAY en az 70 puan
 - **Yaş Sınırı:** Belirtilmemiş
 - **Yabancı Dil:** Aranmıyor
-- **Özel Şartlar / Tecrübe:** Elektrik ve Elektronik Mühendisliği alanından Lisans mezunu olmak ve ilgili alanda tezli yüksek lisansını yapmış olmak.
+- **Özel Şartlar / Tecrübe:** İlgili alanda tezli yüksek lisansını yapmış olmak
 - **Başvuru Tarihleri:** 10 Aralık 2026 - 24 Aralık 2026
-- **Başvuru Yeri / Şekli:** Kocaeli Sağlık ve Teknoloji Üniversitesi Personel Daire Başkanlığı
-- **Yapay Zeka Uygunluk Değerlendirmesi:** Gebze OSB Meslek Yüksekokulu Elektrik Programı Öğretim Görevlisi kadrosu için 'Elektrik ve Elektronik Mühendisliği alanından Lisans mezunu olmak' şartı aranmaktadır.
-- **Önemli Notlar:** Öğretim elemanı alım ilanı kapsamında şahsen veya posta ile başvuru yapılacaktır.
+- **Başvuru Yeri / Şekli:** Kocaeli Sağlık ve Teknoloji Üniversitesi Personel Daire Başkanlığı / Meslek Yüksekokulu Müdürlükleri
+- **Yapay Zeka Uygunluk Değerlendirmesi:** Gebze OSB Meslek Yüksekokulu Elektrik Programı Örg.Gör. kadrosu için 'Elektrik ve Elektronik Mühendisliği alanından Lisans mezunu olmak' şartı aranmaktadır.
+- **Önemli Notlar:** Öğretim elemanı alım ilanına göre şahsen veya posta ile başvuru yapılacaktır.
 
 👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-20.pdf)**
 
 ---
 
-### 17. Sinop Üniversitesi
+### 16. Sinop Üniversitesi
 
-- **Pozisyon:** Öğretim Görevlisi
+- **Pozisyon:** Öğretim Görevlisi (Hibrit ve Elektrikli Taşıtlar Teknolojisi)
 - **Kaynak:** T.C. Resmî Gazete
-- **Kontenjan:** 2
-- **KPSS Şartı:** ALES SAY en az 70 puan
+- **Kontenjan:** 1
+- **KPSS Şartı:** ALES'ten en az 70 puan (SAY)
 - **Yaş Sınırı:** Belirtilmemiş
-- **Yabancı Dil:** MYO kadroları için Aranmıyor
-- **Özel Şartlar / Tecrübe:** Belirtilen alanların birinde tezli yüksek lisans yapmış olmak ve lisans sonrası alanında en az 2 yıl mesleki deneyim/çalışma sahibi olmak.
-- **Başvuru Tarihleri:** 10.12.2026 - 24.12.2026
+- **Yabancı Dil:** Meslek yüksekokullarında ilan edilen kadrolar yabancı dil şartından muaftır
+- **Özel Şartlar / Tecrübe:** Bu alanlardan birinde tezli yüksek lisans yapmış olmak, alanında lisans sonrası 2 yıl çalışmış olmak
+- **Başvuru Tarihleri:** 10/12/2026 - 24/12/2026 (Saat: 23.59)
 - **Başvuru Yeri / Şekli:** https://personelilan.sinop.edu.tr/
-- **Yapay Zeka Uygunluk Değerlendirmesi:** Sinop Üniversitesi Meslek Yüksekokulu kadrolarında (Hibrit ve Elektrikli Taşıtlar Teknolojisi ile Oyun Geliştirme ve Programlama programları) Öğretim Görevlisi pozisyonu için Elektrik-Elektronik Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği veya Elektronik ve Haberleşme Mühendisliği lisans mezuniyeti şartı aranmaktadır.
-- **Önemli Notlar:** Başvurular sadece online kabul edilecek olup şahsen veya posta ile başvuru kabul edilmeyecektir. Ön değerlendirme 04.01.2027, Giriş Sınavı 11.01.2027 tarihinde yapılacaktır.
+- **Yapay Zeka Uygunluk Değerlendirmesi:** Sinop Üniversitesi Rektörlüğü tarafından yayımlanan öğretim elemanı alım ilanında, Meslek Yüksekokulu Elektrik ve Enerji Bölümü Hibrit ve Elektrikli Taşıtlar Teknolojisi Programı Öğretim Görevlisi (Ders Verecek) kadrosu için Elektronik Mühendisliği, Elektrik Mühendisliği, Elektrik-Elektronik Mühendisliği veya Elektronik ve Haberleşme Mühendisliği bölümlerinden lisans mezunu olma şartı aranmaktadır.
+- **Önemli Notlar:** Tüm başvurular elektronik olarak yapılacaktır, şahsen veya posta yoluyla yapılan başvurular kabul edilmeyecektir.
 
 👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-21.pdf)**
 
 ---
 
-### 18. Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı (TİKA)
+### 17. Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı
 
-- **Pozisyon:** Alan Uzmanı 4 (Mühendislik alanları)
+- **Pozisyon:** Alan Uzmanı 4 (Mühendislik Branşları)
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
 - **Kontenjan:** 4 kişi
 - **KPSS Şartı:** KPSS puanı aranmayacaktır
 - **Yaş Sınırı:** Son ön başvuru tarihi itibarıyla 18 yaşını doldurmuş olmak
-- **Yabancı Dil:** İngilizce, Rusça, Fransızca, İspanyolca veya Arapçadan en az 80 YDS/e-YDS puanı
-- **Özel Şartlar / Tecrübe:** Etüt ve proje, teknik şartname hazırlama, keşif ve metraj, altyapı ve üstyapı, yapım ve saha uygulamaları gibi alanlarda toplam en az 5 (beş) yıl mesleki tecrübe
+- **Yabancı Dil:** Alan Uzmanı 4 için Rusça, Fransızca, İspanyolca, Arapça veya İngilizceden en az 80 YDS/e-YDS puanı
+- **Özel Şartlar / Tecrübe:** Etüt ve proje, teknik şartname hazırlama, keşif ve metraj, altyapı ve üstyapı, yapım ve saha uygulamaları, kontrol, restorasyon ve konservasyon, teknik proje yönetimi ve raporlama alanlarında toplam en az 5 (beş) yıl mesleki tecrübe
 - **Başvuru Tarihleri:** Son başvuru tarihi 25 Aralık 2026
-- **Başvuru Yeri / Şekli:** e-Devlet Kapısı üzerinden TİKA - Kariyer Kapısı Kamu İşe Alım hizmeti veya kariyerkapisi.gov.tr adresi
-- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanda Alan Uzmanı 4 pozisyonu için Elektrik Mühendisliği, Elektrik ve Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği ve Elektronik Mühendisliği lisans programlarından mezun olma şartı yer almaktadır.
-- **Önemli Notlar:** Yazılı sınav (test ve kompozisyon) ve sözlü sınav yapılacaktır. KPSS şartı aranmamaktadır.
+- **Başvuru Yeri / Şekli:** e-Devlet Kapısı 'TİKA - Kariyer Kapısı Kamu İşe Alım' hizmeti veya kariyerkapisi.gov.tr
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanda Alan Uzmanı 4 pozisyonu için Elektrik Mühendisliği, Elektrik ve Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği ve Elektronik Mühendisliği lisans mezuniyet şartı aranmaktadır.
+- **Önemli Notlar:** Yazılı ve sözlü sınavla alım yapılacaktır. Test sınavı ve kompozisyon aşamalarından oluşur.
 
 👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://ilan.memurlar.net/ilan/87211/turk-isbirligi-ve-koordinasyon-ajansi-20-sozlesmeli-personel-alacak.html)**
 
 ---
 
-### 19. Sermaye Piyasası Kurulu Başkanlığı
+### 18. Sermaye Piyasası Kurulu Başkanlığı
 
 - **Pozisyon:** Yurt Dışına Gönderilecek SPK Personeli (Mühendis / Uzman)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
