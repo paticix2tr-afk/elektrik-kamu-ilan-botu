@@ -11,6 +11,7 @@ function extractCleanKurum(title = '', explicitKurum = '') {
     clean = clean.replace(/Rekt[oöOÖ]rl[uüUÜ][gğGĞ][uüUÜ]nden:?$/i, 'Rektörlüğü')
                  .replace(/M[uüUÜ]d[uüUÜ]rl[uüUÜ][gğGĞ][uüUÜ]nden:?$/i, 'Müdürlüğü')
                  .replace(/Ba[sşSŞ]kanl[ıiIİ][gğGĞ][ıiIİ]ndan:?$/i, 'Başkanlığı')
+                 .replace(/Ba[sşSŞ]kanl[ıiIİ][gğGĞ][ıiIİ]na:?$/i, 'Başkanlığı')
                  .replace(/Dekanl[ıiIİ][gğGĞ][ıiIİ]ndan:?$/i, 'Dekanlığı')
                  .replace(/Bakanl[ıiIİ][gğGĞ][ıiIİ]ndan:?$/i, 'Bakanlığı');
     return clean;
@@ -44,6 +45,7 @@ function extractCleanKurum(title = '', explicitKurum = '') {
   text = text.replace(/Rekt[oöOÖ]rl[uüUÜ][gğGĞ][uüUÜ]nden:?/gi, 'Rektörlüğü')
              .replace(/M[uüUÜ]d[uüUÜ]rl[uüUÜ][gğGĞ][uüUÜ]nden:?/gi, 'Müdürlüğü')
              .replace(/Ba[sşSŞ]kanl[ıiIİ][gğGĞ][ıiIİ]ndan:?/gi, 'Başkanlığı')
+             .replace(/Ba[sşSŞ]kanl[ıiIİ][gğGĞ][ıiIİ]na:?/gi, 'Başkanlığı')
              .replace(/Dekanl[ıiIİ][gğGĞ][ıiIİ]ndan:?/gi, 'Dekanlığı')
              .replace(/Bakanl[ıiIİ][gğGĞ][ıiIİ]ndan:?/gi, 'Bakanlığı');
 
