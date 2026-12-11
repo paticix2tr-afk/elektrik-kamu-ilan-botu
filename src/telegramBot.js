@@ -7,6 +7,7 @@ const { scrapeMemurlarNet } = require('./scrapers/memurlarNet');
 const { scrapeResmiGazete } = require('./scrapers/resmiGazete');
 const { scrapeIskur } = require('./scrapers/iskur');
 const { scrapeIlanGovTr } = require('./scrapers/ilanGovTr');
+const { scrapeYerelYonetimler } = require('./scrapers/yerelYonetimler');
 const { checkAllSourcesHealth, formatSourceHealthMessage } = require('./sourceHealth');
 const { evaluateJob } = require('./aiService');
 const { saveReports } = require('./reporter');
@@ -407,7 +408,8 @@ async function executeScanAndNotify(bot, targetChatId = null) {
   const rg = await scrapeResmiGazete(3);
   const iskur = await scrapeIskur();
   const ilanGov = await scrapeIlanGovTr();
-  rawJobs.push(...kk, ...kamu, ...mem, ...rg, ...iskur, ...ilanGov);
+  const yerel = await scrapeYerelYonetimler();
+  rawJobs.push(...kk, ...kamu, ...mem, ...rg, ...iskur, ...ilanGov, ...yerel);
 
   const newlyMatchedJobs = [];
   for (const job of rawJobs) {
@@ -461,7 +463,7 @@ async function executeScanAndNotify(bot, targetChatId = null) {
       `✅ <b>TARAMA BAŞARIYLA TAMAMLANDI!</b>\n\n` +
       `🕒 <b>Tamamlanma Saati (TSİ):</b> <b>${turkeyTime}</b>\n` +
       `⏱️ <b>Geçen Süre:</b> <b>${elapsedSec} saniye</b>\n` +
-      `📡 <b>Taranan 6 Kaynak:</b> İŞKUR, Kariyer Kapısı, Kamuilan SBB, Memurlar.net, Resmî Gazete, İlan.gov.tr\n\n` +
+      `📡 <b>Taranan 7 Kaynak:</b> İŞKUR, Kariyer Kapısı, Kamuilan SBB, Memurlar.net, Resmî Gazete, İlan.gov.tr, Yerel Yönetimler GM\n\n` +
       `🌐 <b>Kontrol Edilen İlan Havuzu:</b> <b>${totalInDb}+ ilan</b>\n` +
       `🔍 <b>Bu Taramada Yeni İncelenen Aday:</b> <b>${rawJobs.length} adet</b>\n` +
       `🎯 <b>Aktif Başvuruya Açık Uygun İlan:</b> <b>${allSuitable.length} adet</b>\n` +
