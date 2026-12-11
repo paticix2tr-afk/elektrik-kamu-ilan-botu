@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-10T23:01:43.384Z",
+  "lastRun": "2026-12-11T01:01:15.611Z",
   "subscribers": [
     "5204394626"
   ],
@@ -11578,6 +11578,326 @@
       "shortId": "e5f19aedf7",
       "createdAt": "2026-12-10T23:01:41.038Z",
       "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261211_20261211_4_1_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Adalet Bakanlığından: (11.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-1.pdf",
+      "date": "11.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "c280c74576",
+      "createdAt": "2026-12-11T01:00:33.677Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261211_20261211_4_2_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Kültür ve Turizm Bakanlığı Vakıflar Genel Müdürlüğünden: (11.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-2.pdf",
+      "date": "11.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "c09b7fc4e0",
+      "createdAt": "2026-12-11T01:00:33.876Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261211_20261211_4_3_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Türkiye Barolar Birliği Başkanlığından: (11.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-3.pdf",
+      "date": "11.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "2d9457af52",
+      "createdAt": "2026-12-11T01:00:35.434Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261211_20261211_4_4_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Yerel Yönetimler Genel Müdürlüğünden: (11.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-4.pdf",
+      "date": "11.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "5daae9bac6",
+      "createdAt": "2026-12-11T01:00:36.440Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261211_20261211_4_5_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Gençlik ve Spor Bakanlığı Yatırım ve İşletmeler Genel Müdürlüğünden: (11.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-5.pdf",
+      "date": "11.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "46781b8dbf",
+      "createdAt": "2026-12-11T01:00:36.919Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261211_20261211_4_6_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "İçişleri Bakanlığı Emniyet Genel Müdürlüğünden: (11.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-6.pdf",
+      "date": "11.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "e70e32663a",
+      "createdAt": "2026-12-11T01:00:37.112Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261211_20261211_4_7_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Milli Eğitim Bakanlığı Destek Hizmetleri Genel Müdürlüğünden: (11.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-7.pdf",
+      "date": "11.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "91c30e098e",
+      "createdAt": "2026-12-11T01:00:37.459Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261211_20261211_4_8_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Milli Eğitim Bakanlığı Temel Eğitim Genel Müdürlüğünden: (11.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-8.pdf",
+      "date": "11.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "b5a0c3c255",
+      "createdAt": "2026-12-11T01:00:37.663Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261211_20261211_4_9_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Siirt Üniversitesi Rektörlüğünden: (11.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-9.pdf",
+      "date": "11.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "5df3cd3676",
+      "createdAt": "2026-12-11T01:00:37.863Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261211_20261211_4_10_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Tarım ve Orman Bakanlığı Doğa Koruma ve Milli Parklar Genel Müdürlüğünden: (11.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-10.pdf",
+      "date": "11.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "cfe37ac11b",
+      "createdAt": "2026-12-11T01:00:38.060Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261211_20261211_4_11_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Tarım ve Orman Bakanlığı Devlet Su İşleri Genel Müdürlüğünden: (11.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-11.pdf",
+      "date": "11.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "9ed6ff2b7a",
+      "createdAt": "2026-12-11T01:00:38.264Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261211_20261211_4_15_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Marmara Üniversitesi Rektörlüğünden: (11.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-15.pdf",
+      "date": "11.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "58839585b6",
+      "createdAt": "2026-12-11T01:00:39.240Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261211_20261211_4_16_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Boğaziçi Üniversitesi Rektörlüğünden: (11.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-16.pdf",
+      "date": "11.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "6472841559",
+      "createdAt": "2026-12-11T01:00:39.439Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261211_20261211_4_17_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Sağlık Bilimleri Üniversitesi Rektörlüğünden: (11.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-17.pdf",
+      "date": "11.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "1174c5b610",
+      "createdAt": "2026-12-11T01:00:39.633Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261211_20261211_4_18_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığından (TİKA): (11.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-18.pdf",
+      "date": "11.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "ca528dd10d",
+      "createdAt": "2026-12-11T01:00:40.191Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261211_20261211_4_19_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden: (11.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-19.pdf",
+      "date": "11.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "f4645887f4",
+      "createdAt": "2026-12-11T01:00:40.392Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261211_20261211_4_21_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Kültür ve Turizm Bakanlığından: (11.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-21.pdf",
+      "date": "11.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "7b138766dd",
+      "createdAt": "2026-12-11T01:00:42.969Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261211_20261211_4_22_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Türkiye Cumhuriyet Merkez Bankasından: (11.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-22.pdf",
+      "date": "11.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "bb6de09662",
+      "createdAt": "2026-12-11T01:00:43.179Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261211_20261211_4_12_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Antalya Belek Üniversitesi Rektörlüğünden: (11.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-12.pdf",
+      "date": "11.12.2026",
+      "content": "RESMÎ GAZETE PERSONEL ALIM İLANI\nKurum: Antalya Belek Üniversitesi Rektörlüğünden:\nTarih: 11.12.2026\nLink: https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-12.pdf\n\nİLAN METNİ:\n\n\n \nAntalya Belek Üniversitesi Rektörlüğünden: \nÖĞRETİM ÜYESİ ALIM İLANI \nÖğretim Üyesi (profesör, doçent, doktor öğretim üyesi) olarak personel alım ilanı; \nÜniversitemizin  aşağıda  Tablo1’de  belirtilen  birimlerine  657  sayılı  Devlet  Memurları \nKanunu’nun  48’inci  maddesinde  belirtilen  genel  şartları  taşıyan,  2547  sayılı  Yükseköğretim \nKanunu  ile  Öğretim  Üyeliğine  Yükseltilme  ve  Atanma  Yönetmeliği ve  Antalya  Belek \nÜniversitesi Akademik Yükseltme ve Atama Yönergesi’nde belirtilen asgari niteliklere sahip, tam \nzamanlı öğretim üyesi alınacaktır. \nProfesör kadrosuna müracaat edeceklerin; dilekçeleri ekinde özgeçmiş, noterden tasdikli \ndoçentlik belgesi, yayın listesi ve bilimsel çalışma ve yayınları kapsayan 1 takım dosya ve 6 flaş \nbellek ile Rektörlüğe, \nÖZEL ŞARTLAR \n• Her aday başvuru şartlarını sağladığı sadece bir bölüm/programa başvuru yapabilir. \n• İdarenin uygun görmesi halinde ilanın her aşamasında ilan iptal edilebilir. \n• Posta ile yapılacak başvuruların son başvuru  tarihine kadar başvuru yapılacak  ilgili \nbirimin  dekanlığına/müdürlüğüne  ulaşması  gerekmektedir.  Postadaki  gecikmeler  ve  ilanda \nbelirtilen süreler içinde yapılmayan başvurular ve eksik belgeli başvurular dikkate alınmayacaktır. \n•  İstenilen  belgelerde  gerçeğe  aykırı  beyanda  bulunduğu  tespit edilenlerin  atamaları \nyapılmayacaktır.  Bunların  atamaları  yapılmış  olsa  dahi  iptal  edilecek  ve  hiçbir  hak  talep \nedemeyeceklerdir. \n• Tüm adayların 657 sayılı Kanun’un 48.maddesindeki şartları taşıması gerekir. \n• Müracaat edilen programın açılmasına YÖK izin vermez ise adaylar sınavı kazanmış \nolsalar dahi atamaları yapılmayacaktır. \n• Başvuru evrakları ve yayın dosyaları geri iade edilmeyecektir. \nTablo 1 \nAkademik \nBirim \nBölüm \nKadro\n \nSayısı \nKadro \nUnvanı \nİlan Şartları \nSıra 1 \nMühendislik \nMimarlık \nFakültesi \nYazılım \nMühendisliği \n1       Prof.       Dr.       \nDoçentliğini  Bilgisayar  Mühendisliği,  Yazılım  Mühendisliği, \nElektrik   Elektronik   Mühendisliği   ya   da   Yönetim   Bilişim \nSistemleri alanında almış olmak. \nALES:  Doktora  veya  tıpta  uzmanlık  eğitimini  tamamlamış  olanlar ile  Yükseköğretim \nKurumlarında öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlar ALES’ten muaf \nolup,  muafiyetten  yararlanmayı talep  edenlerin  bu  durumlarını  gösterir  belgeleri  dilekçe  ile \nsunmaları gerekmektedir. \nYABANCI DİL SINAV PUANI: Yükseköğretim Kurulu tarafından kabul edilen merkezi \nyabancı dil sınavından (YÖKDİL-YDS-KPDS-ÜDS) veya ÖSYM’ce eşdeğerliliği kabul edilen \nUluslararası  Yabancı  Dil  Sınavından  (TOEFL-FCE-CPE-CAE)  puan  muadili  bir  puan  almış \nolmak. \nDuyuru \nBaşlama Tarihi \nSon Başvuru \nTarihi \nÖn \nDeğerlendirme\n \nSonuç Tarihi \nYazılı Sınav \nGiriş Tarihi \nSınav Giriş Yeri / Saati\n \nSonuç Açıklama \n“Nihai Değerlendirme”\n \nTarihi \n11.12.2026                -                -                -                -                -                \n 12835/1-1 ",
+      "kurumAdi": "Antalya Belek Üniversitesi",
+      "aiResult": {
+        "uygunMu": true,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlanda Mühendislik Mimarlık Fakültesi Yazılım Mühendisliği Profesör kadrosu için doçentliği Elektrik Elektronik Mühendisliği alanında almış olma şartı yer almaktadır.",
+        "kurumAdi": "Antalya Belek Üniversitesi",
+        "pozisyonAdi": "Profesör (Yazılım Mühendisliği / Elektrik-Elektronik Mühendisliği)",
+        "kontenjan": "1",
+        "kpssSarti": "Aranmıyor (Akademik Kadro)",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "YÖK tarafından kabul edilen merkezi yabancı dil sınavından puan almış olmak",
+        "tecrubeVeSertifika": "Doçentliğini Elektrik Elektronik Mühendisliği alanında almış olmak",
+        "basvuruTarihleri": "11.12.2026 - Belirtilmemiş",
+        "basvuruYeri": "Antalya Belek Üniversitesi Rektörlüğü",
+        "onemliNotlar": "Akademik kadro alım ilanıdır."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "8655eb06f1",
+      "createdAt": "2026-12-11T01:01:15.610Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "notifiedAt": "2026-12-11T01:01:16.393Z"
     }
   ],
   "reminders": [
@@ -11663,7 +11983,9 @@
     "rg_20261210_20261210_4_21_pdf",
     "306410042b",
     "memurlar_turk-isbirligi-ve-koordinasyon-ajansi-20-sozlesmeli-personel-alacak",
-    "699f4f13c2"
+    "699f4f13c2",
+    "rg_20261211_20261211_4_12_pdf",
+    "8655eb06f1"
   ],
   "notifiedJobs": [
     {
@@ -11945,6 +12267,14 @@
       "id": "memurlar_turk-isbirligi-ve-koordinasyon-ajansi-20-sozlesmeli-personel-alacak",
       "shortId": "699f4f13c2",
       "sentAt": "2026-12-10T23:01:36.386Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "rg_20261211_20261211_4_12_pdf",
+      "shortId": "8655eb06f1",
+      "sentAt": "2026-12-11T01:01:16.391Z",
       "recipients": [
         "5204394626"
       ]
