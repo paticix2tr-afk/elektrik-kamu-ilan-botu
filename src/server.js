@@ -21,6 +21,16 @@ async function handler(req, res) {
     const db = storage.loadDatabase();
     const suitable = storage.getSuitableJobs();
 
+    let healthReport = null;
+    if (url.includes('diag=1')) {
+      try {
+        const { checkAllSourcesHealth } = require('./sourceHealth');
+        healthReport = await checkAllSourcesHealth();
+      } catch (e) {
+        healthReport = { error: e.message };
+      }
+    }
+
     const data = {
       status: 'online',
       service: 'Elektrik-Elektronik Mühendisi Kamu İlan Botu',
@@ -28,6 +38,7 @@ async function handler(req, res) {
       platform: 'Vercel Serverless',
       totalJobs: db.ilanlar ? db.ilanlar.length : 0,
       suitableJobs: suitable.length,
+      healthReport,
       timestamp: new Date().toISOString()
     };
 
