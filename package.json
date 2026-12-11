@@ -12,7 +12,8 @@
     "watch": "node src/scanner.js --watch",
     "kariyer": "node src/scanner.js --source=kariyer",
     "kamuilan": "node src/scanner.js --source=kamuilan",
-    "memurlar": "node src/scanner.js --source=memurlar"
+    "memurlar": "node src/scanner.js --source=memurlar",
+    "yerel": "node src/scanner.js --source=yerel"
   },
   "keywords": [
     "elektrik-muhendisligi",
