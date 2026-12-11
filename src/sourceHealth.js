@@ -474,21 +474,76 @@ async function checkResmiGazeteHealth() {
 }
 
 /**
- * Tüm 6 resmî kaynağı aynı anda (paralel) kontrol eder
+ * 7. Yerel Yönetimler Genel Müdürlüğü Sağlık Kontrolü
+ */
+async function checkYerelYonetimlerHealth() {
+  const name = 'Yerel Yönetimler GM (Belediyeler)';
+  const url = 'https://yerelyonetimler.csb.gov.tr/duyurular';
+  try {
+    const res = await fetchWithTimeout(url, {
+      method: 'GET',
+      agent: new https.Agent({ rejectUnauthorized: false }),
+      headers: {
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
+        'Referer': 'https://yerelyonetimler.csb.gov.tr/'
+      }
+    });
+
+    if (res.status !== 200) {
+      return {
+        id: 'yerel_yonetimler',
+        name,
+        ok: false,
+        statusText: `HTTP ${res.status}`,
+        count: 0,
+        latency: res.latency,
+        error: `Yerel Yönetimler portalı HTTP ${res.status} yanıtı verdi.`
+      };
+    }
+
+    const html = res.buffer.toString('utf-8');
+    const $ = cheerio.load(html);
+    const duyuruLinks = $('a[href*="-duyuru-"]');
+
+    return {
+      id: 'yerel_yonetimler',
+      name,
+      ok: true,
+      statusText: 'Aktif & Sağlıklı',
+      count: duyuruLinks.length,
+      extraInfo: 'Belediye Personel & Zabıta İlanları',
+      latency: res.latency
+    };
+  } catch (err) {
+    return {
+      id: 'yerel_yonetimler',
+      name,
+      ok: false,
+      statusText: 'Erişim Hatası',
+      count: 0,
+      latency: 0,
+      error: err.message
+    };
+  }
+}
+
+/**
+ * Tüm 7 resmî kaynağı aynı anda (paralel) kontrol eder
  */
 async function checkAllSourcesHealth() {
   const start = Date.now();
-  const [iskur, kariyer, ilanGov, kamu, memurlar, resmi] = await Promise.all([
+  const [iskur, kariyer, ilanGov, kamu, memurlar, resmi, yerel] = await Promise.all([
     checkIskurHealth(),
     checkKariyerKapisiHealth(),
     checkIlanGovTrHealth(),
     checkKamuIlanHealth(),
     checkMemurlarNetHealth(),
-    checkResmiGazeteHealth()
+    checkResmiGazeteHealth(),
+    checkYerelYonetimlerHealth()
   ]);
 
   const totalDurationMs = Date.now() - start;
-  const results = [iskur, kariyer, ilanGov, kamu, memurlar, resmi];
+  const results = [iskur, kariyer, ilanGov, kamu, memurlar, resmi, yerel];
   const allHealthy = results.every(r => r.ok);
 
   return {
@@ -525,7 +580,7 @@ function formatSourceHealthMessage(healthData, turkeyTimeStr) {
     msg += `   ${countStr}${extra}\n\n`;
   });
 
-  msg += `💡 <i>Bot, her taramada bu 6 kaynaktan veri toplayarak yapay zeka ile Elektrik-Elektronik Mühendisliği uygunluğunu denetler.</i>`;
+  msg += `💡 <i>Bot, her taramada bu 7 kaynaktan veri toplayarak yapay zeka ile Elektrik-Elektronik Mühendisliği uygunluğunu denetler.</i>`;
 
   return msg;
 }
@@ -538,5 +593,6 @@ module.exports = {
   checkIlanGovTrHealth,
   checkKamuIlanHealth,
   checkMemurlarNetHealth,
-  checkResmiGazeteHealth
+  checkResmiGazeteHealth,
+  checkYerelYonetimlerHealth
 };
