@@ -1,8 +1,8 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 11.12.2026 23:37:39  
-> **Taranan Toplam Aday İlan:** 2  
-> **Başvurulabilecek Uygun İlan:** 17  
+> **Son Güncelleme:** 12.12.2026 01:03:52  
+> **Taranan Toplam Aday İlan:** 3  
+> **Başvurulabilecek Uygun İlan:** 18  
 
 ## 📋 Hızlı Bakış Tablosu
 
@@ -24,6 +24,7 @@
 | **Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğü** | Öğretim Görevlisi (Elektrik Pr.) | 1 | ALES/SAY en az 70 puan | 10 Aralık 2026 - 24 Aralık 2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-20.pdf) |
 | **Sinop Üniversitesi** | Öğretim Görevlisi (Hibrit ve Elektrikli Taşıtlar Teknolojisi) | 1 | ALES'ten en az 70 puan (SAY) | 10/12/2026 - 24/12/2026 (Saat: 23.59) | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-21.pdf) |
 | **Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı** | Alan Uzmanı 4 (Mühendislik Branşları) | 4 kişi | KPSS puanı aranmayacaktır | Son başvuru tarihi 25 Aralık 2026 | [İlana Git](https://ilan.memurlar.net/ilan/87211/turk-isbirligi-ve-koordinasyon-ajansi-20-sozlesmeli-personel-alacak.html) |
+| **Kırklareli Üniversitesi** | Öğretim Görevlisi (Elektrik Enerjisi Üretim, İletim ve Dağıtımı) | 1 | ALES en az 70 puan (SAY) | 12.12.2026 – 26.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4-8.pdf) |
 | **Sermaye Piyasası Kurulu Başkanlığı** | Yurt Dışına Gönderilecek SPK Personeli (Mühendis / Uzman) | 9 Kişi (Yüksek Lisans ve Staj) | SPK bünyesindeki mevcut personeli kapsamaktadır | 01.12.2026 - 14.05.2027 (Saat 23:59) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=9d784f37-317c-4daf-82c0-bbc483288d9f) |
 
 ---
@@ -318,7 +319,25 @@
 
 ---
 
-### 17. Sermaye Piyasası Kurulu Başkanlığı
+### 17. Kırklareli Üniversitesi
+
+- **Pozisyon:** Öğretim Görevlisi (Elektrik Enerjisi Üretim, İletim ve Dağıtımı)
+- **Kaynak:** T.C. Resmî Gazete
+- **Kontenjan:** 1
+- **KPSS Şartı:** ALES en az 70 puan (SAY)
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** Aranmıyor
+- **Özel Şartlar / Tecrübe:** Elektrik Mühendisliği veya Elektrik-Elektronik Mühendisliği lisans mezunu olup ilgili alanların birinde tezli yüksek lisans yapmış olmak ve lisans mezuniyeti sonrasında belgelendirmek kaydıyla ilgili alanda en az 2 yıl sektör deneyimine sahip olmak.
+- **Başvuru Tarihleri:** 12.12.2026 – 26.12.2026
+- **Başvuru Yeri / Şekli:** https://basvuru.klu.edu.tr/
+- **Yapay Zeka Uygunluk Değerlendirmesi:** Kırklareli Üniversitesi tarafından yayımlanan öğretim elemanı alım ilanında Organize Sanayi Bölgesi Meslek Yüksekokulu Elektrik ve Enerji Bölümü Elektrik Enerjisi Üretim, İletim ve Dağıtımı programı için Öğretim Görevlisi kadrosunda Elektrik Mühendisliği veya Elektrik-Elektronik Mühendisliği lisans mezunu olma şartı aranmaktadır.
+- **Önemli Notlar:** Başvurular e-devlet şifresi ile internet üzerinden yapılacaktır. Şahsen veya posta yolu ile yapılan başvurular kabul edilmeyecektir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4-8.pdf)**
+
+---
+
+### 18. Sermaye Piyasası Kurulu Başkanlığı
 
 - **Pozisyon:** Yurt Dışına Gönderilecek SPK Personeli (Mühendis / Uzman)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
