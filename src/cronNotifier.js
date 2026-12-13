@@ -217,7 +217,11 @@ async function runCronScan() {
         isSuitable: aiResult.uygunMu,
         notifiedTelegram: false
       };
-      storage.addOrUpdateIlan(processedJob);
+      if (aiResult.icerikYetersiz && !aiResult.uygunMu) {
+        console.warn(`   ⚠️ [İçerik Yetersiz] "${job.title}" için detay metin tam çekilemediği için kalıcı olarak elenmedi.`);
+      } else {
+        storage.addOrUpdateIlan(processedJob);
+      }
       await new Promise(r => setTimeout(r, 400));
     }
 
@@ -257,6 +261,35 @@ async function runCronScan() {
           storage.pushDatabaseToGitHub().catch(() => {});
         }
       }
+    }
+  }
+
+  // 3. Veritabanındaki tüm güncel uygun ilanların bildirim kontrolü (hiçbir ilanın bildirimsiz kalmaması için)
+  const freshDb = storage.loadDatabase();
+  const unnotifiedJobs = (freshDb.ilanlar || []).filter(j => j.isSuitable && !j.isExpired && !j.isDuplicate && !storage.isJobNotified(j.id));
+  if (unnotifiedJobs.length > 0 && token && subscribers.length > 0) {
+    console.log(`🔔 Veritabanında bildirimi henüz gitmemiş ${unnotifiedJobs.length} uygun ilan bulundu, bildirimleri gönderiliyor...`);
+    for (const job of unnotifiedJobs) {
+      let sentAny = false;
+      const text = formatJobMessage(job);
+      for (const chatId of subscribers) {
+        try {
+          if (storage.isJobNotified(job.id, chatId)) continue;
+          console.log(`📨 Telegram bildirimi gönderiliyor -> Chat ID: ${chatId} | İlan: ${job.title.slice(0, 40)}`);
+          await sendTelegramMessage(token, chatId, text, job.link);
+          storage.markAsNotified(job.id, chatId);
+          sentAny = true;
+        } catch (err) {
+          console.error(`Mesaj gönderilemedi (${chatId}):`, err.message);
+        }
+      }
+      if (sentAny) {
+        newlyMatchedJobs.push(job);
+        storage.markAsNotified(job.id);
+      }
+    }
+    if (newlyMatchedJobs.length > 0) {
+      storage.pushDatabaseToGitHub().catch(() => {});
     }
   }
 
