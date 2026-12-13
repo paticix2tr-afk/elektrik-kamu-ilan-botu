@@ -107,7 +107,7 @@ KESİN UYGUNLUK VE ELEME KURALLARI:
 1. KESİNLİKLE UYGUN DEĞİL (uygunMu: false):
    - YALNIZCA ÖNLİSANS VE LİSE ALIMI: İlan YALNIZCA önlisans (2 yıllık MYO, KPSSP93, 3001 vb.) veya ortaöğretim (lise, KPSSP94, 2001 vb.) düzeyinde ise ve hiçbir Lisans EEM/4001 kadrosu içermiyorsa KESİNLİKLE UYGUN DEĞİLDİR (Örneğin Zeytinburnu Belediyesi önlisans zabıta alımı gibi).
    - DİĞER BÖLÜMLERİN LİSTELENDİĞİ İLANLAR (KESİN ELEME): İlanda İnşaat Mühendisliği, Makine Mühendisliği, Çevre Mühendisliği, Ziraat Mühendisliği, Kamu Yönetimi, İşletme, İktisat, Hukuk vb. spesifik bölümler aranıyor; fakat Elektrik-Elektronik, Mühendislik Fakültesi veya 4001 genel lisans şartı bulunmuyorsa KESİNLİKLE UYGUN DEĞİLDİR (Örneğin Gaziosmanpaşa Belediyesi zabıta alımı gibi).
-   - EKSİK VEYA BELİRSİZ İLAN METNİ (KESİN ELEME): Eğer ilan metninde mezuniyet şartları açıkça yer almıyorsa (tablo resim/belge olduğu için okunamıyorsa veya harici PDF içeriği yoksa), KESİNLİKLE TAHMİN YAPMA VE 4001 OLDUĞUNU VARSAYMA! Bilgi teyit edilemiyorsa doğrudan uygunMu: false dön!
+   - İÇERİK GÜVENCESİ VE EKSİK METİN KORUMASI: İlan metninde kadro ve bölüm şartları teknik bir sebeple tam yer almıyorsa, ancak ilanda Elektrik, Elektronik, Bilişim, Mühendislik veya Genel Lisans (4001) kadrosu geçiyorsa veya genel personel alımı olup detaylar harici duyuruda ise PEŞİNEN UYGUN DEĞİL DEME! Bu durumda "icerikYetersiz": true olarak işaretle. Sadece ve sadece bütün şartlar okunup adayın başvuramayacağı kesinleştiğinde uygunMu: false ver.
    - ESKİ ARŞİV İLANLARI (KESİN ELEME): Bugünün yılı 2026'dır. Başvuru süresi geçmiş veya 2026 yılından önceki eski tarihli ilanlar KESİNLİKLE uygunMu: false olmalıdır.
    - Bedeni işçilik ve hizmetli kadroları (temizlik, güvenlik, şoför, aşçı vb.) KESİNLİKLE UYGUN DEĞİLDİR.
 2. UYGUN (uygunMu: true):
@@ -122,6 +122,7 @@ KESİN UYGUNLUK VE ELEME KURALLARI:
 
 {
   "uygunMu": true veya false,
+  "icerikYetersiz": false,
   "kadroTuru": "EEM" veya "TUM_LISANS_4001" veya "EEM_VE_4001",
   "uygunlukNedeni": "Hangi kadronun açıldığı ve mezuniyet şartı gerekçesi",
   "kurumAdi": "Temiz ve net kurum adı",
@@ -410,6 +411,34 @@ function analyzeWithHeuristics(ilanTitle, ilanContent, explicitKurum = '') {
  * Ana AI Değerlendirme Fonksiyonu
  */
 async function evaluateJob(ilanTitle, ilanContent, source, explicitKurum = '') {
+  // 0. İÇERİK GÜVENCESİ: İlan metni boş veya yetersiz ise peşinen eleme yapılmaz!
+  const hasSubstantialContent = ilanContent && ilanContent.trim().length > 120;
+  if (!hasSubstantialContent) {
+    const isEemTitle = /(elektrik|elektronik|haberleşme|mühendis)/i.test(ilanTitle);
+    const is4001Title = /(4001|tüm lisans|zabıt k[aâ]tibi|yurt yönetim|muhafaza|pomem)/i.test(ilanTitle);
+    const isGeneralRecruit = /(sözleşmeli personel|personel alım|kamu personeli|sınav duyurusu)/i.test(ilanTitle);
+
+    if (isEemTitle || is4001Title || isGeneralRecruit) {
+      console.warn(`  ⚠️ [İçerik Yetersiz]: "${ilanTitle}". Tam metin henüz çekilemediği için kalıcı eleme yapılmıyor.`);
+      return {
+        uygunMu: isEemTitle || is4001Title,
+        icerikYetersiz: true,
+        kadroTuru: isEemTitle ? 'EEM' : 'TUM_LISANS_4001',
+        uygunlukNedeni: 'İlan detay metni henüz tam çekilemedi, detaylar resmî kaynaktan teyit edilmelidir.',
+        kurumAdi: extractCleanKurum(ilanTitle, explicitKurum),
+        pozisyonAdi: isEemTitle ? 'Elektrik-Elektronik Mühendisi' : 'Personel / Mühendis Kadrosu',
+        kontenjan: 'Belirtilmemiş',
+        kpssSarti: 'İlgili KPSS Lisans Puanı',
+        yasSiniri: 'Mevzuata uygun yaş şartı',
+        yabanciDil: 'Resmi kılavuza bakınız',
+        tecrubeVeSertifika: 'Resmi kılavuza bakınız',
+        basvuruTarihleri: 'Resmi ilan takvimi',
+        basvuruYeri: 'Resmi Başvuru Kanalı',
+        onemliNotlar: 'İlan detayları resmi başvuru sayfasından kontrol edilmelidir.'
+      };
+    }
+  }
+
   const prompt = buildPrompt(ilanTitle, ilanContent, source);
   let result = null;
 
