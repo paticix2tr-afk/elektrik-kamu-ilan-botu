@@ -78,7 +78,11 @@ async function runBot() {
         isSuitable: aiResult.uygunMu
       };
 
-      addOrUpdateIlan(processedJob);
+      if (aiResult.icerikYetersiz && !aiResult.uygunMu) {
+        console.warn(`   ⚠️ [İçerik Yetersiz] "${job.title}" için tam metin henüz çekilemediğinden kalıcı eleme yapılmadı. Sonraki taramada detaylar tekrar denenecek.`);
+      } else {
+        addOrUpdateIlan(processedJob);
+      }
 
       if (aiResult.uygunMu) {
         console.log(`   🎯 UYGUN BULUNDU! (${aiResult.pozisyonAdi || 'Pozisyon'})`);
