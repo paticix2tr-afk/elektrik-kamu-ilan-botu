@@ -1,14 +1,13 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 13.12.2026 19:03:32  
+> **Son Güncelleme:** 13.12.2026 21:04:01  
 > **Taranan Toplam Aday İlan:** 1  
-> **Başvurulabilecek Uygun İlan:** 18  
+> **Başvurulabilecek Uygun İlan:** 17  
 
 ## 📋 Hızlı Bakış Tablosu
 
 | Kurum | Pozisyon | Kontenjan | KPSS Şartı | Son Başvuru | Bağlantı |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Doğa Koruma ve Milli Parklar Genel Müdürlüğü** | Mühendis (Elektrik-Elektronik) | Taşra Teşkilatı (62 Mühendis kadrosu dahilinde) | 2026 KPSS (B) Lisans KPSSP3 en az 70 puan | 04.12.2026 (10:00) - 13.12.2026 (23:59) | [İlana Git](https://ilan.memurlar.net/ilan/87158/doga-koruma-ve-milli-parklar-genel-mudurlugu-406-sozlesmeli-personel-alacak.html) |
 | **Selçuk Üniversitesi** | Sözleşmeli Bilişim Personeli | 2 | KPSSP3 puanının %70'i ve YDS puanının %30'u baz alınacaktır (KPSS belgesi olmayan veya ibraz etmeyenlerin KPSS puanı 70 olarak hesaplanacaktır). | 27/11/2026 - 14/12/2026 | [İlana Git](https://ilan.memurlar.net/ilan/87101/selcuk-universitesi-2-sozlesmeli-personel-alacak.html) |
 | **Türkiye Bilimler Akademisi Başkanlığı** | TÜBA Uzmanı (Lisans Mezunları / Fen ve Mühendislik Bilimleri) | 5 | KPSS şartı aranmamaktadır (Ön değerlendirme lisans ortalaması, YDS ve mesleki deneyime göre yapılmaktadır). | 4/12/2026 – 14/12/2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261201-4-10.pdf) |
 | **Nuh Naci Yazgan Üniversitesi** | Öğretim Görevlisi (Elektrik) | 1 | ALES en az 70 puan (Öğretim elemanı atama yönetmeliği) | 30.11.2026 - 14.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261130-4-4.pdf) |
@@ -31,25 +30,7 @@
 
 ## 🔍 Detaylı İlan ve Başvuru Şartları Analizi
 
-### 1. Doğa Koruma ve Milli Parklar Genel Müdürlüğü
-
-- **Pozisyon:** Mühendis (Elektrik-Elektronik)
-- **Kaynak:** Memurlar.Net (ilan.memurlar.net)
-- **Kontenjan:** Taşra Teşkilatı (62 Mühendis kadrosu dahilinde)
-- **KPSS Şartı:** 2026 KPSS (B) Lisans KPSSP3 en az 70 puan
-- **Yaş Sınırı:** 657 sayılı Kanunun 48/A maddesindeki genel şartlar
-- **Yabancı Dil:** Yabancı dil şartı aranmamaktadır
-- **Özel Şartlar / Tecrübe:** Özel tecrübe şartı aranmamaktadır (Sağlık Beyan Formu yeterlidir)
-- **Başvuru Tarihleri:** 04.12.2026 (10:00) - 13.12.2026 (23:59)
-- **Başvuru Yeri / Şekli:** Kariyer Kapısı Kamu İşe Alım (isealimkariyerkapisi.cbiko.gov.tr)
-- **Yapay Zeka Uygunluk Değerlendirmesi:** Taşra teşkilatında istihdam edilmek üzere 4 yıllık Elektrik, Elektrik-Elektronik Mühendisliği lisans mezunları için Mühendis (Elektrik-Elektronik) kadrosu mevcuttur.
-- **Önemli Notlar:** Sözleşmeli pozisyon olup yazılı/sözlü sınav yapılmaksızın KPSS P3 puan sıralamasına göre doğrudan yerleştirme yapılacaktır.
-
-👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://ilan.memurlar.net/ilan/87158/doga-koruma-ve-milli-parklar-genel-mudurlugu-406-sozlesmeli-personel-alacak.html)**
-
----
-
-### 2. Selçuk Üniversitesi
+### 1. Selçuk Üniversitesi
 
 - **Pozisyon:** Sözleşmeli Bilişim Personeli
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
@@ -67,7 +48,7 @@
 
 ---
 
-### 3. Türkiye Bilimler Akademisi Başkanlığı
+### 2. Türkiye Bilimler Akademisi Başkanlığı
 
 - **Pozisyon:** TÜBA Uzmanı (Lisans Mezunları / Fen ve Mühendislik Bilimleri)
 - **Kaynak:** T.C. Resmî Gazete
@@ -85,7 +66,7 @@
 
 ---
 
-### 4. Nuh Naci Yazgan Üniversitesi
+### 3. Nuh Naci Yazgan Üniversitesi
 
 - **Pozisyon:** Öğretim Görevlisi (Elektrik)
 - **Kaynak:** T.C. Resmî Gazete
@@ -103,7 +84,7 @@
 
 ---
 
-### 5. Türk-Alman Üniversitesi Rektörlüğü
+### 4. Türk-Alman Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Sözleşmeli Bilişim Personeli (Kıdemli Ağ ve Güvenlik Uzmanı, Kıdemli Yazılım Geliştirme Uzmanı, Yazılım Geliştirme Uzmanı, Sistem Uzmanı)
 - **Kaynak:** T.C. Resmî Gazete
@@ -121,7 +102,7 @@
 
 ---
 
-### 6. Burdur Mehmet Akif Ersoy Üniversitesi Rektörlüğü
+### 5. Burdur Mehmet Akif Ersoy Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Öğretim Görevlisi (Ders Vermekle Görevli)
 - **Kaynak:** T.C. Resmî Gazete
@@ -139,7 +120,7 @@
 
 ---
 
-### 7. Haliç Üniversitesi
+### 6. Haliç Üniversitesi
 
 - **Pozisyon:** Öğretim Görevlisi / Dr. Öğretim Üyesi (Mühendislik alanları)
 - **Kaynak:** T.C. Resmî Gazete
@@ -157,7 +138,7 @@
 
 ---
 
-### 8. Yalova Üniversitesi Rektörlüğü
+### 7. Yalova Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Araştırma Görevlisi (Elektrik-Elektronik Mühendisliği)
 - **Kaynak:** T.C. Resmî Gazete
@@ -175,7 +156,7 @@
 
 ---
 
-### 9. Karayolları Genel Müdürlüğü
+### 8. Karayolları Genel Müdürlüğü
 
 - **Pozisyon:** Elektrik Elektronik Mühendisi (Lisans)
 - **Kaynak:** T.C. Resmî Gazete
@@ -193,7 +174,7 @@
 
 ---
 
-### 10. Dicle Kalkınma Ajansı
+### 9. Dicle Kalkınma Ajansı
 
 - **Pozisyon:** Uzman Personel (Mühendislik / EEM)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
@@ -211,7 +192,7 @@
 
 ---
 
-### 11. T.C. Cumhurbaşkanlığı Savunma Sanayii Başkanlığı
+### 10. T.C. Cumhurbaşkanlığı Savunma Sanayii Başkanlığı
 
 - **Pozisyon:** Proje Bazlı Sözleşmeli Personel (Uzman / Mühendis)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
@@ -229,7 +210,7 @@
 
 ---
 
-### 12. Bursa Teknik Üniversitesi
+### 11. Bursa Teknik Üniversitesi
 
 - **Pozisyon:** Araştırma Görevlisi ve Doktor Öğretim Üyesi
 - **Kaynak:** T.C. Resmî Gazete
@@ -247,7 +228,7 @@
 
 ---
 
-### 13. İnönü Üniversitesi Rektörlüğü
+### 12. İnönü Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Öğretim Görevlisi (Elektrik Programı)
 - **Kaynak:** T.C. Resmî Gazete
@@ -265,7 +246,7 @@
 
 ---
 
-### 14. Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğü
+### 13. Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Öğretim Görevlisi (Elektrik Pr.)
 - **Kaynak:** T.C. Resmî Gazete
@@ -283,7 +264,7 @@
 
 ---
 
-### 15. Sinop Üniversitesi
+### 14. Sinop Üniversitesi
 
 - **Pozisyon:** Öğretim Görevlisi (Hibrit ve Elektrikli Taşıtlar Teknolojisi)
 - **Kaynak:** T.C. Resmî Gazete
@@ -301,7 +282,7 @@
 
 ---
 
-### 16. Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı
+### 15. Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı
 
 - **Pozisyon:** Alan Uzmanı 4 (Mühendislik Branşları)
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
@@ -319,7 +300,7 @@
 
 ---
 
-### 17. Kırklareli Üniversitesi
+### 16. Kırklareli Üniversitesi
 
 - **Pozisyon:** Öğretim Görevlisi (Elektrik Enerjisi Üretim, İletim ve Dağıtımı)
 - **Kaynak:** T.C. Resmî Gazete
@@ -337,7 +318,7 @@
 
 ---
 
-### 18. Sermaye Piyasası Kurulu Başkanlığı
+### 17. Sermaye Piyasası Kurulu Başkanlığı
 
 - **Pozisyon:** Yurt Dışına Gönderilecek SPK Personeli (Mühendis / Uzman)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
