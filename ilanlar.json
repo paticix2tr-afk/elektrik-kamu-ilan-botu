@@ -10604,10 +10604,13 @@
         "onemliNotlar": "Adaylar, ilan edilen pozisyonlardan yalnızca biri için başvuruda bulunabilecektir."
       },
       "isSuitable": true,
-      "notifiedTelegram": false,
+      "notifiedTelegram": true,
       "shortId": "52a3d09bed",
       "createdAt": "2026-12-13T21:24:22.681Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "notifiedAt": "2026-12-13T21:29:30.029Z"
     }
   ],
   "reminders": [
@@ -10687,7 +10690,9 @@
     "rg_20261209_20261209_4_10_pdf",
     "85d02a1a7f",
     "iskur_f74b0b4bcc76",
-    "66d747d5e6"
+    "66d747d5e6",
+    "kk_54ca1398-d1f3-4153-b224-432afdb2fbfc",
+    "52a3d09bed"
   ],
   "notifiedJobs": [
     {
@@ -10945,6 +10950,14 @@
       "id": "iskur_f74b0b4bcc76",
       "shortId": "66d747d5e6",
       "sentAt": "2026-12-09T08:52:44.956Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "kk_54ca1398-d1f3-4153-b224-432afdb2fbfc",
+      "shortId": "52a3d09bed",
+      "sentAt": "2026-12-13T21:29:30.026Z",
       "recipients": [
         "5204394626"
       ]
