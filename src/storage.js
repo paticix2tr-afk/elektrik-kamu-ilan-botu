@@ -203,11 +203,50 @@ function sanitizeDatabase(db) {
 
   const todayStr = getTurkeyDateStr();
 
-  // 1. Filter out expired jobs
+  // 1. Filter out expired jobs, internal announcements, and validate kadroTuru
   for (const job of db.ilanlar) {
     if (isJobExpired(job, todayStr)) {
       job.isSuitable = false;
       job.isExpired = true;
+    }
+
+    if (job.isSuitable) {
+      const fullText = `${job.title || ''} ${job.description || ''} ${job.aiResult?.uygunlukNedeni || ''} ${job.aiResult?.pozisyonAdi || ''}`;
+      const normText = fullText.replace(/İ/g, 'i').replace(/I/g, 'ı').toLowerCase();
+
+      // Check internal-only announcements (SPK yurt dışı eğitim, görevde yükselme, unvan değişikliği vb.)
+      const isInternal = /(kurum\s*personeli|personeli\s*yurt\s*dışı|yurt\s*dışı\s*(?:eğitim|öğrenim|lisansüstü)|görevde\s*yükselme|unvan\s*değişikliği|kurum\s*içi|personeline\s*yönelik|kurum(?:umuz)?(?:un)?da\s*(?:en\s*az\s*)?\d+\s*yıl|hizmeti\s*bulunan\s*personel|kurum\s*çalışan)/i.test(normText);
+      if (isInternal) {
+        job.isSuitable = false;
+        job.isInternalOnly = true;
+        if (job.aiResult) {
+          job.aiResult.uygunMu = false;
+          job.aiResult.uygunlukNedeni = 'Yalnızca kurum içi personele / çalışanlara yönelik duyurudur. Genel başvuruya açık değildir.';
+        }
+        continue;
+      }
+
+      // Check TÜBA / specific graduate degrees miscategorized as TUM_LISANS_4001
+      const isGraduateOrSpecificFaculty = /(tüba|tuba|bilimler\s*akademisi|doktora|fen\s*ve\s*mühendislik)/i.test(normText);
+      if (job.kadroTuru === 'TUM_LISANS_4001' && isGraduateOrSpecificFaculty) {
+        job.kadroTuru = 'EEM';
+        if (job.aiResult) job.aiResult.kadroTuru = 'EEM';
+      }
+
+      // Ensure kadroTuru is defined
+      if (!job.kadroTuru || !['EEM', 'TUM_LISANS_4001', 'EEM_VE_4001'].includes(job.kadroTuru)) {
+        if (job.aiResult?.kadroTuru && ['EEM', 'TUM_LISANS_4001', 'EEM_VE_4001'].includes(job.aiResult.kadroTuru)) {
+          job.kadroTuru = job.aiResult.kadroTuru;
+        } else {
+          // Infer from text or default to EEM
+          if (/(4001|tüm lisans|herhangi bir lisans|zabıt|kâtip|katip|yurt yönetim|pomem)/i.test(normText)) {
+            job.kadroTuru = 'TUM_LISANS_4001';
+          } else {
+            job.kadroTuru = 'EEM';
+          }
+          if (job.aiResult) job.aiResult.kadroTuru = job.kadroTuru;
+        }
+      }
     }
   }
 
