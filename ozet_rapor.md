@@ -1,19 +1,13 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 14.12.2026 19:07:36  
+> **Son Güncelleme:** 14.12.2026 21:07:38  
 > **Taranan Toplam Aday İlan:** 2  
-> **Başvurulabilecek Uygun İlan:** 19  
+> **Başvurulabilecek Uygun İlan:** 13  
 
 ## 📋 Hızlı Bakış Tablosu
 
 | Kurum | Pozisyon | Kontenjan | KPSS Şartı | Son Başvuru | Bağlantı |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Selçuk Üniversitesi** | Sözleşmeli Bilişim Personeli | 2 | KPSSP3 puanının %70'i ve YDS puanının %30'u baz alınacaktır (KPSS belgesi olmayan veya ibraz etmeyenlerin KPSS puanı 70 olarak hesaplanacaktır). | 27/11/2026 - 14/12/2026 | [İlana Git](https://ilan.memurlar.net/ilan/87101/selcuk-universitesi-2-sozlesmeli-personel-alacak.html) |
-| **Türkiye Bilimler Akademisi Başkanlığı** | TÜBA Uzmanı (Lisans Mezunları / Fen ve Mühendislik Bilimleri) | 5 | KPSS şartı aranmamaktadır (Ön değerlendirme lisans ortalaması, YDS ve mesleki deneyime göre yapılmaktadır). | 4/12/2026 – 14/12/2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261201-4-10.pdf) |
-| **Nuh Naci Yazgan Üniversitesi** | Öğretim Görevlisi (Elektrik) | 1 | ALES en az 70 puan (Öğretim elemanı atama yönetmeliği) | 30.11.2026 - 14.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261130-4-4.pdf) |
-| **Türk-Alman Üniversitesi Rektörlüğü** | Sözleşmeli Bilişim Personeli (Kıdemli Ağ ve Güvenlik Uzmanı, Kıdemli Yazılım Geliştirme Uzmanı, Yazılım Geliştirme Uzmanı, Sistem Uzmanı) | 5 | 2026 KPSSP3 sınav sonuç puanının yüzde yetmişi (KPSS puanı olmayan veya belge ibraz etmeyen adayın puanı 70 sayılacaktır) | 30.11.2026 - 14.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261130-4-5.pdf) |
-| **Burdur Mehmet Akif Ersoy Üniversitesi Rektörlüğü** | Öğretim Görevlisi (Ders Vermekle Görevli) | 1 | ALES en az 70 puan (Öğretim elemanı alımlarında merkezi sınav puanı olarak ALES şartı aranmaktadır) | 30.11.2026 - 14.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261130-4-7.pdf) |
-| **CUMHURBAŞKANLIĞI SİBER GÜVENLİK BAŞKANLIĞI** | Elektrik-Elektronik Mühendisi (Lisans) | 1 Kişi | 2026 KPSS Lisans KPSSP3 Puanı | Resmî ilan takvimi geçerlidir | [İlana Git](https://www.ilan.gov.tr/ilan/2324575/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-siber-guvenlik-baskanligi-sozlesmeli-personel-alim-ilani) |
 | **Haliç Üniversitesi** | Öğretim Görevlisi / Dr. Öğretim Üyesi (Mühendislik alanları) | Birden fazla (İlgili mühendislik alanlarına özel kadrolar) | Akademik kadro olduğu için merkezi KPSS aranmamaktadır (Öğretim Elemanı alımlarında ALES ve YDS şartı aranır) | 30.11.2026 - 15.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261130-4-8.pdf) |
 | **Yalova Üniversitesi Rektörlüğü** | Araştırma Görevlisi (Elektrik-Elektronik Mühendisliği) | 1 Kişi (Mühendislik Fakültesi) | ALES en az 70 puan (KPSS aranmaz) | 02.12.2026 - 16.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-19.pdf) |
 | **Karayolları Genel Müdürlüğü** | Elektrik Elektronik Mühendisi (Lisans) | 2 Kişi (Genel Müdürlük - Ankara) | 2026 KPSS (B) grubu KPSSP3 en az 70 puan | 03.12.2026 - 17.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-8.pdf) |
@@ -32,115 +26,7 @@
 
 ## 🔍 Detaylı İlan ve Başvuru Şartları Analizi
 
-### 1. Selçuk Üniversitesi
-
-- **Pozisyon:** Sözleşmeli Bilişim Personeli
-- **Kaynak:** Memurlar.Net (ilan.memurlar.net)
-- **Kontenjan:** 2
-- **KPSS Şartı:** KPSSP3 puanının %70'i ve YDS puanının %30'u baz alınacaktır (KPSS belgesi olmayan veya ibraz etmeyenlerin KPSS puanı 70 olarak hesaplanacaktır).
-- **Yaş Sınırı:** Belirtilmemiş
-- **Yabancı Dil:** İngilizce dilinde YDS veya eşdeğer sınav sonuç belgesine sahip olmak (Belge ibraz etmeyenlerin yabancı dil puanı 0 değerlendirilecektir).
-- **Özel Şartlar / Tecrübe:** Lisans mezuniyetinden sonra bilişim alanında, frontend, backend, mobil uygulama geliştirme, yapay zeka veya Yazılım Mühendisliği alanlarında en az 5 yıl mesleki tecrübe, güncel programlama dillerinden en az ikisini bildiğini belgelendirmek.
-- **Başvuru Tarihleri:** 27/11/2026 - 14/12/2026
-- **Başvuru Yeri / Şekli:** e-Devlet üzerinden Selçuk Üniversitesi Kariyer Kapısı (https://kariyerkapisi.gov.tr/isealim)
-- **Yapay Zeka Uygunluk Değerlendirmesi:** İlan edilen Sözleşmeli Bilişim Personeli pozisyonları için ilgili mevzuat gereği (Büyük Ölçekli Bilgi İşlem Birimlerinde Sözleşmeli Bilişim Personeli İstihdamına İlişkin Esaslar) mühendislik fakültelerinin (yazılım, bilgisayar, elektrik, elektronik, elektrik-elektronik vb.) lisans bölümlerinden mezuniyet şartı arandığından ve EEM mezunları bu kapsama girdiğinden uygundur.
-- **Önemli Notlar:** Başvurular sadece Kariyer Kapısı üzerinden elektronik ortamda alınacaktır. Genel ve özel şartları taşıyan adaylar sözlü/uygulamalı sınava tabi tutulacaktır.
-
-👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://ilan.memurlar.net/ilan/87101/selcuk-universitesi-2-sozlesmeli-personel-alacak.html)**
-
----
-
-### 2. Türkiye Bilimler Akademisi Başkanlığı
-
-- **Pozisyon:** TÜBA Uzmanı (Lisans Mezunları / Fen ve Mühendislik Bilimleri)
-- **Kaynak:** T.C. Resmî Gazete
-- **Kontenjan:** 5
-- **KPSS Şartı:** KPSS şartı aranmamaktadır (Ön değerlendirme lisans ortalaması, YDS ve mesleki deneyime göre yapılmaktadır).
-- **Yaş Sınırı:** Başvuru tarihi itibarıyla 40 yaşını doldurmamış olmak.
-- **Yabancı Dil:** İngilizce dilinden YDS'den en az (C) seviyesinde puan veya ÖSYM tarafından kabul edilen denkliği bulunan belge (Son 5 yıl içinde alınmış olmalı)
-- **Özel Şartlar / Tecrübe:** Sosyal ve beşerî bilimler, fen ve mühendislik bilimleri, sağlık ve yaşam bilimleri alanlarının herhangi birinde doktora derecesine sahip olmak veya tezli yüksek lisans derecesine sahip olup alanında en az 5 yıl tecrübe sahibi olmak.
-- **Başvuru Tarihleri:** 4/12/2026 – 14/12/2026
-- **Başvuru Yeri / Şekli:** e-Devlet Kapısı üzerinden Kariyer Kapısı Kamu İşe Alım Platformu (https://kariyerkapisi.gov.tr/isealim)
-- **Yapay Zeka Uygunluk Değerlendirmesi:** TU3A başvuru kodlu TÜBA Uzmanı pozisyonunda 'fen ve mühendislik bilimleri' alanları dahil olmak üzere yüksek lisans veya doktora derecesine sahip olma şartı arandığından ve genel lisans mezuniyet dallarını kapsadığından Elektrik-Elektronik Mühendisliği mezunları da başvuru yapabilmektedir.
-- **Önemli Notlar:** Adaylar yalnızca tek bir başvuru kodu için başvurabilir. YÖKDİL puanı kabul edilmemektedir. Ön değerlendirme lisans ortalaması (25 puan), yabancı dil (30 puan) ve mesleki deneyim (45 puan) üzerinden yapılır.
-
-👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261201-4-10.pdf)**
-
----
-
-### 3. Nuh Naci Yazgan Üniversitesi
-
-- **Pozisyon:** Öğretim Görevlisi (Elektrik)
-- **Kaynak:** T.C. Resmî Gazete
-- **Kontenjan:** 1
-- **KPSS Şartı:** ALES en az 70 puan (Öğretim elemanı atama yönetmeliği)
-- **Yaş Sınırı:** Belirtilmemiş
-- **Yabancı Dil:** Aranmıyor
-- **Özel Şartlar / Tecrübe:** Elektrik Elektronik Mühendisliği veya Elektrik Mühendisliği Anabilim Dalında tezli yüksek lisans derecesine sahip olmak.
-- **Başvuru Tarihleri:** 30.11.2026 - 14.12.2026
-- **Başvuru Yeri / Şekli:** Nuh Naci Yazgan Üniversitesi Rektörlüğü, Rektörlük Evrak Kayıt Birimi, KAYSERİ
-- **Yapay Zeka Uygunluk Değerlendirmesi:** Üniversitenin Meslek Yüksekokulu Elektrik Programına Elektrik-Elektronik Mühendisliği veya Elektrik Mühendisliği lisans mezunu Öğretim Görevlisi alınacaktır.
-- **Önemli Notlar:** Başvurular şahsen veya posta yoluyla yapılacaktır, internet üzerinden başvurular kabul edilmez.
-
-👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261130-4-4.pdf)**
-
----
-
-### 4. Türk-Alman Üniversitesi Rektörlüğü
-
-- **Pozisyon:** Sözleşmeli Bilişim Personeli (Kıdemli Ağ ve Güvenlik Uzmanı, Kıdemli Yazılım Geliştirme Uzmanı, Yazılım Geliştirme Uzmanı, Sistem Uzmanı)
-- **Kaynak:** T.C. Resmî Gazete
-- **Kontenjan:** 5
-- **KPSS Şartı:** 2026 KPSSP3 sınav sonuç puanının yüzde yetmişi (KPSS puanı olmayan veya belge ibraz etmeyen adayın puanı 70 sayılacaktır)
-- **Yaş Sınırı:** Belirtilmemiş
-- **Yabancı Dil:** İngilizce dilinde YDS veya eşdeğerliği YÖK tarafından kabul edilen sınav puanı (Belge ibraz etmeyenlerin puanı 0 sayılacaktır)
-- **Özel Şartlar / Tecrübe:** Pozisyonuna göre en az 3 ila 5 yıl mesleki tecrübe, güncel programlama dillerinden en az ikisini bildiğini belgelemek ve pozisyon özel şartlarında istenen nitelikler/sertifikalar
-- **Başvuru Tarihleri:** 30.11.2026 - 14.12.2026
-- **Başvuru Yeri / Şekli:** https://kariyerkapisi.gov.tr/isealim
-- **Yapay Zeka Uygunluk Değerlendirmesi:** İlan metninde yer alan 'Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği bölümlerinden... mezun olmak' şartı gereğince Elektrik-Elektronik Mühendisliği mezunları bilişim personeli kadrolarına başvurabilmektedir.
-- **Önemli Notlar:** Başvurular Kariyer Kapısı üzerinden elektronik ortamda alınacaktır. Sınav yazılı ve sözlü olmak üzere iki aşamalı olarak gerçekleştirilecektir.
-
-👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261130-4-5.pdf)**
-
----
-
-### 5. Burdur Mehmet Akif Ersoy Üniversitesi Rektörlüğü
-
-- **Pozisyon:** Öğretim Görevlisi (Ders Vermekle Görevli)
-- **Kaynak:** T.C. Resmî Gazete
-- **Kontenjan:** 1
-- **KPSS Şartı:** ALES en az 70 puan (Öğretim elemanı alımlarında merkezi sınav puanı olarak ALES şartı aranmaktadır)
-- **Yaş Sınırı:** Araştırma görevlisi kadroları için 35 yaş sınırı bulunur, öğretim görevlisi kadrolarında genel yaş şartı aranmamaktadır
-- **Yabancı Dil:** Aranmıyor (Meslek yüksekokulu öğretim görevlisi kadrolarında yabancı dil şartı aranmamaktadır)
-- **Özel Şartlar / Tecrübe:** İlgili alanlarda tezli yüksek lisans yapmış olmak ve ilanda belirtilen alt alanlarda lisans sonrası en az 1 yıl deneyime sahip olmak
-- **Başvuru Tarihleri:** 30.11.2026 - 14.12.2026
-- **Başvuru Yeri / Şekli:** İlana çıkılan kadronun bulunduğu birimlere şahsen veya posta yoluyla yapılacaktır.
-- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanın 3, 5 ve 10 numaralı öğretim görevlisi kadrolarında Elektrik-Elektronik Mühendisliği (veya Elektronik Mühendisliği) lisans mezunu olma şartı yer almaktadır.
-- **Önemli Notlar:** Adaylar sadece bir kadro için başvuruda bulunabilirler. Başvurular şahsen veya posta ile yapılacaktır.
-
-👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261130-4-7.pdf)**
-
----
-
-### 6. CUMHURBAŞKANLIĞI SİBER GÜVENLİK BAŞKANLIĞI
-
-- **Pozisyon:** Elektrik-Elektronik Mühendisi (Lisans)
-- **Kaynak:** İlan.gov.tr Kamu
-- **Kontenjan:** 1 Kişi
-- **KPSS Şartı:** 2026 KPSS Lisans KPSSP3 Puanı
-- **Yaş Sınırı:** Genel memuriyet yaş şartı
-- **Yabancı Dil:** Yabancı dil şartı aranmamaktadır
-- **Özel Şartlar / Tecrübe:** Özel tecrübe şartı aranmamaktadır
-- **Başvuru Tarihleri:** Resmî ilan takvimi geçerlidir
-- **Başvuru Yeri / Şekli:** Kariyer Kapısı / İlgili Kurum Resmî Başvuru Kanalı
-- **Yapay Zeka Uygunluk Değerlendirmesi:** Elektrik / Elektronik / Elektrik-Elektronik Mühendisliği 4 yıllık lisans kadrosu (4611/4619/4629) tespit edildi.
-- **Önemli Notlar:** Resmi ilan kılavuzunu inceleyiniz.
-
-👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.ilan.gov.tr/ilan/2324575/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-siber-guvenlik-baskanligi-sozlesmeli-personel-alim-ilani)**
-
----
-
-### 7. Haliç Üniversitesi
+### 1. Haliç Üniversitesi
 
 - **Pozisyon:** Öğretim Görevlisi / Dr. Öğretim Üyesi (Mühendislik alanları)
 - **Kaynak:** T.C. Resmî Gazete
@@ -158,7 +44,7 @@
 
 ---
 
-### 8. Yalova Üniversitesi Rektörlüğü
+### 2. Yalova Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Araştırma Görevlisi (Elektrik-Elektronik Mühendisliği)
 - **Kaynak:** T.C. Resmî Gazete
@@ -176,7 +62,7 @@
 
 ---
 
-### 9. Karayolları Genel Müdürlüğü
+### 3. Karayolları Genel Müdürlüğü
 
 - **Pozisyon:** Elektrik Elektronik Mühendisi (Lisans)
 - **Kaynak:** T.C. Resmî Gazete
@@ -194,7 +80,7 @@
 
 ---
 
-### 10. Dicle Kalkınma Ajansı
+### 4. Dicle Kalkınma Ajansı
 
 - **Pozisyon:** Uzman Personel (Mühendislik / EEM)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
@@ -212,7 +98,7 @@
 
 ---
 
-### 11. T.C. Cumhurbaşkanlığı Savunma Sanayii Başkanlığı
+### 5. T.C. Cumhurbaşkanlığı Savunma Sanayii Başkanlığı
 
 - **Pozisyon:** Proje Bazlı Sözleşmeli Personel (Uzman / Mühendis)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
@@ -230,7 +116,7 @@
 
 ---
 
-### 12. Bursa Teknik Üniversitesi
+### 6. Bursa Teknik Üniversitesi
 
 - **Pozisyon:** Araştırma Görevlisi ve Doktor Öğretim Üyesi
 - **Kaynak:** T.C. Resmî Gazete
@@ -248,7 +134,7 @@
 
 ---
 
-### 13. İnönü Üniversitesi Rektörlüğü
+### 7. İnönü Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Öğretim Görevlisi (Elektrik Programı)
 - **Kaynak:** T.C. Resmî Gazete
@@ -266,7 +152,7 @@
 
 ---
 
-### 14. Kocaeli Sağlık ve Teknoloji Üniversitesi
+### 8. Kocaeli Sağlık ve Teknoloji Üniversitesi
 
 - **Pozisyon:** Öğretim Görevlisi (Elektrik Pr.)
 - **Kaynak:** T.C. Resmî Gazete
@@ -284,7 +170,7 @@
 
 ---
 
-### 15. Sinop Üniversitesi
+### 9. Sinop Üniversitesi
 
 - **Pozisyon:** Öğretim Görevlisi (Ders Verecek)
 - **Kaynak:** T.C. Resmî Gazete
@@ -302,7 +188,7 @@
 
 ---
 
-### 16. SİBER GÜVENLİK BAŞKANLIĞI
+### 10. SİBER GÜVENLİK BAŞKANLIĞI
 
 - **Pozisyon:** Mühendis (Elektrik)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
@@ -320,7 +206,7 @@
 
 ---
 
-### 17. Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı (TİKA)
+### 11. Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı (TİKA)
 
 - **Pozisyon:** Alan Uzmanı 4 (Mühendislik kadroları)
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
@@ -338,7 +224,7 @@
 
 ---
 
-### 18. Kırklareli Üniversitesi
+### 12. Kırklareli Üniversitesi
 
 - **Pozisyon:** Öğretim Görevlisi (Ders Verecek)
 - **Kaynak:** T.C. Resmî Gazete
@@ -356,7 +242,7 @@
 
 ---
 
-### 19. İPEKYOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ
+### 13. İPEKYOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ
 
 - **Pozisyon:** Uzman Personel (Mühendislik Bölümleri)
 - **Kaynak:** İlan.gov.tr Kamu
