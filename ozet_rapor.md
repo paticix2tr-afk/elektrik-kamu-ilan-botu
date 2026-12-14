@@ -1,8 +1,8 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 14.12.2026 05:05:55  
-> **Taranan Toplam Aday İlan:** 0  
-> **Başvurulabilecek Uygun İlan:** 19  
+> **Son Güncelleme:** 14.12.2026 07:07:25  
+> **Taranan Toplam Aday İlan:** 3  
+> **Başvurulabilecek Uygun İlan:** 21  
 
 ## 📋 Hızlı Bakış Tablosu
 
@@ -13,6 +13,7 @@
 | **Nuh Naci Yazgan Üniversitesi** | Öğretim Görevlisi (Elektrik) | 1 | ALES en az 70 puan (Öğretim elemanı atama yönetmeliği) | 30.11.2026 - 14.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261130-4-4.pdf) |
 | **Türk-Alman Üniversitesi Rektörlüğü** | Sözleşmeli Bilişim Personeli (Kıdemli Ağ ve Güvenlik Uzmanı, Kıdemli Yazılım Geliştirme Uzmanı, Yazılım Geliştirme Uzmanı, Sistem Uzmanı) | 5 | 2026 KPSSP3 sınav sonuç puanının yüzde yetmişi (KPSS puanı olmayan veya belge ibraz etmeyen adayın puanı 70 sayılacaktır) | 30.11.2026 - 14.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261130-4-5.pdf) |
 | **Burdur Mehmet Akif Ersoy Üniversitesi Rektörlüğü** | Öğretim Görevlisi (Ders Vermekle Görevli) | 1 | ALES en az 70 puan (Öğretim elemanı alımlarında merkezi sınav puanı olarak ALES şartı aranmaktadır) | 30.11.2026 - 14.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261130-4-7.pdf) |
+| **CUMHURBAŞKANLIĞI SİBER GÜVENLİK BAŞKANLIĞI** | Mühendis (Elektrik) | 1 | 2026 yılı KPSS P3 puan türünden en az 70 puan | 14.12.2026 | [İlana Git](https://www.ilan.gov.tr/ilan/2324575/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-siber-guvenlik-baskanligi-sozlesmeli-personel-alim-ilani) |
 | **Haliç Üniversitesi** | Öğretim Görevlisi / Dr. Öğretim Üyesi (Mühendislik alanları) | Birden fazla (İlgili mühendislik alanlarına özel kadrolar) | Akademik kadro olduğu için merkezi KPSS aranmamaktadır (Öğretim Elemanı alımlarında ALES ve YDS şartı aranır) | 30.11.2026 - 15.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261130-4-8.pdf) |
 | **Yalova Üniversitesi Rektörlüğü** | Araştırma Görevlisi (Elektrik-Elektronik Mühendisliği) | 1 Kişi (Mühendislik Fakültesi) | ALES en az 70 puan (KPSS aranmaz) | 02.12.2026 - 16.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-19.pdf) |
 | **Karayolları Genel Müdürlüğü** | Elektrik Elektronik Mühendisi (Lisans) | 2 Kişi (Genel Müdürlük - Ankara) | 2026 KPSS (B) grubu KPSSP3 en az 70 puan | 03.12.2026 - 17.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-8.pdf) |
@@ -26,6 +27,7 @@
 | **Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı** | Alan Uzmanı 4 (Mühendis) | 4 | KPSS puanı aranmamaktadır. | Son başvuru tarihi 25 Aralık 2026 | [İlana Git](https://ilan.memurlar.net/ilan/87211/turk-isbirligi-ve-koordinasyon-ajansi-20-sozlesmeli-personel-alacak.html) |
 | **Kırklareli Üniversitesi** | Öğretim Görevlisi (Ders Verecek) | 1 | ALES en az 70 puan (SAY) | 12.12.2026 – 26.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4-8.pdf) |
 | **Gazi Üniversitesi** | Sözleşmeli Personel (Pozisyon Detayları İlan Metninde Yer Almıyor) | 20 | 2026 KPSS (B) Grubu puanı | 14.12.2026 - 29.12.2026 (Saat 13:00) | [İlana Git](https://ilan.memurlar.net/ilan/87227/gazi-universitesi-20-sozlesmeli-personel-alacak.html) |
+| **İPEKYOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ** | Uzman Personel (Mühendislik Bölümleri) | 1 | P1, P2, P3 puan türünden en az 80 puan | 06.01.2027 - 20.01.2027 | [İlana Git](https://www.ilan.gov.tr/ilan/2324522/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ipekyolu-kalkinma-ajansi-personel-alim-ilani) |
 | **Sermaye Piyasası Kurulu Başkanlığı** | Yurt Dışına Gönderilecek SPK Personeli (Mühendis / Uzman) | 9 Kişi (Yüksek Lisans ve Staj) | SPK bünyesindeki mevcut personeli kapsamaktadır | 01.12.2026 - 14.05.2027 (Saat 23:59) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=9d784f37-317c-4daf-82c0-bbc483288d9f) |
 
 ---
@@ -122,7 +124,25 @@
 
 ---
 
-### 6. Haliç Üniversitesi
+### 6. CUMHURBAŞKANLIĞI SİBER GÜVENLİK BAŞKANLIĞI
+
+- **Pozisyon:** Mühendis (Elektrik)
+- **Kaynak:** İlan.gov.tr Kamu
+- **Kontenjan:** 1
+- **KPSS Şartı:** 2026 yılı KPSS P3 puan türünden en az 70 puan
+- **Yaş Sınırı:** Son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmak
+- **Yabancı Dil:** Aranmıyor
+- **Özel Şartlar / Tecrübe:** İlgili lisans programından mezun olmak
+- **Başvuru Tarihleri:** 14.12.2026
+- **Başvuru Yeri / Şekli:** https://www.ilan.gov.tr/ilan/2324575/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-siber-guvenlik-baskanligi-sozlesmeli-personel-alim-ilani
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanda Elektrik Mühendisliği lisans mezunlarının başvurabileceği 'Mühendis (Elektrik)' kadrosu bulunmaktadır.
+- **Önemli Notlar:** Adaylar ilan edilen pozisyonlardan yalnızca biri için başvuruda bulunabilecektir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.ilan.gov.tr/ilan/2324575/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-siber-guvenlik-baskanligi-sozlesmeli-personel-alim-ilani)**
+
+---
+
+### 7. Haliç Üniversitesi
 
 - **Pozisyon:** Öğretim Görevlisi / Dr. Öğretim Üyesi (Mühendislik alanları)
 - **Kaynak:** T.C. Resmî Gazete
@@ -140,7 +160,7 @@
 
 ---
 
-### 7. Yalova Üniversitesi Rektörlüğü
+### 8. Yalova Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Araştırma Görevlisi (Elektrik-Elektronik Mühendisliği)
 - **Kaynak:** T.C. Resmî Gazete
@@ -158,7 +178,7 @@
 
 ---
 
-### 8. Karayolları Genel Müdürlüğü
+### 9. Karayolları Genel Müdürlüğü
 
 - **Pozisyon:** Elektrik Elektronik Mühendisi (Lisans)
 - **Kaynak:** T.C. Resmî Gazete
@@ -176,7 +196,7 @@
 
 ---
 
-### 9. Dicle Kalkınma Ajansı
+### 10. Dicle Kalkınma Ajansı
 
 - **Pozisyon:** Uzman Personel (Mühendislik / EEM)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
@@ -194,7 +214,7 @@
 
 ---
 
-### 10. T.C. Cumhurbaşkanlığı Savunma Sanayii Başkanlığı
+### 11. T.C. Cumhurbaşkanlığı Savunma Sanayii Başkanlığı
 
 - **Pozisyon:** Proje Bazlı Sözleşmeli Personel (Uzman / Mühendis)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
@@ -212,7 +232,7 @@
 
 ---
 
-### 11. Bursa Teknik Üniversitesi
+### 12. Bursa Teknik Üniversitesi
 
 - **Pozisyon:** Araştırma Görevlisi ve Doktor Öğretim Üyesi
 - **Kaynak:** T.C. Resmî Gazete
@@ -230,7 +250,7 @@
 
 ---
 
-### 12. İnönü Üniversitesi Rektörlüğü
+### 13. İnönü Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Öğretim Görevlisi (Elektrik Programı)
 - **Kaynak:** T.C. Resmî Gazete
@@ -248,7 +268,7 @@
 
 ---
 
-### 13. Kocaeli Sağlık ve Teknoloji Üniversitesi
+### 14. Kocaeli Sağlık ve Teknoloji Üniversitesi
 
 - **Pozisyon:** Öğretim Görevlisi (Elektrik Pr.)
 - **Kaynak:** T.C. Resmî Gazete
@@ -266,7 +286,7 @@
 
 ---
 
-### 14. Sinop Üniversitesi
+### 15. Sinop Üniversitesi
 
 - **Pozisyon:** Öğretim Görevlisi (MYO Elektrikli Taşıtlar / Oyun Geliştirme)
 - **Kaynak:** T.C. Resmî Gazete
@@ -284,7 +304,7 @@
 
 ---
 
-### 15. SİBER GÜVENLİK BAŞKANLIĞI
+### 16. SİBER GÜVENLİK BAŞKANLIĞI
 
 - **Pozisyon:** Mühendis (Elektrik)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
@@ -302,7 +322,7 @@
 
 ---
 
-### 16. Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı
+### 17. Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı
 
 - **Pozisyon:** Alan Uzmanı 4 (Mühendis)
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
@@ -320,7 +340,7 @@
 
 ---
 
-### 17. Kırklareli Üniversitesi
+### 18. Kırklareli Üniversitesi
 
 - **Pozisyon:** Öğretim Görevlisi (Ders Verecek)
 - **Kaynak:** T.C. Resmî Gazete
@@ -338,7 +358,7 @@
 
 ---
 
-### 18. Gazi Üniversitesi
+### 19. Gazi Üniversitesi
 
 - **Pozisyon:** Sözleşmeli Personel (Pozisyon Detayları İlan Metninde Yer Almıyor)
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
@@ -356,7 +376,25 @@
 
 ---
 
-### 19. Sermaye Piyasası Kurulu Başkanlığı
+### 20. İPEKYOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ
+
+- **Pozisyon:** Uzman Personel (Mühendislik Bölümleri)
+- **Kaynak:** İlan.gov.tr Kamu
+- **Kontenjan:** 1
+- **KPSS Şartı:** P1, P2, P3 puan türünden en az 80 puan
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** İngilizce dilinden YDS/E-YDS'den en az (C) düzeyi veya denkliği kabul edilen uluslararası sınav puanı
+- **Özel Şartlar / Tecrübe:** Dinamik, analitik düşünebilen, seyahat engeli olmayan
+- **Başvuru Tarihleri:** 06.01.2027 - 20.01.2027
+- **Başvuru Yeri / Şekli:** e-Devlet Kapısı İpekyolu Kalkınma Ajansı – Kamu İşe Alım hizmeti veya Kariyer Kapısı Platformu (https://kariyerkapisi.gov.tr)
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanda en az dört yıllık lisans eğitimi veren Mühendislik Bölümleri mezunları için Uzman Personel alımı yapılacağı belirtilmiş olup, Elektrik-Elektronik Mühendisliği mezunları bu mühendislik kapsamına dahildir.
+- **Önemli Notlar:** Sözlü yarışma sınavı yapılacaktır.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.ilan.gov.tr/ilan/2324522/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ipekyolu-kalkinma-ajansi-personel-alim-ilani)**
+
+---
+
+### 21. Sermaye Piyasası Kurulu Başkanlığı
 
 - **Pozisyon:** Yurt Dışına Gönderilecek SPK Personeli (Mühendis / Uzman)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
