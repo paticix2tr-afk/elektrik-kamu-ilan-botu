@@ -105,6 +105,7 @@ ${(ilanContent || '').slice(0, 50000)}
 
 KESİN UYGUNLUK VE ELEME KURALLARI:
 1. KESİNLİKLE UYGUN DEĞİL (uygunMu: false):
+   - KURUM İÇİ DUYURULAR / MEVCUT PERSONEL EĞİTİM / GÖREVDE YÜKSELME: Yalnızca kurumun kendi mevcut personeline yönelik görevde yükselme, unvan değişikliği, kurum içi naklen atama veya kurum personeli yurt dışı eğitim/yüksek lisans duyuruları (örn. Sermaye Piyasası Kurulu Personeli Yurt Dışı Eğitim İlanı) dışarıdan genel başvuruya kapalıdır ve KESİNLİKLE UYGUN DEĞİLDİR (uygunMu: false).
    - YALNIZCA ÖNLİSANS VE LİSE ALIMI: İlan YALNIZCA önlisans (2 yıllık MYO, KPSSP93, 3001 vb.) veya ortaöğretim (lise, KPSSP94, 2001 vb.) düzeyinde ise ve hiçbir Lisans EEM/4001 kadrosu içermiyorsa KESİNLİKLE UYGUN DEĞİLDİR (Örneğin Zeytinburnu Belediyesi önlisans zabıta alımı gibi).
    - DİĞER BÖLÜMLERİN LİSTELENDİĞİ İLANLAR (KESİN ELEME): İlanda İnşaat Mühendisliği, Makine Mühendisliği, Çevre Mühendisliği, Ziraat Mühendisliği, Kamu Yönetimi, İşletme, İktisat, Hukuk vb. spesifik bölümler aranıyor; fakat Elektrik-Elektronik, Mühendislik Fakültesi veya 4001 genel lisans şartı bulunmuyorsa KESİNLİKLE UYGUN DEĞİLDİR (Örneğin Gaziosmanpaşa Belediyesi zabıta alımı gibi).
    - İÇERİK GÜVENCESİ VE EKSİK METİN KORUMASI: İlan metninde kadro ve bölüm şartları teknik bir sebeple tam yer almıyorsa, ancak ilanda Elektrik, Elektronik, Bilişim, Mühendislik veya Genel Lisans (4001) kadrosu geçiyorsa veya genel personel alımı olup detaylar harici duyuruda ise PEŞİNEN UYGUN DEĞİL DEME! Bu durumda "icerikYetersiz": true olarak işaretle. Sadece ve sadece bütün şartlar okunup adayın başvuramayacağı kesinleştiğinde uygunMu: false ver.
@@ -112,8 +113,9 @@ KESİN UYGUNLUK VE ELEME KURALLARI:
    - Bedeni işçilik ve hizmetli kadroları (temizlik, güvenlik, şoför, aşçı vb.) KESİNLİKLE UYGUN DEĞİLDİR.
 2. UYGUN (uygunMu: true):
    - İlanda Lisans düzeyinde Elektrik / Elektronik / Elektrik-Elektronik / Elektronik ve Haberleşme Mühendisliği veya Mühendislik / Mühendislik-Mimarlık Fakültesi mezuniyeti aranıyorsa -> true (kadroTuru: "EEM").
-   - İlanda metin üzerinden açıkça teyit edilmiş "4001" nitelik kodu veya "Herhangi bir lisans programından mezun olmak" şartı varsa -> true (kadroTuru: "TUM_LISANS_4001").
+   - İlanda metin üzerinden açıkça teyit edilmiş "4001" nitelik kodu veya herhangi bir bölüm şartı aranmaksızın "Herhangi bir 4 yıllık lisans programından mezun olmak" şartı varsa -> true (kadroTuru: "TUM_LISANS_4001"). DİKKAT: Doktora, tezli yüksek lisans veya "fen ve mühendislik bilimlerinde doktora" gibi lisansüstü akademik ihtisas şartı koşan ilanlar 4001 DEĞİLDİR, EEM / Mühendislik veya akademik kadro olarak değerlendirilmelidir.
    - İlanda hem EEM kadrosu hem de teyitli 4001 kadrosu birlikte varsa -> true (kadroTuru: "EEM_VE_4001").
+   - "kadroTuru" alanı ASLA boş veya tanımsız (undefined) olamaz! Sadece "EEM", "TUM_LISANS_4001" veya "EEM_VE_4001" değerlerinden birini alabilir.
 3. KURUM ADI:
    - İlanı yayımlayan kurumun RESMİ ve TEMİZ adını yaz (Örn: "Adalet Bakanlığı", "İçişleri Bakanlığı", "Karayolları Genel Müdürlüğü", "Necmettin Erbakan Üniversitesi").
    - Başındaki saat (örn. 00:15), sonundaki tarihler (örn. (03.12.2026)) veya personel sayısı ("406 Sözleşmeli Personel Alacak") gibi fazlalıkları KESİNLİKLE EKLEME!
@@ -249,8 +251,29 @@ async function analyzeWithOllama(prompt) {
  * Kural Tabanlı Akıllı Ön Eleme ve Analiz (EEM Lisans ve Tüm Lisans 4001 hedefler)
  */
 function analyzeWithHeuristics(ilanTitle, ilanContent, explicitKurum = '') {
-  const fullText = (ilanTitle + '\n' + ilanContent).toLowerCase();
+  const fullText = (ilanTitle + '\n' + ilanContent).replace(/İ/g, 'i').replace(/I/g, 'ı').toLowerCase();
   const kurum = extractCleanKurum(ilanTitle, explicitKurum);
+
+  // 0. Kurum İçi / Mevcut Personel Duyurusu Elemesi
+  const isInternalOnly = /(kurum\s*personeli|personeli\s*yurt\s*dışı|yurt\s*dışı\s*(?:eğitim|öğrenim|lisansüstü)|görevde\s*yükselme|unvan\s*değişikliği|kurum\s*içi|personeline\s*yönelik|kurum(?:umuz)?(?:un)?da\s*(?:en\s*az\s*)?\d+\s*yıl|hizmeti\s*bulunan\s*personel|kurum\s*çalışan)/i.test(fullText);
+  if (isInternalOnly) {
+    return {
+      uygunMu: false,
+      icerikYetersiz: false,
+      kadroTuru: 'EEM',
+      uygunlukNedeni: 'Yalnızca kurumun mevcut personeline yönelik kurum içi duyuru / görevde yükselme / yurt dışı eğitim ilanıdır (genel başvuruya açık değildir).',
+      kurumAdi: kurum,
+      pozisyonAdi: 'Kurum İçi Duyuru',
+      kontenjan: '1 Kişi',
+      kpssSarti: 'Kurum İçi Şartlar',
+      yasSiniri: 'Mevzuata uygun',
+      yabanciDil: 'Aranmıyor',
+      tecrubeVeSertifika: 'Mevcut Kurum Personeli Olmak',
+      basvuruTarihleri: 'Resmî duyuru takvimi',
+      basvuruYeri: 'Kurum İçi Başvuru',
+      onemliNotlar: 'Dışarıdan genel memuriyet başvurusuna kapalıdır.'
+    };
+  }
 
   // 1. Lisans EEM ve Mühendislik Fakültesi İfadeleri
   const hasLisansEem = /(elektrik[-\s]?elektronik mühendis|elektrik mühendis|elektronik mühendis|elektronik ve haberleşme mühendis|4611|4619|4629|4639)/i.test(fullText);
@@ -509,19 +532,26 @@ async function evaluateJob(ilanTitle, ilanContent, source, explicitKurum = '') {
 
   // 8. Çok Katmanlı Güvenlik ve Kesin Eleme Filtreleri (Önlisans, Yanıltıcı Zabıta/4001 ve Alakasız Branşlar)
   if (result.uygunMu) {
-    const combinedLower = `${ilanTitle || ''}\n${ilanContent || ''}\n${result.pozisyonAdi || ''}\n${result.uygunlukNedeni || ''}`.toLowerCase();
+    const combinedLower = `${ilanTitle || ''}\n${ilanContent || ''}\n${result.pozisyonAdi || ''}\n${result.uygunlukNedeni || ''}`.replace(/İ/g, 'i').replace(/I/g, 'ı').toLowerCase();
     
-    // A. Yalnızca Önlisans / Lise kontrolü:
+    // A. Kurum İçi / Görevde Yükselme / Mevcut Personel Eğitimi Elemesi:
+    const isInternalOnly = /(kurum\s*personeli|personeli\s*yurt\s*dışı|yurt\s*dışı\s*(?:eğitim|öğrenim|lisansüstü)|görevde\s*yükselme|unvan\s*değişikliği|kurum\s*içi|personeline\s*yönelik|kurum(?:umuz)?(?:un)?da\s*(?:en\s*az\s*)?\d+\s*yıl|hizmeti\s*bulunan\s*personel|kurum\s*çalışan)/i.test(combinedLower);
+    if (isInternalOnly) {
+      result.uygunMu = false;
+      result.uygunlukNedeni = 'Yalnızca kurumun mevcut personeline yönelik kurum içi duyuru / görevde yükselme / yurt dışı eğitim ilanıdır (genel başvuruya açık değildir).';
+    }
+
+    // B. Yalnızca Önlisans / Lise kontrolü:
     // Eğer ilanın genelinde hiçbir Lisans/Mühendislik kanıtı yoksa ve sadece önlisans/ortaöğretim varsa elenir
     const hasAssociateOrTech = /(önlisans|ön lisans|kpssp93|meslek yüksekokul|ortaöğretim|kpssp94)/i.test(combinedLower);
     const hasBachelorProof = /(lisans|mühendislik fakülte|kpssp3|4 yıllık|dört yıllık|fakültelerin|4611|4619|4629)/i.test(combinedLower);
     
-    if (hasAssociateOrTech && !hasBachelorProof) {
+    if (result.uygunMu && hasAssociateOrTech && !hasBachelorProof) {
       result.uygunMu = false;
       result.uygunlukNedeni = 'Yalnızca Önlisans (KPSSP93) veya Meslek Yüksekokulu mezuniyeti şartı arandığı için elendi (4 yıllık Lisans şartı aranmaktadır).';
     }
 
-    // B. Belediye Zabıta / İtfaiye / Büro Personeli / Memur Kontrolü:
+    // C. Belediye Zabıta / İtfaiye / Büro Personeli / Memur Kontrolü:
     // Zabıta/İtfaiye/Memur alımı ise, METİNDE AÇIKÇA:
     // 1) '4001' veya 'herhangi bir lisans', VEYA
     // 2) 'elektrik/elektronik', VEYA
@@ -538,7 +568,7 @@ async function evaluateJob(ilanTitle, ilanContent, source, explicitKurum = '') {
       }
     }
 
-    // C. Spesifik diğer mühendislik / İİBF bölümlerinin aranıp EEM veya Fakülte şartının aranmadığı durumlar:
+    // D. Spesifik diğer mühendislik / İİBF bölümlerinin aranıp EEM veya Fakülte şartının aranmadığı durumlar:
     const mentionsOtherBranches = /(inşaat mühendis|çevre mühendis|ziraat mühendis|orman mühendis|maden mühendis|harita mühendis|veteriner|kamu yönetimi|siyaset bilimi|maliye)/i.test(combinedLower);
     const mentionsEemBranch = /(elektrik[-\s]?elektronik|elektrik mühendis|elektronik mühendis|haberleşme mühendis|4611|4619|4629|4639)/i.test(combinedLower);
     const mentionsFaculty = /(mühendislik\s*(?:ve\s*mimarlık|-mimarlık)?\s*fakültesi|mühendislik\s*fakülteler|elektrik[-\s]?elektronik\s*fakültesi)/i.test(combinedLower);
@@ -547,6 +577,22 @@ async function evaluateJob(ilanTitle, ilanContent, source, explicitKurum = '') {
     if (result.uygunMu && mentionsOtherBranches && !mentionsEemBranch && !mentionsFaculty && !mentionsExplicit4001) {
       result.uygunMu = false;
       result.uygunlukNedeni = 'İlanda diğer spesifik branşlar (İnşaat, Çevre, Kamu Yönetimi vb.) aranmakta olup Elektrik-Elektronik Mühendisliği, Mühendislik Fakültesi veya 4001 genel lisans şartı bulunmamaktadır.';
+    }
+
+    // E. 4001 Kategorizasyon Denetimi ve Düzeltmesi (Doktora / Fen-Mühendislik İhtisas Alımları):
+    if (result.uygunMu && result.kadroTuru === 'TUM_LISANS_4001') {
+      const hasDoctorateOrMasterOnly = /(doktora\s*(?:yapmış|tamamlamış|mezun)|tezli\s*yüksek\s*lisans)/i.test(combinedLower);
+      const mentionsFenMuhendislik = /(fen\s*ve\s*mühendislik|mühendislik\s*fakültesi)/i.test(combinedLower);
+      if (hasDoctorateOrMasterOnly || mentionsFenMuhendislik) {
+        result.kadroTuru = 'EEM';
+      }
+    }
+
+    // F. kadroTuru kesin güvencesi (Asla undefined veya geçersiz olamaz):
+    if (result.uygunMu) {
+      if (!result.kadroTuru || !['EEM', 'TUM_LISANS_4001', 'EEM_VE_4001'].includes(result.kadroTuru)) {
+        result.kadroTuru = 'EEM';
+      }
     }
   }
 
