@@ -97,11 +97,23 @@ async function scrapeIlanGovTr() {
       const lowerTitle = toTrLower(title);
       const lowerKurum = toTrLower(kurumAdi);
 
-      // İlgisiz açık alanları (şoför, aşçı, temizlik, güvenlik vb.) ön filtrele
+      // İlgisiz açık alanları ön filtrele, KİT ve genel alımların detayını MUTLAKA çek
       const hasEngineeringOr4001Title = /(mühendis|elektrik|elektronik|haberleşme|teknik|bilişim|programcı|çözümleyici|ar-ge|uzman|denetçi|kontrolör|4001|tüm lisans|herhangi bir lisans|zabıt|k[aâ]tip|büro personeli|yurt yönetim|muhafaza memuru|pomem)/.test(lowerTitle);
+      const isKitInstitution = /(tpao|botaş|teiaş|eüaş|tcdd|türasaş|türksat|eti maden|dhmi|dhmı|asfat|mke|dsi|karayolları)/.test(lowerTitle) ||
+                               /(tpao|botaş|teiaş|eüaş|tcdd|türasaş|türksat|eti maden|dhmi|dhmı|asfat|mke|dsi|karayolları)/.test(lowerKurum);
+
+      const shouldFetchDetail = hasEngineeringOr4001Title || 
+                                isKitInstitution || 
+                                lowerTitle.includes('personel') || 
+                                lowerTitle.includes('memur') || 
+                                lowerTitle.includes('sözleşmeli') ||
+                                lowerTitle.includes('işçi') ||
+                                lowerTitle.includes('alım') ||
+                                lowerTitle.includes('surekli') ||
+                                lowerTitle.includes('sürekli');
       
       let detailContent = '';
-      if (hasEngineeringOr4001Title || lowerTitle.includes('personel') || lowerTitle.includes('memur') || lowerTitle.includes('sözleşmeli')) {
+      if (shouldFetchDetail) {
         // Detay metnini çek
         try {
           const detailRes = await requestJson(`${DETAIL_API_URL}?id=${item.id}`);
@@ -119,7 +131,8 @@ async function scrapeIlanGovTr() {
       const lowerFull = toTrLower(fullContent);
 
       const hasEngineeringOr4001 = /(mühendis|elektrik|elektronik|haberleşme|teknik|bilişim|programcı|çözümleyici|ar-ge|uzman yardımcısı|kontrolör|4001|tüm lisans|herhangi bir lisans|genel lisans|zabıt|k[aâ]tip|büro personeli|yurt yönetim|muhafaza memuru|pomem)/.test(lowerTitle) ||
-                                   /(elektrik|elektronik|haberleşme|mühendisliği|mühendis|4001|tüm lisans|herhangi bir lisans)/.test(lowerFull);
+                                   /(elektrik|elektronik|haberleşme|mühendisliği|mühendis|4001|tüm lisans|herhangi bir lisans)/.test(lowerFull) ||
+                                   (isKitInstitution && /(mühendis|teknik|personel)/.test(lowerFull));
 
       if (!hasEngineeringOr4001) {
         storage.addOrUpdateIlan({
