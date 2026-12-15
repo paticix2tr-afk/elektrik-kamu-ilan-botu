@@ -1,8 +1,8 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 15.12.2026 07:09:16  
-> **Taranan Toplam Aday İlan:** 5  
-> **Başvurulabilecek Uygun İlan:** 18  
+> **Son Güncelleme:** 15.12.2026 09:09:10  
+> **Taranan Toplam Aday İlan:** 2  
+> **Başvurulabilecek Uygun İlan:** 19  
 
 ## 📋 Hızlı Bakış Tablosu
 
@@ -10,6 +10,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Haliç Üniversitesi** | Öğretim Görevlisi / Dr. Öğretim Üyesi (Mühendislik alanları) | Birden fazla (İlgili mühendislik alanlarına özel kadrolar) | Akademik kadro olduğu için merkezi KPSS aranmamaktadır (Öğretim Elemanı alımlarında ALES ve YDS şartı aranır) | 30.11.2026 - 15.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261130-4-8.pdf) |
 | **ADALET BAKANLIĞI** | Sözleşmeli Bilişim Personeli (DevOps Mühendisi vb.) | 22 | Belirtilmemiş (375 sayılı KHK ek 6. madde kapsamında sözleşmeli bilişim personeli alımı) | 15.12.2026 | [İlana Git](https://www.ilan.gov.tr/ilan/2326086/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adalet-bakanligi-sozlesmeli-bilisim-personeli-alim-ilani) |
+| **HACETTEPE ÜNİVERSİTESİ REKTÖRLÜĞÜ** | Sözleşmeli Bilişim Personeli (Kıdemli Yazılım Geliştirme Uzmanı, Frontend Yazılım Geliştirme Uzmanı, Sistem Uzmanı) | 3 | Belirtilmemiş (Bilişim personeli alım yönetmeliğine göre KPSS puanı ve YDS puanı değerlendirmesi yapılmaktadır) | 15.12.2026 | [İlana Git](https://www.ilan.gov.tr/ilan/2326128/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hacettepe-universitesi-rektorlugu-sozlesmeli-bilisim-personeli-alim-ilani) |
 | **Yalova Üniversitesi Rektörlüğü** | Araştırma Görevlisi (Elektrik-Elektronik Mühendisliği) | 1 Kişi (Mühendislik Fakültesi) | ALES en az 70 puan (KPSS aranmaz) | 02.12.2026 - 16.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-19.pdf) |
 | **Karayolları Genel Müdürlüğü** | Elektrik Elektronik Mühendisi (Lisans) | 2 Kişi (Genel Müdürlük - Ankara) | 2026 KPSS (B) grubu KPSSP3 en az 70 puan | 03.12.2026 - 17.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-8.pdf) |
 | **Dicle Kalkınma Ajansı** | Uzman Personel (Mühendislik / EEM) | 2 Kişi (Mardin, Batman, Siirt, Şırnak) | KPSS şartı aranmamaktadır (YDS esas) | 04.12.2026 - 18.12.2026 (Saat 23:59) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=a3e4111c-40ee-4316-a6a6-21435e3ac024) |
@@ -67,7 +68,25 @@
 
 ---
 
-### 3. Yalova Üniversitesi Rektörlüğü
+### 3. HACETTEPE ÜNİVERSİTESİ REKTÖRLÜĞÜ
+
+- **Pozisyon:** Sözleşmeli Bilişim Personeli (Kıdemli Yazılım Geliştirme Uzmanı, Frontend Yazılım Geliştirme Uzmanı, Sistem Uzmanı)
+- **Kaynak:** İlan.gov.tr Kamu
+- **Kontenjan:** 3
+- **KPSS Şartı:** Belirtilmemiş (Bilişim personeli alım yönetmeliğine göre KPSS puanı ve YDS puanı değerlendirmesi yapılmaktadır)
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** Belirtilmemiş
+- **Özel Şartlar / Tecrübe:** Yazılım, yazılım tasarımı ve geliştirilmesi veya büyük ölçekli ağ sistemlerinin kurulumu ve yönetimi konusunda ücret tavanı iki katını geçemeyenler için en az 3, diğerleri için en az 5 yıllık mesleki tecrübe
+- **Başvuru Tarihleri:** 15.12.2026
+- **Başvuru Yeri / Şekli:** https://www.ilan.gov.tr/ilan/2326128/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hacettepe-universitesi-rektorlugu-sozlesmeli-bilisim-personeli-alim-ilani
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanda fakültelerin elektrik mühendisliği, elektronik mühendisliği ve elektrik ve elektronik mühendisliği bölümlerinden mezuniyet şartı aranmaktadır.
+- **Önemli Notlar:** Yazılı ve sözlü sınav başarı sırasına göre alım yapılacaktır.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.ilan.gov.tr/ilan/2326128/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hacettepe-universitesi-rektorlugu-sozlesmeli-bilisim-personeli-alim-ilani)**
+
+---
+
+### 4. Yalova Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Araştırma Görevlisi (Elektrik-Elektronik Mühendisliği)
 - **Kaynak:** T.C. Resmî Gazete
@@ -85,7 +104,7 @@
 
 ---
 
-### 4. Karayolları Genel Müdürlüğü
+### 5. Karayolları Genel Müdürlüğü
 
 - **Pozisyon:** Elektrik Elektronik Mühendisi (Lisans)
 - **Kaynak:** T.C. Resmî Gazete
@@ -103,7 +122,7 @@
 
 ---
 
-### 5. Dicle Kalkınma Ajansı
+### 6. Dicle Kalkınma Ajansı
 
 - **Pozisyon:** Uzman Personel (Mühendislik / EEM)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
@@ -121,7 +140,7 @@
 
 ---
 
-### 6. T.C. Cumhurbaşkanlığı Savunma Sanayii Başkanlığı
+### 7. T.C. Cumhurbaşkanlığı Savunma Sanayii Başkanlığı
 
 - **Pozisyon:** Proje Bazlı Sözleşmeli Personel (Uzman / Mühendis)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
@@ -139,7 +158,7 @@
 
 ---
 
-### 7. Bursa Teknik Üniversitesi
+### 8. Bursa Teknik Üniversitesi
 
 - **Pozisyon:** Araştırma Görevlisi ve Doktor Öğretim Üyesi
 - **Kaynak:** T.C. Resmî Gazete
@@ -157,7 +176,7 @@
 
 ---
 
-### 8. İnönü Üniversitesi Rektörlüğü
+### 9. İnönü Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Öğretim Görevlisi (Elektrik Programı)
 - **Kaynak:** T.C. Resmî Gazete
@@ -175,7 +194,7 @@
 
 ---
 
-### 9. Kocaeli Sağlık ve Teknoloji Üniversitesi
+### 10. Kocaeli Sağlık ve Teknoloji Üniversitesi
 
 - **Pozisyon:** Öğretim Görevlisi (Elektrik Pr.)
 - **Kaynak:** T.C. Resmî Gazete
@@ -193,7 +212,7 @@
 
 ---
 
-### 10. Sinop Üniversitesi
+### 11. Sinop Üniversitesi
 
 - **Pozisyon:** Öğretim Görevlisi (Ders Verecek)
 - **Kaynak:** T.C. Resmî Gazete
@@ -211,7 +230,7 @@
 
 ---
 
-### 11. SİBER GÜVENLİK BAŞKANLIĞI
+### 12. SİBER GÜVENLİK BAŞKANLIĞI
 
 - **Pozisyon:** Mühendis (Elektrik)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
@@ -229,7 +248,7 @@
 
 ---
 
-### 12. Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı (TİKA)
+### 13. Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı (TİKA)
 
 - **Pozisyon:** Alan Uzmanı 4 (Mühendislik kadroları)
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
@@ -247,7 +266,7 @@
 
 ---
 
-### 13. Kırklareli Üniversitesi
+### 14. Kırklareli Üniversitesi
 
 - **Pozisyon:** Öğretim Görevlisi (Ders Verecek)
 - **Kaynak:** T.C. Resmî Gazete
@@ -265,7 +284,7 @@
 
 ---
 
-### 14. Adalet Bakanlığı
+### 15. Adalet Bakanlığı
 
 - **Pozisyon:** Sözleşmeli Mühendis / Sözleşmeli Bilişim Personeli
 - **Kaynak:** T.C. Resmî Gazete
@@ -283,7 +302,7 @@
 
 ---
 
-### 15. İstanbul Topkapı Üniversitesi
+### 16. İstanbul Topkapı Üniversitesi
 
 - **Pozisyon:** Doktor Öğretim Üyesi (Elektrik ve Elektronik Mühendisliği)
 - **Kaynak:** T.C. Resmî Gazete
@@ -301,7 +320,7 @@
 
 ---
 
-### 16. Orta Doğu Teknik Üniversitesi Rektörlüğü
+### 17. Orta Doğu Teknik Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Araştırma Görevlisi (Elektrik-Elektronik Mühendisliği / Bilgisayar Mühendisliği)
 - **Kaynak:** T.C. Resmî Gazete
@@ -319,7 +338,7 @@
 
 ---
 
-### 17. Hacettepe Üniversitesi
+### 18. Hacettepe Üniversitesi
 
 - **Pozisyon:** Sözleşmeli Bilişim Personeli (Kıdemli Yazılım Geliştirme Uzmanı, Frontend Yazılım Geliştirme Uzmanı, Sistem Uzmanı)
 - **Kaynak:** T.C. Resmî Gazete
@@ -337,7 +356,7 @@
 
 ---
 
-### 18. İPEKYOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ
+### 19. İPEKYOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ
 
 - **Pozisyon:** Uzman Personel (Mühendislik Bölümleri)
 - **Kaynak:** İlan.gov.tr Kamu
