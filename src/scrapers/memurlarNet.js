@@ -40,7 +40,14 @@ async function scrapeMemurlarNet() {
       `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('Adalet')}&SearchLocation=title&IsExpired=false`,
       `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('muhafaza')}&SearchLocation=title&IsExpired=false`,
       `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('zabıta')}&SearchLocation=title&IsExpired=false`,
-      `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('itfaiye')}&SearchLocation=title&IsExpired=false`
+      `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('itfaiye')}&SearchLocation=title&IsExpired=false`,
+      'https://ilan.memurlar.net/kategori/daimi-isci-ilanlari/?Expire=false',
+      `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('TPAO')}&SearchLocation=all&IsExpired=false`,
+      `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('BOTAŞ')}&SearchLocation=all&IsExpired=false`,
+      `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('TEİAŞ')}&SearchLocation=all&IsExpired=false`,
+      `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('EÜAŞ')}&SearchLocation=all&IsExpired=false`,
+      `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('sürekli işçi')}&SearchLocation=title&IsExpired=false`,
+      `https://ilan.memurlar.net/arama/?SearchText=${urlEncodeWin1254('daimi işçi')}&SearchLocation=title&IsExpired=false`
     ];
 
     const candidates = [];
@@ -93,18 +100,18 @@ async function scrapeMemurlarNet() {
 
     console.log(`🔍 [Memurlar.net] İncelenecek YENİ ilan sayısı: ${newCandidates.length}`);
 
-    // Hariç tutulacak bariz bedeni unvanlar (temizlik, şoför, aşçı, işçi vb.)
-    // NOT: Zabıta ve İtfaiye lisans alımları hariç tutulmaz!
-    const excludePatterns = /(temizlik görevlisi|güvenlik görevlisi|aşçı|şoför|garson|hasta bakıcı|bahçıvan|beden işçisi|bulaşıkçı|boyacı|sıvacı|kaynakçı|işçi alacak)/;
+    // Hariç tutulacak bariz bedeni unvanlar (temizlik, şoför, aşçı vb. tekil başlıklar)
+    // NOT: KİT, daimi kamu işçisi veya genel alımlar ASLA ön filtrede elenmez!
+    const excludePatterns = /^(temizlik görevlisi|güvenlik görevlisi|aşçı|şoför|garson|hasta bakıcı|bahçıvan|beden işçisi|bulaşıkçı|boyacı|sıvacı|kaynakçı)$/i;
 
     for (const item of newCandidates) {
       const id = 'memurlar_' + item.href.split('/').pop().replace('.html', '');
       const titleLower = toTrLower(item.title);
 
-      // Katip, büro personeli, mühendis, 4001, zabıta, itfaiye gibi memuriyet unvanları korunur
-      const isProtectedTitle = /(katip|kâtip|büro personeli|mühendis|uzman|denetçi|muhafaza|yurt yönetim|4001|zabıta|itfaiye)/.test(titleLower);
+      // KİT, mühendis, memuriyet, genel personel alımları korunur
+      const isProtectedTitle = /(katip|kâtip|büro personeli|mühendis|uzman|denetçi|muhafaza|yurt yönetim|4001|zabıta|itfaiye|tpao|botaş|teiaş|eüaş|tcdd|türasaş|eti maden|dhmi|dhmı|personel|alım|daimi|sürekli)/.test(titleLower);
 
-      if (!isProtectedTitle && excludePatterns.test(titleLower)) {
+      if (!isProtectedTitle && excludePatterns.test(titleLower.trim())) {
         storage.addOrUpdateIlan({
           id,
           source: 'Memurlar.Net (ilan.memurlar.net)',
@@ -112,7 +119,7 @@ async function scrapeMemurlarNet() {
           link: item.href,
           date: 'İlan detayında',
           isSuitable: false,
-          aiResult: { uygunMu: false, uygunlukNedeni: 'Mühendislik / Lisans memuriyet alanı dışındaki unvan (temizlik/şoför/işçi vb.).' }
+          aiResult: { uygunMu: false, uygunlukNedeni: 'Mühendislik / Lisans memuriyet alanı dışındaki tekil hizmet unvanı (temizlik/şoför/aşçı vb.).' }
         });
         continue;
       }
@@ -207,7 +214,7 @@ async function scrapeMemurlarNet() {
         continue;
       }
 
-      const hasKeywords = /(elektrik|elektronik|haberleşme|mühendis|uzman|bilişim|teknik|araştırma görevlisi|öğretim görevlisi|4001|tüm lisans|herhangi bir lisans|genel lisans|zabıt|k[aâ]tip|büro personeli|yurt yönetim|muhafaza memuru|muayene memuru|pomem)/.test(contentLower);
+      const hasKeywords = /(elektrik|elektronik|haberleşme|mühendis|uzman|bilişim|teknik|araştırma görevlisi|öğretim görevlisi|4001|tüm lisans|herhangi bir lisans|genel lisans|zabıt|k[aâ]tip|büro personeli|yurt yönetim|muhafaza memuru|muayene memuru|pomem|tpao|botaş|teiaş|eüaş|tcdd|türasaş|eti maden|dhmi|dhmı)/.test(contentLower);
 
       if (!hasKeywords) {
         // Tamamen alakasız kadroları (sağlık, tıp, ilahiyat vb.) kaydet ve yapay zekayı yorma
