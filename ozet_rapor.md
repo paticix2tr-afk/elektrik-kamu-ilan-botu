@@ -1,8 +1,8 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 14.12.2026 23:09:00  
-> **Taranan Toplam Aday İlan:** 66  
-> **Başvurulabilecek Uygun İlan:** 15  
+> **Son Güncelleme:** 15.12.2026 01:12:09  
+> **Taranan Toplam Aday İlan:** 11  
+> **Başvurulabilecek Uygun İlan:** 17  
 
 ## 📋 Hızlı Bakış Tablosu
 
@@ -20,8 +20,10 @@
 | **SİBER GÜVENLİK BAŞKANLIĞI** | Mühendis (Elektrik) | 1 | 2026 yılı KPSS P3 puanı türünden en az 70 puan | 14.12.2026 - 25.12.2026 | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=54ca1398-d1f3-4153-b224-432afdb2fbfc) |
 | **Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı (TİKA)** | Alan Uzmanı 4 (Mühendislik kadroları) | 4 | KPSS puanı aranmamaktadır | Son başvuru tarihi 25 Aralık 2026 | [İlana Git](https://ilan.memurlar.net/ilan/87211/turk-isbirligi-ve-koordinasyon-ajansi-20-sozlesmeli-personel-alacak.html) |
 | **Kırklareli Üniversitesi** | Öğretim Görevlisi (Ders Verecek) | 1 | ALES En az 70 puan (SAY) | 12.12.2026 – 26.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4-8.pdf) |
-| **Adalet Bakanlığı** | Sözleşmeli Mühendis ve Sözleşmeli Bilişim Personeli | 40 | KPSSP3 puan türünden en az 60 puan (Mühendis alımı için), Bilişim personeli için yönetmelik şartları | 15.12.2026 - 29.12.2026 | [İlana Git](https://ilan.memurlar.net/ilan/87234/adalet-bakanligi-40-sozlesmeli-personel-alacak.html) |
-| **Hacettepe Üniversitesi** | Sözleşmeli Bilişim Personeli (Kıdemli Yazılım Geliştirme Uzmanı vb.) | 3 | KPSSP3 puanı (Puan ibraz etmeyenlerin puanı 70 kabul edilecektir) | 15.12.2026 - 30.12.2026 | [İlana Git](https://ilan.memurlar.net/ilan/87236/hacettepe-universitesi-3-sozlesmeli-personel-alacak.html) |
+| **Adalet Bakanlığı** | Sözleşmeli Mühendis / Sözleşmeli Bilişim Personeli | 40 | KPSSP3 puan türünden en az 60 puan (Bilişim personeli alımında KPSS şartı aranmamakta, YDS/YÖKDİL ve mesleki tecrübe esastır) | 15.12.2026 - 29.12.2026 saat 23.59.59'a kadar | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-2.pdf) |
+| **İstanbul Topkapı Üniversitesi** | Doktor Öğretim Üyesi (Elektrik ve Elektronik Mühendisliği) | 1 | Aranmıyor (Akademik Kadro) | 15.12.2026 - 29.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-12.pdf) |
+| **Orta Doğu Teknik Üniversitesi Rektörlüğü** | Araştırma Görevlisi (Elektrik-Elektronik Mühendisliği / Bilgisayar Mühendisliği) | 10 | ALES: SAY en az 80 | 15.12.2026 - 29.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-16.pdf) |
+| **Hacettepe Üniversitesi** | Sözleşmeli Bilişim Personeli (Kıdemli Yazılım Geliştirme Uzmanı, Frontend Yazılım Geliştirme Uzmanı, Sistem Uzmanı) | 3 | KPSS P3 (Belge ibraz etmeyenlerin puanı 70 kabul edilecektir) | 15.12.2026 - 30.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-11.pdf) |
 | **İPEKYOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ** | Uzman Personel (Mühendislik Bölümleri) | 1 | KPSS P1, P2, P3 puan türünden en az 80 puan | 06.01.2027 - 20.01.2027 | [İlana Git](https://www.ilan.gov.tr/ilan/2324522/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ipekyolu-kalkinma-ajansi-personel-alim-ilani) |
 
 ---
@@ -246,41 +248,77 @@
 
 ### 13. Adalet Bakanlığı
 
-- **Pozisyon:** Sözleşmeli Mühendis ve Sözleşmeli Bilişim Personeli
-- **Kaynak:** Memurlar.Net (ilan.memurlar.net)
+- **Pozisyon:** Sözleşmeli Mühendis / Sözleşmeli Bilişim Personeli
+- **Kaynak:** T.C. Resmî Gazete
 - **Kontenjan:** 40
-- **KPSS Şartı:** KPSSP3 puan türünden en az 60 puan (Mühendis alımı için), Bilişim personeli için yönetmelik şartları
-- **Yaş Sınırı:** 657 sayılı Kanunun 40'ıncı maddesindeki yaş şartlarını taşımak
-- **Yabancı Dil:** Aranmıyor
-- **Özel Şartlar / Tecrübe:** Pozisyonuna göre değişen 1 ila 7 yıl arası değişen mesleki tecrübe ve ilgili sertifika şartları
-- **Başvuru Tarihleri:** 15.12.2026 - 29.12.2026
+- **KPSS Şartı:** KPSSP3 puan türünden en az 60 puan (Bilişim personeli alımında KPSS şartı aranmamakta, YDS/YÖKDİL ve mesleki tecrübe esastır)
+- **Yaş Sınırı:** 657 sayılı Kanunun 40’ıncı maddesindeki yaş şartlarını taşımak
+- **Yabancı Dil:** Bilişim personeli ilanında İngilizce dil puanı şartı aranmaktadır (YDS veya eşdeğeri)
+- **Özel Şartlar / Tecrübe:** Pozisyonuna göre değişen 1 ila 7 yıl arası mesleki tecrübe, ilgili teknoloji ve sertifikalar
+- **Başvuru Tarihleri:** 15.12.2026 - 29.12.2026 saat 23.59.59'a kadar
 - **Başvuru Yeri / Şekli:** Kariyer Kapısı (https://kariyerkapisi.gov.tr/isealim)
-- **Yapay Zeka Uygunluk Değerlendirmesi:** Adalet Bakanlığı tarafından yayımlanan sözleşmeli mühendis ve sözleşmeli bilişim personeli alım ilanlarında elektrik mühendisliği, elektrik-elektronik mühendisliği ve elektronik ve haberleşme mühendisliği mezunlarının başvurabileceği çeşitli pozisyonlar (Yazılım Test Uzmanı, Java Yazılım Geliştirme Uzmanı, Mobil Uygulama Geliştirme Uzmanı, Ağ ve Sistem Mühendisi, Bilgi Güvenliği Mühendisi, SEGBİS Uzmanı, Enerji Uzmanı vb.) bulunmaktadır.
-- **Önemli Notlar:** Adaylar ekli listede belirtilen pozisyonlardan sadece bir grup için başvuru yapabileceklerdir. Sözlü sınav sonucuna göre atama yapılacaktır.
+- **Yapay Zeka Uygunluk Değerlendirmesi:** Adalet Bakanlığı tarafından yayımlanan sözleşmeli mühendis ve sözleşmeli bilişim personeli alım ilanlarında elektrik mühendisliği, elektrik-elektronik mühendisliği ve elektronik mühendisliği mezunlarının başvurabileceği çeşitli uzmanlık kadroları (Yazılım Test Uzmanı, Java Yazılım Geliştirme Uzmanı, Mobil Uygulama Geliştirme Uzmanı, Ağ ve Sistem Mühendisi, Bilgi Güvenliği Mühendisi, SEGBİS Ses ve Görüntü Sistemleri Uzmanı, Enerji Uzmanı, İş Analisti, DevOps ve Java Geliştirme Uzmanları) yer almaktadır.
+- **Önemli Notlar:** Adaylar ekli listede belirtilen pozisyonlardan sadece bir grup için başvuru yapabileceklerdir. Sözlü sınav yapılacaktır.
 
-👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://ilan.memurlar.net/ilan/87234/adalet-bakanligi-40-sozlesmeli-personel-alacak.html)**
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-2.pdf)**
 
 ---
 
-### 14. Hacettepe Üniversitesi
+### 14. İstanbul Topkapı Üniversitesi
 
-- **Pozisyon:** Sözleşmeli Bilişim Personeli (Kıdemli Yazılım Geliştirme Uzmanı vb.)
-- **Kaynak:** Memurlar.Net (ilan.memurlar.net)
-- **Kontenjan:** 3
-- **KPSS Şartı:** KPSSP3 puanı (Puan ibraz etmeyenlerin puanı 70 kabul edilecektir)
+- **Pozisyon:** Doktor Öğretim Üyesi (Elektrik ve Elektronik Mühendisliği)
+- **Kaynak:** T.C. Resmî Gazete
+- **Kontenjan:** 1
+- **KPSS Şartı:** Aranmıyor (Akademik Kadro)
 - **Yaş Sınırı:** Belirtilmemiş
-- **Yabancı Dil:** İngilizce dilinde YDS veya dengi puan (Belge ibraz etmeyenlerin puanı sıfır sayılır)
-- **Özel Şartlar / Tecrübe:** En az 3 veya 5 yıl mesleki tecrübe, ilgili programlama dilleri ve teknolojilerde tecrübe şartı
+- **Yabancı Dil:** En az 85 puan YDS veya eşdeğerliği kabul edilen yabancı dil puanı (İngilizce bölümler için)
+- **Özel Şartlar / Tecrübe:** Elektrik, Elektronik ve Haberleşme uzmanlık alanında doktorasını tamamlamış olmak.
+- **Başvuru Tarihleri:** 15.12.2026 - 29.12.2026
+- **Başvuru Yeri / Şekli:** İnsan Kaynakları Daire Başkanlığı / Kazlıçeşme Yerleşkesi (Şahsen veya posta yoluyla)
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanda Mühendislik ve Doğa Bilimleri Fakültesi Elektrik ve Elektronik Mühendisliği (İngilizce) bölümü için Doktor Öğretim Üyesi ve Yapay Zeka ve Makine Öğrenmesi / Bilgi Güvenliği Teknolojisi bölümleri için Elektrik, Elektronik, Haberleşme alanlarında doktora şartı aranan kadrolar yer almaktadır.
+- **Önemli Notlar:** Tam zamanlı öğretim üyesi alımıdır. Başvuru belgeleri ve detaylar ilanda belirtilmiştir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-12.pdf)**
+
+---
+
+### 15. Orta Doğu Teknik Üniversitesi Rektörlüğü
+
+- **Pozisyon:** Araştırma Görevlisi (Elektrik-Elektronik Mühendisliği / Bilgisayar Mühendisliği)
+- **Kaynak:** T.C. Resmî Gazete
+- **Kontenjan:** 10
+- **KPSS Şartı:** ALES: SAY en az 80
+- **Yaş Sınırı:** 35 yaşını doldurmamış olmak
+- **Yabancı Dil:** YDS veya eşdeğerliği kabul edilen bir sınavdan en az 75-80 puan
+- **Özel Şartlar / Tecrübe:** Elektrik-Elektronik Mühendisliği Anabilim Dalı tezli yüksek lisans veya doktora öğrencisi olmak.
+- **Başvuru Tarihleri:** 15.12.2026 - 29.12.2026
+- **Başvuru Yeri / Şekli:** Elektrik-Elektronik Mühendisliği Bölüm Başkanlığı Sekreterliği / ODTÜ
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanda Mühendislik Fakültesi Bilgisayar Mühendisliği Araştırma Görevlisi kadrosu için Bilgisayar Mühendisliği, Yazılım Mühendisliği, Yapay Zeka Mühendisliği veya Elektrik-Elektronik Mühendisliği Bölümü lisans mezunu olma şartı yer almaktadır. Ayrıca ilan genelinde Elektrik-Elektronik Mühendisliği Bölümü için de ayrı bir araştırma görevlisi kadrosu mevcuttur.
+- **Önemli Notlar:** 2547 sayılı Kanun'un 50/d maddesi kapsamında araştırma görevlisi alımıdır.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-16.pdf)**
+
+---
+
+### 16. Hacettepe Üniversitesi
+
+- **Pozisyon:** Sözleşmeli Bilişim Personeli (Kıdemli Yazılım Geliştirme Uzmanı, Frontend Yazılım Geliştirme Uzmanı, Sistem Uzmanı)
+- **Kaynak:** T.C. Resmî Gazete
+- **Kontenjan:** 3
+- **KPSS Şartı:** KPSS P3 (Belge ibraz etmeyenlerin puanı 70 kabul edilecektir)
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** İngilizce (YDS veya dengi, belge ibraz etmeyenlerin puanı 0 sayılacaktır)
+- **Özel Şartlar / Tecrübe:** En az 3 veya 5 yıl mesleki tecrübe, pozisyonlara göre özel teknik şartlar ve programlama dilleri bilgisi
 - **Başvuru Tarihleri:** 15.12.2026 - 30.12.2026
 - **Başvuru Yeri / Şekli:** e-Devlet üzerinden Kariyer Kapısı (https://kariyerkapisi.gov.tr/isealim)
-- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanda fakültelerin elektrik mühendisliği, elektronik mühendisliği ve elektrik ve elektronik mühendisliği bölümlerinden mezun olma şartı arandığı için Elektrik-Elektronik Mühendisleri bu kadroya başvurabilir.
-- **Önemli Notlar:** Yazılı ve sözlü sınav yapılacaktır. Yazılı sınav tarihi 14/01/2027'dir.
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlan edilen sözleşmeli bilişim personeli pozisyonlarının genel şartlarında 'fakültelerin elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği' bölümlerinden mezun olma şartı yer almaktadır.
+- **Önemli Notlar:** Yazılı ve sözlü sınav yapılacaktır. Yazılı sınav 14.01.2027 tarihinde gerçekleştirilecektir.
 
-👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://ilan.memurlar.net/ilan/87236/hacettepe-universitesi-3-sozlesmeli-personel-alacak.html)**
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-11.pdf)**
 
 ---
 
-### 15. İPEKYOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ
+### 17. İPEKYOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ
 
 - **Pozisyon:** Uzman Personel (Mühendislik Bölümleri)
 - **Kaynak:** İlan.gov.tr Kamu
