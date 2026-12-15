@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-15T19:55:47.427Z",
+  "lastRun": "2026-12-15T20:11:40.828Z",
   "subscribers": [
     "5204394626"
   ],
@@ -10840,6 +10840,1603 @@
       },
       "shortId": "f801a87c4f",
       "createdAt": "2026-12-15T19:55:47.393Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2326246",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "YÜKSEK İHTİSAS ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Yüksek İhtisas Üniversitesi Rektörlüğünden Akademik Personel Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2326246/kamu-akademik-personel-akademik-personel-alimlari-yuksek ihtisas universitesi rektorlugunden-akademik-personel-alim-ilani",
+      "date": "15.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya Tüm Lisans (4001) kadrosu yer almamaktadır.",
+        "kurumAdi": "YÜKSEK İHTİSAS ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "6056195f7f",
+      "createdAt": "2026-12-15T20:04:43.874Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2326155",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "İBN HALDUN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "İbn Haldun Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2326155/kamu-akademik-personel-akademik-personel-alimlari-ibn haldun universitesi rektorlugunden-ogretim-elemani-alim-ilani",
+      "date": "15.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya Tüm Lisans (4001) kadrosu yer almamaktadır.",
+        "kurumAdi": "İBN HALDUN ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "da2bdcd536",
+      "createdAt": "2026-12-15T20:04:44.611Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2326099",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "GİRESUN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Giresun Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2326099/kamu-akademik-personel-akademik-personel-alimlari-giresun-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+      "date": "15.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya Tüm Lisans (4001) kadrosu yer almamaktadır.",
+        "kurumAdi": "GİRESUN ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "68f68996cc",
+      "createdAt": "2026-12-15T20:04:44.827Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2326072",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "İSTANBUL TOPKAPI ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "İstanbul Topkapı Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2326072/kamu-akademik-personel-akademik-personel-alimlari-istanbul-topkapi-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+      "date": "15.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya Tüm Lisans (4001) kadrosu yer almamaktadır.",
+        "kurumAdi": "İSTANBUL TOPKAPI ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "0c8e25ced2",
+      "createdAt": "2026-12-15T20:04:45.216Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2326071",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "KAPADOKYA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Kapadokya Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2326071/kamu-akademik-personel-akademik-personel-alimlari-kapadokya-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
+      "date": "15.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya Tüm Lisans (4001) kadrosu yer almamaktadır.",
+        "kurumAdi": "KAPADOKYA ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "5474ad41a6",
+      "createdAt": "2026-12-15T20:04:45.266Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2326068",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "MARDİN ARTUKLU ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Mardin Artuklu Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2326068/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mardin-artuklu-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+      "date": "15.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya Tüm Lisans (4001) kadrosu yer almamaktadır.",
+        "kurumAdi": "MARDİN ARTUKLU ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "cc65a380bf",
+      "createdAt": "2026-12-15T20:04:45.471Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2324514",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Süleyman Demirel Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2324514/kamu-akademik-personel-akademik-personel-alimlari-suleyman demirel universitesi rektorlugunden-ogretim-elemani-alim-ilani",
+      "date": "14.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya Tüm Lisans (4001) kadrosu yer almamaktadır.",
+        "kurumAdi": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "b6e844f8e9",
+      "createdAt": "2026-12-15T20:04:46.252Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "kamu_R4ZmpQd01EdE9ZJTJiU2slMmZLTQ==",
+      "source": "Kamuilan (sbb.gov.tr)",
+      "title": "İÇİŞLERİ BAKANLIĞISÜRE UZATIM İLANI14 Aralık - 24 Aralık",
+      "link": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=CTTSw7%2fe01cNqLu2dl1rKDKHNoSaezMGdbVMA5cVyUHNgs%2f5NR%2b8itwlspuVXkATSm3PBbREBARnzuRPTUgRg%2fXfO1YpFm5JICDqNAO8I2KAbj6dxfjPwMDtOY%2bSk%2fKM",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "f132565d38",
+      "createdAt": "2026-12-15T20:04:50.879Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "kamu_UlMmJKY0xUWlNuTTZhdmRMbTFFTUVl",
+      "source": "Kamuilan (sbb.gov.tr)",
+      "title": "MARMARA ÜNİVERSİTESİ 3 SÖZLEŞMELİ PERSONEL ALACAK11 Aralık - 25 Aralık",
+      "link": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=1SjWGxFjli3L407UUHLcRTS5%2baK6%2foeFX6fwqQvj9c1JcVj7P2yM7wq4pPVI8PasU3yYD0J9PUSiagSFRbRoF11egWDpf%2bI90iFZMgUW2J0u%2bJcLTZSnM6avdLm1EMEe",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "464324303b",
+      "createdAt": "2026-12-15T20:04:51.322Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "kamu_dQaVRuVUpxNUlRcXB1M1BGUWZ4U2E=",
+      "source": "Kamuilan (sbb.gov.tr)",
+      "title": "MUNZUR ÜNİVERSİTESİ 10 SÖZLEŞMELİ PERSONEL ALACAK9 Aralık - 23 Aralık",
+      "link": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=J5uoOkYIT7lEhJleYKDZjoJVmyNDooKOrYq9EJSLfyOeFnxW71Xv5HvoNZbbN6eQgckGB1ciYpyQk%2feGzc5VFLtIedY7abwRjtha2jP7%2fMwPiTnUJq5IQqpu3PFQfxSa",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "b1209005ad",
+      "createdAt": "2026-12-15T20:04:52.109Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_6d886742a59b",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "YENİ ADANA İMAR İNŞ. TİC. A.Ş.",
+      "title": "YENİ ADANA İMAR İNŞ. TİC. A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/tvudmret/yeni-adana-imar-inş-tic-aş-5.pdf",
+      "date": "17.12.2026 17:00 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "YENİ ADANA İMAR İNŞ. TİC. A.Ş."
+      },
+      "shortId": "13acc5cb4e",
+      "createdAt": "2026-12-15T20:05:11.155Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_7c2b783dc2ea",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Kahta Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "title": "Kahta Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "link": "https://www.iskur.gov.tr/medya/gkmlaxyj/kahta-sydv.pdf",
+      "date": "18.12.2026 17:00 (son 2 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Kahta Sosyal Yardımlaşma ve Dayanışma Vakfı"
+      },
+      "shortId": "6bfc5e02cf",
+      "createdAt": "2026-12-15T20:05:14.791Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_101f4ad23163",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Afyonkarahisar Çay Bel. Taşımacılık Petrol Ürünleri Temizlik İnşaat Turizm Otogar İşletmeciliği Beton Santrali ve Kum Ocağı İşletmesi Gıda Taah. San. ve Tic. Ltd. Şti. 16.12.2026",
+      "title": "Afyonkarahisar Çay Bel. Taşımacılık Petrol Ürünleri Temizlik İnşaat Turizm Otogar İşletmeciliği Beton Santrali ve Kum Ocağı İşletmesi Gıda Taah. San. ve Tic. Ltd. Şti. 16.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/skoffsof/afyonkarahisar-çay-bel-taşımacılık-petrol-ueruenleri-temizlik-inşaat-turizm-otogar-işletmeciliği-beton-santrali-ve-kum-ocağı-işletmesi-gıda-taah-san-ve-tic-ltd-şti-16122026.pdf",
+      "date": "17.12.2026 00:00 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Afyonkarahisar Çay Bel. Taşımacılık Petrol Ürünleri Temizlik İnşaat Turizm Otogar İşletmeciliği Beton Santrali ve Kum Ocağı İşletmesi Gıda Taah. San. ve Tic. Ltd. Şti. 16.12.2026"
+      },
+      "shortId": "8e7a092112",
+      "createdAt": "2026-12-15T20:05:18.393Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_7e8b98948cc2",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Afyonkarahisar Sağlık Bilimleri Üniversitesi İktisadi İşletmesi  18.12.2026",
+      "title": "Afyonkarahisar Sağlık Bilimleri Üniversitesi İktisadi İşletmesi  18.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/ki5dbpef/afyonkarahisar-sağlık-bilimleri-ueniversitesi-iktisadi-işletmesi-18122026.pdf",
+      "date": "19.12.2026 00:00 (son 3 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Afyonkarahisar Sağlık Bilimleri Üniversitesi İktisadi İşletmesi  18.12.2026"
+      },
+      "shortId": "c13f547de2",
+      "createdAt": "2026-12-15T20:05:18.872Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_17f1c7f63903",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Ağrı Merkez SYDV Başkanlığı 16.12.2026",
+      "title": "Ağrı Merkez SYDV Başkanlığı 16.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/bgzdybf3/ağrı-merkez-sydv-başkanlığı-16122026.pdf",
+      "date": "16.12.2026 17:00 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Ağrı Merkez SYDV Başkanlığı 16.12.2026"
+      },
+      "shortId": "6991e6cc15",
+      "createdAt": "2026-12-15T20:05:23.278Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_9f47a19ed47f",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Amasya Göynücek Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "title": "Amasya Göynücek Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "link": "https://www.iskur.gov.tr/medya/ddxbmois/goeynuecek-sosyal-yardımlaşma-ve-dayanışma-vakfı.pdf",
+      "date": "21.12.2026 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Amasya Göynücek Sosyal Yardımlaşma ve Dayanışma Vakfı"
+      },
+      "shortId": "e1f8688eca",
+      "createdAt": "2026-12-15T20:05:27.139Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_25a3ad8453f3",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "BUGSAŞ",
+      "title": "BUGSAŞ - BAŞKENT ULAŞIM VE DOĞALGAZ HİZMETLERİ PROJE TAAHHÜT SAN. TİC. A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/zsrn55u0/12044956.pdf",
+      "date": "16.12.2026 17:30 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "BUGSAŞ"
+      },
+      "shortId": "b8a7bb4463",
+      "createdAt": "2026-12-15T20:05:30.896Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_290c94f2d694",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "ETİM KÜLTÜR SANAT VE TİCARET A.Ş. 16.12.2026",
+      "title": "ETİM KÜLTÜR SANAT VE TİCARET A.Ş. 16.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/4vrh511q/etim-kueltuer-ilan-2-7.pdf",
+      "date": "16.12.2026 23:00 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "ETİM KÜLTÜR SANAT VE TİCARET A.Ş. 16.12.2026"
+      },
+      "shortId": "ba7352b8ce",
+      "createdAt": "2026-12-15T20:05:33.852Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_d49edd82daab",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Çankaya Belediyesi",
+      "title": "Çankaya Belediyesi Personel A.Ş. (ÇANPAŞ)",
+      "link": "https://www.iskur.gov.tr/medya/yyih05cq/çanpaş.pdf",
+      "date": "17.12.2026 17:00 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Çankaya Belediyesi"
+      },
+      "shortId": "a6ce19492f",
+      "createdAt": "2026-12-15T20:05:36.567Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_069cc3c2db3a",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "TÜRKİYE BELEDİYELER BİRLİĞİ BAŞKANLIĞI",
+      "title": "TÜRKİYE BELEDİYELER BİRLİĞİ BAŞKANLIĞI",
+      "link": "https://www.iskur.gov.tr/medya/dytlmek1/tbb-kurum-d.pdf",
+      "date": "20.12.2026 23:59",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "TÜRKİYE BELEDİYELER BİRLİĞİ BAŞKANLIĞI"
+      },
+      "shortId": "143f3c2e2c",
+      "createdAt": "2026-12-15T20:05:36.947Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_5690cd5b305e",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "YENİMAHALLE SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI",
+      "title": "YENİMAHALLE SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI",
+      "link": "https://www.iskur.gov.tr/medya/1iqlfebp/sydv.pdf",
+      "date": "25.12.2026 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "YENİMAHALLE SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI"
+      },
+      "shortId": "4919b33d6e",
+      "createdAt": "2026-12-15T20:05:37.959Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_a0ce27b8768b",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "ANKARA BELKA A.Ş.",
+      "title": "ANKARA BELKA A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/yehfpa1t/iş-makineleri-tamircisi.pdf",
+      "date": "23.07.2027 23:59",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "ANKARA BELKA A.Ş."
+      },
+      "shortId": "068189efb2",
+      "createdAt": "2026-12-15T20:05:38.962Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_198447e8b359",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Falez Çevre Yönetim Dnş. Tur. İnş. San. ve Tic. A.Ş.",
+      "title": "Falez Çevre Yönetim Dnş. Tur. İnş. San. ve Tic. A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/reopltqj/img_0002.jpg",
+      "date": "17.12.2026 17:30 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Falez Çevre Yönetim Dnş. Tur. İnş. San. ve Tic. A.Ş."
+      },
+      "shortId": "bed1e083af",
+      "createdAt": "2026-12-15T20:05:43.189Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_4352d92d99bc",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Kemer Belediyesi",
+      "title": "Kemer Belediyesi Personel Ltd. Şti.",
+      "link": "https://www.iskur.gov.tr/medya/01gl5d4t/kemer-belediyesi-per-ltd-şti-17122026.pdf",
+      "date": "17.12.2026 17:30 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Kemer Belediyesi"
+      },
+      "shortId": "51da30e8f4",
+      "createdAt": "2026-12-15T20:05:44.116Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_4f935246943c",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Kardelen İş Gücü Temini İnş. Mim. Müh. Tur. San. ve Tic. Ltd. Şti.",
+      "title": "Kardelen İş Gücü Temini İnş. Mim. Müh. Tur. San. ve Tic. Ltd. Şti.",
+      "link": "https://www.iskur.gov.tr/medya/vjljdust/kardelen-işguecue-temini-san-ve-tic-ltd-şti-17122026.pdf",
+      "date": "17.12.2026 17:30 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Kardelen İş Gücü Temini İnş. Mim. Müh. Tur. San. ve Tic. Ltd. Şti."
+      },
+      "shortId": "9a7cc77184",
+      "createdAt": "2026-12-15T20:05:44.734Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_ca7916291a76",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Kaş Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "title": "Kaş Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "link": "https://www.iskur.gov.tr/medya/d42daxcx/kaş.pdf",
+      "date": "18.12.2026 17:00 (son 2 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Kaş Sosyal Yardımlaşma ve Dayanışma Vakfı"
+      },
+      "shortId": "4cc63c22d7",
+      "createdAt": "2026-12-15T20:05:44.952Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_e3a8a20fad72",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Edremit Belediyesi",
+      "title": "Edremit Belediyesi Personel A.Ş. 16.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/tewj0yqg/edremit-belediyesi-personel-aş-16122026.pdf",
+      "date": "16.12.2026 17:30 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Edremit Belediyesi"
+      },
+      "shortId": "382dd6d53b",
+      "createdAt": "2026-12-15T20:05:48.224Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_699b2c3ded57",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Bayırköy Belediyesi",
+      "title": "Bayırköy Belediyesi Personel Ltd.Şti.-Beden İşçisi-Daimi",
+      "link": "https://www.iskur.gov.tr/medya/olmlmtb0/bayırkoey-belediyesi-personel-ltdşti-beden-işçisi-daimi.pdf",
+      "date": "17.12.2026 23:59 (son 2 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Bayırköy Belediyesi"
+      },
+      "shortId": "461a154463",
+      "createdAt": "2026-12-15T20:05:51.600Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_ca77441a2276",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Kar-en Enerji Üretimi İnş. Gıda Sosyal Hizm. Teks. Tic. San Ltd. Şti.",
+      "title": "Kar-en Enerji Üretimi İnş. Gıda Sosyal Hizm. Teks. Tic. San Ltd. Şti. - Büro İşçisi Alımı",
+      "link": "https://www.iskur.gov.tr/medya/i4lpjxuf/kar-en-enerji-buero-işçisi.pdf",
+      "date": "18.12.2026 17:00 (son 2 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Kar-en Enerji Üretimi İnş. Gıda Sosyal Hizm. Teks. Tic. San Ltd. Şti."
+      },
+      "shortId": "6abec8cf33",
+      "createdAt": "2026-12-15T20:05:55.399Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_23f4f080df4e",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Kar-en Enerji Üretimi İnş. Gıda Sosyal Hizm. Teks. Tic. San Ltd. Şti.",
+      "title": "Kar-en Enerji Üretimi İnş. Gıda Sosyal Hizm. Teks. Tic. San Ltd. Şti. - Greyder Operatörü Alımı",
+      "link": "https://www.iskur.gov.tr/medya/k3xcxrvl/kar-en-enerji-geyder-operatoerue-alımı.pdf",
+      "date": "18.12.2026 17:00 (son 2 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Kar-en Enerji Üretimi İnş. Gıda Sosyal Hizm. Teks. Tic. San Ltd. Şti."
+      },
+      "shortId": "c849598b44",
+      "createdAt": "2026-12-15T20:05:56.587Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_4feb6aa5e467",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Burdur Burdur Akaryakıt Hiz. ve Paz. Tic. A.Ş. 19.12.2026",
+      "title": "Burdur Burdur Akaryakıt Hiz. ve Paz. Tic. A.Ş. 19.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/q2qli1ln/burdur-burdur-akaryakıt-hiz-ve-paz-tic-aş-15122026-19122026.pdf",
+      "date": "19.12.2026 23:59",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Burdur Burdur Akaryakıt Hiz. ve Paz. Tic. A.Ş. 19.12.2026"
+      },
+      "shortId": "223b4bf92c",
+      "createdAt": "2026-12-15T20:05:59.764Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_ceb88db328a4",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Bursa Yenişehir Belediyesi",
+      "title": "Bursa Yenişehir Belediyesi Personel Hizmetleri Ltd.Şti. 17.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/1c5j3hcj/bursa-yenişehir-belediyesi-personel-hizmetleri-ltdşti-14122026.pdf",
+      "date": "17.12.2026 17:00 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Bursa Yenişehir Belediyesi"
+      },
+      "shortId": "cc04395783",
+      "createdAt": "2026-12-15T20:06:02.938Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_0aefdc4077cf",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Çanakkale Kentsel Hiz. Müh. Müt. Tic. ve San. A.Ş.",
+      "title": "Çanakkale Kentsel Hiz. Müh. Müt. Tic. ve San. A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/rlwd20o3/doc09748620261210124437.pdf",
+      "date": "16.12.2026 17:00 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Çanakkale Kentsel Hiz. Müh. Müt. Tic. ve San. A.Ş."
+      },
+      "shortId": "a45162cea3",
+      "createdAt": "2026-12-15T20:06:07.016Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_34ffe63abf0e",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Çanakkale Eceabat Belediyesi Taş. Haf. Pet. Ene. Dem. Çel. Eml. Müş. Eği. Hiz. Gıda Tar. San. ve Tic. Ltd. Şti.",
+      "title": "Çanakkale Eceabat Belediyesi Taş. Haf. Pet. Ene. Dem. Çel. Eml. Müş. Eği. Hiz. Gıda Tar. San. ve Tic. Ltd. Şti.",
+      "link": "https://www.iskur.gov.tr/medya/cb3na2vd/doc09759920261214134556.pdf",
+      "date": "17.12.2026 17:00 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Çanakkale Eceabat Belediyesi Taş. Haf. Pet. Ene. Dem. Çel. Eml. Müş. Eği. Hiz. Gıda Tar. San. ve Tic. Ltd. Şti."
+      },
+      "shortId": "b56e316cbc",
+      "createdAt": "2026-12-15T20:06:07.719Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_1a3a888619be",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Çanakkale Bozcaada Mahalli İdare Pers. Ltd. Şti.",
+      "title": "Çanakkale Bozcaada Mahalli İdare Pers. Ltd. Şti.",
+      "link": "https://www.iskur.gov.tr/medya/havexgkb/doc09759320261214122809.pdf",
+      "date": "18.12.2026 17:00 (son 2 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Çanakkale Bozcaada Mahalli İdare Pers. Ltd. Şti."
+      },
+      "shortId": "d3ff61d0e4",
+      "createdAt": "2026-12-15T20:06:08.374Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_597e265af8d8",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Çorum Beltur Kültür Turizm Ticaret A.Ş. 16.12.2026",
+      "title": "Çorum Beltur Kültür Turizm Ticaret A.Ş. 16.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/qwunggoi/çorum-beltur-kueltuer-turizm-ticaret-aş-16122026.pdf",
+      "date": "16.12.2026 23:59 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Çorum Beltur Kültür Turizm Ticaret A.Ş. 16.12.2026"
+      },
+      "shortId": "b830c33a04",
+      "createdAt": "2026-12-15T20:06:11.443Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_f233997857f1",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Çorum Boğazkale Sosyal Yardımlaşma ve Dayanışma Vakfı 15.01.2027",
+      "title": "Çorum Boğazkale Sosyal Yardımlaşma ve Dayanışma Vakfı 15.01.2027",
+      "link": "https://www.iskur.gov.tr/medya/f4cb01kc/çorum-boğazkale-sosyal-yardımlaşma-ve-dayanışma-vakfı-15012027.pdf",
+      "date": "15.01.2027 23:59",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Çorum Boğazkale Sosyal Yardımlaşma ve Dayanışma Vakfı 15.01.2027"
+      },
+      "shortId": "00255fe1e4",
+      "createdAt": "2026-12-15T20:06:11.928Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_19d10681e51e",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Denizli Peraş Denizli Büyükşehir Belediyesi",
+      "title": "Denizli Peraş Denizli Büyükşehir Belediyesi Personel Tem. Ulaşım San. ve Tic.A.Ş",
+      "link": "https://www.iskur.gov.tr/medya/1vifjmt5/denizli-peraş-denizli-bueyuekşehir-belediyesi-personel-tem-ulaşım-san-ve-ticaş.pdf",
+      "date": "16.12.2026 00:00 (bugün sona eriyor)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Denizli Peraş Denizli Büyükşehir Belediyesi"
+      },
+      "shortId": "e6258d8cb4",
+      "createdAt": "2026-12-15T20:06:15.272Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_8ca6d0f79718",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Denizli Büyükşehir Belediyesi Ulaşım San.Tic. A.Ş.",
+      "title": "Denizli Büyükşehir Belediyesi Ulaşım San.Tic. A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/hfsfto4h/denizli-bueyuekşehir-belediyesi-ulaşım-santic-aş.pdf",
+      "date": "20.12.2026 00:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Denizli Büyükşehir Belediyesi Ulaşım San.Tic. A.Ş."
+      },
+      "shortId": "b5243681bf",
+      "createdAt": "2026-12-15T20:06:15.707Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_8d5effbcf8de",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "DENİZLİ BÜYÜKŞEHİR BELEDİYESİ ULAŞIM A.Ş. 31.12.2026",
+      "title": "DENİZLİ BÜYÜKŞEHİR BELEDİYESİ ULAŞIM A.Ş. 31.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/x4ipglyj/denizli-bueyuekşehir-belediyesi-ulaşim-aş-31122026.pdf",
+      "date": "31.12.2026 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "DENİZLİ BÜYÜKŞEHİR BELEDİYESİ ULAŞIM A.Ş. 31.12.2026"
+      },
+      "shortId": "73af825cca",
+      "createdAt": "2026-12-15T20:06:16.751Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_35c6479baca9",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Diyarbakır Lice Bld.",
+      "title": "Diyarbakır Lice Bld. Personel Ltd. Şti. 14.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/cucdchtt/diyarbakır-lice-bld-personel-ltd-şti-14122026.pdf",
+      "date": "16.12.2026 17:00 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Diyarbakır Lice Bld."
+      },
+      "shortId": "6e654ab0c1",
+      "createdAt": "2026-12-15T20:06:19.892Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_6cf3f7d9e72c",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Çayırlı Belediyesi",
+      "title": "Çayırlı Belediyesi Personel Limited Şirketi-İş Makinesi Operatörü",
+      "link": "https://www.iskur.gov.tr/medya/n2haohut/12057074.pdf",
+      "date": "18.12.2026 17:00 (son 2 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Çayırlı Belediyesi"
+      },
+      "shortId": "84053d004b",
+      "createdAt": "2026-12-15T20:06:22.758Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_143c13df77e5",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "ER TANSA ERZURUM BÜYÜKŞEHİR BELEDİYESİ İNŞAAT TAAHHÜT OTOMOTİV  PETROL ÜRÜNLERİ GIDA REKLAM VE ORGANİZASYON TİCARET SANAYİ  ANONİM ŞİRKETİ (ERTANSA AŞ) (KAYNAKÇI,SEVKİYAT GÖREVLİSİ,OTOPARK GÖREVLİSİ)",
+      "title": "ER TANSA ERZURUM BÜYÜKŞEHİR BELEDİYESİ İNŞAAT TAAHHÜT OTOMOTİV  PETROL ÜRÜNLERİ GIDA REKLAM VE ORGANİZASYON TİCARET SANAYİ  ANONİM ŞİRKETİ (ERTANSA AŞ) (KAYNAKÇI,SEVKİYAT GÖREVLİSİ,OTOPARK GÖREVLİSİ)",
+      "link": "https://www.iskur.gov.tr/medya/4s3bs4hc/ertansa-aş.pdf",
+      "date": "16.12.2026 17:00 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "ER TANSA ERZURUM BÜYÜKŞEHİR BELEDİYESİ İNŞAAT TAAHHÜT OTOMOTİV  PETROL ÜRÜNLERİ GIDA REKLAM VE ORGANİZASYON TİCARET SANAYİ  ANONİM ŞİRKETİ (ERTANSA AŞ) (KAYNAKÇI,SEVKİYAT GÖREVLİSİ,OTOPARK GÖREVLİSİ)"
+      },
+      "shortId": "5f20aab677",
+      "createdAt": "2026-12-15T20:06:26.301Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_0263d7f331c6",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Erzurum Tekman Sosyal Yardımlaşam ve Dayanışma Vakfı (Sosyal Yardım ve İnceleme Görevlisi)",
+      "title": "Erzurum Tekman Sosyal Yardımlaşam ve Dayanışma Vakfı (Sosyal Yardım ve İnceleme Görevlisi)",
+      "link": "https://www.iskur.gov.tr/medya/0rwhdca4/tekman.pdf",
+      "date": "18.12.2026 17:00 (son 2 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Erzurum Tekman Sosyal Yardımlaşam ve Dayanışma Vakfı (Sosyal Yardım ve İnceleme Görevlisi)"
+      },
+      "shortId": "c360b6df54",
+      "createdAt": "2026-12-15T20:06:26.966Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_b77639f64125",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Uzundere Belediyesi",
+      "title": "Uzundere Belediyesi Personel Limited Şirketi (Berber)",
+      "link": "https://www.iskur.gov.tr/medya/auddxq1z/uzundere-bel.pdf",
+      "date": "22.12.2026 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Uzundere Belediyesi"
+      },
+      "shortId": "221259c301",
+      "createdAt": "2026-12-15T20:06:27.451Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_18bd89b55a0e",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "PALANDÖKEN YATIRIM İNŞAAT TAAHHÜT TURİZM MOBİLYA PETROL ÜRÜNLERİ SANAYİ TİCARET ANONİM ŞİRKETİ (PALANDÖKEN AŞ) )MAKİNE OPERATÖRÜ- PARKE TAŞI)",
+      "title": "PALANDÖKEN YATIRIM İNŞAAT TAAHHÜT TURİZM MOBİLYA PETROL ÜRÜNLERİ SANAYİ TİCARET ANONİM ŞİRKETİ (PALANDÖKEN AŞ) )MAKİNE OPERATÖRÜ- PARKE TAŞI)",
+      "link": "https://www.iskur.gov.tr/medya/qvyneiad/makine-operatoerue.pdf",
+      "date": "31.12.2026 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "PALANDÖKEN YATIRIM İNŞAAT TAAHHÜT TURİZM MOBİLYA PETROL ÜRÜNLERİ SANAYİ TİCARET ANONİM ŞİRKETİ (PALANDÖKEN AŞ) )MAKİNE OPERATÖRÜ- PARKE TAŞI)"
+      },
+      "shortId": "3d4c90ed88",
+      "createdAt": "2026-12-15T20:06:30.613Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_70aa5a1f0ba2",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "ESKER İNŞAAT TAAHHÜT ENERJİ ÜRETİM GIDA VE DERİ MAMULLERİ SANAYİ VE  TİCARET ANONİM ŞİRKETİ (DİKİŞ MAKİNALARI KURULUM VE BAKIM ONARIMCISI)",
+      "title": "ESKER İNŞAAT TAAHHÜT ENERJİ ÜRETİM GIDA VE DERİ MAMULLERİ SANAYİ VE  TİCARET ANONİM ŞİRKETİ (DİKİŞ MAKİNALARI KURULUM VE BAKIM ONARIMCISI)",
+      "link": "https://www.iskur.gov.tr/medya/cnmae1ck/esker.pdf",
+      "date": "31.12.2026 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "ESKER İNŞAAT TAAHHÜT ENERJİ ÜRETİM GIDA VE DERİ MAMULLERİ SANAYİ VE  TİCARET ANONİM ŞİRKETİ (DİKİŞ MAKİNALARI KURULUM VE BAKIM ONARIMCISI)"
+      },
+      "shortId": "f970136089",
+      "createdAt": "2026-12-15T20:06:31.448Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_0371f97d508d",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Eskisehir Mihallıçık Belediyesi",
+      "title": "Eskisehir Mihallıçık Belediyesi Personel Ltd.Şti. 15.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/o0hlcjls/kep-iletisi-kurum-dışı-kamu-işçi-alımı-ilan-formu_ek_1-kurumdisikamuiscialimiilanformu.pdf",
+      "date": "16.12.2026 00:00 (bugün sona eriyor)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Eskisehir Mihallıçık Belediyesi"
+      },
+      "shortId": "19111ec3b8",
+      "createdAt": "2026-12-15T20:06:36.155Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_d27f207b0ddd",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "ESPARK ESKİŞEHİR PARK BAHÇE PEYZAJ TEMİZLİK A.Ş. 17.12.2026",
+      "title": "ESPARK ESKİŞEHİR PARK BAHÇE PEYZAJ TEMİZLİK A.Ş. 17.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/cwjbvfps/espark-15-17-aralık-2026.pdf",
+      "date": "18.12.2026 00:01 (son 2 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "ESPARK ESKİŞEHİR PARK BAHÇE PEYZAJ TEMİZLİK A.Ş. 17.12.2026"
+      },
+      "shortId": "af30c7df48",
+      "createdAt": "2026-12-15T20:06:36.979Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_f06c6bf5031c",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "SARICAKAYA SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI 21.12.2026",
+      "title": "SARICAKAYA SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI 21.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/ydgoo4aa/sarıcakaya-sydv-16-21-aralık-2026.pdf",
+      "date": "22.12.2026 00:01",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "SARICAKAYA SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI 21.12.2026"
+      },
+      "shortId": "e1c1f43100",
+      "createdAt": "2026-12-15T20:06:37.985Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_67f65938fb96",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Kartursaş Kartal Ulaşım Tur. Sağlık ve Eğitim Hiz. San. ve Tic. A.Ş.",
+      "title": "Kartursaş Kartal Ulaşım Tur. Sağlık ve Eğitim Hiz. San. ve Tic. A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/jbnfmvvt/kurum-dışı-personel-talep-ilanı-kartursaş-aş_ek_14122026-işkur-ilani.pdf",
+      "date": "15.12.2026 23:59 (bugün sona eriyor)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Kartursaş Kartal Ulaşım Tur. Sağlık ve Eğitim Hiz. San. ve Tic. A.Ş."
+      },
+      "shortId": "9bc833eb1f",
+      "createdAt": "2026-12-15T20:06:41.769Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_0a5b2b5d637a",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Mataş Maltepe Sağ. Turz. Eğt. Otopark Temz. İnş. San. Tic. A.Ş.",
+      "title": "Mataş Maltepe Sağ. Turz. Eğt. Otopark Temz. İnş. San. Tic. A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/u04hlctl/kurum-dışı-personel-talep-ilanı-mataş-aş_ek_mataş-ilan.pdf",
+      "date": "15.12.2026 23:59 (bugün sona eriyor)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Mataş Maltepe Sağ. Turz. Eğt. Otopark Temz. İnş. San. Tic. A.Ş."
+      },
+      "shortId": "bfe02277f6",
+      "createdAt": "2026-12-15T20:06:42.342Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_dc9034b53936",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "İstanbul İmar İnşaat A.Ş.",
+      "title": "İstanbul İmar İnşaat A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/2s1dinfx/ilan.pdf",
+      "date": "17.12.2026 23:59 (son 2 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "İstanbul İmar İnşaat A.Ş."
+      },
+      "shortId": "f58a8e844f",
+      "createdAt": "2026-12-15T20:06:42.558Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_1452314d6650",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Hamidiye Kaynak Suları San.Turz.Ve Tic.A.Ş.",
+      "title": "Hamidiye Kaynak Suları San.Turz.Ve Tic.A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/02un2djt/hamidiye-kurum-dışı-kamu-işçi-alım-ilan-formları-hk_ek_insan-kaynakları-personeli-talebi-işkur.pdf",
+      "date": "18.12.2026 23:59 (son 3 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Hamidiye Kaynak Suları San.Turz.Ve Tic.A.Ş."
+      },
+      "shortId": "00f56232c8",
+      "createdAt": "2026-12-15T20:06:42.785Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_119e562d97b0",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Yeditepe Yapı Danışmanlık İnş. San. Ve Tic. A.Ş.",
+      "title": "Yeditepe Yapı Danışmanlık İnş. San. Ve Tic. A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/lipoej4e/yeditepe-ilan.pdf",
+      "date": "18.12.2026 23:59 (son 3 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Yeditepe Yapı Danışmanlık İnş. San. Ve Tic. A.Ş."
+      },
+      "shortId": "7891ed56fc",
+      "createdAt": "2026-12-15T20:06:43.495Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_5021be2b9afc",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "İstanbul Halk Ekmek Un ve Unlu Maddeler Gıda San. Tic. A.Ş.",
+      "title": "İstanbul Halk Ekmek Un ve Unlu Maddeler Gıda San. Tic. A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/tagnwznk/istanbul-halk-ekmek-kurum-dışı-kamu-işçi-alım-ilan-formu-hk_ek_98349756.pdf",
+      "date": "21.12.2026 23:59",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "İstanbul Halk Ekmek Un ve Unlu Maddeler Gıda San. Tic. A.Ş."
+      },
+      "shortId": "9357183f0f",
+      "createdAt": "2026-12-15T20:06:44.832Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_d954737a8e4f",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Esenyurt Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "title": "Esenyurt Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "link": "https://www.iskur.gov.tr/medya/4vtmoktm/esenyurt-sosyal-yardımlaşma-ve-dayanışma-vakfı-kurum-dışı-kamu-işçi-alımı-ilanı-hk_ek_kurum-dışı-kamu-işçi-alımı-ilan-formu-25122026.pdf",
+      "date": "25.12.2026 23:59",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Esenyurt Sosyal Yardımlaşma ve Dayanışma Vakfı"
+      },
+      "shortId": "19d6cdc712",
+      "createdAt": "2026-12-15T20:06:45.432Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_150a9bf2f8ef",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Beylikdüzü Belediyesi",
+      "title": "Beylikdüzü Belediyesi Personel A.Ş",
+      "link": "https://www.iskur.gov.tr/medya/iwhl5f2v/beylikduezue-31-122026.pdf",
+      "date": "31.12.2026 23:59",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Beylikdüzü Belediyesi"
+      },
+      "shortId": "fb3ad78761",
+      "createdAt": "2026-12-15T20:08:18.750Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_0b2f9785ec84",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Küçükçekmece İnşaat Taah. San. ve Tic. A.Ş.",
+      "title": "Küçükçekmece İnşaat Taah. San. ve Tic. A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/0elp2aqe/kurumdışı-işçi-alımı-kueçuekçekmece-inşaat-taah-san-ve-tic-aş-_ek_3879_261209235333_001.pdf",
+      "date": "11.01.2027 23:59",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Küçükçekmece İnşaat Taah. San. ve Tic. A.Ş."
+      },
+      "shortId": "f4247ffd86",
+      "createdAt": "2026-12-15T20:08:19.112Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_c51b7f7b4acb",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "KAY-TUR KAYSERİ TURİZM EĞİTİM KÜLTÜR TİCARET A.Ş.",
+      "title": "KAY-TUR KAYSERİ TURİZM EĞİTİM KÜLTÜR TİCARET A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/lg0dz3dn/kay-tur-kayseri-turizm-aş.pdf",
+      "date": "15.12.2026 23:59 (bugün sona eriyor)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "KAY-TUR KAYSERİ TURİZM EĞİTİM KÜLTÜR TİCARET A.Ş."
+      },
+      "shortId": "5d5aba952f",
+      "createdAt": "2026-12-15T20:10:49.069Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_c61178ae1004",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Kayseri Turizm Eğitim Kültür Ticaret A.Ş. KAY-TUR",
+      "title": "Kayseri Turizm Eğitim Kültür Ticaret A.Ş. KAY-TUR",
+      "link": "https://www.iskur.gov.tr/medya/xwnnhked/kay-tur.pdf",
+      "date": "31.12.2026 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Kayseri Turizm Eğitim Kültür Ticaret A.Ş. KAY-TUR"
+      },
+      "shortId": "3303214e47",
+      "createdAt": "2026-12-15T20:10:49.661Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_74bd6a4bdbdd",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Boztepe Sosyal Yardımlaşma ve Dayanışma Vakfı- Temizlik Görevlisi",
+      "title": "Boztepe Sosyal Yardımlaşma ve Dayanışma Vakfı- Temizlik Görevlisi",
+      "link": "https://www.iskur.gov.tr/medya/ldbeqwpe/boztepe-sydv.pdf",
+      "date": "22.12.2026 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Boztepe Sosyal Yardımlaşma ve Dayanışma Vakfı- Temizlik Görevlisi"
+      },
+      "shortId": "3dd5c6f04b",
+      "createdAt": "2026-12-15T20:10:49.704Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_b64cc2a01bb1",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Başiskele Kentsel Dönüşüm İnş. San. Tic. A.Ş.",
+      "title": "Başiskele Kentsel Dönüşüm İnş. San. Tic. A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/glhhruyo/ilan-metni.pdf",
+      "date": "17.12.2026 00:00 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Başiskele Kentsel Dönüşüm İnş. San. Tic. A.Ş."
+      },
+      "shortId": "7df2baac74",
+      "createdAt": "2026-12-15T20:10:50.423Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_3e742bf5904d",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "DARICA KENT İNŞ. A.Ş.",
+      "title": "DARICA KENT İNŞ. A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/hgjjlj5b/14122026-iş-talep-formu.pdf",
+      "date": "17.12.2026 00:00 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "DARICA KENT İNŞ. A.Ş."
+      },
+      "shortId": "a0638b2a05",
+      "createdAt": "2026-12-15T20:10:51.220Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_3926b6d932df",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Kütahya Altıntaş Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "title": "Kütahya Altıntaş Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "link": "https://www.iskur.gov.tr/medya/efknswto/altıntaş-sydv.pdf",
+      "date": "17.12.2026 15:00 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Kütahya Altıntaş Sosyal Yardımlaşma ve Dayanışma Vakfı"
+      },
+      "shortId": "c02633839a",
+      "createdAt": "2026-12-15T20:10:51.261Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_d8f9a60a7629",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "BESOT MANİSA BELD.MÜŞ.MÜTH.HİZ.ULAŞ.TOP.SOS.TES.İŞL.TURZM VE ENERJİ SAN. VE TİC. A.Ş.  17.12.2026",
+      "title": "BESOT MANİSA BELD.MÜŞ.MÜTH.HİZ.ULAŞ.TOP.SOS.TES.İŞL.TURZM VE ENERJİ SAN. VE TİC. A.Ş.  17.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/bojfcnfj/besot-17122026.pdf",
+      "date": "17.12.2026 17:30 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "BESOT MANİSA BELD.MÜŞ.MÜTH.HİZ.ULAŞ.TOP.SOS.TES.İŞL.TURZM VE ENERJİ SAN. VE TİC. A.Ş.  17.12.2026"
+      },
+      "shortId": "93121670b8",
+      "createdAt": "2026-12-15T20:10:51.930Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_a47ea1725714",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "AHBEL Ahmetli Belediyesi Danışmanlık Gıda Tarım Hayvancılık İnşaat Taahhüt Akaryakıt Turizm Ulaşım Basın Enerji San. ve Tic. A.Ş 20.12.2026",
+      "title": "AHBEL Ahmetli Belediyesi Danışmanlık Gıda Tarım Hayvancılık İnşaat Taahhüt Akaryakıt Turizm Ulaşım Basın Enerji San. ve Tic. A.Ş 20.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/xqsjb3ke/ahbel-kurum-dışı-ilan-15122026.pdf",
+      "date": "20.12.2026 17:30",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "AHBEL Ahmetli Belediyesi Danışmanlık Gıda Tarım Hayvancılık İnşaat Taahhüt Akaryakıt Turizm Ulaşım Basın Enerji San. ve Tic. A.Ş 20.12.2026"
+      },
+      "shortId": "61f7862843",
+      "createdAt": "2026-12-15T20:10:52.440Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_f41f27b011e8",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Mersin Mutlu Mezitli Tarım Turizm Gıda Organ. San. ve Tic. Ltd. Şti.",
+      "title": "Mersin Mutlu Mezitli Tarım Turizm Gıda Organ. San. ve Tic. Ltd. Şti.",
+      "link": "https://www.iskur.gov.tr/medya/hfbjkktm/mutlu-okul-oen.pdf",
+      "date": "16.12.2026 23:59 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Mersin Mutlu Mezitli Tarım Turizm Gıda Organ. San. ve Tic. Ltd. Şti."
+      },
+      "shortId": "43303ae42c",
+      "createdAt": "2026-12-15T20:10:55.873Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_a22546cfe189",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Mersin Büyükşehir Kültür Sanat Bilim Ulaştırma Ticaret ve Sanayi A.Ş.",
+      "title": "Mersin Büyükşehir Kültür Sanat Bilim Ulaştırma Ticaret ve Sanayi A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/flql4ia2/buey-mek-bak-5.pdf",
+      "date": "18.12.2026 23:59 (son 3 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Mersin Büyükşehir Kültür Sanat Bilim Ulaştırma Ticaret ve Sanayi A.Ş."
+      },
+      "shortId": "c2e8f7654c",
+      "createdAt": "2026-12-15T20:10:56.278Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_e902fa1b57c2",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Muğla Marmaris Belediyesi",
+      "title": "Muğla Marmaris Belediyesi Personel A.Ş. Genel Müdürlüğü-18.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/vj0clyhg/muğla-marmaris-belediyesi-personel-aş-genel-mueduerlueğue-18122026.pdf",
+      "date": "18.12.2026 17:30 (son 2 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Muğla Marmaris Belediyesi"
+      },
+      "shortId": "3cb8dbcb12",
+      "createdAt": "2026-12-15T20:10:57.250Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_a6d04e3e174a",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Muğla Menteşe Kent Hizmetleri Turizm A.Ş. Müdürlüğü-18.12.2026",
+      "title": "Muğla Menteşe Kent Hizmetleri Turizm A.Ş. Müdürlüğü-18.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/grbfp4zz/muğla-menteşe-kent-hizmetleri-turizm-aş-mueduerlueğue-18122026.pdf",
+      "date": "18.12.2026 17:30 (son 2 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Muğla Menteşe Kent Hizmetleri Turizm A.Ş. Müdürlüğü-18.12.2026"
+      },
+      "shortId": "ff35a9738b",
+      "createdAt": "2026-12-15T20:10:57.710Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_74d8d3d22d70",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Sakarya",
+      "title": "Sakarya - Karasu Karsaş İnş. San. Tic. A.Ş. 17.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/b4bhgxfv/sakarya-karasu-karsaş-inş-san-tic-aş-17122026.pdf",
+      "date": "17.12.2026 23:59 (son 2 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Sakarya"
+      },
+      "shortId": "44e3b0f818",
+      "createdAt": "2026-12-15T20:10:58.392Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_93d7287d943b",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Samsun Gazi İmar İnşaat Özel Eğitim ve Sağlık Hizmetleri Unlu Mamüller Taah. San. Tic. Ltd. Şti.",
+      "title": "Samsun Gazi İmar İnşaat Özel Eğitim ve Sağlık Hizmetleri Unlu Mamüller Taah. San. Tic. Ltd. Şti.",
+      "link": "https://www.iskur.gov.tr/medya/rdlfaxcu/gazi-imar9.pdf",
+      "date": "15.12.2026 23:59 (bugün sona eriyor)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Samsun Gazi İmar İnşaat Özel Eğitim ve Sağlık Hizmetleri Unlu Mamüller Taah. San. Tic. Ltd. Şti."
+      },
+      "shortId": "f6b3afefa8",
+      "createdAt": "2026-12-15T20:10:58.844Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_658c7ca5031a",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Samsun CNK Kültür İnş. Tic. Ltd. Şti.",
+      "title": "Samsun CNK Kültür İnş. Tic. Ltd. Şti.",
+      "link": "https://www.iskur.gov.tr/medya/2zyhvoap/cnk-kueltuer7.pdf",
+      "date": "16.12.2026 23:59 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Samsun CNK Kültür İnş. Tic. Ltd. Şti."
+      },
+      "shortId": "a3c3377ce3",
+      "createdAt": "2026-12-15T20:10:59.405Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_f678d80044f5",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Samsun Alaçam Belediyesi Albel Yapı A.Ş.",
+      "title": "Samsun Alaçam Belediyesi Albel Yapı A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/pfwpcrdk/albel-yapı3.pdf",
+      "date": "16.12.2026 23:59 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Samsun Alaçam Belediyesi Albel Yapı A.Ş."
+      },
+      "shortId": "1cfe8134b2",
+      "createdAt": "2026-12-15T20:10:59.901Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_ca05979d974a",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Sinop Belediyesi",
+      "title": "Sinop Belediyesi Personel Limited Şirketi",
+      "link": "https://www.iskur.gov.tr/medya/c04beeij/sinop-belediye.pdf",
+      "date": "17.12.2026 17:00 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Sinop Belediyesi"
+      },
+      "shortId": "fa82f553cf",
+      "createdAt": "2026-12-15T20:11:02.056Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_235621fd8f3d",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Nazımiye Sosyal Yardımlaşma ve Dayanışma Vakfı Başkanlığı",
+      "title": "Nazımiye Sosyal Yardımlaşma ve Dayanışma Vakfı Başkanlığı",
+      "link": "https://www.iskur.gov.tr/medya/lwil2mns/nazımiye-sydv2.pdf",
+      "date": "17.12.2026 17:00 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Nazımiye Sosyal Yardımlaşma ve Dayanışma Vakfı Başkanlığı"
+      },
+      "shortId": "ec03f1c8fe",
+      "createdAt": "2026-12-15T20:11:04.746Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_ea906a752ea1",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Yalova Zirvekent Turizm İnşaat San. Ve Tic. A.Ş. 16.12.2026",
+      "title": "Yalova Zirvekent Turizm İnşaat San. Ve Tic. A.Ş. 16.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/iuukwlzu/yalova-zirvekent-turizm-inşaat-san-ve-tic-aş-16122026.pdf",
+      "date": "16.12.2026 12:00 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Yalova Zirvekent Turizm İnşaat San. Ve Tic. A.Ş. 16.12.2026"
+      },
+      "shortId": "fcee8c6a8a",
+      "createdAt": "2026-12-15T20:11:06.280Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_tcdd-67-engelli-ve-eski-hukumlu-isci-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "14 Aralık TCDD 67 Engelli ve Eski Hükümlü İşçi Alacak",
+      "link": "https://ilan.memurlar.net/ilan/87225/tcdd-67-engelli-ve-eski-hukumlu-isci-alacak.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde yalnızca önlisans/ortaöğretim şartı yer almakta, lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "c736e9bfe5",
+      "createdAt": "2026-12-15T20:11:33.296Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-15T20:11:38.518Z"
+    },
+    {
+      "id": "memurlar_istanbul-hamidiye-kaynak-sulari-1-isci-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "12 Aralık İstanbul Hamidiye Kaynak Suları 1 İşçi Alacak",
+      "link": "https://ilan.memurlar.net/ilan/87219/istanbul-hamidiye-kaynak-sulari-1-isci-alacak.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "ae9af4b57d",
+      "createdAt": "2026-12-15T20:11:33.381Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-15T20:11:38.579Z"
+    },
+    {
+      "id": "memurlar_balikesir-edremit-belediyesi-1-isci-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "12 Aralık Balıkesir Edremit Belediyesi 1 İşçi Alacak",
+      "link": "https://ilan.memurlar.net/ilan/87218/balikesir-edremit-belediyesi-1-isci-alacak.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "3a701bb35a",
+      "createdAt": "2026-12-15T20:11:33.440Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-15T20:11:38.637Z"
+    },
+    {
+      "id": "memurlar_canakkale-kentsel-hizmetler-4-isci-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "12 Aralık Çanakkale Kentsel Hizmetler 4 İşçi Alacak",
+      "link": "https://ilan.memurlar.net/ilan/87217/canakkale-kentsel-hizmetler-4-isci-alacak.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "39a8574427",
+      "createdAt": "2026-12-15T20:11:33.506Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-15T20:11:38.697Z"
+    },
+    {
+      "id": "memurlar_basiskele-kentsel-donusum-4-isci-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "12 Aralık Başiskele Kentsel Dönüşüm 4 İşçi Alacak",
+      "link": "https://ilan.memurlar.net/ilan/87216/basiskele-kentsel-donusum-4-isci-alacak.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "5e8c9ed5f1",
+      "createdAt": "2026-12-15T20:11:33.569Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-15T20:11:38.759Z"
+    },
+    {
+      "id": "memurlar_kafkas-universitesi-ogretim-elemani-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Kafkas Üniversitesi Öğretim Elemanı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87229/kafkas-universitesi-ogretim-elemani-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlanda diğer spesifik branşlar aranmakta olup Elektrik-Elektronik, Mühendislik Fakültesi veya genel 4001 lisans şartı bulunmamaktadır."
+      },
+      "shortId": "70321766c6",
+      "createdAt": "2026-12-15T20:11:33.775Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_hazine-ve-maliye-bakanligi-10-muhasebat-kontroloru-alimi-yapacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Hazine ve Maliye Bakanlığı 10 Muhasebat Kontrolörü alımı Yapacak",
+      "link": "https://ilan.memurlar.net/ilan/87208/hazine-ve-maliye-bakanligi-10-muhasebat-kontroloru-alimi-yapacak.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlanda diğer spesifik branşlar aranmakta olup Elektrik-Elektronik, Mühendislik Fakültesi veya genel 4001 lisans şartı bulunmamaktadır."
+      },
+      "shortId": "f33bd4a701",
+      "createdAt": "2026-12-15T20:11:33.841Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_mardin-artuklu-universitesi-2-sozlesmeli-personel-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "00:55 Mardin Artuklu Üniversitesi 2 Sözleşmeli Personel Alacak",
+      "link": "https://ilan.memurlar.net/ilan/87239/mardin-artuklu-universitesi-2-sozlesmeli-personel-alacak.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde yalnızca önlisans/ortaöğretim şartı yer almakta, lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "8f6427bf50",
+      "createdAt": "2026-12-15T20:11:33.904Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-15T20:11:40.827Z"
+    },
+    {
+      "id": "memurlar_agri-sydv-gecici-1-isci-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Ağrı SYDV Geçici 1 İşçi Alacak",
+      "link": "https://ilan.memurlar.net/ilan/87223/agri-sydv-gecici-1-isci-alacak.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "bdbc431b80",
+      "createdAt": "2026-12-15T20:11:34.206Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_samsun-cnk-kultur-gecici-5-isci-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Samsun CNK Kültür Geçici 5 İşçi Alacak",
+      "link": "https://ilan.memurlar.net/ilan/87222/samsun-cnk-kultur-gecici-5-isci-alacak.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "2372f2f491",
+      "createdAt": "2026-12-15T20:11:34.273Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_mersin-buyuksehir-belediyesi-40-itfaiye-eri-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "17:01 Mersin Büyükşehir Belediyesi 40 itfaiye eri alacak",
+      "link": "https://ilan.memurlar.net/ilan/87243/mersin-buyuksehir-belediyesi-40-itfaiye-eri-alacak.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Belediye ilanında Elektrik-Elektronik Mühendisliği, Mühendislik Fakültesi veya metin üzerinden teyitli 4001 (tüm lisans) şartı bulunmamaktadır."
+      },
+      "shortId": "321ae37746",
+      "createdAt": "2026-12-15T20:11:34.338Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-15T20:11:40.625Z"
+    },
+    {
+      "id": "memurlar_denizli-buyuksehir-belediyesi-50-isci-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "7 Aralık Denizli Büyükşehir Belediyesi 50 İşçi Alacak",
+      "link": "https://ilan.memurlar.net/ilan/87183/denizli-buyuksehir-belediyesi-50-isci-alacak.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "e0c2591cb0",
+      "createdAt": "2026-12-15T20:11:38.823Z",
       "notifiedTelegram": false,
       "notifiedChatIds": []
     }
