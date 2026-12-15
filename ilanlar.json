@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-15T07:09:14.040Z",
+  "lastRun": "2026-12-15T07:09:16.851Z",
   "subscribers": [
     "5204394626"
   ],
@@ -14025,7 +14025,43 @@
       "notifiedChatIds": [
         "5204394626"
       ],
-      "notifiedAt": "2026-12-15T07:09:14.790Z"
+      "notifiedAt": "2026-12-15T07:09:14.790Z",
+      "kadroTuru": "EEM"
+    },
+    {
+      "id": "ilangov_2326061",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "ADALET BAKANLIĞI",
+      "title": "Adalet Bakanlığı Sözleşmeli Mühendis Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2326061/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adalet-bakanligi-sozlesmeli-muhendis-alim-ilani",
+      "date": "15.12.2026",
+      "content": "KURUM: ADALET BAKANLIĞI\nBAŞLIK: Adalet Bakanlığı Sözleşmeli Mühendis Alım İlanı\nŞEHİR: ANKARA\nTARİH: 15.12.2026\nLİNK: https://www.ilan.gov.tr/ilan/2326061/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adalet-bakanligi-sozlesmeli-muhendis-alim-ilani\nİÇERİK:\nAdalet Bakanlığından: SÖZLEŞMELİ MÜHENDİS ALIM İLANI 657 sayılı Devlet Memurları Kanununun 4/B maddesi kapsamında, 06.06.1978 tarihli ve 7/15754 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar uyarınca Bakanlığımız Bilgi İşlem Genel Müdürlüğünde çalıştırılmak üzere ekli listede pozisyonu, grubu, alanı, sayısı, brüt ücret tavan katı ve mahali belirtilen 18 mühendis pozisyonu için sözlü sınav sonucuna göre sözleşmeli personel alınacaktır. Sözlü sınava, 2026 yılı Kamu Personel Seçme Sınavında (KPSS-2026) KPSSP3 puan türünden 60 ve daha yukarı puan alanlar başvurabilecektir. Ekli listede belirtilen pozisyonlarda istihdam edileceklerin Adalet Bakanlığı Memur Sınav, Atama ve Nakil Yönetmeliğinin 5’inci ve 6’ncı maddelerinde yazılı olan aşağıdaki şartları taşımaları gerekmektedir. I) Genel Şartlar a) Türk vatandaşı olmak, b) İlk defa atanacaklar için yapılacak sınavın son başvuru günü olan 29.12.2026 tarihinde 657 sayılı Kanunun 40’ıncı maddesindeki yaş şartlarını taşımak, c) Askerlikle ilgisi bulunmamak veya askerlik çağına gelmemiş olmak, askerlik çağına gelmiş ise muvazzaf askerlik hizmetini yapmış yahut ertelenmiş ya da yedek sınıfa geçirilmiş olmak, d) 657 sayılı Kanunun 48/1-A/5 bendinde sayılan suçlardan mahkûm olmamak, e) 657 sayılı Kanunun 53’üncü maddesi hükümleri saklı kalmak kaydı ile görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak, f) Kamu haklarından mahrum olmamak. II) Özel Şartlar Grup A Sözleşmeli mühendis (Yazılım Test Uzmanı) pozisyonunda istihdam edilebilmek için; a) En az dört yıllık eğitim ve öğretim veren yükseköğretim kurumlarının veya bunlara denkliği Yükseköğretim Kurulunca kabul edilen yurtdışındaki yükseköğretim kurumlarının; bilgisayar mühendisliği, bilgisayar ve yazılım mühendisliği, bilgisayar sistemleri mühendisliği, bilişim sistemleri mühendisliği, elektrik mühendisliği, elektrik-elektronik mühendisliği, elektronik mühendisliği, elektronik ve haberleşme mühendisliği, endüstri mühendisliği, matematik mühendisliği veya yazılım mühendisliği bölümlerinden mezun olmak ve yazılım test uzmanlığı konusunda en az 3 (üç) yıllık tecrübe sahibi olmak ve belgelemek, b) Yazılım test süreçleri, test yaşam döngüsü, test teknikleri ve metodolojileri hakkında bilgi ve tecrübe sahibi olmak, c)Yazılım geliştirme yaşam döngüsü hakkında bilgi sahibi olmak, d) Fonksiyonel, entegrasyon, regresyon, sistem, kullanıcı kabul, arayüz, performans ve yük testleri konusunda bilgi ve tecrübe sahibi olmak, e)Test senaryosu, test planı ve test dokümanı hazırlama konusunda bilgi ve tecrübe sahibi olmak, f) Selenium, Playwright, UiPath veya benzeri test otomasyon araçlarından en az birini kullanmış olmak, g) Git dağıtık sürüm denetim sistemi konusunda bilgi sahibi olmak, h) Veri tabanı ve programlama alanlarında bilgi sahibi olmak, i) Tercihen SQL dili ile veri doğrulama konusunda işlem yapmış olmak, j) Tercihen web servisleri (REST/SOAP) testleri konusunda bilgi sahibi olmak, k) Tercihen Postman, Swagger vb. API test araçlarını kullanmış olmak, l) Tercihen ISTQB Certified Tester Foundation Level (CTFL), ISTQB Advanced Level veya A4Q Selenium Foundation sertifikalarından birine sahip olmak, m) Çevik yazılım geliştirme süreçleri hakkında bilgi sahibi olmak, n) Ekip çalışmasına yatkın olmak ve koordineli çalışabilecek iletişim becerisine sahip olmak, o) Analitik düşünme ve problem çözme becerilerine sahip olmak. Grup B Sözleşmeli mühendis (Java Yazılım Geliştirme Uzmanı) pozisyonunda istihdam edilebilmek için; a) En az dört yıllık eğitim ve öğretim veren yükseköğretim kurumlarının veya bunlara denkliği Yükseköğretim Kurulunca kabul edilen yurtdışındaki yükseköğretim kurumlarının; bilgisayar mühendisliği, bilgisayar ve yazılım mühendisliği, bilgisayar sistemleri mühendisliği, bilişim sistemleri mühendisliği, elektrik mühendisliği, elektrik-elektroni mühendisliği, elektronik mühendisliği, elektronik ve haberleşme mühendisliği, endüstri mühendisliği, matematik mühe",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlanda dört yıllık yükseköğretim kurumlarının elektrik mühendisliği, elektrik-elektronik mühendisliği, elektronik mühendisliği veya elektronik ve haberleşme mühendisliği bölümlerinden mezuniyet şartı aranmaktadır.",
+        "kurumAdi": "ADALET BAKANLIĞI",
+        "pozisyonAdi": "Sözleşmeli Mühendis",
+        "kontenjan": "18",
+        "kpssSarti": "KPSS-2026 KPSSP3 puan türünden en az 60 puan",
+        "yasSiniri": "657 sayılı Kanunun 40’ıncı maddesindeki yaş şartlarını taşımak",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "Yazılım test uzmanlığı veya Java yazılım geliştirme uzmanlığı konularında en az 3 yıllık tecrübe sahibi olmak ve belgelemek",
+        "basvuruTarihleri": "Son başvuru tarihi 29.12.2026",
+        "basvuruYeri": "https://www.ilan.gov.tr/ilan/2326061/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adalet-bakanligi-sozlesmeli-muhendis-alim-ilani",
+        "onemliNotlar": "Sözlü sınav sonucuna göre atama yapılacaktır."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": true,
+      "shortId": "2699eea153",
+      "createdAt": "2026-12-15T07:09:16.234Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "isDuplicate": true,
+      "duplicateOf": "rg_20261215_20261215_4_2_pdf",
+      "notifiedAt": "2026-12-15T07:09:16.813Z"
     }
   ],
   "reminders": [
@@ -14141,7 +14177,9 @@
     "iskur_b6b191fb31ee",
     "d24e512857",
     "ilangov_2326086",
-    "6690a5a5e0"
+    "6690a5a5e0",
+    "ilangov_2326061",
+    "2699eea153"
   ],
   "notifiedJobs": [
     {
@@ -14527,6 +14565,14 @@
       "id": "ilangov_2326086",
       "shortId": "6690a5a5e0",
       "sentAt": "2026-12-15T07:09:14.789Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "ilangov_2326061",
+      "shortId": "2699eea153",
+      "sentAt": "2026-12-15T07:09:16.812Z",
       "recipients": [
         "5204394626"
       ]
