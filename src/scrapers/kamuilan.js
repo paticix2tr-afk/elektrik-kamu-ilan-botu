@@ -56,17 +56,19 @@ async function scrapeKamuilan() {
 
     console.log(`🔍 [Kamuilan SBB] İncelenecek YENİ ilan sayısı: ${newCandidates.length}`);
 
-    // Bariz alakasız unvanlar (işçi, temizlik, şoför, aşçı vb.)
-    const excludePatterns = /(sürekli işçi|engelli işçi|eski hükümlü|geçici işçi|temizlik görevlisi|güvenlik görevlisi|aşçı|şoför|garson|hasta bakıcı|bahçıvan|beden işçisi|bulaşıkçı|itfaiye eri|\bzabıta memuru\b)/;
+    // Sadece saf bedeni/yardımcı hizmet unvanları (başlığında genel alım, personel, KİT veya mühendislik geçmeyenler)
+    const pureManualPatterns = /^(temizlik görevlisi|aşçı|şoför|garson|hasta bakıcı|bahçıvan|beden işçisi|bulaşıkçı|boyacı|sıvacı|kaloriferci)$/i;
 
-    // Her taramada en güncel yeni ilanları tara
-    for (const item of newCandidates.slice(0, 30)) {
+    // Her taramada en güncel yeni ilanları tara (KİT, Sürekli İşçi ve Memur alımları dahil)
+    for (const item of newCandidates.slice(0, 50)) {
       const id = 'kamu_' + Buffer.from(item.url).toString('base64').slice(-30);
       const titleLower = toTrLower(item.title);
 
-      const isProtectedTitle = /(katip|kâtip|büro personeli|mühendis|uzman|denetçi|muhafaza|yurt yönetim|4001)/.test(titleLower);
+      // Kural: İçeriğini görmediğimiz ilanı peşinen elemiyoruz!
+      // TPAO, BOTAŞ, TEİAŞ, EÜAŞ gibi KİT'ler mühendis alımlarını "Sürekli İşçi" statüsünde yapar.
+      const isGeneralOrKit = /(tpao|botaş|teiaş|eüaş|tcdd|türasaş|türksat|eti maden|dhmi|dhmı|asfat|mke|dsi|karayolları|personel|işçi|alım|mühendis|teknik|uzman|bakanlık|müdürlük|başkanlık|üniversite|belediye)/.test(titleLower);
 
-      if (!isProtectedTitle && excludePatterns.test(titleLower)) {
+      if (!isGeneralOrKit && pureManualPatterns.test(titleLower.trim())) {
         storage.addOrUpdateIlan({
           id,
           source: 'Kamuilan (sbb.gov.tr)',
@@ -74,7 +76,7 @@ async function scrapeKamuilan() {
           link: item.url,
           date: 'İlan detayında',
           isSuitable: false,
-          aiResult: { uygunMu: false, uygunlukNedeni: 'İşçi/temizlik/şoför kadrosu (Mühendislik / Lisans memuriyet dışı).' }
+          aiResult: { uygunMu: false, uygunlukNedeni: 'Saf bedeni işçi/temizlik/şoför kadrosu (Mühendislik / Lisans memuriyet dışı).' }
         });
         continue;
       }
