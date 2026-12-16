@@ -1,14 +1,13 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 16.12.2026 19:09:58  
-> **Taranan Toplam Aday İlan:** 1  
-> **Başvurulabilecek Uygun İlan:** 21  
+> **Son Güncelleme:** 16.12.2026 21:10:32  
+> **Taranan Toplam Aday İlan:** 0  
+> **Başvurulabilecek Uygun İlan:** 20  
 
 ## 📋 Hızlı Bakış Tablosu
 
 | Kurum | Pozisyon | Kontenjan | KPSS Şartı | Son Başvuru | Bağlantı |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Yalova Üniversitesi Rektörlüğü** | Araştırma Görevlisi (Elektrik-Elektronik Mühendisliği) | 1 Kişi (Mühendislik Fakültesi) | ALES en az 70 puan (KPSS aranmaz) | 02.12.2026 - 16.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-19.pdf) |
 | **Karayolları Genel Müdürlüğü** | Elektrik Elektronik Mühendisi (Lisans) | 2 Kişi (Genel Müdürlük - Ankara) | 2026 KPSS (B) grubu KPSSP3 en az 70 puan | 03.12.2026 - 17.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-8.pdf) |
 | **Dicle Kalkınma Ajansı** | Uzman Personel (Mühendislik / EEM) | 2 Kişi (Mardin, Batman, Siirt, Şırnak) | KPSS şartı aranmamaktadır (YDS esas) | 04.12.2026 - 18.12.2026 (Saat 23:59) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=a3e4111c-40ee-4316-a6a6-21435e3ac024) |
 | **T.C. Cumhurbaşkanlığı Savunma Sanayii Başkanlığı** | Proje Bazlı Sözleşmeli Personel (Uzman / Mühendis) | 26 Kişi (Ankara / Çankaya) | KPSS şartı aranmamaktadır (Sınav ve ihtisas mülakatı esas) | 20.11.2026 - 21.12.2026 (Saat 23:59) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=41353f9d-7dda-4b65-b2ba-de6bf8e72f54) |
@@ -34,25 +33,7 @@
 
 ## 🔍 Detaylı İlan ve Başvuru Şartları Analizi
 
-### 1. Yalova Üniversitesi Rektörlüğü
-
-- **Pozisyon:** Araştırma Görevlisi (Elektrik-Elektronik Mühendisliği)
-- **Kaynak:** T.C. Resmî Gazete
-- **Kontenjan:** 1 Kişi (Mühendislik Fakültesi)
-- **KPSS Şartı:** ALES en az 70 puan (KPSS aranmaz)
-- **Yaş Sınırı:** 35 yaşını doldurmamış olmak
-- **Yabancı Dil:** YDS / YÖKDİL en az 55 puan
-- **Özel Şartlar / Tecrübe:** Elektrik-Elektronik Mühendisliği lisans mezunu olmak ve ilgili alanda tezli yüksek lisans yapıyor olmak
-- **Başvuru Tarihleri:** 02.12.2026 - 16.12.2026
-- **Başvuru Yeri / Şekli:** Yalova Üniversitesi Mühendislik Fakültesi Dekanlığı
-- **Yapay Zeka Uygunluk Değerlendirmesi:** Mühendislik Fakültesi Elektrik-Elektronik Mühendisliği Anabilim Dalı için Araştırma Görevlisi kadrosu ilan edilmiştir.
-- **Önemli Notlar:** Giriş Sınavı Tarihi: 23.12.2026. ALES %30, Dil %10, Lisans Mezuniyeti %30, Giriş Sınavı %30 değerlendirilir.
-
-👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-19.pdf)**
-
----
-
-### 2. Karayolları Genel Müdürlüğü
+### 1. Karayolları Genel Müdürlüğü
 
 - **Pozisyon:** Elektrik Elektronik Mühendisi (Lisans)
 - **Kaynak:** T.C. Resmî Gazete
@@ -70,7 +51,7 @@
 
 ---
 
-### 3. Dicle Kalkınma Ajansı
+### 2. Dicle Kalkınma Ajansı
 
 - **Pozisyon:** Uzman Personel (Mühendislik / EEM)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
@@ -88,7 +69,7 @@
 
 ---
 
-### 4. T.C. Cumhurbaşkanlığı Savunma Sanayii Başkanlığı
+### 3. T.C. Cumhurbaşkanlığı Savunma Sanayii Başkanlığı
 
 - **Pozisyon:** Proje Bazlı Sözleşmeli Personel (Uzman / Mühendis)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
@@ -106,7 +87,7 @@
 
 ---
 
-### 5. Türkiye Petrolleri Anonim Ortaklığı (TPAO)
+### 4. Türkiye Petrolleri Anonim Ortaklığı (TPAO)
 
 - **Pozisyon:** Elektrik / Elektrik-Elektronik Mühendisi (KİT Daimi Kamu İşçisi)
 - **Kaynak:** İŞKUR Kamu
@@ -124,7 +105,7 @@
 
 ---
 
-### 6. Bursa Teknik Üniversitesi
+### 5. Bursa Teknik Üniversitesi
 
 - **Pozisyon:** Araştırma Görevlisi ve Doktor Öğretim Üyesi
 - **Kaynak:** T.C. Resmî Gazete
@@ -142,7 +123,7 @@
 
 ---
 
-### 7. İnönü Üniversitesi Rektörlüğü
+### 6. İnönü Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Öğretim Görevlisi (Elektrik Programı)
 - **Kaynak:** T.C. Resmî Gazete
@@ -160,7 +141,7 @@
 
 ---
 
-### 8. Kocaeli Sağlık ve Teknoloji Üniversitesi
+### 7. Kocaeli Sağlık ve Teknoloji Üniversitesi
 
 - **Pozisyon:** Öğretim Görevlisi (Elektrik Pr.)
 - **Kaynak:** T.C. Resmî Gazete
@@ -178,7 +159,7 @@
 
 ---
 
-### 9. Sinop Üniversitesi
+### 8. Sinop Üniversitesi
 
 - **Pozisyon:** Öğretim Görevlisi (Ders Verecek)
 - **Kaynak:** T.C. Resmî Gazete
@@ -196,7 +177,7 @@
 
 ---
 
-### 10. SİBER GÜVENLİK BAŞKANLIĞI
+### 9. SİBER GÜVENLİK BAŞKANLIĞI
 
 - **Pozisyon:** Mühendis (Elektrik)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
@@ -214,7 +195,7 @@
 
 ---
 
-### 11. Kırklareli Üniversitesi
+### 10. Kırklareli Üniversitesi
 
 - **Pozisyon:** Öğretim Görevlisi (Elektrik Enerjisi Üretim, İletim ve Dağıtımı)
 - **Kaynak:** T.C. Resmî Gazete
@@ -232,7 +213,7 @@
 
 ---
 
-### 12. Adalet Bakanlığı
+### 11. Adalet Bakanlığı
 
 - **Pozisyon:** Sözleşmeli Mühendis / Sözleşmeli Bilişim Personeli
 - **Kaynak:** T.C. Resmî Gazete
@@ -250,7 +231,7 @@
 
 ---
 
-### 13. İstanbul Topkapı Üniversitesi
+### 12. İstanbul Topkapı Üniversitesi
 
 - **Pozisyon:** Doktor Öğretim Üyesi (Elektrik ve Elektronik Mühendisliği)
 - **Kaynak:** T.C. Resmî Gazete
@@ -268,7 +249,7 @@
 
 ---
 
-### 14. Orta Doğu Teknik Üniversitesi Rektörlüğü
+### 13. Orta Doğu Teknik Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Araştırma Görevlisi
 - **Kaynak:** T.C. Resmî Gazete
@@ -286,7 +267,7 @@
 
 ---
 
-### 15. Hacettepe Üniversitesi
+### 14. Hacettepe Üniversitesi
 
 - **Pozisyon:** Kıdemli Yazılım Geliştirme Uzmanı (Java)
 - **Kaynak:** T.C. Resmî Gazete
@@ -304,7 +285,7 @@
 
 ---
 
-### 16. Boğaziçi Üniversitesi Rektörlüğü
+### 15. Boğaziçi Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Öğretim Görevlisi (Uygulamalı Birim)
 - **Kaynak:** T.C. Resmî Gazete
@@ -322,7 +303,7 @@
 
 ---
 
-### 17. Bolu Abant İzzet Baysal Üniversitesi
+### 16. Bolu Abant İzzet Baysal Üniversitesi
 
 - **Pozisyon:** Doçent (Elektrik-Elektronik Mühendisliği)
 - **Kaynak:** T.C. Resmî Gazete
@@ -340,7 +321,7 @@
 
 ---
 
-### 18. İPEKYOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ
+### 17. İPEKYOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ
 
 - **Pozisyon:** Uzman Personel (Mühendislik)
 - **Kaynak:** İlan.gov.tr Kamu
@@ -358,7 +339,7 @@
 
 ---
 
-### 19. İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
+### 18. İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
 
 - **Pozisyon:** Bilişim / Mühendislik Personeli
 - **Kaynak:** İŞKUR Kurum Dışı / Kamu İşçi
@@ -376,7 +357,7 @@
 
 ---
 
-### 20. Konya Büyükşehir Belediyesi
+### 19. Konya Büyükşehir Belediyesi
 
 - **Pozisyon:** Elektrik / Elektrik-Elektronik Mühendisi
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
@@ -394,7 +375,7 @@
 
 ---
 
-### 21. İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
+### 20. İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
 
 - **Pozisyon:** Mühendis / Bilişim Personeli
 - **Kaynak:** İŞKUR Kurum Dışı / Kamu İşçi
