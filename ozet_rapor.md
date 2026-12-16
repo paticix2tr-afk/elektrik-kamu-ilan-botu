@@ -1,8 +1,8 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 16.12.2026 13:10:32  
-> **Taranan Toplam Aday İlan:** 1  
-> **Başvurulabilecek Uygun İlan:** 20  
+> **Son Güncelleme:** 16.12.2026 15:10:25  
+> **Taranan Toplam Aday İlan:** 22  
+> **Başvurulabilecek Uygun İlan:** 21  
 
 ## 📋 Hızlı Bakış Tablosu
 
@@ -27,6 +27,7 @@
 | **Bolu Abant İzzet Baysal Üniversitesi** | Doçent (Elektrik-Elektronik Mühendisliği) | 1 | Aranmıyor (Akademik Kadro) | 16.12.2026 - 30.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-16.pdf) |
 | **İPEKYOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ** | Uzman Personel (Mühendislik) | 1 | KPSSP1, KPSSP2 veya KPSSP3 en az 80 puan | 06.01.2027 - 20.01.2027 | [İlana Git](https://www.ilan.gov.tr/ilan/2324522/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ipekyolu-kalkinma-ajansi-personel-alim-ilani) |
 | **İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.** | Bilişim / Mühendislik Personeli | Belirtilmemiş | Belirtilmemiş | Son Başvuru: 25.01.2027 | [İlana Git](https://www.iskur.gov.tr/medya/i4sc5v0b/kurum-dışı-kamu-işçi-alımı_ek_kurum-dışı-kamu-işçi-alımı-ilan-formu.pdf) |
+| **Konya Büyükşehir Belediyesi** | Elektrik / Elektrik-Elektronik Mühendisi | 7 | KPSSP3 en az 70 puan | 9-11 Şubat 2027 | [İlana Git](https://ilan.memurlar.net/ilan/87269/konya-buyuksehir-belediyesi-246-memur-muhendis-ve-itfaiye-eri-alacak.html) |
 | **İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.** | Mühendis / Bilişim Personeli | Belirtilmemiş | Belirtilmemiş | Son Başvuru: 30.05.2027 23:59 | [İlana Git](https://www.iskur.gov.tr/medya/i43lfreq/isbak1.pdf) |
 
 ---
@@ -375,7 +376,25 @@
 
 ---
 
-### 20. İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
+### 20. Konya Büyükşehir Belediyesi
+
+- **Pozisyon:** Elektrik / Elektrik-Elektronik Mühendisi
+- **Kaynak:** Memurlar.Net (ilan.memurlar.net)
+- **Kontenjan:** 7
+- **KPSS Şartı:** KPSSP3 en az 70 puan
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** Aranmıyor
+- **Özel Şartlar / Tecrübe:** En az B sınıfı sürücü belgesi
+- **Başvuru Tarihleri:** 9-11 Şubat 2027
+- **Başvuru Yeri / Şekli:** memuralim.konya.bel.tr
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanda Elektrik Mühendisliği (4 kişi) ve Elektrik-Elektronik Mühendisliği (3 kişi) mezunlarına yönelik Teknik Hizmetler sınıfında mühendis kadroları açılmıştır.
+- **Önemli Notlar:** Sözlü sınav 23 Mart 2027 tarihinde yapılacaktır.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://ilan.memurlar.net/ilan/87269/konya-buyuksehir-belediyesi-246-memur-muhendis-ve-itfaiye-eri-alacak.html)**
+
+---
+
+### 21. İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
 
 - **Pozisyon:** Mühendis / Bilişim Personeli
 - **Kaynak:** İŞKUR Kurum Dışı / Kamu İşçi
