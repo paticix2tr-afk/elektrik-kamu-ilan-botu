@@ -1,8 +1,8 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 16.12.2026 21:10:32  
-> **Taranan Toplam Aday İlan:** 0  
-> **Başvurulabilecek Uygun İlan:** 20  
+> **Son Güncelleme:** 16.12.2026 23:10:39  
+> **Taranan Toplam Aday İlan:** 95  
+> **Başvurulabilecek Uygun İlan:** 22  
 
 ## 📋 Hızlı Bakış Tablosu
 
@@ -24,9 +24,11 @@
 | **Hacettepe Üniversitesi** | Kıdemli Yazılım Geliştirme Uzmanı (Java) | 1 | KPSSP3 puanı (Puan ibraz etmeyenlerin puanı 70 kabul edilecektir) | 15.12.2026 - 30.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-11.pdf) |
 | **Boğaziçi Üniversitesi Rektörlüğü** | Öğretim Görevlisi (Uygulamalı Birim) | 1 | ALES en az 70 puan | 16.12.2026 - 30.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-15.pdf) |
 | **Bolu Abant İzzet Baysal Üniversitesi** | Doçent (Elektrik-Elektronik Mühendisliği) | 1 | Aranmıyor (Akademik Kadro) | 16.12.2026 - 30.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-16.pdf) |
+| **Sağlık Bakanlığı** | Sözleşmeli Bilişim Personeli | 9 | 2025 veya 2026 yıllarında yapılan KPSSP3 puanının %70'i (Puanı olmayanların puanı 70 olarak değerlendirilecektir) | 17 Aralık 2026 - 4 Ocak 2027 (Saat 15:00) | [İlana Git](https://ilan.memurlar.net/ilan/87272/saglik-bakanligi-9-sozlesmeli-bilisim-personeli-alacak.html) |
 | **İPEKYOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ** | Uzman Personel (Mühendislik) | 1 | KPSSP1, KPSSP2 veya KPSSP3 en az 80 puan | 06.01.2027 - 20.01.2027 | [İlana Git](https://www.ilan.gov.tr/ilan/2324522/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ipekyolu-kalkinma-ajansi-personel-alim-ilani) |
 | **İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.** | Bilişim / Mühendislik Personeli | Belirtilmemiş | Belirtilmemiş | Son Başvuru: 25.01.2027 | [İlana Git](https://www.iskur.gov.tr/medya/i4sc5v0b/kurum-dışı-kamu-işçi-alımı_ek_kurum-dışı-kamu-işçi-alımı-ilan-formu.pdf) |
 | **Konya Büyükşehir Belediyesi** | Elektrik / Elektrik-Elektronik Mühendisi | 7 | KPSSP3 en az 70 puan | 9-11 Şubat 2027 | [İlana Git](https://ilan.memurlar.net/ilan/87269/konya-buyuksehir-belediyesi-246-memur-muhendis-ve-itfaiye-eri-alacak.html) |
+| **Hazine ve Maliye Bakanlığı** | Vergi Müfettiş Yardımcısı | 20 | 2025 ve 2026 yıllarında yapılan KPSSP1, KPSSP2 ve KPSSP3 puan türlerinin herhangi birinden 80 ve üzeri puan almak | 1 Mart 2027 - 12 Mart 2027 saat 17.30 | [İlana Git](https://ilan.memurlar.net/ilan/87271/hazine-ve-maliye-bakanligi-100-personel-alacak.html) |
 | **İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.** | Mühendis / Bilişim Personeli | Belirtilmemiş | Belirtilmemiş | Son Başvuru: 30.05.2027 23:59 | [İlana Git](https://www.iskur.gov.tr/medya/i43lfreq/isbak1.pdf) |
 
 ---
@@ -321,7 +323,25 @@
 
 ---
 
-### 17. İPEKYOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ
+### 17. Sağlık Bakanlığı
+
+- **Pozisyon:** Sözleşmeli Bilişim Personeli
+- **Kaynak:** Memurlar.Net (ilan.memurlar.net)
+- **Kontenjan:** 9
+- **KPSS Şartı:** 2025 veya 2026 yıllarında yapılan KPSSP3 puanının %70'i (Puanı olmayanların puanı 70 olarak değerlendirilecektir)
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** İngilizce YDS veya eşdeğerliği kabul edilen sınav puanı (Puanı olmayanların puanı 0 olarak değerlendirilecektir)
+- **Özel Şartlar / Tecrübe:** Yazılım, yazılım tasarımı ve geliştirilmesi veya büyük ölçekli ağ sistemlerinin kurulumu ve yönetimi konusunda en az 5 yıllık mesleki tecrübe, güncel programlama dillerinden en az ikisini bildiğini belgelendirmek ve pozisyonlara göre özel şartlar.
+- **Başvuru Tarihleri:** 17 Aralık 2026 - 4 Ocak 2027 (Saat 15:00)
+- **Başvuru Yeri / Şekli:** e-Devlet üzerinden Kariyer Kapısı Platformu (https://kariyerkapisi.gov.tr/isealim)
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanda fakültelerin dört yıllık elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği bölümlerinden mezun olanların başvurabileceği Sözleşmeli Bilişim Personeli pozisyonları yer almaktadır.
+- **Önemli Notlar:** Sınav sözlü ve uygulamalı mülakat şeklinde yapılacaktır. Adaylar sözleşmeli bilişim personeli pozisyonlarından sadece birine başvuru yapabilecektir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://ilan.memurlar.net/ilan/87272/saglik-bakanligi-9-sozlesmeli-bilisim-personeli-alacak.html)**
+
+---
+
+### 18. İPEKYOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ
 
 - **Pozisyon:** Uzman Personel (Mühendislik)
 - **Kaynak:** İlan.gov.tr Kamu
@@ -339,7 +359,7 @@
 
 ---
 
-### 18. İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
+### 19. İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
 
 - **Pozisyon:** Bilişim / Mühendislik Personeli
 - **Kaynak:** İŞKUR Kurum Dışı / Kamu İşçi
@@ -357,7 +377,7 @@
 
 ---
 
-### 19. Konya Büyükşehir Belediyesi
+### 20. Konya Büyükşehir Belediyesi
 
 - **Pozisyon:** Elektrik / Elektrik-Elektronik Mühendisi
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
@@ -375,7 +395,25 @@
 
 ---
 
-### 20. İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
+### 21. Hazine ve Maliye Bakanlığı
+
+- **Pozisyon:** Vergi Müfettiş Yardımcısı
+- **Kaynak:** Memurlar.Net (ilan.memurlar.net)
+- **Kontenjan:** 20
+- **KPSS Şartı:** 2025 ve 2026 yıllarında yapılan KPSSP1, KPSSP2 ve KPSSP3 puan türlerinin herhangi birinden 80 ve üzeri puan almak
+- **Yaş Sınırı:** Yazılı sınavın yapıldığı yılın Ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak (01.01.1992 ve sonra doğumlu olmak)
+- **Yabancı Dil:** Aranmıyor
+- **Özel Şartlar / Tecrübe:** Daha önce Vergi Müfettiş Yardımcılığı Giriş Sınavı'na katılmamış veya en fazla iki kez katılmış olmak
+- **Başvuru Tarihleri:** 1 Mart 2027 - 12 Mart 2027 saat 17.30
+- **Başvuru Yeri / Şekli:** e-Devlet Kapısı üzerinden Hazine ve Maliye Bakanlığı - Kariyer Kapısı Kamu İşe Alım hizmeti veya kariyerkapisi.gov.tr
+- **Yapay Zeka Uygunluk Değerlendirmesi:** Hazine ve Maliye Bakanlığı Vergi Denetim Kurulu Başkanlığı tarafından 20 Vergi Müfettiş Yardımcısı kadrosu elektrik-elektronik mühendisliği mezunları arasından seçilecektir.
+- **Önemli Notlar:** Giriş sınavı elektrik-elektronik mühendisliği mezunları için önce tek oturumda test usulü (çoktan seçmeli yazılı sınav) ardından sözlü olmak üzere iki aşamalı yapılır.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://ilan.memurlar.net/ilan/87271/hazine-ve-maliye-bakanligi-100-personel-alacak.html)**
+
+---
+
+### 22. İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
 
 - **Pozisyon:** Mühendis / Bilişim Personeli
 - **Kaynak:** İŞKUR Kurum Dışı / Kamu İşçi
