@@ -1,8 +1,8 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 15.12.2026 23:10:42  
-> **Taranan Toplam Aday İlan:** 94  
-> **Başvurulabilecek Uygun İlan:** 17  
+> **Son Güncelleme:** 16.12.2026 01:09:54  
+> **Taranan Toplam Aday İlan:** 6  
+> **Başvurulabilecek Uygun İlan:** 20  
 
 ## 📋 Hızlı Bakış Tablosu
 
@@ -23,7 +23,10 @@
 | **İstanbul Topkapı Üniversitesi** | Doktor Öğretim Üyesi (Elektrik ve Elektronik Mühendisliği) | 1 | Belirtilmemiş (Akademik Kadro) | 15.12.2026 - 29.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-12.pdf) |
 | **Orta Doğu Teknik Üniversitesi Rektörlüğü** | Araştırma Görevlisi | 5 | Aranmıyor (ALES puanı şartı var: SAY: 80) | 15.12.2026 - 29.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-16.pdf) |
 | **Hacettepe Üniversitesi** | Kıdemli Yazılım Geliştirme Uzmanı (Java) | 1 | KPSSP3 puanı (Puan ibraz etmeyenlerin puanı 70 kabul edilecektir) | 15.12.2026 - 30.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-11.pdf) |
+| **Boğaziçi Üniversitesi Rektörlüğü** | Öğretim Görevlisi (Uygulamalı Birim) | 1 | ALES en az 70 puan | 16.12.2026 - 30.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-15.pdf) |
+| **Bolu Abant İzzet Baysal Üniversitesi** | Doçent (Elektrik-Elektronik Mühendisliği) | 1 | Aranmıyor (Akademik Kadro) | 16.12.2026 - 30.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-16.pdf) |
 | **İPEKYOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ** | Uzman Personel (Mühendislik) | 1 | KPSSP1, KPSSP2 veya KPSSP3 en az 80 puan | 06.01.2027 - 20.01.2027 | [İlana Git](https://www.ilan.gov.tr/ilan/2324522/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ipekyolu-kalkinma-ajansi-personel-alim-ilani) |
+| **İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.** | Bilişim / Mühendislik Personeli | Belirtilmemiş | Belirtilmemiş | Son Başvuru: 25.01.2027 | [İlana Git](https://www.iskur.gov.tr/medya/i4sc5v0b/kurum-dışı-kamu-işçi-alımı_ek_kurum-dışı-kamu-işçi-alımı-ilan-formu.pdf) |
 | **İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.** | Mühendis / Bilişim Personeli | Belirtilmemiş | Belirtilmemiş | Son Başvuru: 30.05.2027 23:59 | [İlana Git](https://www.iskur.gov.tr/medya/i43lfreq/isbak1.pdf) |
 
 ---
@@ -300,7 +303,43 @@
 
 ---
 
-### 16. İPEKYOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ
+### 16. Boğaziçi Üniversitesi Rektörlüğü
+
+- **Pozisyon:** Öğretim Görevlisi (Uygulamalı Birim)
+- **Kaynak:** T.C. Resmî Gazete
+- **Kontenjan:** 1
+- **KPSS Şartı:** ALES en az 70 puan
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** YDS veya eşdeğerinden en az 85 puan
+- **Özel Şartlar / Tecrübe:** Mühendislik veya ilgili alanlarda en az tezli yüksek lisans mezunu olmak ve belirtilen analiz cihazlarından/tekniklerinden en az birini lisansüstü tez çalışmasında ya da iş deneyiminde bizzat kullanmış olduğunu belgelendirmek
+- **Başvuru Tarihleri:** 16.12.2026 - 30.12.2026
+- **Başvuru Yeri / Şekli:** Boğaziçi Üniversitesi Personel Daire Başkanlığı (Şahsen veya Posta ile)
+- **Yapay Zeka Uygunluk Değerlendirmesi:** Boğaziçi Üniversitesi Rektörlüğü tarafından yayımlanan Öğretim Görevlisi (Uygulamalı Birim) ilanında, İleri Teknolojiler AR-GE Merkez Laboratuvarı'nda görevlendirilmek üzere Fizik, Kimya, Biyoloji, Moleküler Biyoloji ve Genetik, Biyokimya veya Mühendislik alanlarından birinde en az tezli yüksek lisans derecesine sahip olmak şartı aranmaktadır. Bu durum Elektrik-Elektronik Mühendisliği mezunlarının yüksek lisanslı olarak başvurusuna uygundur.
+- **Önemli Notlar:** Ön değerlendirme tarihi 05.01.2027, sınav giriş tarihi 08.01.2027'dir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-15.pdf)**
+
+---
+
+### 17. Bolu Abant İzzet Baysal Üniversitesi
+
+- **Pozisyon:** Doçent (Elektrik-Elektronik Mühendisliği)
+- **Kaynak:** T.C. Resmî Gazete
+- **Kontenjan:** 1
+- **KPSS Şartı:** Aranmıyor (Akademik Kadro)
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** Üniversitelerarası Kurul veya ilgili mevzuat şartları
+- **Özel Şartlar / Tecrübe:** Doçentliğini Elektrik-Elektronik ve Haberleşme Mühendisliği alanında almış olmak. Akıllı şebekelerde makine öğrenmesi ve yarıiletken ince filmler üzerine çalışmaları olmak.
+- **Başvuru Tarihleri:** 16.12.2026 - 30.12.2026
+- **Başvuru Yeri / Şekli:** https://ubys.ibu.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris?sistemgiristip=1 ve ilgili birim/Personel Daire Başkanlığı
+- **Yapay Zeka Uygunluk Değerlendirmesi:** Bolu Abant İzzet Baysal Üniversitesi Rektörlüğü tarafından yayımlanan öğretim üyesi alım ilanında Mühendislik Fakültesi Elektrik-Elektronik Mühendisliği Bölümü Elektrik Makinaları Anabilim Dalı için Doçent kadrosu bulunmaktadır.
+- **Önemli Notlar:** 2547 sayılı Kanun ve Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği hükümleri geçerlidir. Elektronik başvurunun yanı sıra fiziki dosya ve USB bellek teslimi gereklidir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-16.pdf)**
+
+---
+
+### 18. İPEKYOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ
 
 - **Pozisyon:** Uzman Personel (Mühendislik)
 - **Kaynak:** İlan.gov.tr Kamu
@@ -318,7 +357,25 @@
 
 ---
 
-### 17. İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
+### 19. İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
+
+- **Pozisyon:** Bilişim / Mühendislik Personeli
+- **Kaynak:** İŞKUR Kurum Dışı / Kamu İşçi
+- **Kontenjan:** Belirtilmemiş
+- **KPSS Şartı:** Belirtilmemiş
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** Belirtilmemiş
+- **Özel Şartlar / Tecrübe:** Belirtilmemiş
+- **Başvuru Tarihleri:** Son Başvuru: 25.01.2027
+- **Başvuru Yeri / Şekli:** https://www.iskur.gov.tr/medya/i4sc5v0b/kurum-dışı-kamu-işçi-alımı_ek_kurum-dışı-kamu-işçi-alımı-ilan-formu.pdf
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlan metninde detaylar yer almamakla birlikte, İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş. (ISBAK) tarafından verilen bu ilanda bilişim ve mühendislik alanında personel alımı yapıldığı anlaşılmaktadır. İlan içeriğine resmi belgeden erişilmesi gerekmektedir.
+- **Önemli Notlar:** Detaylı şartlar için resmi İŞKUR ilan formu incelenmelidir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.iskur.gov.tr/medya/i4sc5v0b/kurum-dışı-kamu-işçi-alımı_ek_kurum-dışı-kamu-işçi-alımı-ilan-formu.pdf)**
+
+---
+
+### 20. İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
 
 - **Pozisyon:** Mühendis / Bilişim Personeli
 - **Kaynak:** İŞKUR Kurum Dışı / Kamu İşçi
