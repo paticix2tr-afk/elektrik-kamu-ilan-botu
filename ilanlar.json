@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-17T19:19:30.274Z",
+  "lastRun": "2026-12-17T19:19:48.199Z",
   "subscribers": [
     "5204394626"
   ],
@@ -18707,6 +18707,69 @@
         "5204394626"
       ],
       "notifiedAt": "2026-12-17T19:19:31.162Z"
+    },
+    {
+      "id": "kamu_FVWXhLWEQlMmZFWmN5M1cxeWozOEQ=",
+      "source": "Kamuilan (sbb.gov.tr)",
+      "title": "T.C.DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ 47 ENGELLİ VE 20 ESKİ HÜKÜMLÜ/TMY İŞÇİ ALACAK14 Aralık - 18 Aralık",
+      "link": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Q5O5ufCptlg7ENN%2flyXiDMiLYcWaouz56%2fwbF7RcmMKU9iTMXR042zmjNv0ZSa6F0wQ%2bnGeQiwA9MGWg1Yta6WTz70q3p0DE5Xo1%2bQHDiXq7QUYxKXD%2fEZcy3W1yj38D",
+      "date": "İlan detayında",
+      "content": "T.C.DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ 47 ENGELLİ VE 20 ESKİ HÜKÜMLÜ/TMY İŞÇİ ALACAK14 Aralık - 18 Aralık",
+      "kurumAdi": "T.C. Devlet Demiryolları İşletmesi Genel Müdürlüğü",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan engelli ve eski hükümlü/TMY işçi alımıyla ilgilidir ve lisans düzeyinde elektrik-elektronik mühendisliği veya 4001 genel lisans kadrosu içermemektedir.",
+        "kurumAdi": "T.C. Devlet Demiryolları İşletmesi Genel Müdürlüğü",
+        "pozisyonAdi": "İşçi Alımı (Engelli ve Eski Hükümlü)",
+        "kontenjan": "67",
+        "kpssSarti": "Belirtilmemiş",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "Engelli ve eski hükümlü/TMY kadroları için özel şartlar aranmaktadır.",
+        "basvuruTarihleri": "14 Aralık - 18 Aralık",
+        "basvuruYeri": "İŞKUR",
+        "onemliNotlar": "İşçi statüsünde yapılan bir alım olup lisans mezunu mühendislik veya 4001 kadrosu bulunmamaktadır."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "c28fc1f704",
+      "createdAt": "2026-12-17T19:19:43.636Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "kamu_Z4cGxvUjNHNkclMmJqTHR3SGZ3Z2lL",
+      "source": "Kamuilan (sbb.gov.tr)",
+      "title": "SİBER GÜVENLİK BAŞKANLIĞISÖZLEŞMELİ (4/B) PERSONEL ALIMI İLANI14 Aralık - 25 Aralık",
+      "link": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=yCTh3d3G9y72Dm6qfQ91UauMwwIdi93CWPOqvQJahY%2bkzS%2f5fvrpwpNiDEzA9W6PIZm6Q3AG4z6JP1YDRuIbCwYrOkexju0OOUue34TiEY2%2fxploR3G6G%2bjLtwHfwgiK",
+      "date": "İlan detayında",
+      "content": "SİBER GÜVENLİK BAŞKANLIĞISÖZLEŞMELİ (4/B) PERSONEL ALIMI İLANI14 Aralık - 25 Aralık",
+      "kurumAdi": "Siber Güvenlik Başkanlığı",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": true,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "Siber Güvenlik Başkanlığı tarafından yayımlanan sözleşmeli personel alım ilanında, kurumun faaliyet alanı ve bilişim/siber güvenlik odaklı yapısı gereği Elektrik-Elektronik Mühendisliği ve mühendislik fakültesi mezunlarının başvurabileceği bilişim ve mühendislik pozisyonlarının bulunması beklenmektedir. İlan metni detayları özet olduğundan içerik yetersiz olarak işaretlenmiştir ancak kurum ve pozisyon niteliği gereği uygundur.",
+        "kurumAdi": "Siber Güvenlik Başkanlığı",
+        "pozisyonAdi": "Sözleşmeli Personel / Mühendis / Bilişim Personeli",
+        "kontenjan": "Belirtilmemiş",
+        "kpssSarti": "Belirtilmemiş",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Belirtilmemiş",
+        "tecrubeVeSertifika": "Belirtilmemiş",
+        "basvuruTarihleri": "14 Aralık - 25 Aralık",
+        "basvuruYeri": "Siber Güvenlik Başkanlığı resmi web sitesi veya e-Devlet kariyer kapısı",
+        "onemliNotlar": "İlan metninin detayları için resmi kurum duyurularının incelenmesi gerekmektedir."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "5d90aa1558",
+      "createdAt": "2026-12-17T19:19:48.196Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "notifiedAt": "2026-12-17T19:19:49.177Z"
     }
   ],
   "reminders": [
@@ -18870,7 +18933,9 @@
     "kamu_N4R05yM1B4aG1nM2NVYTJ3ViUyYkU=",
     "b255852d67",
     "kamu_IlMmI0bGwxQ2VaUGNvWXlDTHVhQUs=",
-    "06b9107d79"
+    "06b9107d79",
+    "kamu_Z4cGxvUjNHNkclMmJqTHR3SGZ3Z2lL",
+    "5d90aa1558"
   ],
   "notifiedJobs": [
     {
@@ -19416,6 +19481,14 @@
       "id": "kamu_IlMmI0bGwxQ2VaUGNvWXlDTHVhQUs=",
       "shortId": "06b9107d79",
       "sentAt": "2026-12-17T19:19:31.161Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "kamu_Z4cGxvUjNHNkclMmJqTHR3SGZ3Z2lL",
+      "shortId": "5d90aa1558",
+      "sentAt": "2026-12-17T19:19:49.176Z",
       "recipients": [
         "5204394626"
       ]
