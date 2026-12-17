@@ -1,15 +1,13 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 17.12.2026 19:22:57  
-> **Taranan Toplam Aday İlan:** 51  
-> **Başvurulabilecek Uygun İlan:** 38  
+> **Son Güncelleme:** 17.12.2026 21:13:41  
+> **Taranan Toplam Aday İlan:** 0  
+> **Başvurulabilecek Uygun İlan:** 36  
 
 ## 📋 Hızlı Bakış Tablosu
 
 | Kurum | Pozisyon | Kontenjan | KPSS Şartı | Son Başvuru | Bağlantı |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Karayolları Genel Müdürlüğü** | Elektrik Elektronik Mühendisi (Lisans) | 2 Kişi (Genel Müdürlük - Ankara) | 2026 KPSS (B) grubu KPSSP3 en az 70 puan | 03.12.2026 - 17.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-8.pdf) |
-| **Tarım ve Orman Bakanlığı** | Sözleşmeli Bilişim Personeli | Belirtilmemiş | KPSSP3 ve YDS puanı aranmaktadır (Detaylar metinde verilmemiştir) | 17.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-5.pdf) |
 | **Dicle Kalkınma Ajansı** | Uzman Personel (Mühendislik / EEM) | 2 Kişi (Mardin, Batman, Siirt, Şırnak) | KPSS şartı aranmamaktadır (YDS esas) | 04.12.2026 - 18.12.2026 (Saat 23:59) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=a3e4111c-40ee-4316-a6a6-21435e3ac024) |
 | **T.C. Cumhurbaşkanlığı Savunma Sanayii Başkanlığı** | Proje Bazlı Sözleşmeli Personel (Uzman / Mühendis) | 26 Kişi (Ankara / Çankaya) | KPSS şartı aranmamaktadır (Sınav ve ihtisas mülakatı esas) | 20.11.2026 - 21.12.2026 (Saat 23:59) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=41353f9d-7dda-4b65-b2ba-de6bf8e72f54) |
 | **Türkiye Petrolleri Anonim Ortaklığı (TPAO)** | Elektrik / Elektrik-Elektronik Mühendisi (KİT Daimi Kamu İşçisi) | 97 Mühendis (Toplam 172 Personel) | 2026 KPSSP3 Puanı | 15.12.2026 - 21.12.2026 | [İlana Git](https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx) |
@@ -51,43 +49,7 @@
 
 ## 🔍 Detaylı İlan ve Başvuru Şartları Analizi
 
-### 1. Karayolları Genel Müdürlüğü
-
-- **Pozisyon:** Elektrik Elektronik Mühendisi (Lisans)
-- **Kaynak:** T.C. Resmî Gazete
-- **Kontenjan:** 2 Kişi (Genel Müdürlük - Ankara)
-- **KPSS Şartı:** 2026 KPSS (B) grubu KPSSP3 en az 70 puan
-- **Yaş Sınırı:** 657 sayılı Kanunun 48/A maddesindeki genel şartlar
-- **Yabancı Dil:** Yabancı dil şartı aranmamaktadır
-- **Özel Şartlar / Tecrübe:** Seyahate ve/veya arazide çalışmaya elverişli olmak
-- **Başvuru Tarihleri:** 03.12.2026 - 17.12.2026
-- **Başvuru Yeri / Şekli:** Kariyer Kapısı Kamu İşe Alım (isealimkariyerkapisi.cbiko.gov.tr)
-- **Yapay Zeka Uygunluk Değerlendirmesi:** Karayolları Genel Müdürlüğü merkez teşkilatında Elektrik, Elektrik-Elektronik, Elektronik ve Haberleşme Mühendisliği 4 yıllık lisans mezunları için 2 kişilik kadro açılmıştır.
-- **Önemli Notlar:** KPSSP3 puan sıralamasına göre en yüksek puanlı adaydan başlanarak yerleştirme yapılacaktır.
-
-👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-8.pdf)**
-
----
-
-### 2. Tarım ve Orman Bakanlığı
-
-- **Pozisyon:** Sözleşmeli Bilişim Personeli
-- **Kaynak:** T.C. Resmî Gazete
-- **Kontenjan:** Belirtilmemiş
-- **KPSS Şartı:** KPSSP3 ve YDS puanı aranmaktadır (Detaylar metinde verilmemiştir)
-- **Yaş Sınırı:** Belirtilmemiş
-- **Yabancı Dil:** YDS şartı bulunmaktadır
-- **Özel Şartlar / Tecrübe:** Bilişim personeli pozisyonu için ilgili özel şartlar aranmaktadır
-- **Başvuru Tarihleri:** 17.12.2026
-- **Başvuru Yeri / Şekli:** Resmi Gazete / Bakanlık web sitesi
-- **Yapay Zeka Uygunluk Değerlendirmesi:** İlan başlığında ve metninde Tarım ve Orman Bakanlığı Doğa Koruma ve Milli Parklar Genel Müdürlüğü'nün Sözleşmeli Bilişim Personeli alımı yapacağı belirtilmektedir. Bilişim personeli kadroları Elektrik-Elektronik Mühendisliği ve mühendislik fakültesi mezunlarının başvurusuna uygundur.
-- **Önemli Notlar:** Sınav ve başvuru detayları için Resmi Gazete'deki orijinal ilan metnine ve eklerine bakılmalıdır.
-
-👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-5.pdf)**
-
----
-
-### 3. Dicle Kalkınma Ajansı
+### 1. Dicle Kalkınma Ajansı
 
 - **Pozisyon:** Uzman Personel (Mühendislik / EEM)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
@@ -105,7 +67,7 @@
 
 ---
 
-### 4. T.C. Cumhurbaşkanlığı Savunma Sanayii Başkanlığı
+### 2. T.C. Cumhurbaşkanlığı Savunma Sanayii Başkanlığı
 
 - **Pozisyon:** Proje Bazlı Sözleşmeli Personel (Uzman / Mühendis)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
@@ -123,7 +85,7 @@
 
 ---
 
-### 5. Türkiye Petrolleri Anonim Ortaklığı (TPAO)
+### 3. Türkiye Petrolleri Anonim Ortaklığı (TPAO)
 
 - **Pozisyon:** Elektrik / Elektrik-Elektronik Mühendisi (KİT Daimi Kamu İşçisi)
 - **Kaynak:** İŞKUR Kamu
@@ -141,7 +103,7 @@
 
 ---
 
-### 6. Bursa Teknik Üniversitesi
+### 4. Bursa Teknik Üniversitesi
 
 - **Pozisyon:** Araştırma Görevlisi ve Doktor Öğretim Üyesi
 - **Kaynak:** T.C. Resmî Gazete
@@ -159,7 +121,7 @@
 
 ---
 
-### 7. İnönü Üniversitesi Rektörlüğü
+### 5. İnönü Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Öğretim Görevlisi (Elektrik Programı)
 - **Kaynak:** T.C. Resmî Gazete
@@ -177,7 +139,7 @@
 
 ---
 
-### 8. Kocaeli Sağlık ve Teknoloji Üniversitesi
+### 6. Kocaeli Sağlık ve Teknoloji Üniversitesi
 
 - **Pozisyon:** Öğretim Görevlisi (Elektrik Pr.)
 - **Kaynak:** T.C. Resmî Gazete
@@ -195,7 +157,7 @@
 
 ---
 
-### 9. Sinop Üniversitesi
+### 7. Sinop Üniversitesi
 
 - **Pozisyon:** Öğretim Görevlisi (Ders Verecek)
 - **Kaynak:** T.C. Resmî Gazete
@@ -213,7 +175,7 @@
 
 ---
 
-### 10. SİBER GÜVENLİK BAŞKANLIĞI
+### 8. SİBER GÜVENLİK BAŞKANLIĞI
 
 - **Pozisyon:** Mühendis (Elektrik)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
@@ -231,7 +193,7 @@
 
 ---
 
-### 11. Kırklareli Üniversitesi
+### 9. Kırklareli Üniversitesi
 
 - **Pozisyon:** Öğretim Görevlisi (Elektrik Enerjisi Üretim, İletim ve Dağıtımı)
 - **Kaynak:** T.C. Resmî Gazete
@@ -249,7 +211,7 @@
 
 ---
 
-### 12. Doğa ve Milli Parklar Genel Müdürlüğü
+### 10. Doğa ve Milli Parklar Genel Müdürlüğü
 
 - **Pozisyon:** Sözleşmeli Bilişim Personeli
 - **Kaynak:** İŞKUR Kamu
@@ -267,7 +229,7 @@
 
 ---
 
-### 13. Adalet Bakanlığı
+### 11. Adalet Bakanlığı
 
 - **Pozisyon:** Sözleşmeli Mühendis / Sözleşmeli Bilişim Personeli
 - **Kaynak:** T.C. Resmî Gazete
@@ -285,7 +247,7 @@
 
 ---
 
-### 14. İstanbul Topkapı Üniversitesi
+### 12. İstanbul Topkapı Üniversitesi
 
 - **Pozisyon:** Doktor Öğretim Üyesi (Elektrik ve Elektronik Mühendisliği)
 - **Kaynak:** T.C. Resmî Gazete
@@ -303,7 +265,7 @@
 
 ---
 
-### 15. Orta Doğu Teknik Üniversitesi Rektörlüğü
+### 13. Orta Doğu Teknik Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Araştırma Görevlisi
 - **Kaynak:** T.C. Resmî Gazete
@@ -321,7 +283,7 @@
 
 ---
 
-### 16. Hacettepe Üniversitesi
+### 14. Hacettepe Üniversitesi
 
 - **Pozisyon:** Kıdemli Yazılım Geliştirme Uzmanı (Java)
 - **Kaynak:** T.C. Resmî Gazete
@@ -339,7 +301,7 @@
 
 ---
 
-### 17. Boğaziçi Üniversitesi Rektörlüğü
+### 15. Boğaziçi Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Öğretim Görevlisi (Uygulamalı Birim)
 - **Kaynak:** T.C. Resmî Gazete
@@ -357,7 +319,7 @@
 
 ---
 
-### 18. Bolu Abant İzzet Baysal Üniversitesi
+### 16. Bolu Abant İzzet Baysal Üniversitesi
 
 - **Pozisyon:** Doçent (Elektrik-Elektronik Mühendisliği)
 - **Kaynak:** T.C. Resmî Gazete
@@ -375,7 +337,7 @@
 
 ---
 
-### 19. İstanbul Gelişim Üniversitesi
+### 17. İstanbul Gelişim Üniversitesi
 
 - **Pozisyon:** Doktor Öğretim Üyesi / Öğretim Görevlisi (Elektrik-Elektronik Mühendisliği)
 - **Kaynak:** T.C. Resmî Gazete
@@ -393,7 +355,7 @@
 
 ---
 
-### 20. Sağlık Bakanlığı
+### 18. Sağlık Bakanlığı
 
 - **Pozisyon:** Sözleşmeli Bilişim Personeli (Kıdemli Yazılım Uzmanı, Kıdemli Yapay Zekâ Uzmanı, Kıdemli Sızma Testi Uzmanı, Kıdemli Windows Sistem Uzmanı, Linux Sistem Uzmanı)
 - **Kaynak:** T.C. Resmî Gazete
@@ -411,7 +373,7 @@
 
 ---
 
-### 21. İPEKYOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ
+### 19. İPEKYOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ
 
 - **Pozisyon:** Uzman Personel (Mühendislik)
 - **Kaynak:** İlan.gov.tr Kamu
@@ -429,7 +391,7 @@
 
 ---
 
-### 22. İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
+### 20. İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
 
 - **Pozisyon:** Bilişim / Mühendislik Personeli
 - **Kaynak:** İŞKUR Kurum Dışı / Kamu İşçi
@@ -447,7 +409,7 @@
 
 ---
 
-### 23. SAĞLIK BAKANLIĞI SAĞLIK BİLGİ SİSTEMLERİ GENEL MÜDÜRLÜĞÜ
+### 21. SAĞLIK BAKANLIĞI SAĞLIK BİLGİ SİSTEMLERİ GENEL MÜDÜRLÜĞÜ
 
 - **Pozisyon:** Sözleşmeli Bilişim Personeli
 - **Kaynak:** İlan.gov.tr Kamu
@@ -465,7 +427,7 @@
 
 ---
 
-### 24. Konya Büyükşehir Belediyesi
+### 22. Konya Büyükşehir Belediyesi
 
 - **Pozisyon:** Elektrik / Elektrik-Elektronik Mühendisi
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
@@ -483,7 +445,7 @@
 
 ---
 
-### 25. Hazine ve Maliye Bakanlığı
+### 23. Hazine ve Maliye Bakanlığı
 
 - **Pozisyon:** Vergi Müfettiş Yardımcılığı
 - **Kaynak:** T.C. Resmî Gazete
@@ -501,7 +463,7 @@
 
 ---
 
-### 26. İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
+### 24. İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
 
 - **Pozisyon:** Mühendis / Bilişim Personeli
 - **Kaynak:** İŞKUR Kurum Dışı / Kamu İşçi
@@ -519,7 +481,7 @@
 
 ---
 
-### 27. Ege Üniversitesi
+### 25. Ege Üniversitesi
 
 - **Pozisyon:** Sözleşmeli Personel
 - **Kaynak:** Kamuilan (sbb.gov.tr)
@@ -537,7 +499,7 @@
 
 ---
 
-### 28. Sağlık Bakanlığı
+### 26. Sağlık Bakanlığı
 
 - **Pozisyon:** Sözleşmeli Bilişim Personeli
 - **Kaynak:** Kamuilan (sbb.gov.tr)
@@ -555,7 +517,7 @@
 
 ---
 
-### 29. Doğa Koruma ve Milli Parklar Genel Müdürlüğü
+### 27. Doğa Koruma ve Milli Parklar Genel Müdürlüğü
 
 - **Pozisyon:** Sözleşmeli Bilişim Personeli
 - **Kaynak:** Kamuilan (sbb.gov.tr)
@@ -573,7 +535,7 @@
 
 ---
 
-### 30. Türkiye Petrolleri Anonim Ortaklığı
+### 28. Türkiye Petrolleri Anonim Ortaklığı
 
 - **Pozisyon:** Lisans Mezunu Personel
 - **Kaynak:** Kamuilan (sbb.gov.tr)
@@ -591,7 +553,7 @@
 
 ---
 
-### 31. Adalet Bakanlığı
+### 29. Adalet Bakanlığı
 
 - **Pozisyon:** Sözleşmeli Mühendis
 - **Kaynak:** Kamuilan (sbb.gov.tr)
@@ -609,7 +571,7 @@
 
 ---
 
-### 32. Hacettepe Üniversitesi
+### 30. Hacettepe Üniversitesi
 
 - **Pozisyon:** Sözleşmeli Bilişim Personeli
 - **Kaynak:** Kamuilan (sbb.gov.tr)
@@ -627,7 +589,7 @@
 
 ---
 
-### 33. Siber Güvenlik Başkanlığı
+### 31. Siber Güvenlik Başkanlığı
 
 - **Pozisyon:** Sözleşmeli Personel / Mühendis / Bilişim Personeli
 - **Kaynak:** Kamuilan (sbb.gov.tr)
@@ -645,7 +607,7 @@
 
 ---
 
-### 34. Gazi Üniversitesi
+### 32. Gazi Üniversitesi
 
 - **Pozisyon:** Sözleşmeli Personel (Genel Lisans / Mühendislik)
 - **Kaynak:** Kamuilan (sbb.gov.tr)
@@ -663,7 +625,7 @@
 
 ---
 
-### 35. Milli Savunma Bakanlığı
+### 33. Milli Savunma Bakanlığı
 
 - **Pozisyon:** Pilot Sınıfı Muvazzaf Subay Adayı
 - **Kaynak:** Kamuilan (sbb.gov.tr)
@@ -681,7 +643,7 @@
 
 ---
 
-### 36. Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğü
+### 34. Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğü
 
 - **Pozisyon:** Müfettiş Yardımcısı
 - **Kaynak:** Kamuilan (sbb.gov.tr)
@@ -699,7 +661,7 @@
 
 ---
 
-### 37. Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı
+### 35. Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı
 
 - **Pozisyon:** Sözleşmeli Alan Uzmanı
 - **Kaynak:** Kamuilan (sbb.gov.tr)
@@ -717,7 +679,7 @@
 
 ---
 
-### 38. Hakimler ve Savcılar Kurulu
+### 36. Hakimler ve Savcılar Kurulu
 
 - **Pozisyon:** Memur (Lisans - 4001)
 - **Kaynak:** Kamuilan (sbb.gov.tr)
