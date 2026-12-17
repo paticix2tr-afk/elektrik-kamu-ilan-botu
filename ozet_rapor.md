@@ -1,8 +1,8 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 17.12.2026 06:05:59  
-> **Taranan Toplam Aday İlan:** 1  
-> **Başvurulabilecek Uygun İlan:** 24  
+> **Son Güncelleme:** 17.12.2026 07:12:48  
+> **Taranan Toplam Aday İlan:** 8  
+> **Başvurulabilecek Uygun İlan:** 25  
 
 ## 📋 Hızlı Bakış Tablosu
 
@@ -19,6 +19,7 @@
 | **Sinop Üniversitesi** | Öğretim Görevlisi (Ders Verecek) | 1 | ALES en az 70 puan (SAY) | 10/12/2026 - 24/12/2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-21.pdf) |
 | **SİBER GÜVENLİK BAŞKANLIĞI** | Mühendis (Elektrik) | 1 | 2026 yılı KPSS P3 puanı türünden en az 70 puan | 14.12.2026 - 25.12.2026 | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=54ca1398-d1f3-4153-b224-432afdb2fbfc) |
 | **Kırklareli Üniversitesi** | Öğretim Görevlisi (Elektrik Enerjisi Üretim, İletim ve Dağıtımı) | 1 | ALES En az 70 puan (SAY) | 12.12.2026 – 26.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4-8.pdf) |
+| **Doğa ve Milli Parklar Genel Müdürlüğü** | Sözleşmeli Bilişim Personeli | Belirtilmemiş | KPSSP3 ve YDS puanı gereklidir (Bilişim personeli alım mevzuatına göre) | Son Başvuru: 27.12.2026 | [İlana Git](https://www.iskur.gov.tr/medya/mjhdlau5/doğa-ve-milli-parklar-genel-mueduerlueğue-soezleşmeli-bilişim-personeli-alım-ilanı-27122026.pdf) |
 | **Adalet Bakanlığı** | Sözleşmeli Mühendis / Sözleşmeli Bilişim Personeli | 40 | 2026 yılı KPSS (KPSSP3) puan türünden en az 60 puan (Bilişim personeli alımında KPSS şartı aranmamakta, YDS/Yabancı Dil ve mesleki tecrübe aranmaktadır) | 15.12.2026 – 29.12.2026 saat 23.59.59'a kadar | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-2.pdf) |
 | **İstanbul Topkapı Üniversitesi** | Doktor Öğretim Üyesi (Elektrik ve Elektronik Mühendisliği) | 1 | Belirtilmemiş (Akademik Kadro) | 15.12.2026 - 29.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-12.pdf) |
 | **Orta Doğu Teknik Üniversitesi Rektörlüğü** | Araştırma Görevlisi | 5 | Aranmıyor (ALES puanı şartı var: SAY: 80) | 15.12.2026 - 29.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-16.pdf) |
@@ -235,7 +236,25 @@
 
 ---
 
-### 12. Adalet Bakanlığı
+### 12. Doğa ve Milli Parklar Genel Müdürlüğü
+
+- **Pozisyon:** Sözleşmeli Bilişim Personeli
+- **Kaynak:** İŞKUR Kamu
+- **Kontenjan:** Belirtilmemiş
+- **KPSS Şartı:** KPSSP3 ve YDS puanı gereklidir (Bilişim personeli alım mevzuatına göre)
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** İngilizce dil belgesi şartı aranmaktadır
+- **Özel Şartlar / Tecrübe:** Bilişim personeli pozisyonları için ilgili teknoloji ve alanlarda tecrübe şartı aranabilir
+- **Başvuru Tarihleri:** Son Başvuru: 27.12.2026
+- **Başvuru Yeri / Şekli:** İŞKUR Kamu / Kurum resmi internet sitesi
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlan metninde Doğa ve Milli Parklar Genel Müdürlüğü bünyesinde lisans mezunu Elektrik-Elektronik, Elektronik veya Elektrik-Elektronik ve Haberleşme Mühendisliği bölümlerinden mezun mühendislerin başvurabileceği Bilişim Personeli (Mühendislik) kadroları yer almaktadır.
+- **Önemli Notlar:** Sözleşmeli bilişim personeli alım ilan detayları resmi belgeden incelenmelidir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.iskur.gov.tr/medya/mjhdlau5/doğa-ve-milli-parklar-genel-mueduerlueğue-soezleşmeli-bilişim-personeli-alım-ilanı-27122026.pdf)**
+
+---
+
+### 13. Adalet Bakanlığı
 
 - **Pozisyon:** Sözleşmeli Mühendis / Sözleşmeli Bilişim Personeli
 - **Kaynak:** T.C. Resmî Gazete
@@ -253,7 +272,7 @@
 
 ---
 
-### 13. İstanbul Topkapı Üniversitesi
+### 14. İstanbul Topkapı Üniversitesi
 
 - **Pozisyon:** Doktor Öğretim Üyesi (Elektrik ve Elektronik Mühendisliği)
 - **Kaynak:** T.C. Resmî Gazete
@@ -271,7 +290,7 @@
 
 ---
 
-### 14. Orta Doğu Teknik Üniversitesi Rektörlüğü
+### 15. Orta Doğu Teknik Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Araştırma Görevlisi
 - **Kaynak:** T.C. Resmî Gazete
@@ -289,7 +308,7 @@
 
 ---
 
-### 15. Hacettepe Üniversitesi
+### 16. Hacettepe Üniversitesi
 
 - **Pozisyon:** Kıdemli Yazılım Geliştirme Uzmanı (Java)
 - **Kaynak:** T.C. Resmî Gazete
@@ -307,7 +326,7 @@
 
 ---
 
-### 16. Boğaziçi Üniversitesi Rektörlüğü
+### 17. Boğaziçi Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Öğretim Görevlisi (Uygulamalı Birim)
 - **Kaynak:** T.C. Resmî Gazete
@@ -325,7 +344,7 @@
 
 ---
 
-### 17. Bolu Abant İzzet Baysal Üniversitesi
+### 18. Bolu Abant İzzet Baysal Üniversitesi
 
 - **Pozisyon:** Doçent (Elektrik-Elektronik Mühendisliği)
 - **Kaynak:** T.C. Resmî Gazete
@@ -343,7 +362,7 @@
 
 ---
 
-### 18. İstanbul Gelişim Üniversitesi
+### 19. İstanbul Gelişim Üniversitesi
 
 - **Pozisyon:** Doktor Öğretim Üyesi / Öğretim Görevlisi (Elektrik-Elektronik Mühendisliği)
 - **Kaynak:** T.C. Resmî Gazete
@@ -361,7 +380,7 @@
 
 ---
 
-### 19. Sağlık Bakanlığı
+### 20. Sağlık Bakanlığı
 
 - **Pozisyon:** Sözleşmeli Bilişim Personeli (Kıdemli Yazılım Uzmanı, Kıdemli Yapay Zekâ Uzmanı, Kıdemli Sızma Testi Uzmanı, Kıdemli Windows Sistem Uzmanı, Linux Sistem Uzmanı)
 - **Kaynak:** T.C. Resmî Gazete
@@ -379,7 +398,7 @@
 
 ---
 
-### 20. İPEKYOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ
+### 21. İPEKYOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ
 
 - **Pozisyon:** Uzman Personel (Mühendislik)
 - **Kaynak:** İlan.gov.tr Kamu
@@ -397,7 +416,7 @@
 
 ---
 
-### 21. İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
+### 22. İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
 
 - **Pozisyon:** Bilişim / Mühendislik Personeli
 - **Kaynak:** İŞKUR Kurum Dışı / Kamu İşçi
@@ -415,7 +434,7 @@
 
 ---
 
-### 22. Konya Büyükşehir Belediyesi
+### 23. Konya Büyükşehir Belediyesi
 
 - **Pozisyon:** Elektrik / Elektrik-Elektronik Mühendisi
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
@@ -433,7 +452,7 @@
 
 ---
 
-### 23. Hazine ve Maliye Bakanlığı
+### 24. Hazine ve Maliye Bakanlığı
 
 - **Pozisyon:** Vergi Müfettiş Yardımcılığı
 - **Kaynak:** T.C. Resmî Gazete
@@ -451,7 +470,7 @@
 
 ---
 
-### 24. İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
+### 25. İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
 
 - **Pozisyon:** Mühendis / Bilişim Personeli
 - **Kaynak:** İŞKUR Kurum Dışı / Kamu İşçi
