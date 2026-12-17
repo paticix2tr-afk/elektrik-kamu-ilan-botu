@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-17T19:19:48.199Z",
+  "lastRun": "2026-12-17T19:19:56.487Z",
   "subscribers": [
     "5204394626"
   ],
@@ -18770,6 +18770,39 @@
         "5204394626"
       ],
       "notifiedAt": "2026-12-17T19:19:49.177Z"
+    },
+    {
+      "id": "kamu_BqWllCYllHbWxLd0VMZVY3YmI5MWky",
+      "source": "Kamuilan (sbb.gov.tr)",
+      "title": "GAZİ ÜNİVERSİTESİ 20 SÖZLEŞMELİ PERSONEL ALACAK14 Aralık - 29 Aralık",
+      "link": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=hxlUlEdBMUNQNQsaomytPM2kEq1IE55sArPXHnDndL%2fvHOPY%2bdpsvoxDhEv4tKq9QO%2bW19k4VbtidG09LKRLF82xf8vHyKCBRahW%2fLR65PjZYBbYGmlKwELeV7bb91i2",
+      "date": "İlan detayında",
+      "content": "GAZİ ÜNİVERSİTESİ 20 SÖZLEŞMELİ PERSONEL ALACAK14 Aralık - 29 Aralık",
+      "kurumAdi": "Gazi Üniversitesi",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": true,
+        "kadroTuru": "TUM_LISANS_4001",
+        "uygunlukNedeni": "Gazi Üniversitesi tarafından yayımlanan sözleşmeli personel alım ilanında detaylı kadro ve branş dağılımı metin içerisinde yer almamakla birlikte, genel lisans mezunlarının başvurabileceği pozisyonlar içerme ihtimali nedeniyle içerik yetersiz olarak işaretlenmiştir.",
+        "kurumAdi": "Gazi Üniversitesi",
+        "pozisyonAdi": "Sözleşmeli Personel (Genel Lisans / Mühendislik)",
+        "kontenjan": "20",
+        "kpssSarti": "Belirtilmemiş",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "Belirtilmemiş",
+        "basvuruTarihleri": "14 Aralık - 29 Aralık",
+        "basvuruYeri": "Gazi Üniversitesi resmi web sitesi / Kariyer Kapısı",
+        "onemliNotlar": "İlan metninin tamamı ve kadro dağılımı resmi kaynaktan kontrol edilmelidir."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "12d3cc3729",
+      "createdAt": "2026-12-17T19:19:56.481Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "notifiedAt": "2026-12-17T19:19:57.371Z"
     }
   ],
   "reminders": [
@@ -18935,7 +18968,9 @@
     "kamu_IlMmI0bGwxQ2VaUGNvWXlDTHVhQUs=",
     "06b9107d79",
     "kamu_Z4cGxvUjNHNkclMmJqTHR3SGZ3Z2lL",
-    "5d90aa1558"
+    "5d90aa1558",
+    "kamu_BqWllCYllHbWxLd0VMZVY3YmI5MWky",
+    "12d3cc3729"
   ],
   "notifiedJobs": [
     {
@@ -19489,6 +19524,14 @@
       "id": "kamu_Z4cGxvUjNHNkclMmJqTHR3SGZ3Z2lL",
       "shortId": "5d90aa1558",
       "sentAt": "2026-12-17T19:19:49.176Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "kamu_BqWllCYllHbWxLd0VMZVY3YmI5MWky",
+      "shortId": "12d3cc3729",
+      "sentAt": "2026-12-17T19:19:57.370Z",
       "recipients": [
         "5204394626"
       ]
