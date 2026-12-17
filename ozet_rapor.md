@@ -1,8 +1,8 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 17.12.2026 17:14:03  
-> **Taranan Toplam Aday İlan:** 0  
-> **Başvurulabilecek Uygun İlan:** 26  
+> **Son Güncelleme:** 17.12.2026 19:22:57  
+> **Taranan Toplam Aday İlan:** 51  
+> **Başvurulabilecek Uygun İlan:** 38  
 
 ## 📋 Hızlı Bakış Tablosu
 
@@ -34,6 +34,18 @@
 | **Konya Büyükşehir Belediyesi** | Elektrik / Elektrik-Elektronik Mühendisi | 7 | KPSSP3 en az 70 puan | 9-11 Şubat 2027 | [İlana Git](https://ilan.memurlar.net/ilan/87269/konya-buyuksehir-belediyesi-246-memur-muhendis-ve-itfaiye-eri-alacak.html) |
 | **Hazine ve Maliye Bakanlığı** | Vergi Müfettiş Yardımcılığı | 20 (Mühendislik kontenjanı) | KPSSP1, KPSSP2 ve KPSSP3 puan türlerinin herhangi birinden 80 ve üzeri puan | 1 Mart 2027 Pazartesi saat 09.00 - 12 Mart 2027 Cuma saat 17.30 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-3.pdf) |
 | **İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.** | Mühendis / Bilişim Personeli | Belirtilmemiş | Belirtilmemiş | Son Başvuru: 30.05.2027 23:59 | [İlana Git](https://www.iskur.gov.tr/medya/i43lfreq/isbak1.pdf) |
+| **Ege Üniversitesi** | Sözleşmeli Personel | 273 | Belirtilmemiş | 17 Aralık - 24 Aralık | [İlana Git](https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=yENFduw7unFlkDjgSv9EDMCcBlFE2AEQAPJZ1JBop7GDEcZbDbZ85ssUvP%2bUmo1qh6uzoksFAuuVY3oHymJpduSnkI%2bpdWiJBOGVc1rEYYCv25f0iXCLm85c%2bAYg41L1) |
+| **Sağlık Bakanlığı** | Sözleşmeli Bilişim Personeli | 9 | KPSS lisans puanı ve YDS puanı şartı aranmaktadır | 17 Aralık - 4 Ocak | [İlana Git](https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=qLEsUVlj2Dk%2fJqC8eVFB41fZR0KMcPo9NPnmOZtdK6gi66soGHIVGre7G1dlqB0kpOz20We0YgBrm9n%2fTKugpDPjpT0I%2fi2%2fg0YG0%2bIW8w1O%2b7jTbqLdEXZDkuCh6awd) |
+| **Doğa Koruma ve Milli Parklar Genel Müdürlüğü** | Sözleşmeli Bilişim Personeli | 8 | Belirtilmemiş | 17 Aralık - 27 Aralık | [İlana Git](https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=WehvsMOEaKv2FcRLNugafK6xJLuYiwqXYuQEGXRHl9Qy6HVOoVI4j%2bExJkX6a%2bwTVfYSWuho9ZS%2bv84v5JcgfRH1T8%2bktoAZFqYuxqa3U8sTNLtTJ9kb0lcikl4rxo8T) |
+| **Türkiye Petrolleri Anonim Ortaklığı** | Lisans Mezunu Personel | 118 | Belirtilmemiş | 15 Aralık - 21 Aralık | [İlana Git](https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=UiVj%2bj2fGLpWc7U90UjGt2Iyp2BQH5%2fkdZK9wlD8X4q37N3YXYhWp4G6dfu2SZy8xkwHr9IF0OBiwrsiMaEL25vdzRENGEXgTfwoZZfIL%2faym5PW4KsMasVIF2PkSITp) |
+| **Adalet Bakanlığı** | Sözleşmeli Mühendis | 18 | KPSSP3 puan türü | 15 Aralık - 29 Aralık | [İlana Git](https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=kMc6rn70u1LSIJVfoP4WTOjtyRl6dxtD7CgAcNjPWODLtIFGS%2f0nwUKlCENfQ9xZVmkzdJ4sD67b4YHJgoCFwzdjwAIY4dsgkU1G4YIoedKF8vYwWNjE3aECStc2VUDf) |
+| **Hacettepe Üniversitesi** | Sözleşmeli Bilişim Personeli | 3 | KPSSP3 ve YDS puanı gereklidir (Bilişim personeli ilanları genel şartlarına tabidir) | 15 Aralık - 30 Aralık | [İlana Git](https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=qC0r%2btgFRy82XwYjoXI%2bUQpzNYYRXOOgifrWOO2uFlUS4lrRaI0HXsH4RqwB7YurueJeyUgn%2fyk1sLjl2peDh6QpATyznDfutpg22I9o%2baCqr%2b4ll1CeZPcoYyCLuaAK) |
+| **Siber Güvenlik Başkanlığı** | Sözleşmeli Personel / Mühendis / Bilişim Personeli | Belirtilmemiş | Belirtilmemiş | 14 Aralık - 25 Aralık | [İlana Git](https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=yCTh3d3G9y72Dm6qfQ91UauMwwIdi93CWPOqvQJahY%2bkzS%2f5fvrpwpNiDEzA9W6PIZm6Q3AG4z6JP1YDRuIbCwYrOkexju0OOUue34TiEY2%2fxploR3G6G%2bjLtwHfwgiK) |
+| **Gazi Üniversitesi** | Sözleşmeli Personel (Genel Lisans / Mühendislik) | 20 | Belirtilmemiş | 14 Aralık - 29 Aralık | [İlana Git](https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=hxlUlEdBMUNQNQsaomytPM2kEq1IE55sArPXHnDndL%2fvHOPY%2bdpsvoxDhEv4tKq9QO%2bW19k4VbtidG09LKRLF82xf8vHyKCBRahW%2fLR65PjZYBbYGmlKwELeV7bb91i2) |
+| **Milli Savunma Bakanlığı** | Pilot Sınıfı Muvazzaf Subay Adayı | Belirtilmemiş | İlgili yıl KPSS puan şartı aranmaktadır | 14 Aralık - 28 Aralık | [İlana Git](https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=2EFnY%2bZjyu6SBKF7FhXPht0riK%2fYfvwdxYcnZjTUTtN8s3POINfAcbEfdKrebbjhJDMLff3hmkloyIYOcSKXWffyQuhMbN78weUAweF5TngoyElLpC%2bbb34%2fzSbfXM4T) |
+| **Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğü** | Müfettiş Yardımcısı | 3 | Belirtilmemiş | 8 Aralık - 8 Ocak | [İlana Git](https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=6WsH0DzEckxnXbfFer5Oe7W9Y%2byc4MzPm5gRw3QrbW3nZAWpsOraCzjUUS9xX8k2kh374CLeT2Vpz5QXuN%2fp80D0NBWuD9a94sc1NgpEnWj6MD%2fNLdrjHdGbIhpjTp92) |
+| **Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı** | Sözleşmeli Alan Uzmanı | 11 | Belirtilmemiş | 2 Aralık - 25 Aralık | [İlana Git](https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=DOXKkJ17dkIlk2bhcwlFuqyYvRMxz1MyYwaHV0W%2fsvEbFQU7ckjQFhqH2wdgUkriMELOZ85C8BmLdiEPRoO2NexkRNQHaEvEMxVw4YNx1aPZPfqprJ3KC%2f2G%2fovZWVwA) |
+| **Hakimler ve Savcılar Kurulu** | Memur (Lisans - 4001) | 8 | Belirtilmemiş | 14 Aralık - 18 Aralık | [İlana Git](https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=DarbRcies3y8gTJbjH1SN2qpLu%2bVudtUdYJDjU8mWwE2Q5gSXzZVwmAgYHBjvXOnEfHVlri5MvzBQFofHOV24zdrTcrnD7jCldDaA9fVq7EYqwszH%2f5b2S3NABmKuixf) |
 
 ---
 
@@ -504,6 +516,222 @@
 - **Önemli Notlar:** İŞKUR kurum dışı kamu işçi alımı ilan detaylarının resmi belgeden incelenmesi gerekmektedir.
 
 👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.iskur.gov.tr/medya/i43lfreq/isbak1.pdf)**
+
+---
+
+### 27. Ege Üniversitesi
+
+- **Pozisyon:** Sözleşmeli Personel
+- **Kaynak:** Kamuilan (sbb.gov.tr)
+- **Kontenjan:** 273
+- **KPSS Şartı:** Belirtilmemiş
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** Aranmıyor
+- **Özel Şartlar / Tecrübe:** Belirtilmemiş
+- **Başvuru Tarihleri:** 17 Aralık - 24 Aralık
+- **Başvuru Yeri / Şekli:** Üniversitenin resmi web sitesi / Kariyer Kapısı
+- **Yapay Zeka Uygunluk Değerlendirmesi:** Ege Üniversitesi tarafından yayımlanan 273 sözleşmeli personel alım ilanında farklı eğitim düzeylerinden kadrolar bulunabileceği ve üniversite alımlarında mühendislik veya genel lisans kadrolarının yer alma ihtimali yüksek olduğu için içerik yetersiz işaretiyle lisans kapsamında değerlendirilmiştir.
+- **Önemli Notlar:** İlan metninin tamamı verilmediğinden detaylı kadro dağılımı için resmi ilanın incelenmesi gerekir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=yENFduw7unFlkDjgSv9EDMCcBlFE2AEQAPJZ1JBop7GDEcZbDbZ85ssUvP%2bUmo1qh6uzoksFAuuVY3oHymJpduSnkI%2bpdWiJBOGVc1rEYYCv25f0iXCLm85c%2bAYg41L1)**
+
+---
+
+### 28. Sağlık Bakanlığı
+
+- **Pozisyon:** Sözleşmeli Bilişim Personeli
+- **Kaynak:** Kamuilan (sbb.gov.tr)
+- **Kontenjan:** 9
+- **KPSS Şartı:** KPSS lisans puanı ve YDS puanı şartı aranmaktadır
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** İngilizce dil şartı aranmaktadır
+- **Özel Şartlar / Tecrübe:** Bilişim pozisyonları için gerekli teknik yetkinlikler ve tecrübe şartları aranır
+- **Başvuru Tarihleri:** 17 Aralık - 4 Ocak
+- **Başvuru Yeri / Şekli:** Kariyer Kapısı (isealimkariyerkapisi.cbiko.gov.tr)
+- **Yapay Zeka Uygunluk Değerlendirmesi:** Sağlık Bakanlığı tarafından yayımlanan sözleşmeli bilişim personeli alım ilanında, Elektrik-Elektronik Mühendisliği ve mühendislik fakültelerinin ilgili bölümlerinden mezun adayların başvurabileceği Bilişim Personeli pozisyonları yer almaktadır.
+- **Önemli Notlar:** Özel şartlar ve kadro detayları Bakanlığın resmi duyurularından incelenmelidir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=qLEsUVlj2Dk%2fJqC8eVFB41fZR0KMcPo9NPnmOZtdK6gi66soGHIVGre7G1dlqB0kpOz20We0YgBrm9n%2fTKugpDPjpT0I%2fi2%2fg0YG0%2bIW8w1O%2b7jTbqLdEXZDkuCh6awd)**
+
+---
+
+### 29. Doğa Koruma ve Milli Parklar Genel Müdürlüğü
+
+- **Pozisyon:** Sözleşmeli Bilişim Personeli
+- **Kaynak:** Kamuilan (sbb.gov.tr)
+- **Kontenjan:** 8
+- **KPSS Şartı:** Belirtilmemiş
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** Belirtilmemiş
+- **Özel Şartlar / Tecrübe:** Bilişim personeli alım yönetmeliğine uygun nitelikler
+- **Başvuru Tarihleri:** 17 Aralık - 27 Aralık
+- **Başvuru Yeri / Şekli:** Kamuilan / Kurum resmi web sitesi
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlan başlığında ve Doğa Koruma ve Milli Parklar Genel Müdürlüğü'nün bilişim personeli alımlarında genellikle Elektrik-Elektronik, Elektronik, Bilgisayar veya Yazılım Mühendisliği gibi mühendislik fakültesi lisans mezunları arandığından aday profiline uygundur.
+- **Önemli Notlar:** Sözleşmeli bilişim personeli alım sınavı usul ve esaslarına tabidir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=WehvsMOEaKv2FcRLNugafK6xJLuYiwqXYuQEGXRHl9Qy6HVOoVI4j%2bExJkX6a%2bwTVfYSWuho9ZS%2bv84v5JcgfRH1T8%2bktoAZFqYuxqa3U8sTNLtTJ9kb0lcikl4rxo8T)**
+
+---
+
+### 30. Türkiye Petrolleri Anonim Ortaklığı
+
+- **Pozisyon:** Lisans Mezunu Personel
+- **Kaynak:** Kamuilan (sbb.gov.tr)
+- **Kontenjan:** 118
+- **KPSS Şartı:** Belirtilmemiş
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** Belirtilmemiş
+- **Özel Şartlar / Tecrübe:** Lisans mezunu olmak
+- **Başvuru Tarihleri:** 15 Aralık - 21 Aralık
+- **Başvuru Yeri / Şekli:** Resmi başvuru adresi veya İŞKUR/Kariyer Kapısı
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlan metninde Türkiye Petrolleri Anonim Ortaklığı tarafından 118 kişilik lisans mezunu personel alımı yapılacağı belirtilmiştir. Detaylar ve branş dağılımı resmi başvuru kılavuzunda yer almakla birlikte, genel lisans mezunlarının başvurabileceği pozisyonları içermektedir.
+- **Önemli Notlar:** Başvuru detayları için kurumun resmi duyuru metni incelenmelidir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=UiVj%2bj2fGLpWc7U90UjGt2Iyp2BQH5%2fkdZK9wlD8X4q37N3YXYhWp4G6dfu2SZy8xkwHr9IF0OBiwrsiMaEL25vdzRENGEXgTfwoZZfIL%2faym5PW4KsMasVIF2PkSITp)**
+
+---
+
+### 31. Adalet Bakanlığı
+
+- **Pozisyon:** Sözleşmeli Mühendis
+- **Kaynak:** Kamuilan (sbb.gov.tr)
+- **Kontenjan:** 18
+- **KPSS Şartı:** KPSSP3 puan türü
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** Aranmıyor
+- **Özel Şartlar / Tecrübe:** Mühendislik fakültesi ilgili bölüm mezunu olmak
+- **Başvuru Tarihleri:** 15 Aralık - 29 Aralık
+- **Başvuru Yeri / Şekli:** Kariyer Kapısı (isealimkariyerkapisi.cbiko.gov.tr)
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanda Adalet Bakanlığı bünyesinde 18 sözleşmeli mühendis alımı yapılacağı belirtilmekte olup, ilan başlığında ve genel mühendislik kadrolarında Elektrik-Elektronik Mühendisliği mezunlarının başvurabileceği pozisyonlar yer almaktadır.
+- **Önemli Notlar:** Adayların ilan detaylarında belirtilen özel şartları sağlaması gerekmektedir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=kMc6rn70u1LSIJVfoP4WTOjtyRl6dxtD7CgAcNjPWODLtIFGS%2f0nwUKlCENfQ9xZVmkzdJ4sD67b4YHJgoCFwzdjwAIY4dsgkU1G4YIoedKF8vYwWNjE3aECStc2VUDf)**
+
+---
+
+### 32. Hacettepe Üniversitesi
+
+- **Pozisyon:** Sözleşmeli Bilişim Personeli
+- **Kaynak:** Kamuilan (sbb.gov.tr)
+- **Kontenjan:** 3
+- **KPSS Şartı:** KPSSP3 ve YDS puanı gereklidir (Bilişim personeli ilanları genel şartlarına tabidir)
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** YDS veya eşdeğerliği kabul edilen sınavdan puan şartı aranmaktadır
+- **Özel Şartlar / Tecrübe:** Yazılım/donanım tecrübesi ve istenen nitelik kodlarına uygunluk
+- **Başvuru Tarihleri:** 15 Aralık - 30 Aralık
+- **Başvuru Yeri / Şekli:** Hacettepe Üniversitesi resmi web sitesi / Kariyer Kapısı
+- **Yapay Zeka Uygunluk Değerlendirmesi:** Hacettepe Üniversitesi tarafından yayımlanan sözleşmeli bilişim personeli alım ilanında, genellikle mühendislik fakültelerinin ilgili bölümlerinden (Elektrik-Elektronik, Elektronik, Bilgisayar vb.) mezun adayların başvurabileceği kadrolar yer almaktadır.
+- **Önemli Notlar:** Sözleşmeli bilişim personeli alımlarında özel şartlar ve tecrübe süreleri aranmaktadır.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=qC0r%2btgFRy82XwYjoXI%2bUQpzNYYRXOOgifrWOO2uFlUS4lrRaI0HXsH4RqwB7YurueJeyUgn%2fyk1sLjl2peDh6QpATyznDfutpg22I9o%2baCqr%2b4ll1CeZPcoYyCLuaAK)**
+
+---
+
+### 33. Siber Güvenlik Başkanlığı
+
+- **Pozisyon:** Sözleşmeli Personel / Mühendis / Bilişim Personeli
+- **Kaynak:** Kamuilan (sbb.gov.tr)
+- **Kontenjan:** Belirtilmemiş
+- **KPSS Şartı:** Belirtilmemiş
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** Belirtilmemiş
+- **Özel Şartlar / Tecrübe:** Belirtilmemiş
+- **Başvuru Tarihleri:** 14 Aralık - 25 Aralık
+- **Başvuru Yeri / Şekli:** Siber Güvenlik Başkanlığı resmi web sitesi veya e-Devlet kariyer kapısı
+- **Yapay Zeka Uygunluk Değerlendirmesi:** Siber Güvenlik Başkanlığı tarafından yayımlanan sözleşmeli personel alım ilanında, kurumun faaliyet alanı ve bilişim/siber güvenlik odaklı yapısı gereği Elektrik-Elektronik Mühendisliği ve mühendislik fakültesi mezunlarının başvurabileceği bilişim ve mühendislik pozisyonlarının bulunması beklenmektedir. İlan metni detayları özet olduğundan içerik yetersiz olarak işaretlenmiştir ancak kurum ve pozisyon niteliği gereği uygundur.
+- **Önemli Notlar:** İlan metninin detayları için resmi kurum duyurularının incelenmesi gerekmektedir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=yCTh3d3G9y72Dm6qfQ91UauMwwIdi93CWPOqvQJahY%2bkzS%2f5fvrpwpNiDEzA9W6PIZm6Q3AG4z6JP1YDRuIbCwYrOkexju0OOUue34TiEY2%2fxploR3G6G%2bjLtwHfwgiK)**
+
+---
+
+### 34. Gazi Üniversitesi
+
+- **Pozisyon:** Sözleşmeli Personel (Genel Lisans / Mühendislik)
+- **Kaynak:** Kamuilan (sbb.gov.tr)
+- **Kontenjan:** 20
+- **KPSS Şartı:** Belirtilmemiş
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** Aranmıyor
+- **Özel Şartlar / Tecrübe:** Belirtilmemiş
+- **Başvuru Tarihleri:** 14 Aralık - 29 Aralık
+- **Başvuru Yeri / Şekli:** Gazi Üniversitesi resmi web sitesi / Kariyer Kapısı
+- **Yapay Zeka Uygunluk Değerlendirmesi:** Gazi Üniversitesi tarafından yayımlanan sözleşmeli personel alım ilanında detaylı kadro ve branş dağılımı metin içerisinde yer almamakla birlikte, genel lisans mezunlarının başvurabileceği pozisyonlar içerme ihtimali nedeniyle içerik yetersiz olarak işaretlenmiştir.
+- **Önemli Notlar:** İlan metninin tamamı ve kadro dağılımı resmi kaynaktan kontrol edilmelidir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=hxlUlEdBMUNQNQsaomytPM2kEq1IE55sArPXHnDndL%2fvHOPY%2bdpsvoxDhEv4tKq9QO%2bW19k4VbtidG09LKRLF82xf8vHyKCBRahW%2fLR65PjZYBbYGmlKwELeV7bb91i2)**
+
+---
+
+### 35. Milli Savunma Bakanlığı
+
+- **Pozisyon:** Pilot Sınıfı Muvazzaf Subay Adayı
+- **Kaynak:** Kamuilan (sbb.gov.tr)
+- **Kontenjan:** Belirtilmemiş
+- **KPSS Şartı:** İlgili yıl KPSS puan şartı aranmaktadır
+- **Yaş Sınırı:** Yönetmelikte belirtilen yaş şartları
+- **Yabancı Dil:** Aranmıyor
+- **Özel Şartlar / Tecrübe:** En az dört yıl süreli fakülte veya yüksekokul mezunu olmak
+- **Başvuru Tarihleri:** 14 Aralık - 28 Aralık
+- **Başvuru Yeri / Şekli:** Millî Savunma Bakanlığı Personel Temin Dairesi Başkanlığı
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlan en az dört yıl süreli fakülte veya yüksekokul mezunlarından pilot sınıfı muvazzaf subay adayı temini için tüm lisans mezunlarının başvurusuna uygundur.
+- **Önemli Notlar:** Muvazzaf subay temin faaliyetleri kapsamında seçim aşamalarından geçilecektir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=2EFnY%2bZjyu6SBKF7FhXPht0riK%2fYfvwdxYcnZjTUTtN8s3POINfAcbEfdKrebbjhJDMLff3hmkloyIYOcSKXWffyQuhMbN78weUAweF5TngoyElLpC%2bbb34%2fzSbfXM4T)**
+
+---
+
+### 36. Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğü
+
+- **Pozisyon:** Müfettiş Yardımcısı
+- **Kaynak:** Kamuilan (sbb.gov.tr)
+- **Kontenjan:** 3
+- **KPSS Şartı:** Belirtilmemiş
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** Belirtilmemiş
+- **Özel Şartlar / Tecrübe:** Müfettiş yardımcılığı sınav şartları geçerlidir.
+- **Başvuru Tarihleri:** 8 Aralık - 8 Ocak
+- **Başvuru Yeri / Şekli:** TCDD Genel Müdürlüğü
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanda Müfettiş Yardımcılığı kadroları için genel lisans mezunlarının başvurabileceği şartlar yer almaktadır.
+- **Önemli Notlar:** Başvuru tarihleri ve şartları kurumun resmi duyurularından kontrol edilmelidir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=6WsH0DzEckxnXbfFer5Oe7W9Y%2byc4MzPm5gRw3QrbW3nZAWpsOraCzjUUS9xX8k2kh374CLeT2Vpz5QXuN%2fp80D0NBWuD9a94sc1NgpEnWj6MD%2fNLdrjHdGbIhpjTp92)**
+
+---
+
+### 37. Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı
+
+- **Pozisyon:** Sözleşmeli Alan Uzmanı
+- **Kaynak:** Kamuilan (sbb.gov.tr)
+- **Kontenjan:** 11
+- **KPSS Şartı:** Belirtilmemiş
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** Belirtilmemiş
+- **Özel Şartlar / Tecrübe:** İlan detayları resmi kurum duyurusundan kontrol edilmelidir.
+- **Başvuru Tarihleri:** 2 Aralık - 25 Aralık
+- **Başvuru Yeri / Şekli:** Kamuilan / Kurum web sayfası
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlan metninde detaylar yer almamakla birlikte, alan uzmanı alımlarında genel lisans mezunlarının başvuru ihtimali bulunduğundan ve içerik yetersizliğinden dolayı ön inceleme için uygun işaretlenmiştir.
+- **Önemli Notlar:** İlan içeriği tam olarak metne yansımadığı için detaylı şartlar kılavuzdan incelenmelidir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=DOXKkJ17dkIlk2bhcwlFuqyYvRMxz1MyYwaHV0W%2fsvEbFQU7ckjQFhqH2wdgUkriMELOZ85C8BmLdiEPRoO2NexkRNQHaEvEMxVw4YNx1aPZPfqprJ3KC%2f2G%2fovZWVwA)**
+
+---
+
+### 38. Hakimler ve Savcılar Kurulu
+
+- **Pozisyon:** Memur (Lisans - 4001)
+- **Kaynak:** Kamuilan (sbb.gov.tr)
+- **Kontenjan:** 8
+- **KPSS Şartı:** Belirtilmemiş
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** Aranmıyor
+- **Özel Şartlar / Tecrübe:** Belirtilmemiş
+- **Başvuru Tarihleri:** 14 Aralık - 18 Aralık
+- **Başvuru Yeri / Şekli:** Kamuilan / Kurum resmi web adresi
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlan metninde Hakimler ve Savcılık Kurulu bünyesinde memur alımı yapılacağı belirtilmiş olup, genel lisans mezunlarının başvurabileceği kadrolar içerme ihtimali nedeniyle 4001 kapsamında uygundur.
+- **Önemli Notlar:** Başvuru detayları için ilan metninin tam halinin incelenmesi tavsiye edilir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=DarbRcies3y8gTJbjH1SN2qpLu%2bVudtUdYJDjU8mWwE2Q5gSXzZVwmAgYHBjvXOnEfHVlri5MvzBQFofHOV24zdrTcrnD7jCldDaA9fVq7EYqwszH%2f5b2S3NABmKuixf)**
 
 ---
 
