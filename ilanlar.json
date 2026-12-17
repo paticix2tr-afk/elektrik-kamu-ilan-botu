@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-17T19:22:22.988Z",
+  "lastRun": "2026-12-17T19:22:32.027Z",
   "subscribers": [
     "5204394626"
   ],
@@ -19267,6 +19267,39 @@
       "isDuplicate": true,
       "duplicateOf": "kamu_JiN2pUYnFMZEVYWkRrdUNoNmF3ZA==",
       "notifiedAt": "2026-12-17T19:22:23.974Z"
+    },
+    {
+      "id": "kamu_F3c3pIJTJmNWIyUzNOQUJtS3VpeGY=",
+      "source": "Kamuilan (sbb.gov.tr)",
+      "title": "HAKİMLER VE SAVCILAR KURULU 8 MEMUR ALACAK14 Aralık - 18 Aralık",
+      "link": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=DarbRcies3y8gTJbjH1SN2qpLu%2bVudtUdYJDjU8mWwE2Q5gSXzZVwmAgYHBjvXOnEfHVlri5MvzBQFofHOV24zdrTcrnD7jCldDaA9fVq7EYqwszH%2f5b2S3NABmKuixf",
+      "date": "İlan detayında",
+      "content": "HAKİMLER VE SAVCILAR KURULU 8 MEMUR ALACAK14 Aralık - 18 Aralık",
+      "kurumAdi": "Hakimler ve Savcılar Kurulu",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": false,
+        "kadroTuru": "TUM_LISANS_4001",
+        "uygunlukNedeni": "İlan metninde Hakimler ve Savcılık Kurulu bünyesinde memur alımı yapılacağı belirtilmiş olup, genel lisans mezunlarının başvurabileceği kadrolar içerme ihtimali nedeniyle 4001 kapsamında uygundur.",
+        "kurumAdi": "Hakimler ve Savcılar Kurulu",
+        "pozisyonAdi": "Memur (Lisans - 4001)",
+        "kontenjan": "8",
+        "kpssSarti": "Belirtilmemiş",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "Belirtilmemiş",
+        "basvuruTarihleri": "14 Aralık - 18 Aralık",
+        "basvuruYeri": "Kamuilan / Kurum resmi web adresi",
+        "onemliNotlar": "Başvuru detayları için ilan metninin tam halinin incelenmesi tavsiye edilir."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "03270b3178",
+      "createdAt": "2026-12-17T19:22:32.017Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "notifiedAt": "2026-12-17T19:22:33.045Z"
     }
   ],
   "reminders": [
@@ -19442,7 +19475,9 @@
     "kamu_BySjNLQyUyZjJHJTJmb3ZaV1Z3QQ==",
     "9f15037ab8",
     "kamu_NoTWx3ZUNmNGglMmYlMmY5YnRrZGQ=",
-    "27b1ceaee4"
+    "27b1ceaee4",
+    "kamu_F3c3pIJTJmNWIyUzNOQUJtS3VpeGY=",
+    "03270b3178"
   ],
   "notifiedJobs": [
     {
@@ -20036,6 +20071,14 @@
       "id": "kamu_NoTWx3ZUNmNGglMmYlMmY5YnRrZGQ=",
       "shortId": "27b1ceaee4",
       "sentAt": "2026-12-17T19:22:23.973Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "kamu_F3c3pIJTJmNWIyUzNOQUJtS3VpeGY=",
+      "shortId": "03270b3178",
+      "sentAt": "2026-12-17T19:22:33.044Z",
       "recipients": [
         "5204394626"
       ]
