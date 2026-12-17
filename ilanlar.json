@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-17T19:16:10.668Z",
+  "lastRun": "2026-12-17T19:16:23.547Z",
   "subscribers": [
     "5204394626"
   ],
@@ -18303,6 +18303,39 @@
         "5204394626"
       ],
       "notifiedAt": "2026-12-17T19:16:11.671Z"
+    },
+    {
+      "id": "kamu_hzVE5MdFRKOWtiMGxjaWtsNHJ4bzhU",
+      "source": "Kamuilan (sbb.gov.tr)",
+      "title": "DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ 8 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALACAK17 Aralık - 27 Aralık",
+      "link": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=WehvsMOEaKv2FcRLNugafK6xJLuYiwqXYuQEGXRHl9Qy6HVOoVI4j%2bExJkX6a%2bwTVfYSWuho9ZS%2bv84v5JcgfRH1T8%2bktoAZFqYuxqa3U8sTNLtTJ9kb0lcikl4rxo8T",
+      "date": "İlan detayında",
+      "content": "DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ 8 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALACAK17 Aralık - 27 Aralık",
+      "kurumAdi": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan başlığında ve Doğa Koruma ve Milli Parklar Genel Müdürlüğü'nün bilişim personeli alımlarında genellikle Elektrik-Elektronik, Elektronik, Bilgisayar veya Yazılım Mühendisliği gibi mühendislik fakültesi lisans mezunları arandığından aday profiline uygundur.",
+        "kurumAdi": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü",
+        "pozisyonAdi": "Sözleşmeli Bilişim Personeli",
+        "kontenjan": "8",
+        "kpssSarti": "Belirtilmemiş",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Belirtilmemiş",
+        "tecrubeVeSertifika": "Bilişim personeli alım yönetmeliğine uygun nitelikler",
+        "basvuruTarihleri": "17 Aralık - 27 Aralık",
+        "basvuruYeri": "Kamuilan / Kurum resmi web sitesi",
+        "onemliNotlar": "Sözleşmeli bilişim personeli alım sınavı usul ve esaslarına tabidir."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "9c78eb0284",
+      "createdAt": "2026-12-17T19:16:23.543Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "notifiedAt": "2026-12-17T19:16:24.546Z"
     }
   ],
   "reminders": [
@@ -18458,7 +18491,9 @@
     "kamu_VmMGlYQ0xtODVjJTJiQVlnNDFMMQ==",
     "ec2330be0b",
     "kamu_JiN2pUYnFMZEVYWkRrdUNoNmF3ZA==",
-    "e748f343ed"
+    "e748f343ed",
+    "kamu_hzVE5MdFRKOWtiMGxjaWtsNHJ4bzhU",
+    "9c78eb0284"
   ],
   "notifiedJobs": [
     {
@@ -18972,6 +19007,14 @@
       "id": "kamu_JiN2pUYnFMZEVYWkRrdUNoNmF3ZA==",
       "shortId": "e748f343ed",
       "sentAt": "2026-12-17T19:16:11.671Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "kamu_hzVE5MdFRKOWtiMGxjaWtsNHJ4bzhU",
+      "shortId": "9c78eb0284",
+      "sentAt": "2026-12-17T19:16:24.545Z",
       "recipients": [
         "5204394626"
       ]
