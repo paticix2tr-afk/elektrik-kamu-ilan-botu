@@ -1,8 +1,8 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 17.12.2026 07:12:48  
-> **Taranan Toplam Aday İlan:** 8  
-> **Başvurulabilecek Uygun İlan:** 25  
+> **Son Güncelleme:** 17.12.2026 09:12:24  
+> **Taranan Toplam Aday İlan:** 3  
+> **Başvurulabilecek Uygun İlan:** 26  
 
 ## 📋 Hızlı Bakış Tablosu
 
@@ -30,6 +30,7 @@
 | **Sağlık Bakanlığı** | Sözleşmeli Bilişim Personeli (Kıdemli Yazılım Uzmanı, Kıdemli Yapay Zekâ Uzmanı, Kıdemli Sızma Testi Uzmanı, Kıdemli Windows Sistem Uzmanı, Linux Sistem Uzmanı) | 9 | 2025 veya 2026 KPSSP3 puanının %70'i (Puanı olmayan veya belge ibraz etmeyenlerin KPSS puanı 70 olarak alınır) | 17/12/2026 - 04/01/2027 saat 15:00 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-4.pdf) |
 | **İPEKYOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ** | Uzman Personel (Mühendislik) | 1 | KPSSP1, KPSSP2 veya KPSSP3 en az 80 puan | 06.01.2027 - 20.01.2027 | [İlana Git](https://www.ilan.gov.tr/ilan/2324522/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ipekyolu-kalkinma-ajansi-personel-alim-ilani) |
 | **İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.** | Bilişim / Mühendislik Personeli | Belirtilmemiş | Belirtilmemiş | Son Başvuru: 25.01.2027 | [İlana Git](https://www.iskur.gov.tr/medya/i4sc5v0b/kurum-dışı-kamu-işçi-alımı_ek_kurum-dışı-kamu-işçi-alımı-ilan-formu.pdf) |
+| **SAĞLIK BAKANLIĞI SAĞLIK BİLGİ SİSTEMLERİ GENEL MÜDÜRLÜĞÜ** | Sözleşmeli Bilişim Personeli | 9 | 2025 veya 2026 yıllarında yapılan KPSSP3 puanının yüzde yetmişi (%70) | 20/01/2027 - 29/01/2027 (Mülakat tarihleri) | [İlana Git](https://www.ilan.gov.tr/ilan/2329288/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-saglik-bakanligi-saglik-bilgi-sistemleri-sozlesmeli-bilisim-personeli-alim-ilani) |
 | **Konya Büyükşehir Belediyesi** | Elektrik / Elektrik-Elektronik Mühendisi | 7 | KPSSP3 en az 70 puan | 9-11 Şubat 2027 | [İlana Git](https://ilan.memurlar.net/ilan/87269/konya-buyuksehir-belediyesi-246-memur-muhendis-ve-itfaiye-eri-alacak.html) |
 | **Hazine ve Maliye Bakanlığı** | Vergi Müfettiş Yardımcılığı | 20 (Mühendislik kontenjanı) | KPSSP1, KPSSP2 ve KPSSP3 puan türlerinin herhangi birinden 80 ve üzeri puan | 1 Mart 2027 Pazartesi saat 09.00 - 12 Mart 2027 Cuma saat 17.30 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-3.pdf) |
 | **İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.** | Mühendis / Bilişim Personeli | Belirtilmemiş | Belirtilmemiş | Son Başvuru: 30.05.2027 23:59 | [İlana Git](https://www.iskur.gov.tr/medya/i43lfreq/isbak1.pdf) |
@@ -434,7 +435,25 @@
 
 ---
 
-### 23. Konya Büyükşehir Belediyesi
+### 23. SAĞLIK BAKANLIĞI SAĞLIK BİLGİ SİSTEMLERİ GENEL MÜDÜRLÜĞÜ
+
+- **Pozisyon:** Sözleşmeli Bilişim Personeli
+- **Kaynak:** İlan.gov.tr Kamu
+- **Kontenjan:** 9
+- **KPSS Şartı:** 2025 veya 2026 yıllarında yapılan KPSSP3 puanının yüzde yetmişi (%70)
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** İngilizce dilinde YDS veya eşdeğerliği kabul edilen sınavdan alınan puanın yüzde otuzu (%30)
+- **Özel Şartlar / Tecrübe:** Yazılım, yazılım tasarımı ve geliştirilmesi ile bu sürecin yönetimi veya büyük ölçekli ağ sistemlerinin kurulumu ve yönetimi konusunda en az 5 yıllık mesleki tecrübe, güncel programlama dillerinden en az ikisini bildiğini belgelemek
+- **Başvuru Tarihleri:** 20/01/2027 - 29/01/2027 (Mülakat tarihleri)
+- **Başvuru Yeri / Şekli:** Sağlık Bilgi Sistemleri Genel Müdürlüğü
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanda fakültelerin elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği bölümlerinden mezun olma şartı arandığı için Elektrik-Elektronik Mühendisliği mezunları başvurabilir.
+- **Önemli Notlar:** Sözlü ve uygulamalı mülakat sonucuna göre alım yapılacaktır. KPSSP3 puanı olmayan veya belge ibraz etmeyen adayın KPSSP3 puanı 70 olarak değerlendirilecektir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.ilan.gov.tr/ilan/2329288/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-saglik-bakanligi-saglik-bilgi-sistemleri-sozlesmeli-bilisim-personeli-alim-ilani)**
+
+---
+
+### 24. Konya Büyükşehir Belediyesi
 
 - **Pozisyon:** Elektrik / Elektrik-Elektronik Mühendisi
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
@@ -452,7 +471,7 @@
 
 ---
 
-### 24. Hazine ve Maliye Bakanlığı
+### 25. Hazine ve Maliye Bakanlığı
 
 - **Pozisyon:** Vergi Müfettiş Yardımcılığı
 - **Kaynak:** T.C. Resmî Gazete
@@ -470,7 +489,7 @@
 
 ---
 
-### 25. İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
+### 26. İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
 
 - **Pozisyon:** Mühendis / Bilişim Personeli
 - **Kaynak:** İŞKUR Kurum Dışı / Kamu İşçi
