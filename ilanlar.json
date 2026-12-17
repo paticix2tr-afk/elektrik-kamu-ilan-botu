@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-17T19:19:22.104Z",
+  "lastRun": "2026-12-17T19:19:30.274Z",
   "subscribers": [
     "5204394626"
   ],
@@ -18674,6 +18674,39 @@
       "isDuplicate": true,
       "duplicateOf": "kamu_RLRjh2WXdXTmpFM2FFQ1N0YzJWVURm",
       "notifiedAt": "2026-12-17T19:19:22.979Z"
+    },
+    {
+      "id": "kamu_IlMmI0bGwxQ2VaUGNvWXlDTHVhQUs=",
+      "source": "Kamuilan (sbb.gov.tr)",
+      "title": "HACETTEPE ÜNİVERSİTESİ 3 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALACAK15 Aralık - 30 Aralık",
+      "link": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=qC0r%2btgFRy82XwYjoXI%2bUQpzNYYRXOOgifrWOO2uFlUS4lrRaI0HXsH4RqwB7YurueJeyUgn%2fyk1sLjl2peDh6QpATyznDfutpg22I9o%2baCqr%2b4ll1CeZPcoYyCLuaAK",
+      "date": "İlan detayında",
+      "content": "HACETTEPE ÜNİVERSİTESİ 3 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALACAK15 Aralık - 30 Aralık",
+      "kurumAdi": "Hacettepe Üniversitesi",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "Hacettepe Üniversitesi tarafından yayımlanan sözleşmeli bilişim personeli alım ilanında, genellikle mühendislik fakültelerinin ilgili bölümlerinden (Elektrik-Elektronik, Elektronik, Bilgisayar vb.) mezun adayların başvurabileceği kadrolar yer almaktadır.",
+        "kurumAdi": "Hacettepe Üniversitesi",
+        "pozisyonAdi": "Sözleşmeli Bilişim Personeli",
+        "kontenjan": "3",
+        "kpssSarti": "KPSSP3 ve YDS puanı gereklidir (Bilişim personeli ilanları genel şartlarına tabidir)",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "YDS veya eşdeğerliği kabul edilen sınavdan puan şartı aranmaktadır",
+        "tecrubeVeSertifika": "Yazılım/donanım tecrübesi ve istenen nitelik kodlarına uygunluk",
+        "basvuruTarihleri": "15 Aralık - 30 Aralık",
+        "basvuruYeri": "Hacettepe Üniversitesi resmi web sitesi / Kariyer Kapısı",
+        "onemliNotlar": "Sözleşmeli bilişim personeli alımlarında özel şartlar ve tecrübe süreleri aranmaktadır."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "06b9107d79",
+      "createdAt": "2026-12-17T19:19:30.268Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "notifiedAt": "2026-12-17T19:19:31.162Z"
     }
   ],
   "reminders": [
@@ -18835,7 +18868,9 @@
     "kamu_ltNVBXNEtzTWFzVklGMlBrU0lUcA==",
     "fc27fdc1bf",
     "kamu_N4R05yM1B4aG1nM2NVYTJ3ViUyYkU=",
-    "b255852d67"
+    "b255852d67",
+    "kamu_IlMmI0bGwxQ2VaUGNvWXlDTHVhQUs=",
+    "06b9107d79"
   ],
   "notifiedJobs": [
     {
@@ -19373,6 +19408,14 @@
       "id": "kamu_N4R05yM1B4aG1nM2NVYTJ3ViUyYkU=",
       "shortId": "b255852d67",
       "sentAt": "2026-12-17T19:19:22.978Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "kamu_IlMmI0bGwxQ2VaUGNvWXlDTHVhQUs=",
+      "shortId": "06b9107d79",
+      "sentAt": "2026-12-17T19:19:31.161Z",
       "recipients": [
         "5204394626"
       ]
