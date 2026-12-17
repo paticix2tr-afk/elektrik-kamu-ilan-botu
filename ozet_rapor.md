@@ -1,8 +1,8 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 17.12.2026 21:13:41  
-> **Taranan Toplam Aday İlan:** 0  
-> **Başvurulabilecek Uygun İlan:** 36  
+> **Son Güncelleme:** 17.12.2026 23:14:38  
+> **Taranan Toplam Aday İlan:** 71  
+> **Başvurulabilecek Uygun İlan:** 37  
 
 ## 📋 Hızlı Bakış Tablosu
 
@@ -26,6 +26,7 @@
 | **Bolu Abant İzzet Baysal Üniversitesi** | Doçent (Elektrik-Elektronik Mühendisliği) | 1 | Aranmıyor (Akademik Kadro) | 16.12.2026 - 30.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-16.pdf) |
 | **İstanbul Gelişim Üniversitesi** | Doktor Öğretim Üyesi / Öğretim Görevlisi (Elektrik-Elektronik Mühendisliği) | 3 | ALES/SAY en az 70 puan (Öğretim Görevlisi kadroları için) | 17.12.2026 - 31.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-10.pdf) |
 | **Sağlık Bakanlığı** | Sözleşmeli Bilişim Personeli (Kıdemli Yazılım Uzmanı, Kıdemli Yapay Zekâ Uzmanı, Kıdemli Sızma Testi Uzmanı, Kıdemli Windows Sistem Uzmanı, Linux Sistem Uzmanı) | 9 | 2025 veya 2026 KPSSP3 puanının %70'i (Puanı olmayan veya belge ibraz etmeyenlerin KPSS puanı 70 olarak alınır) | 17/12/2026 - 04/01/2027 saat 15:00 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-4.pdf) |
+| **Atılım Üniversitesi** | Öğretim Üyesi / Öğretim Görevlisi / Araştırma Görevlisi | Belirtilmemiş | Aranmıyor (Akademik Kadro) | 18 Aralık 2026 - 4 Ocak 2027 | [İlana Git](https://ilan.memurlar.net/ilan/87284/atilim-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html) |
 | **İPEKYOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ** | Uzman Personel (Mühendislik) | 1 | KPSSP1, KPSSP2 veya KPSSP3 en az 80 puan | 06.01.2027 - 20.01.2027 | [İlana Git](https://www.ilan.gov.tr/ilan/2324522/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ipekyolu-kalkinma-ajansi-personel-alim-ilani) |
 | **İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.** | Bilişim / Mühendislik Personeli | Belirtilmemiş | Belirtilmemiş | Son Başvuru: 25.01.2027 | [İlana Git](https://www.iskur.gov.tr/medya/i4sc5v0b/kurum-dışı-kamu-işçi-alımı_ek_kurum-dışı-kamu-işçi-alımı-ilan-formu.pdf) |
 | **SAĞLIK BAKANLIĞI SAĞLIK BİLGİ SİSTEMLERİ GENEL MÜDÜRLÜĞÜ** | Sözleşmeli Bilişim Personeli | 9 | 2025 veya 2026 yıllarında yapılan KPSSP3 puanının yüzde yetmişi (%70) | 20/01/2027 - 29/01/2027 (Mülakat tarihleri) | [İlana Git](https://www.ilan.gov.tr/ilan/2329288/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-saglik-bakanligi-saglik-bilgi-sistemleri-sozlesmeli-bilisim-personeli-alim-ilani) |
@@ -373,7 +374,25 @@
 
 ---
 
-### 19. İPEKYOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ
+### 19. Atılım Üniversitesi
+
+- **Pozisyon:** Öğretim Üyesi / Öğretim Görevlisi / Araştırma Görevlisi
+- **Kaynak:** Memurlar.Net (ilan.memurlar.net)
+- **Kontenjan:** Belirtilmemiş
+- **KPSS Şartı:** Aranmıyor (Akademik Kadro)
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik şartları
+- **Özel Şartlar / Tecrübe:** 2547 sayılı Kanun ve ilgili yönetmelik hükümleri ile Atılım Üniversitesi Öğretim Üyesi Yükseltme ve Atama Yönergesi kriterleri
+- **Başvuru Tarihleri:** 18 Aralık 2026 - 4 Ocak 2027
+- **Başvuru Yeri / Şekli:** https://unacs.atilim.edu.tr/guest-login ve ilgili Dekanlıklar/Müdürlükler
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlan, akademik kadro (Öğretim Üyesi, Öğretim Görevlisi, Araştırma Görevlisi) alımı olup üniversitenin ilgili mühendislik bölümlerini de kapsayabilecek niteliktedir.
+- **Önemli Notlar:** Çevrim içi başvuru sonrasında sistem çıktıları ve taşınır bellek (USB) ile birlikte ilgili birimlere şahsen başvuru yapılması gerekmektedir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://ilan.memurlar.net/ilan/87284/atilim-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html)**
+
+---
+
+### 20. İPEKYOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ
 
 - **Pozisyon:** Uzman Personel (Mühendislik)
 - **Kaynak:** İlan.gov.tr Kamu
@@ -391,7 +410,7 @@
 
 ---
 
-### 20. İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
+### 21. İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
 
 - **Pozisyon:** Bilişim / Mühendislik Personeli
 - **Kaynak:** İŞKUR Kurum Dışı / Kamu İşçi
@@ -409,7 +428,7 @@
 
 ---
 
-### 21. SAĞLIK BAKANLIĞI SAĞLIK BİLGİ SİSTEMLERİ GENEL MÜDÜRLÜĞÜ
+### 22. SAĞLIK BAKANLIĞI SAĞLIK BİLGİ SİSTEMLERİ GENEL MÜDÜRLÜĞÜ
 
 - **Pozisyon:** Sözleşmeli Bilişim Personeli
 - **Kaynak:** İlan.gov.tr Kamu
@@ -427,7 +446,7 @@
 
 ---
 
-### 22. Konya Büyükşehir Belediyesi
+### 23. Konya Büyükşehir Belediyesi
 
 - **Pozisyon:** Elektrik / Elektrik-Elektronik Mühendisi
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
@@ -445,7 +464,7 @@
 
 ---
 
-### 23. Hazine ve Maliye Bakanlığı
+### 24. Hazine ve Maliye Bakanlığı
 
 - **Pozisyon:** Vergi Müfettiş Yardımcılığı
 - **Kaynak:** T.C. Resmî Gazete
@@ -463,7 +482,7 @@
 
 ---
 
-### 24. İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
+### 25. İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
 
 - **Pozisyon:** Mühendis / Bilişim Personeli
 - **Kaynak:** İŞKUR Kurum Dışı / Kamu İşçi
@@ -481,7 +500,7 @@
 
 ---
 
-### 25. Ege Üniversitesi
+### 26. Ege Üniversitesi
 
 - **Pozisyon:** Sözleşmeli Personel
 - **Kaynak:** Kamuilan (sbb.gov.tr)
@@ -499,7 +518,7 @@
 
 ---
 
-### 26. Sağlık Bakanlığı
+### 27. Sağlık Bakanlığı
 
 - **Pozisyon:** Sözleşmeli Bilişim Personeli
 - **Kaynak:** Kamuilan (sbb.gov.tr)
@@ -517,7 +536,7 @@
 
 ---
 
-### 27. Doğa Koruma ve Milli Parklar Genel Müdürlüğü
+### 28. Doğa Koruma ve Milli Parklar Genel Müdürlüğü
 
 - **Pozisyon:** Sözleşmeli Bilişim Personeli
 - **Kaynak:** Kamuilan (sbb.gov.tr)
@@ -535,7 +554,7 @@
 
 ---
 
-### 28. Türkiye Petrolleri Anonim Ortaklığı
+### 29. Türkiye Petrolleri Anonim Ortaklığı
 
 - **Pozisyon:** Lisans Mezunu Personel
 - **Kaynak:** Kamuilan (sbb.gov.tr)
@@ -553,7 +572,7 @@
 
 ---
 
-### 29. Adalet Bakanlığı
+### 30. Adalet Bakanlığı
 
 - **Pozisyon:** Sözleşmeli Mühendis
 - **Kaynak:** Kamuilan (sbb.gov.tr)
@@ -571,7 +590,7 @@
 
 ---
 
-### 30. Hacettepe Üniversitesi
+### 31. Hacettepe Üniversitesi
 
 - **Pozisyon:** Sözleşmeli Bilişim Personeli
 - **Kaynak:** Kamuilan (sbb.gov.tr)
@@ -589,7 +608,7 @@
 
 ---
 
-### 31. Siber Güvenlik Başkanlığı
+### 32. Siber Güvenlik Başkanlığı
 
 - **Pozisyon:** Sözleşmeli Personel / Mühendis / Bilişim Personeli
 - **Kaynak:** Kamuilan (sbb.gov.tr)
@@ -607,7 +626,7 @@
 
 ---
 
-### 32. Gazi Üniversitesi
+### 33. Gazi Üniversitesi
 
 - **Pozisyon:** Sözleşmeli Personel (Genel Lisans / Mühendislik)
 - **Kaynak:** Kamuilan (sbb.gov.tr)
@@ -625,7 +644,7 @@
 
 ---
 
-### 33. Milli Savunma Bakanlığı
+### 34. Milli Savunma Bakanlığı
 
 - **Pozisyon:** Pilot Sınıfı Muvazzaf Subay Adayı
 - **Kaynak:** Kamuilan (sbb.gov.tr)
@@ -643,7 +662,7 @@
 
 ---
 
-### 34. Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğü
+### 35. Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğü
 
 - **Pozisyon:** Müfettiş Yardımcısı
 - **Kaynak:** Kamuilan (sbb.gov.tr)
@@ -661,7 +680,7 @@
 
 ---
 
-### 35. Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı
+### 36. Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı
 
 - **Pozisyon:** Sözleşmeli Alan Uzmanı
 - **Kaynak:** Kamuilan (sbb.gov.tr)
@@ -679,7 +698,7 @@
 
 ---
 
-### 36. Hakimler ve Savcılar Kurulu
+### 37. Hakimler ve Savcılar Kurulu
 
 - **Pozisyon:** Memur (Lisans - 4001)
 - **Kaynak:** Kamuilan (sbb.gov.tr)
