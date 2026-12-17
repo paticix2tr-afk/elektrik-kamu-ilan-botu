@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-17T19:16:00.016Z",
+  "lastRun": "2026-12-17T19:16:10.668Z",
   "subscribers": [
     "5204394626"
   ],
@@ -18270,6 +18270,39 @@
         "5204394626"
       ],
       "notifiedAt": "2026-12-17T19:16:01.249Z"
+    },
+    {
+      "id": "kamu_JiN2pUYnFMZEVYWkRrdUNoNmF3ZA==",
+      "source": "Kamuilan (sbb.gov.tr)",
+      "title": "SAĞLIK BAKANLIĞI 9 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALACAK17 Aralık - 4 Ocak",
+      "link": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=qLEsUVlj2Dk%2fJqC8eVFB41fZR0KMcPo9NPnmOZtdK6gi66soGHIVGre7G1dlqB0kpOz20We0YgBrm9n%2fTKugpDPjpT0I%2fi2%2fg0YG0%2bIW8w1O%2b7jTbqLdEXZDkuCh6awd",
+      "date": "İlan detayında",
+      "content": "SAĞLIK BAKANLIĞI 9 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALACAK17 Aralık - 4 Ocak",
+      "kurumAdi": "Sağlık Bakanlığı",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "Sağlık Bakanlığı tarafından yayımlanan sözleşmeli bilişim personeli alım ilanında, Elektrik-Elektronik Mühendisliği ve mühendislik fakültelerinin ilgili bölümlerinden mezun adayların başvurabileceği Bilişim Personeli pozisyonları yer almaktadır.",
+        "kurumAdi": "Sağlık Bakanlığı",
+        "pozisyonAdi": "Sözleşmeli Bilişim Personeli",
+        "kontenjan": "9",
+        "kpssSarti": "KPSS lisans puanı ve YDS puanı şartı aranmaktadır",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "İngilizce dil şartı aranmaktadır",
+        "tecrubeVeSertifika": "Bilişim pozisyonları için gerekli teknik yetkinlikler ve tecrübe şartları aranır",
+        "basvuruTarihleri": "17 Aralık - 4 Ocak",
+        "basvuruYeri": "Kariyer Kapısı (isealimkariyerkapisi.cbiko.gov.tr)",
+        "onemliNotlar": "Özel şartlar ve kadro detayları Bakanlığın resmi duyurularından incelenmelidir."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "e748f343ed",
+      "createdAt": "2026-12-17T19:16:10.664Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "notifiedAt": "2026-12-17T19:16:11.671Z"
     }
   ],
   "reminders": [
@@ -18423,7 +18456,9 @@
     "ilangov_2329137",
     "cb2b6696cc",
     "kamu_VmMGlYQ0xtODVjJTJiQVlnNDFMMQ==",
-    "ec2330be0b"
+    "ec2330be0b",
+    "kamu_JiN2pUYnFMZEVYWkRrdUNoNmF3ZA==",
+    "e748f343ed"
   ],
   "notifiedJobs": [
     {
@@ -18929,6 +18964,14 @@
       "id": "kamu_VmMGlYQ0xtODVjJTJiQVlnNDFMMQ==",
       "shortId": "ec2330be0b",
       "sentAt": "2026-12-17T19:16:01.246Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "kamu_JiN2pUYnFMZEVYWkRrdUNoNmF3ZA==",
+      "shortId": "e748f343ed",
+      "sentAt": "2026-12-17T19:16:11.671Z",
       "recipients": [
         "5204394626"
       ]
