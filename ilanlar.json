@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-17T19:16:23.547Z",
+  "lastRun": "2026-12-17T19:16:33.908Z",
   "subscribers": [
     "5204394626"
   ],
@@ -18336,6 +18336,129 @@
         "5204394626"
       ],
       "notifiedAt": "2026-12-17T19:16:24.546Z"
+    },
+    {
+      "id": "kamu_UyZjg1WGxUanNsTHJoaDhhUlVWMQ==",
+      "source": "Kamuilan (sbb.gov.tr)",
+      "title": "DİYANET İŞLERİ BAŞKANLIĞI 10 DİYANET İŞLERİ UZMAN YARDIMCISI ALACAK18 Aralık - 28 Aralık",
+      "link": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=n1WdT0XkHVyWfyyMhoxkFj3EGu8V%2fNC9LZmBr6XDC21DstbVlH4grZlRszdE6oIlkuTzOI1lYXzQxosiUaE%2bzl7ort9lUZy9rS7jNai5HNzi8%2f85XlTjslLrhh8aRUV1",
+      "date": "İlan detayında",
+      "content": "DİYANET İŞLERİ BAŞKANLIĞI 10 DİYANET İŞLERİ UZMAN YARDIMCISI ALACAK18 Aralık - 28 Aralık",
+      "kurumAdi": "Diyanet İşleri Başkanlığı",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "TUM_LISANS_4001",
+        "uygunlukNedeni": "Diyanet İşleri Uzman Yardımcılığı kadroları genellikle ilahiyat fakültesi veya dini esaslara dayalı özel lisans mezuniyet şartı aradığından, EEM veya genel 4001 lisans mezunları için uygun değildir.",
+        "kurumAdi": "Diyanet İşleri Başkanlığı",
+        "pozisyonAdi": "Diyanet İşleri Uzman Yardımcısı",
+        "kontenjan": "10",
+        "kpssSarti": "Belirtilmemiş",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "Özel uzman yardımcılığı şartları",
+        "basvuruTarihleri": "18 Aralık - 28 Aralık",
+        "basvuruYeri": "Kayıtlı resmi başvuru adresi",
+        "onemliNotlar": "Genellikle İlahiyat/İslami İlimler fakültesi mezuniyeti şartı aranmaktadır."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "7f0fbcdd3c",
+      "createdAt": "2026-12-17T19:16:25.934Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "kamu_BzV2JOMkx6JTJieUJXWFpPeFc0UXlk",
+      "source": "Kamuilan (sbb.gov.tr)",
+      "title": "DİYANET İŞLERİ BAŞKANLIĞI 7 DİN İŞLERİ YÜKSEK KURULU UZMAN YARDIMCISI ALACAK18 Aralık - 28 Aralık",
+      "link": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=UgOIUdjvCH7ajEpMkxNbexWO0MV%2fLJLJWIZ94gohS9%2bkLQoGiW5YOyqcSwI5vIf9ODxeNLtXGK2Of1NMujnMA%2flZTKnXrfm81%2f9jhX%2bsT%2bQpsWbN2Lz%2byBWXZOxW4Qyd",
+      "date": "İlan detayında",
+      "content": "DİYANET İŞLERİ BAŞKANLIĞI 7 DİN İŞLERİ YÜKSEK KURULU UZMAN YARDIMCISI ALACAK18 Aralık - 28 Aralık",
+      "kurumAdi": "Diyanet İşleri Başkanlığı",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "TUM_LISANS_4001",
+        "uygunlukNedeni": "Din İşleri Yüksek Kurulu Uzman Yardımcılığı kadrosu genellikle İlahiyat fakültesi veya eşdeğer lisans mezuniyeti şartı aradığından, Elektrik-Elektronik Mühendisliği veya 4001 genel lisans mezunlarına yönelik bir alım barındırmamaktadır.",
+        "kurumAdi": "Diyanet İşleri Başkanlığı",
+        "pozisyonAdi": "Din İşleri Yüksek Kurulu Uzman Yardımcısı",
+        "kontenjan": "7",
+        "kpssSarti": "Belirtilmemiş",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Belirtilmemiş",
+        "tecrubeVeSertifika": "Belirtilmemiş",
+        "basvuruTarihleri": "18 Aralık - 28 Aralık",
+        "basvuruYeri": "Kamuilan (sbb.gov.tr)",
+        "onemliNotlar": "Özel ihtisas gerektiren meslek memurluğu alımıdır."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "510608bf54",
+      "createdAt": "2026-12-17T19:16:27.447Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "kamu_VVV2NsVzN4Y0JQZjRTQWNhSkdLTGE=",
+      "source": "Kamuilan (sbb.gov.tr)",
+      "title": "DİYANET İŞLERİ BAŞKANLIĞI 3 MUHASEBECİ ALACAK18 Aralık - 28 Aralık",
+      "link": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=NoIeyZF7UtOkY%2bwLQDlTcDTAoaR2YQ4t99dvwTuLHzu7brazrZsabv58iBKZcoWLDwBVXJx3ass%2feZjdwzTsPWst5uDheUA4tNfqKRu379EUWclW3xcBPf4SAcaJGKLa",
+      "date": "İlan detayında",
+      "content": "DİYANET İŞLERİ BAŞKANLIĞI 3 MUHASEBECİ ALACAK18 Aralık - 28 Aralık",
+      "kurumAdi": "Diyanet İşleri Başkanlığı",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "TUM_LISANS_4001",
+        "uygunlukNedeni": "İlan Diyanet İşleri Başkanlığı'nın Muhasebeci alımı ile ilgilidir. Muhasebeci kadrosu için genellikle İktisat, İşletme, Maliye gibi ilgili lisans bölümleri aranmakta olup, EEM veya genel 4001 lisans şartı belirtilmemiştir.",
+        "kurumAdi": "Diyanet İşleri Başkanlığı",
+        "pozisyonAdi": "Muhasebeci",
+        "kontenjan": "3",
+        "kpssSarti": "Belirtilmemiş",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "İlgili mezuniyet şartları aranmaktadır.",
+        "basvuruTarihleri": "18 Aralık - 28 Aralık",
+        "basvuruYeri": "Belirtilmemiş",
+        "onemliNotlar": "Muhasebeci kadrosu Elektrik-Elektronik Mühendisliği veya genel 4001 lisans kapsamına girmemektedir."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "fdb4ab1434",
+      "createdAt": "2026-12-17T19:16:29.134Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "kamu_ltNVBXNEtzTWFzVklGMlBrU0lUcA==",
+      "source": "Kamuilan (sbb.gov.tr)",
+      "title": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 118 KİŞİLİK LİSANS MEZUNU PERSONEL ALICAK15 Aralık - 21 Aralık",
+      "link": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=UiVj%2bj2fGLpWc7U90UjGt2Iyp2BQH5%2fkdZK9wlD8X4q37N3YXYhWp4G6dfu2SZy8xkwHr9IF0OBiwrsiMaEL25vdzRENGEXgTfwoZZfIL%2faym5PW4KsMasVIF2PkSITp",
+      "date": "İlan detayında",
+      "content": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 118 KİŞİLİK LİSANS MEZUNU PERSONEL ALICAK15 Aralık - 21 Aralık",
+      "kurumAdi": "Türkiye Petrolleri Anonim Ortaklığı",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": false,
+        "kadroTuru": "TUM_LISANS_4001",
+        "uygunlukNedeni": "İlan metninde Türkiye Petrolleri Anonim Ortaklığı tarafından 118 kişilik lisans mezunu personel alımı yapılacağı belirtilmiştir. Detaylar ve branş dağılımı resmi başvuru kılavuzunda yer almakla birlikte, genel lisans mezunlarının başvurabileceği pozisyonları içermektedir.",
+        "kurumAdi": "Türkiye Petrolleri Anonim Ortaklığı",
+        "pozisyonAdi": "Lisans Mezunu Personel",
+        "kontenjan": "118",
+        "kpssSarti": "Belirtilmemiş",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Belirtilmemiş",
+        "tecrubeVeSertifika": "Lisans mezunu olmak",
+        "basvuruTarihleri": "15 Aralık - 21 Aralık",
+        "basvuruYeri": "Resmi başvuru adresi veya İŞKUR/Kariyer Kapısı",
+        "onemliNotlar": "Başvuru detayları için kurumun resmi duyuru metni incelenmelidir."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "fc27fdc1bf",
+      "createdAt": "2026-12-17T19:16:33.903Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "notifiedAt": "2026-12-17T19:16:34.753Z"
     }
   ],
   "reminders": [
@@ -18493,7 +18616,9 @@
     "kamu_JiN2pUYnFMZEVYWkRrdUNoNmF3ZA==",
     "e748f343ed",
     "kamu_hzVE5MdFRKOWtiMGxjaWtsNHJ4bzhU",
-    "9c78eb0284"
+    "9c78eb0284",
+    "kamu_ltNVBXNEtzTWFzVklGMlBrU0lUcA==",
+    "fc27fdc1bf"
   ],
   "notifiedJobs": [
     {
@@ -19015,6 +19140,14 @@
       "id": "kamu_hzVE5MdFRKOWtiMGxjaWtsNHJ4bzhU",
       "shortId": "9c78eb0284",
       "sentAt": "2026-12-17T19:16:24.545Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "kamu_ltNVBXNEtzTWFzVklGMlBrU0lUcA==",
+      "shortId": "fc27fdc1bf",
+      "sentAt": "2026-12-17T19:16:34.753Z",
       "recipients": [
         "5204394626"
       ]
