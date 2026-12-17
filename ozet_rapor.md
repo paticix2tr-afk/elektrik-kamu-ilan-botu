@@ -1,14 +1,15 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 16.12.2026 23:10:39  
-> **Taranan Toplam Aday İlan:** 95  
-> **Başvurulabilecek Uygun İlan:** 22  
+> **Son Güncelleme:** 17.12.2026 00:17:14  
+> **Taranan Toplam Aday İlan:** 6  
+> **Başvurulabilecek Uygun İlan:** 24  
 
 ## 📋 Hızlı Bakış Tablosu
 
 | Kurum | Pozisyon | Kontenjan | KPSS Şartı | Son Başvuru | Bağlantı |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Karayolları Genel Müdürlüğü** | Elektrik Elektronik Mühendisi (Lisans) | 2 Kişi (Genel Müdürlük - Ankara) | 2026 KPSS (B) grubu KPSSP3 en az 70 puan | 03.12.2026 - 17.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261203-4-8.pdf) |
+| **Tarım ve Orman Bakanlığı** | Sözleşmeli Bilişim Personeli | Belirtilmemiş | KPSSP3 ve YDS puanı aranmaktadır (Detaylar metinde verilmemiştir) | 17.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-5.pdf) |
 | **Dicle Kalkınma Ajansı** | Uzman Personel (Mühendislik / EEM) | 2 Kişi (Mardin, Batman, Siirt, Şırnak) | KPSS şartı aranmamaktadır (YDS esas) | 04.12.2026 - 18.12.2026 (Saat 23:59) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=a3e4111c-40ee-4316-a6a6-21435e3ac024) |
 | **T.C. Cumhurbaşkanlığı Savunma Sanayii Başkanlığı** | Proje Bazlı Sözleşmeli Personel (Uzman / Mühendis) | 26 Kişi (Ankara / Çankaya) | KPSS şartı aranmamaktadır (Sınav ve ihtisas mülakatı esas) | 20.11.2026 - 21.12.2026 (Saat 23:59) | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=41353f9d-7dda-4b65-b2ba-de6bf8e72f54) |
 | **Türkiye Petrolleri Anonim Ortaklığı (TPAO)** | Elektrik / Elektrik-Elektronik Mühendisi (KİT Daimi Kamu İşçisi) | 97 Mühendis (Toplam 172 Personel) | 2026 KPSSP3 Puanı | 15.12.2026 - 21.12.2026 | [İlana Git](https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx) |
@@ -24,11 +25,12 @@
 | **Hacettepe Üniversitesi** | Kıdemli Yazılım Geliştirme Uzmanı (Java) | 1 | KPSSP3 puanı (Puan ibraz etmeyenlerin puanı 70 kabul edilecektir) | 15.12.2026 - 30.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-11.pdf) |
 | **Boğaziçi Üniversitesi Rektörlüğü** | Öğretim Görevlisi (Uygulamalı Birim) | 1 | ALES en az 70 puan | 16.12.2026 - 30.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-15.pdf) |
 | **Bolu Abant İzzet Baysal Üniversitesi** | Doçent (Elektrik-Elektronik Mühendisliği) | 1 | Aranmıyor (Akademik Kadro) | 16.12.2026 - 30.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-16.pdf) |
-| **Sağlık Bakanlığı** | Sözleşmeli Bilişim Personeli | 9 | 2025 veya 2026 yıllarında yapılan KPSSP3 puanının %70'i (Puanı olmayanların puanı 70 olarak değerlendirilecektir) | 17 Aralık 2026 - 4 Ocak 2027 (Saat 15:00) | [İlana Git](https://ilan.memurlar.net/ilan/87272/saglik-bakanligi-9-sozlesmeli-bilisim-personeli-alacak.html) |
+| **İstanbul Gelişim Üniversitesi** | Doktor Öğretim Üyesi / Öğretim Görevlisi (Elektrik-Elektronik Mühendisliği) | 3 | ALES/SAY en az 70 puan (Öğretim Görevlisi kadroları için) | 17.12.2026 - 31.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-10.pdf) |
+| **Sağlık Bakanlığı** | Sözleşmeli Bilişim Personeli (Kıdemli Yazılım Uzmanı, Kıdemli Yapay Zekâ Uzmanı, Kıdemli Sızma Testi Uzmanı, Kıdemli Windows Sistem Uzmanı, Linux Sistem Uzmanı) | 9 | 2025 veya 2026 KPSSP3 puanının %70'i (Puanı olmayan veya belge ibraz etmeyenlerin KPSS puanı 70 olarak alınır) | 17/12/2026 - 04/01/2027 saat 15:00 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-4.pdf) |
 | **İPEKYOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ** | Uzman Personel (Mühendislik) | 1 | KPSSP1, KPSSP2 veya KPSSP3 en az 80 puan | 06.01.2027 - 20.01.2027 | [İlana Git](https://www.ilan.gov.tr/ilan/2324522/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ipekyolu-kalkinma-ajansi-personel-alim-ilani) |
 | **İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.** | Bilişim / Mühendislik Personeli | Belirtilmemiş | Belirtilmemiş | Son Başvuru: 25.01.2027 | [İlana Git](https://www.iskur.gov.tr/medya/i4sc5v0b/kurum-dışı-kamu-işçi-alımı_ek_kurum-dışı-kamu-işçi-alımı-ilan-formu.pdf) |
 | **Konya Büyükşehir Belediyesi** | Elektrik / Elektrik-Elektronik Mühendisi | 7 | KPSSP3 en az 70 puan | 9-11 Şubat 2027 | [İlana Git](https://ilan.memurlar.net/ilan/87269/konya-buyuksehir-belediyesi-246-memur-muhendis-ve-itfaiye-eri-alacak.html) |
-| **Hazine ve Maliye Bakanlığı** | Vergi Müfettiş Yardımcısı | 20 | 2025 ve 2026 yıllarında yapılan KPSSP1, KPSSP2 ve KPSSP3 puan türlerinin herhangi birinden 80 ve üzeri puan almak | 1 Mart 2027 - 12 Mart 2027 saat 17.30 | [İlana Git](https://ilan.memurlar.net/ilan/87271/hazine-ve-maliye-bakanligi-100-personel-alacak.html) |
+| **Hazine ve Maliye Bakanlığı** | Vergi Müfettiş Yardımcılığı | 20 (Mühendislik kontenjanı) | KPSSP1, KPSSP2 ve KPSSP3 puan türlerinin herhangi birinden 80 ve üzeri puan | 1 Mart 2027 Pazartesi saat 09.00 - 12 Mart 2027 Cuma saat 17.30 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-3.pdf) |
 | **İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.** | Mühendis / Bilişim Personeli | Belirtilmemiş | Belirtilmemiş | Son Başvuru: 30.05.2027 23:59 | [İlana Git](https://www.iskur.gov.tr/medya/i43lfreq/isbak1.pdf) |
 
 ---
@@ -53,7 +55,25 @@
 
 ---
 
-### 2. Dicle Kalkınma Ajansı
+### 2. Tarım ve Orman Bakanlığı
+
+- **Pozisyon:** Sözleşmeli Bilişim Personeli
+- **Kaynak:** T.C. Resmî Gazete
+- **Kontenjan:** Belirtilmemiş
+- **KPSS Şartı:** KPSSP3 ve YDS puanı aranmaktadır (Detaylar metinde verilmemiştir)
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** YDS şartı bulunmaktadır
+- **Özel Şartlar / Tecrübe:** Bilişim personeli pozisyonu için ilgili özel şartlar aranmaktadır
+- **Başvuru Tarihleri:** 17.12.2026
+- **Başvuru Yeri / Şekli:** Resmi Gazete / Bakanlık web sitesi
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlan başlığında ve metninde Tarım ve Orman Bakanlığı Doğa Koruma ve Milli Parklar Genel Müdürlüğü'nün Sözleşmeli Bilişim Personeli alımı yapacağı belirtilmektedir. Bilişim personeli kadroları Elektrik-Elektronik Mühendisliği ve mühendislik fakültesi mezunlarının başvurusuna uygundur.
+- **Önemli Notlar:** Sınav ve başvuru detayları için Resmi Gazete'deki orijinal ilan metnine ve eklerine bakılmalıdır.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-5.pdf)**
+
+---
+
+### 3. Dicle Kalkınma Ajansı
 
 - **Pozisyon:** Uzman Personel (Mühendislik / EEM)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
@@ -71,7 +91,7 @@
 
 ---
 
-### 3. T.C. Cumhurbaşkanlığı Savunma Sanayii Başkanlığı
+### 4. T.C. Cumhurbaşkanlığı Savunma Sanayii Başkanlığı
 
 - **Pozisyon:** Proje Bazlı Sözleşmeli Personel (Uzman / Mühendis)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
@@ -89,7 +109,7 @@
 
 ---
 
-### 4. Türkiye Petrolleri Anonim Ortaklığı (TPAO)
+### 5. Türkiye Petrolleri Anonim Ortaklığı (TPAO)
 
 - **Pozisyon:** Elektrik / Elektrik-Elektronik Mühendisi (KİT Daimi Kamu İşçisi)
 - **Kaynak:** İŞKUR Kamu
@@ -107,7 +127,7 @@
 
 ---
 
-### 5. Bursa Teknik Üniversitesi
+### 6. Bursa Teknik Üniversitesi
 
 - **Pozisyon:** Araştırma Görevlisi ve Doktor Öğretim Üyesi
 - **Kaynak:** T.C. Resmî Gazete
@@ -125,7 +145,7 @@
 
 ---
 
-### 6. İnönü Üniversitesi Rektörlüğü
+### 7. İnönü Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Öğretim Görevlisi (Elektrik Programı)
 - **Kaynak:** T.C. Resmî Gazete
@@ -143,7 +163,7 @@
 
 ---
 
-### 7. Kocaeli Sağlık ve Teknoloji Üniversitesi
+### 8. Kocaeli Sağlık ve Teknoloji Üniversitesi
 
 - **Pozisyon:** Öğretim Görevlisi (Elektrik Pr.)
 - **Kaynak:** T.C. Resmî Gazete
@@ -161,7 +181,7 @@
 
 ---
 
-### 8. Sinop Üniversitesi
+### 9. Sinop Üniversitesi
 
 - **Pozisyon:** Öğretim Görevlisi (Ders Verecek)
 - **Kaynak:** T.C. Resmî Gazete
@@ -179,7 +199,7 @@
 
 ---
 
-### 9. SİBER GÜVENLİK BAŞKANLIĞI
+### 10. SİBER GÜVENLİK BAŞKANLIĞI
 
 - **Pozisyon:** Mühendis (Elektrik)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
@@ -197,7 +217,7 @@
 
 ---
 
-### 10. Kırklareli Üniversitesi
+### 11. Kırklareli Üniversitesi
 
 - **Pozisyon:** Öğretim Görevlisi (Elektrik Enerjisi Üretim, İletim ve Dağıtımı)
 - **Kaynak:** T.C. Resmî Gazete
@@ -215,7 +235,7 @@
 
 ---
 
-### 11. Adalet Bakanlığı
+### 12. Adalet Bakanlığı
 
 - **Pozisyon:** Sözleşmeli Mühendis / Sözleşmeli Bilişim Personeli
 - **Kaynak:** T.C. Resmî Gazete
@@ -233,7 +253,7 @@
 
 ---
 
-### 12. İstanbul Topkapı Üniversitesi
+### 13. İstanbul Topkapı Üniversitesi
 
 - **Pozisyon:** Doktor Öğretim Üyesi (Elektrik ve Elektronik Mühendisliği)
 - **Kaynak:** T.C. Resmî Gazete
@@ -251,7 +271,7 @@
 
 ---
 
-### 13. Orta Doğu Teknik Üniversitesi Rektörlüğü
+### 14. Orta Doğu Teknik Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Araştırma Görevlisi
 - **Kaynak:** T.C. Resmî Gazete
@@ -269,7 +289,7 @@
 
 ---
 
-### 14. Hacettepe Üniversitesi
+### 15. Hacettepe Üniversitesi
 
 - **Pozisyon:** Kıdemli Yazılım Geliştirme Uzmanı (Java)
 - **Kaynak:** T.C. Resmî Gazete
@@ -287,7 +307,7 @@
 
 ---
 
-### 15. Boğaziçi Üniversitesi Rektörlüğü
+### 16. Boğaziçi Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Öğretim Görevlisi (Uygulamalı Birim)
 - **Kaynak:** T.C. Resmî Gazete
@@ -305,7 +325,7 @@
 
 ---
 
-### 16. Bolu Abant İzzet Baysal Üniversitesi
+### 17. Bolu Abant İzzet Baysal Üniversitesi
 
 - **Pozisyon:** Doçent (Elektrik-Elektronik Mühendisliği)
 - **Kaynak:** T.C. Resmî Gazete
@@ -323,25 +343,43 @@
 
 ---
 
-### 17. Sağlık Bakanlığı
+### 18. İstanbul Gelişim Üniversitesi
 
-- **Pozisyon:** Sözleşmeli Bilişim Personeli
-- **Kaynak:** Memurlar.Net (ilan.memurlar.net)
-- **Kontenjan:** 9
-- **KPSS Şartı:** 2025 veya 2026 yıllarında yapılan KPSSP3 puanının %70'i (Puanı olmayanların puanı 70 olarak değerlendirilecektir)
+- **Pozisyon:** Doktor Öğretim Üyesi / Öğretim Görevlisi (Elektrik-Elektronik Mühendisliği)
+- **Kaynak:** T.C. Resmî Gazete
+- **Kontenjan:** 3
+- **KPSS Şartı:** ALES/SAY en az 70 puan (Öğretim Görevlisi kadroları için)
 - **Yaş Sınırı:** Belirtilmemiş
-- **Yabancı Dil:** İngilizce YDS veya eşdeğerliği kabul edilen sınav puanı (Puanı olmayanların puanı 0 olarak değerlendirilecektir)
-- **Özel Şartlar / Tecrübe:** Yazılım, yazılım tasarımı ve geliştirilmesi veya büyük ölçekli ağ sistemlerinin kurulumu ve yönetimi konusunda en az 5 yıllık mesleki tecrübe, güncel programlama dillerinden en az ikisini bildiğini belgelendirmek ve pozisyonlara göre özel şartlar.
-- **Başvuru Tarihleri:** 17 Aralık 2026 - 4 Ocak 2027 (Saat 15:00)
-- **Başvuru Yeri / Şekli:** e-Devlet üzerinden Kariyer Kapısı Platformu (https://kariyerkapisi.gov.tr/isealim)
-- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanda fakültelerin dört yıllık elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği bölümlerinden mezun olanların başvurabileceği Sözleşmeli Bilişim Personeli pozisyonları yer almaktadır.
-- **Önemli Notlar:** Sınav sözlü ve uygulamalı mülakat şeklinde yapılacaktır. Adaylar sözleşmeli bilişim personeli pozisyonlarından sadece birine başvuru yapabilecektir.
+- **Yabancı Dil:** İngilizce programlar için YDS veya eşdeğerinden en az 85 puan (İlgili kadrolara göre değişmektedir)
+- **Özel Şartlar / Tecrübe:** İlgili alanlarda lisans mezunu olmak ve doktora ya da tezli yüksek lisans yapmış olmak
+- **Başvuru Tarihleri:** 17.12.2026 - 31.12.2026
+- **Başvuru Yeri / Şekli:** İstanbul Gelişim Üniversitesi Rektörlüğü veya ilgili Dekanlık/Müdürlüklere şahsen yapılacaktır
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanda Elektrik ve Elektronik Mühendisliği / Elektrik Mühendisliği / Elektrik-Elektronik Mühendisliği alanlarından lisans mezunu olup ilgili alanlarda doktora yapmış (veya tezsiz/tezli yüksek lisans ile öğretim görevlisi olan) kadrolar yer almaktadır.
+- **Önemli Notlar:** Akademik personel alımı olup, adaylar ilan edilen kadrolardan sadece 1 (bir) kadro ilanına başvuru yapabilir.
 
-👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://ilan.memurlar.net/ilan/87272/saglik-bakanligi-9-sozlesmeli-bilisim-personeli-alacak.html)**
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-10.pdf)**
 
 ---
 
-### 18. İPEKYOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ
+### 19. Sağlık Bakanlığı
+
+- **Pozisyon:** Sözleşmeli Bilişim Personeli (Kıdemli Yazılım Uzmanı, Kıdemli Yapay Zekâ Uzmanı, Kıdemli Sızma Testi Uzmanı, Kıdemli Windows Sistem Uzmanı, Linux Sistem Uzmanı)
+- **Kaynak:** T.C. Resmî Gazete
+- **Kontenjan:** 9
+- **KPSS Şartı:** 2025 veya 2026 KPSSP3 puanının %70'i (Puanı olmayan veya belge ibraz etmeyenlerin KPSS puanı 70 olarak alınır)
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** 17/12/2021 tarihi ve sonrasında alınan YDS veya dengi YÖK kabulü yabancı dil puanının %30'u (Yoksa 0 olarak değerlendirilir)
+- **Özel Şartlar / Tecrübe:** Yazılım, yazılım tasarımı ve geliştirilmesi veya büyük ölçekli ağ sistemlerinin kurulumu/yönetimi konusunda en az 5 yıllık mesleki tecrübe (Linux için en az 3 yıl), güncel programlama dillerinden en az ikisini bildiğini belgelendirmek ve pozisyonlara göre özel şartlar/sertifikalar.
+- **Başvuru Tarihleri:** 17/12/2026 - 04/01/2027 saat 15:00
+- **Başvuru Yeri / Şekli:** e-Devlet üzerinden Kariyer Kapısı Platformu (https://kariyerkapisi.gov.tr/isealim)
+- **Yapay Zeka Uygunluk Değerlendirmesi:** Sağlık Bakanlığı Sağlık Bilgi Sistemleri Genel Müdürlüğü Sözleşmeli Bilişim Personeli alım ilanında 4 yıllık elektrik mühendisliği, elektronik mühendisliği, elektrik-elektronik mühendisliği bölümleri mezuniyet şartı aranmaktadır.
+- **Önemli Notlar:** Başvurular sadece Kariyer Kapısı üzerinden yapılacaktır. Sınav sözlü ve uygulamalı mülakat şeklinde yapılacaktır.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-4.pdf)**
+
+---
+
+### 20. İPEKYOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ
 
 - **Pozisyon:** Uzman Personel (Mühendislik)
 - **Kaynak:** İlan.gov.tr Kamu
@@ -359,7 +397,7 @@
 
 ---
 
-### 19. İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
+### 21. İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
 
 - **Pozisyon:** Bilişim / Mühendislik Personeli
 - **Kaynak:** İŞKUR Kurum Dışı / Kamu İşçi
@@ -377,7 +415,7 @@
 
 ---
 
-### 20. Konya Büyükşehir Belediyesi
+### 22. Konya Büyükşehir Belediyesi
 
 - **Pozisyon:** Elektrik / Elektrik-Elektronik Mühendisi
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
@@ -395,25 +433,25 @@
 
 ---
 
-### 21. Hazine ve Maliye Bakanlığı
+### 23. Hazine ve Maliye Bakanlığı
 
-- **Pozisyon:** Vergi Müfettiş Yardımcısı
-- **Kaynak:** Memurlar.Net (ilan.memurlar.net)
-- **Kontenjan:** 20
-- **KPSS Şartı:** 2025 ve 2026 yıllarında yapılan KPSSP1, KPSSP2 ve KPSSP3 puan türlerinin herhangi birinden 80 ve üzeri puan almak
-- **Yaş Sınırı:** Yazılı sınavın yapıldığı yılın Ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak (01.01.1992 ve sonra doğumlu olmak)
+- **Pozisyon:** Vergi Müfettiş Yardımcılığı
+- **Kaynak:** T.C. Resmî Gazete
+- **Kontenjan:** 20 (Mühendislik kontenjanı)
+- **KPSS Şartı:** KPSSP1, KPSSP2 ve KPSSP3 puan türlerinin herhangi birinden 80 ve üzeri puan
+- **Yaş Sınırı:** Yazılı sınavın yapıldığı yılın Ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak (01.01.1992 ve sonra doğumlu)
 - **Yabancı Dil:** Aranmıyor
-- **Özel Şartlar / Tecrübe:** Daha önce Vergi Müfettiş Yardımcılığı Giriş Sınavı'na katılmamış veya en fazla iki kez katılmış olmak
-- **Başvuru Tarihleri:** 1 Mart 2027 - 12 Mart 2027 saat 17.30
-- **Başvuru Yeri / Şekli:** e-Devlet Kapısı üzerinden Hazine ve Maliye Bakanlığı - Kariyer Kapısı Kamu İşe Alım hizmeti veya kariyerkapisi.gov.tr
-- **Yapay Zeka Uygunluk Değerlendirmesi:** Hazine ve Maliye Bakanlığı Vergi Denetim Kurulu Başkanlığı tarafından 20 Vergi Müfettiş Yardımcısı kadrosu elektrik-elektronik mühendisliği mezunları arasından seçilecektir.
-- **Önemli Notlar:** Giriş sınavı elektrik-elektronik mühendisliği mezunları için önce tek oturumda test usulü (çoktan seçmeli yazılı sınav) ardından sözlü olmak üzere iki aşamalı yapılır.
+- **Özel Şartlar / Tecrübe:** Daha önce Vergi Müfettiş Yardımcılığı Giriş Sınavı’na katılmamış veya en fazla iki kez katılmış olmak
+- **Başvuru Tarihleri:** 1 Mart 2027 Pazartesi saat 09.00 - 12 Mart 2027 Cuma saat 17.30
+- **Başvuru Yeri / Şekli:** Kariyer Kapısı (https://kariyerkapisi.gov.tr/isealim)
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanda mühendislik fakültelerinin elektrik-elektronik mühendisliği bölümü mezunlarının Vergi Müfettiş Yardımcılığı kadrosuna başvurabileceği açıkça belirtilmiştir.
+- **Önemli Notlar:** Giriş sınavı elektrik-elektronik mühendisliği mezunları için tek oturumda test usulü (çoktan seçmeli yazılı sınav) ve ardından sözlü sınav olmak üzere iki aşamalı yapılır.
 
-👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://ilan.memurlar.net/ilan/87271/hazine-ve-maliye-bakanligi-100-personel-alacak.html)**
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-3.pdf)**
 
 ---
 
-### 22. İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
+### 24. İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
 
 - **Pozisyon:** Mühendis / Bilişim Personeli
 - **Kaynak:** İŞKUR Kurum Dışı / Kamu İşçi
