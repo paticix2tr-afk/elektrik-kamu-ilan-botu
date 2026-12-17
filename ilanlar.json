@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-17T19:19:56.487Z",
+  "lastRun": "2026-12-17T19:20:05.802Z",
   "subscribers": [
     "5204394626"
   ],
@@ -18803,6 +18803,39 @@
         "5204394626"
       ],
       "notifiedAt": "2026-12-17T19:19:57.371Z"
+    },
+    {
+      "id": "kamu_VsTHBDJTJiYmIzNCUyZnpTYmZYTTRU",
+      "source": "Kamuilan (sbb.gov.tr)",
+      "title": "MİLLİ SAVUNMA BAKANLIĞIHAVA KUVVETLERİ KOMUTANLIĞINA EN AZ DÖRT YIL SÜRELİ FAKÜLTE VEYA YÜKSEKOKUL MEZUNLARINDAN 2026 YILI PİLOT SINIFI MUVAZZAF SUBAY ADAYI TEMİNİ14 Aralık - 28 Aralık",
+      "link": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=2EFnY%2bZjyu6SBKF7FhXPht0riK%2fYfvwdxYcnZjTUTtN8s3POINfAcbEfdKrebbjhJDMLff3hmkloyIYOcSKXWffyQuhMbN78weUAweF5TngoyElLpC%2bbb34%2fzSbfXM4T",
+      "date": "İlan detayında",
+      "content": "MİLLİ SAVUNMA BAKANLIĞIHAVA KUVVETLERİ KOMUTANLIĞINA EN AZ DÖRT YIL SÜRELİ FAKÜLTE VEYA YÜKSEKOKUL MEZUNLARINDAN 2026 YILI PİLOT SINIFI MUVAZZAF SUBAY ADAYI TEMİNİ14 Aralık - 28 Aralık",
+      "kurumAdi": "Milli Savunma Bakanlığı",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": false,
+        "kadroTuru": "TUM_LISANS_4001",
+        "uygunlukNedeni": "İlan en az dört yıl süreli fakülte veya yüksekokul mezunlarından pilot sınıfı muvazzaf subay adayı temini için tüm lisans mezunlarının başvurusuna uygundur.",
+        "kurumAdi": "Milli Savunma Bakanlığı",
+        "pozisyonAdi": "Pilot Sınıfı Muvazzaf Subay Adayı",
+        "kontenjan": "Belirtilmemiş",
+        "kpssSarti": "İlgili yıl KPSS puan şartı aranmaktadır",
+        "yasSiniri": "Yönetmelikte belirtilen yaş şartları",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "En az dört yıl süreli fakülte veya yüksekokul mezunu olmak",
+        "basvuruTarihleri": "14 Aralık - 28 Aralık",
+        "basvuruYeri": "Millî Savunma Bakanlığı Personel Temin Dairesi Başkanlığı",
+        "onemliNotlar": "Muvazzaf subay temin faaliyetleri kapsamında seçim aşamalarından geçilecektir."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "cd061c2ac6",
+      "createdAt": "2026-12-17T19:20:05.798Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "notifiedAt": "2026-12-17T19:20:06.798Z"
     }
   ],
   "reminders": [
@@ -18970,7 +19003,9 @@
     "kamu_Z4cGxvUjNHNkclMmJqTHR3SGZ3Z2lL",
     "5d90aa1558",
     "kamu_BqWllCYllHbWxLd0VMZVY3YmI5MWky",
-    "12d3cc3729"
+    "12d3cc3729",
+    "kamu_VsTHBDJTJiYmIzNCUyZnpTYmZYTTRU",
+    "cd061c2ac6"
   ],
   "notifiedJobs": [
     {
@@ -19532,6 +19567,14 @@
       "id": "kamu_BqWllCYllHbWxLd0VMZVY3YmI5MWky",
       "shortId": "12d3cc3729",
       "sentAt": "2026-12-17T19:19:57.370Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "kamu_VsTHBDJTJiYmIzNCUyZnpTYmZYTTRU",
+      "shortId": "cd061c2ac6",
+      "sentAt": "2026-12-17T19:20:06.797Z",
       "recipients": [
         "5204394626"
       ]
