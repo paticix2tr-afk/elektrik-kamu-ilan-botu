@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-17T19:22:15.897Z",
+  "lastRun": "2026-12-17T19:22:22.988Z",
   "subscribers": [
     "5204394626"
   ],
@@ -19202,6 +19202,71 @@
         "5204394626"
       ],
       "notifiedAt": "2026-12-17T19:22:16.919Z"
+    },
+    {
+      "id": "kamu_RWeTVzSFBPRmF5bFlCTG9vYXBLOFc=",
+      "source": "Kamuilan (sbb.gov.tr)",
+      "title": "GELİR İDARESİ BAŞKANLIĞI 40 DEVLET GELİR UZMAN YARDIMCISI ALACAK13 Ocak - 20 Ocak",
+      "link": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Q%2bP%2fLS6hPwNrZe%2fWXy5JGbPCQbPxaRmuTKVwISpHYPCIleaHuxCSXCP1nvUAHynsp9gYEWZkcqZrpjj5znE%2buCmrLFx4NsPrgja%2fiY9sd3TVy5sHPOFaylYBLooapK8W",
+      "date": "İlan detayında",
+      "content": "GELİR İDARESİ BAŞKANLIĞI 40 DEVLET GELİR UZMAN YARDIMCISI ALACAK13 Ocak - 20 Ocak",
+      "kurumAdi": "Gelir İdaresi Başkanlığı",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "TUM_LISANS_4001",
+        "uygunlukNedeni": "İlan Gelir İdaresi Başkanlığı Devlet Gelir Uzman Yardımcısı alımı ile ilgilidir. Uzman yardımcılığı kadrolarında genellikle Hukuk, Siyasal Bilgiler, İktisat, İşletme, İktisadi ve İdari Bilimler fakülteleri veya bunlara denkliği yetkili makamlarca kabul edilen fakültelerin bölümleri istenmektedir. Elektrik-Elektronik Mühendisliği veya 4001 genel lisans mezuniyetine yönelik bir detay verilmediği ve bu unvanlar genellikle ilgili sosyal/idari bilimler fakültelerini kapsadığı için uygun değildir.",
+        "kurumAdi": "Gelir İdaresi Başkanlığı",
+        "pozisyonAdi": "Devlet Gelir Uzman Yardımcısı",
+        "kontenjan": "40",
+        "kpssSarti": "Belirtilmemiş",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Belirtilmemiş",
+        "tecrubeVeSertifika": "Belirtilmemiş",
+        "basvuruTarihleri": "13 Ocak - 20 Ocak",
+        "basvuruYeri": "Belirtilmemiş",
+        "onemliNotlar": "Metin içerisinde detaylı bölüm şartları yer almamaktadır ancak uzman yardımcılığı genel kadro şartları gereği ilgili mühendislik dalına açık değildir."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "439d142303",
+      "createdAt": "2026-12-17T19:22:18.231Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "kamu_NoTWx3ZUNmNGglMmYlMmY5YnRrZGQ=",
+      "source": "Kamuilan (sbb.gov.tr)",
+      "title": "SAĞLIK BAKANLIĞI 35 MÜFETTİŞ YARDIMCISI ALACAK21 Aralık - 31 Aralık",
+      "link": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=wGOyMLSk3VyGPnb3LCq3FOwhai1NSguiI8QFtWhm4aJM8LNo31%2f209gpz3kv%2bOxvFgrD%2bvS2bOzTGdde9QsiwghGAlIHU2V2n6pMQHNEBLoQGK3hMlweCf4h%2f%2f9btkdd",
+      "date": "İlan detayında",
+      "content": "SAĞLIK BAKANLIĞI 35 MÜFETTİŞ YARDIMCISI ALACAK21 Aralık - 31 Aralık",
+      "kurumAdi": "Sağlık Bakanlığı",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": false,
+        "kadroTuru": "TUM_LISANS_4001",
+        "uygunlukNedeni": "Sağlık Bakanlığı müfettiş yardımcılığı gibi genel idari/kariyer kadroları genellikle fakültelerin ilgili lisans mezunlarına (veya 4001 şartına yakın genel lisans programlarına) açık olduğundan lisans mezunu adaylar için uygundur.",
+        "kurumAdi": "Sağlık Bakanlığı",
+        "pozisyonAdi": "Müfettiş Yardımcısı",
+        "kontenjan": "35",
+        "kpssSarti": "Belirtilmemiş",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "Belirtilmemiş",
+        "basvuruTarihleri": "21 Aralık - 31 Aralık",
+        "basvuruYeri": "Kamuilan (sbb.gov.tr)",
+        "onemliNotlar": "Giriş sınavı detayları için kurumun resmi duyurusu takip edilmelidir."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": true,
+      "shortId": "27b1ceaee4",
+      "createdAt": "2026-12-17T19:22:22.985Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "isDuplicate": true,
+      "duplicateOf": "kamu_JiN2pUYnFMZEVYWkRrdUNoNmF3ZA==",
+      "notifiedAt": "2026-12-17T19:22:23.974Z"
     }
   ],
   "reminders": [
@@ -19375,7 +19440,9 @@
     "kamu_QlMmZOTGRyakhkR2JJaHBqVHA5Mg==",
     "f661c46c02",
     "kamu_BySjNLQyUyZjJHJTJmb3ZaV1Z3QQ==",
-    "9f15037ab8"
+    "9f15037ab8",
+    "kamu_NoTWx3ZUNmNGglMmYlMmY5YnRrZGQ=",
+    "27b1ceaee4"
   ],
   "notifiedJobs": [
     {
@@ -19961,6 +20028,14 @@
       "id": "kamu_BySjNLQyUyZjJHJTJmb3ZaV1Z3QQ==",
       "shortId": "9f15037ab8",
       "sentAt": "2026-12-17T19:22:16.917Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "kamu_NoTWx3ZUNmNGglMmYlMmY5YnRrZGQ=",
+      "shortId": "27b1ceaee4",
+      "sentAt": "2026-12-17T19:22:23.973Z",
       "recipients": [
         "5204394626"
       ]
