@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-18T19:15:26.040Z",
+  "lastRun": "2026-12-18T21:15:37.991Z",
   "subscribers": [
     "5204394626"
   ],
@@ -3205,7 +3205,7 @@
         "onemliNotlar": "Sözlü yarışma sınavı Mardin Ajans Merkez Hizmet Binasında yapılacaktır.",
         "kadroTuru": "EEM"
       },
-      "isSuitable": true,
+      "isSuitable": false,
       "notifiedTelegram": true,
       "shortId": "021931a460",
       "createdAt": "2026-12-04T12:56:29.873Z",
@@ -3213,7 +3213,8 @@
       "notifiedChatIds": [
         "5204394626"
       ],
-      "kadroTuru": "EEM"
+      "kadroTuru": "EEM",
+      "isExpired": true
     },
     {
       "id": "kk_f175acc7-8a3a-4916-8ecf-d26c5189ebe1",
@@ -3440,7 +3441,8 @@
       "isSuitable": false,
       "notifiedTelegram": false,
       "shortId": "f018657df9",
-      "createdAt": "2026-12-04T12:57:03.476Z"
+      "createdAt": "2026-12-04T12:57:03.476Z",
+      "isExpired": true
     },
     {
       "id": "memurlar_karadeniz-teknik-universitesi-ogretim-uyesi-alim-ilani",
@@ -3467,7 +3469,8 @@
       "isSuitable": false,
       "notifiedTelegram": false,
       "shortId": "bc475a9198",
-      "createdAt": "2026-12-04T12:57:08.232Z"
+      "createdAt": "2026-12-04T12:57:08.232Z",
+      "isExpired": true
     },
     {
       "id": "memurlar_mersin-universitesi-ogretim-uyesi-ve-elemani-alim-ilani",
@@ -4067,7 +4070,8 @@
       "shortId": "ae8c02dee3",
       "createdAt": "2026-12-04T20:34:54.418Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_ab860db4bda0",
@@ -4085,7 +4089,8 @@
       "shortId": "1dcc0625fa",
       "createdAt": "2026-12-04T20:34:54.424Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_d945aed6cabf",
@@ -4393,7 +4398,8 @@
       "shortId": "7cde6ad1fb",
       "createdAt": "2026-12-04T20:34:58.903Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_7ea236336801",
@@ -4449,7 +4455,8 @@
       "shortId": "a7b8f75eec",
       "createdAt": "2026-12-04T20:35:00.489Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_86c51526022c",
@@ -4504,7 +4511,8 @@
       "shortId": "0afa9bea0a",
       "createdAt": "2026-12-04T20:35:02.036Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_6b6d38fede3a",
@@ -5332,7 +5340,8 @@
       "notifiedTelegram": false,
       "shortId": "d5ec534ec8",
       "createdAt": "2026-12-05T03:39:49.724Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "memurlar_istanbul-universitesi-cerrahpasa-59-sozlesmeli-personel-alacak",
@@ -6211,7 +6220,8 @@
       "shortId": "445f6e67fb",
       "createdAt": "2026-12-07T19:38:56.060Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_43f1ef08cd08",
@@ -6659,7 +6669,8 @@
       "notifiedTelegram": false,
       "shortId": "7d4915525f",
       "createdAt": "2026-12-07T19:40:25.534Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "memurlar_yeditepe-universitesi-ogretim-uyesi-ve-elemani-alim-ilani",
@@ -6913,7 +6924,8 @@
       "notifiedTelegram": false,
       "shortId": "b9241ccc2e",
       "createdAt": "2026-12-07T19:41:13.564Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "memurlar_kutahya-saglik-bilimleri-universitesi-ogretim-uyesi-alim-ilani",
@@ -7096,7 +7108,8 @@
       "notifiedTelegram": false,
       "shortId": "85d0470e11",
       "createdAt": "2026-12-07T19:43:53.149Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "memurlar_dicle-kalkinma-ajansi-4-uzman-personel-alacak",
@@ -7125,7 +7138,8 @@
       "notifiedTelegram": false,
       "shortId": "0827a2827d",
       "createdAt": "2026-12-07T19:44:02.201Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "memurlar_avrupa-birligi-baskanligi-5-sozlesmeli-personel-alacak",
@@ -7272,7 +7286,8 @@
       "notifiedTelegram": false,
       "shortId": "00bf8c3381",
       "createdAt": "2026-12-07T19:44:31.885Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "memurlar_elazig-il-ozel-idaresi-3-sozlesmeli-personel-alacak",
@@ -7394,7 +7409,8 @@
       "notifiedTelegram": false,
       "shortId": "f0f817a197",
       "createdAt": "2026-12-07T19:45:05.850Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261207_20261207_4_1_pdf",
@@ -7423,7 +7439,8 @@
       "notifiedTelegram": false,
       "shortId": "9ac6dedfde",
       "createdAt": "2026-12-07T19:45:15.770Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261207_20261207_4_2_pdf",
@@ -8070,7 +8087,8 @@
       "notifiedTelegram": false,
       "shortId": "887d87409b",
       "createdAt": "2026-12-07T19:47:31.155Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261129_20261129_4_7_pdf",
@@ -11059,7 +11077,8 @@
       "shortId": "6bfc5e02cf",
       "createdAt": "2026-12-15T20:05:14.791Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_101f4ad23163",
@@ -11319,7 +11338,8 @@
       "shortId": "4cc63c22d7",
       "createdAt": "2026-12-15T20:05:44.952Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_e3a8a20fad72",
@@ -11375,7 +11395,8 @@
       "shortId": "6abec8cf33",
       "createdAt": "2026-12-15T20:05:55.399Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_23f4f080df4e",
@@ -11393,7 +11414,8 @@
       "shortId": "c849598b44",
       "createdAt": "2026-12-15T20:05:56.587Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_4feb6aa5e467",
@@ -11486,7 +11508,8 @@
       "shortId": "d3ff61d0e4",
       "createdAt": "2026-12-15T20:06:08.374Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_597e265af8d8",
@@ -11615,7 +11638,8 @@
       "shortId": "84053d004b",
       "createdAt": "2026-12-15T20:06:22.758Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_143c13df77e5",
@@ -11652,7 +11676,8 @@
       "shortId": "c360b6df54",
       "createdAt": "2026-12-15T20:06:26.966Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_b77639f64125",
@@ -11743,7 +11768,8 @@
       "shortId": "af30c7df48",
       "createdAt": "2026-12-15T20:06:36.979Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_f06c6bf5031c",
@@ -11836,7 +11862,8 @@
       "shortId": "00f56232c8",
       "createdAt": "2026-12-15T20:06:42.785Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_119e562d97b0",
@@ -11854,7 +11881,8 @@
       "shortId": "7891ed56fc",
       "createdAt": "2026-12-15T20:06:43.495Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_5021be2b9afc",
@@ -12112,7 +12140,8 @@
       "shortId": "c2e8f7654c",
       "createdAt": "2026-12-15T20:10:56.278Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_e902fa1b57c2",
@@ -12130,7 +12159,8 @@
       "shortId": "3cb8dbcb12",
       "createdAt": "2026-12-15T20:10:57.250Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_a6d04e3e174a",
@@ -12148,7 +12178,8 @@
       "shortId": "ff35a9738b",
       "createdAt": "2026-12-15T20:10:57.710Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_74d8d3d22d70",
@@ -15324,7 +15355,8 @@
       "notifiedTelegram": false,
       "shortId": "257055065b",
       "createdAt": "2026-12-15T21:19:36.875Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2324575",
@@ -16056,7 +16088,8 @@
       "shortId": "8d95f36f0d",
       "createdAt": "2026-12-16T07:06:37.584Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_517cb7b96f7c",
@@ -16111,7 +16144,8 @@
       "shortId": "e0a34976ae",
       "createdAt": "2026-12-16T07:06:50.450Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_5483c6d0a5ac",
@@ -16129,7 +16163,8 @@
       "shortId": "232a1b7b03",
       "createdAt": "2026-12-16T07:06:52.174Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_bcbf05683788",
@@ -16147,7 +16182,8 @@
       "shortId": "1038011a56",
       "createdAt": "2026-12-16T07:06:57.456Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_a3f99709bbc0",
@@ -16220,7 +16256,8 @@
       "shortId": "ae446bc6aa",
       "createdAt": "2026-12-16T07:07:14.296Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2327468",
@@ -17522,7 +17559,8 @@
       "shortId": "f10ef71534",
       "createdAt": "2026-12-17T07:09:31.780Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_0c2203156c63",
@@ -18227,7 +18265,8 @@
       "shortId": "e3de288b60",
       "createdAt": "2026-12-17T15:12:06.437Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_d54e906edb64",
@@ -19606,7 +19645,8 @@
       "shortId": "133c679dd8",
       "createdAt": "2026-12-18T01:10:33.288Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261218_20261218_4_6_pdf",
@@ -19622,7 +19662,8 @@
       "shortId": "7c9eda8e0f",
       "createdAt": "2026-12-18T01:10:34.187Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261218_20261218_4_7_pdf",
@@ -19638,7 +19679,8 @@
       "shortId": "6929b3d57f",
       "createdAt": "2026-12-18T01:10:34.387Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261218_20261218_4_9_pdf",
@@ -19654,7 +19696,8 @@
       "shortId": "17139131ed",
       "createdAt": "2026-12-18T01:10:36.254Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261218_20261218_4_10_pdf",
@@ -19670,7 +19713,8 @@
       "shortId": "a9073ff768",
       "createdAt": "2026-12-18T01:10:36.464Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261218_20261218_4_11_pdf",
@@ -19686,7 +19730,8 @@
       "shortId": "cd38e18bda",
       "createdAt": "2026-12-18T01:10:36.668Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261218_20261218_4_12_pdf",
@@ -19702,7 +19747,8 @@
       "shortId": "1fb1a36d47",
       "createdAt": "2026-12-18T01:10:36.860Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261218_20261218_4_13_pdf",
@@ -19718,7 +19764,8 @@
       "shortId": "bb5980d0ee",
       "createdAt": "2026-12-18T01:10:37.065Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261218_20261218_4_14_pdf",
@@ -19734,7 +19781,8 @@
       "shortId": "7c2f1d3f0a",
       "createdAt": "2026-12-18T01:10:38.700Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261218_20261218_4_15_pdf",
@@ -19750,7 +19798,8 @@
       "shortId": "2c6d6079ea",
       "createdAt": "2026-12-18T01:10:40.935Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261218_20261218_4_16_pdf",
@@ -19766,7 +19815,8 @@
       "shortId": "edf438708f",
       "createdAt": "2026-12-18T01:10:41.158Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261218_20261218_4_1_pdf",
@@ -19826,7 +19876,8 @@
       "notifiedTelegram": false,
       "shortId": "7e8ddfe626",
       "createdAt": "2026-12-18T01:13:56.435Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261218_20261218_4_4_pdf",
@@ -19937,7 +19988,8 @@
       "shortId": "5b7096dc8b",
       "createdAt": "2026-12-18T05:11:41.532Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_3ab5935ea3bd",
@@ -20099,7 +20151,8 @@
       "shortId": "7402cce944",
       "createdAt": "2026-12-18T07:12:13.688Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2330434",
@@ -20117,7 +20170,8 @@
       "shortId": "cae12cfcd5",
       "createdAt": "2026-12-18T07:12:13.896Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2330446",
@@ -20147,7 +20201,8 @@
       "notifiedTelegram": false,
       "shortId": "821cbfd814",
       "createdAt": "2026-12-18T07:14:31.423Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2330442",
@@ -20177,7 +20232,8 @@
       "notifiedTelegram": false,
       "shortId": "a4dc9d8312",
       "createdAt": "2026-12-18T07:14:33.158Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2330431",
@@ -20207,7 +20263,8 @@
       "notifiedTelegram": false,
       "shortId": "76822b1965",
       "createdAt": "2026-12-18T07:14:35.717Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2330430",
@@ -20291,7 +20348,8 @@
       "shortId": "5872ca3d58",
       "createdAt": "2026-12-18T09:11:36.375Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_cdaf10c6c0f7",
@@ -20363,7 +20421,8 @@
       "shortId": "271ccb01b1",
       "createdAt": "2026-12-18T09:12:04.334Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_9e8ef866410e",
@@ -20399,7 +20458,8 @@
       "shortId": "cf36fda69e",
       "createdAt": "2026-12-18T09:12:10.531Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2330529",
@@ -20417,7 +20477,8 @@
       "shortId": "d8bceaa22f",
       "createdAt": "2026-12-18T09:12:10.840Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2330543",
@@ -20447,7 +20508,8 @@
       "notifiedTelegram": false,
       "shortId": "4019420828",
       "createdAt": "2026-12-18T09:14:27.250Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_43e885c684f3",
@@ -20627,7 +20689,8 @@
       "shortId": "3625836283",
       "createdAt": "2026-12-18T13:14:01.437Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_9ddfad1a0bd3",
