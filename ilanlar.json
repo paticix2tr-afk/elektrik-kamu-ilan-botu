@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-18T05:40:21.900Z",
+  "lastRun": "2026-12-18T07:14:39.329Z",
   "subscribers": [
     "5204394626"
   ],
@@ -19955,6 +19955,288 @@
       "shortId": "660a656ddd",
       "createdAt": "2026-12-18T05:11:45.567Z",
       "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_d11e7da2f6d8",
+      "source": "İŞKUR Kamu",
+      "kurumAdi": "Adıyaman Belediyesi",
+      "title": "Adıyaman Belediyesi Memur Alım İlanı 27.01.2027",
+      "link": "https://www.iskur.gov.tr/medya/jz1lntwc/adıyaman-belediyesi-memur-alım-ilanı-27012027.pdf",
+      "date": "27.01.2027 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Adıyaman Belediyesi"
+      },
+      "shortId": "7d725dd1ff",
+      "createdAt": "2026-12-18T07:11:03.884Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_d9a73e450d26",
+      "source": "İŞKUR Kamu",
+      "kurumAdi": "Hazine ve Maliye Bakanlığı Hazine ve Maliye Müfettiş Yardımcılığı",
+      "title": "Hazine ve Maliye Bakanlığı Hazine ve Maliye Müfettiş Yardımcılığı Sınav İlanı 15.01.2027",
+      "link": "https://www.iskur.gov.tr/medya/qxeaildw/hazine-ve-maliye-bakanlığı-hazine-ve-maliye-muefettiş-yardımcılığı-sınav-ilanı-15012027.pdf",
+      "date": "15.01.2027 18:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Hazine ve Maliye Bakanlığı Hazine ve Maliye Müfettiş Yardımcılığı"
+      },
+      "shortId": "ca722c5837",
+      "createdAt": "2026-12-18T07:11:04.318Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_99431e47d9a3",
+      "source": "İŞKUR Kamu",
+      "kurumAdi": "Mersin Büyükşehir Belediyesi İtfaiye Eri",
+      "title": "Mersin Büyükşehir Belediyesi İtfaiye Eri Alım İlanı 19.02.2027",
+      "link": "https://www.iskur.gov.tr/medya/5ykfiz34/mersin-bueyuekşehir-belediyesi-itfaiye-eri-alım-ilanı-19022027.pdf",
+      "date": "19.02.2027 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Belediye ilanında Elektrik-Elektronik Mühendisliği, Mühendislik Fakültesi veya metin üzerinden teyitli 4001 (tüm lisans) şartı bulunmamaktadır.",
+        "kurumAdi": "Mersin Büyükşehir Belediyesi İtfaiye Eri"
+      },
+      "shortId": "543c4e51eb",
+      "createdAt": "2026-12-18T07:11:12.139Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_65b763589837",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "ÇAMLIDERE SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI 28.12.2026",
+      "title": "ÇAMLIDERE SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI 28.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/tmggnawu/kep-iletisi-personel-alım-ilanı_ustyazi-çamlıdere.pdf",
+      "date": "28.12.2026 23:59",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "ÇAMLIDERE SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI 28.12.2026"
+      },
+      "shortId": "6dcadf6f3a",
+      "createdAt": "2026-12-18T07:11:25.568Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_8d3feb15b5f1",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Isparta Gölbelde İmar İnşaat Mim. Müh. Taş. Tur. Ltd. Şti. 21.12.2026",
+      "title": "Isparta Gölbelde İmar İnşaat Mim. Müh. Taş. Tur. Ltd. Şti. 21.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/xaonaysg/isparta-goelbelde-imar-inşaat-mim-mueh-taş-tur-ltd-şti-21122026.pdf",
+      "date": "21.12.2026 23:59 (son 3 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Isparta Gölbelde İmar İnşaat Mim. Müh. Taş. Tur. Ltd. Şti. 21.12.2026"
+      },
+      "shortId": "ebc684e20b",
+      "createdAt": "2026-12-18T07:11:45.485Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_d06b813045c1",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "İZMİR METRO İZMİR BÜYÜKŞEHİR BELEDİYESİ METRO İŞLETMECİLİĞİ",
+      "title": "İZMİR METRO İZMİR BÜYÜKŞEHİR BELEDİYESİ METRO İŞLETMECİLİĞİ",
+      "link": "https://www.iskur.gov.tr/medya/vldbg0na/metro-aş.pdf",
+      "date": "24.12.2026 23:59",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "İZMİR METRO İZMİR BÜYÜKŞEHİR BELEDİYESİ METRO İŞLETMECİLİĞİ"
+      },
+      "shortId": "e128684dee",
+      "createdAt": "2026-12-18T07:11:55.868Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_d1d86ac873f2",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Çemişgezek Belediye Başkanlığı",
+      "title": "Çemişgezek Belediye Başkanlığı Personel Ltd. Şti.",
+      "link": "https://www.iskur.gov.tr/medya/mnmm2nan/çemişgezek-belediyesi-per-ltd-şti-2.pdf",
+      "date": "23.12.2026 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Çemişgezek Belediye Başkanlığı"
+      },
+      "shortId": "4f9289f7a0",
+      "createdAt": "2026-12-18T07:12:11.646Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2330438",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "GAZİANTEP ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Gaziantep Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2330438/kamu-akademik-personel-akademik-personel-alimlari-gaziantep-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+      "date": "18.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya Tüm Lisans (4001) kadrosu yer almamaktadır.",
+        "kurumAdi": "GAZİANTEP ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "7402cce944",
+      "createdAt": "2026-12-18T07:12:13.688Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2330434",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "ATILIM ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Atılım Üniversitesi Öğretim Üyesi Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2330434/kamu-akademik-personel-akademik-personel-alimlari-atilim-universitesi-ogretim-uyesi-alim-ilani",
+      "date": "18.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya Tüm Lisans (4001) kadrosu yer almamaktadır.",
+        "kurumAdi": "ATILIM ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "cae12cfcd5",
+      "createdAt": "2026-12-18T07:12:13.896Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2330446",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "ADIYAMAN BELEDİYE BAŞKANLIĞI",
+      "title": "Adıyaman Belediye Başkanlığı Memur Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2330446/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adiyaman-belediye-baskanligi-memur-alim-ilani",
+      "date": "18.12.2026",
+      "content": "KURUM: ADIYAMAN BELEDİYE BAŞKANLIĞI\nBAŞLIK: Adıyaman Belediye Başkanlığı Memur Alım İlanı\nŞEHİR: ADIYAMAN\nTARİH: 18.12.2026\nLİNK: https://www.ilan.gov.tr/ilan/2330446/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adiyaman-belediye-baskanligi-memur-alim-ilani\nİÇERİK:\nAdıyaman Belediye Başkanlığından İLK DEFA ATANMAK ÜZERE MEMUR ALIM İLANI Adıyaman Belediye Başkanlığı bünyesinde, 657 sayılı Devlet Memurları Kanununa tabi olarak istihdam edilmek üzere; Mahalli İdarelere İlk Defa Atanacaklara Dair Sınav ve Atama Yönetmeliği hükümlerine göre aşağıda unvanı, sınıfı, derecesi, adedi, nitelikleri, KPSS puan türü, KPSS taban puanı ve diğer şartları taşımak kaydıyla belirtilen boş kadrolara açıktan atama yoluyla memur alımı yapılacaktır. <!--td {border: 1px solid #cccccc;overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;}br {mso-data-placement:same-cell;}--> Sıra No Kadro Ünvanı Hizmet Sınıfı Kadro Derecesi Kadro Adedi Niteliği Cinsiyeti KPSS Puan Türü KPSS Taban Puanı 1 Mimar TH 6 3 Lisans düzeyinde eğitim veren fakültelerin mimarlık programından mezun olmak. En az (B) sınıfı sürücü belgesine sahip olmak. Kadın/Erkek P3 En az 65 Puan BAŞVURU GENEL VE ÖZEL ŞARTLARI Belediyemizin yukarıda belirtilen boş memur kadroları için yapılacak başvurularda aranan genel ve özel şartlar aşağıda belirtilmiştir. 1- BAŞVURU GENEL ŞARTLARI: İlan edilen boş memur kadrolarına atanmak için başvuracak adayların, 657 sayılı Devlet Memurları Kanununun 40 ıncı maddesi ile 48 inci maddesinin birinci fıkrasının (A) bendinde belirtilen aşağıdaki genel şartlara sahip olmaları gerekmektedir; a) Türk vatandaşı olmak, b) Kamu haklarından mahrum bulunmamak, c) Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile; kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama veya kaçakçılık suçlarından mahkûm olmamak, d) Erkek adaylar için askerlik durumu itibariyle; askerlikle ilgisi bulunmamak veya askerlik çağına gelmemiş bulunmak ya da askerlik çağına gelmiş ise muvazzaf askerlik hizmetini yapmış yahut ertelenmiş veya yedek sınıfa geçirilmiş olmak, e) Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak, f) İlan edilen kadrolar için aranan diğer başvuru şartlarını taşımak. 2- BAŞVURU ÖZEL ŞARTLARI: a) İlan edilen kadrolar için, mezun olunan okul itibarıyla öğrenim şartını taşımak ve bu öğrenimle ilgili olarak 2026 yılı Kamu Personel Seçme Sınavından (KPSS) alım yapılacak kadroların karşısındaki puan türünden, belirtilen asgari KPSS puanını almış olmak, b) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve tablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak, 3- BAŞVURU ESNASINDA ADAYLARDAN İSTENİLEN BELGELER: Başvuru sırasında; Sınava girmek isteyen adaylar, Kurumumuzdan veya Belediyemizin www.adiyaman.bel.tr adresi üzerinden temin edecekleri başvuru formunu doldurup, imzalayarak başvuru formuna aşağıdaki belgeleri ekleyeceklerdir. a) Nüfus cüzdanı veya kimlik kartının fotokopisi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir), b) Diploma veya mezuniyet belgesinin aslı veya noter onaylı örneği ya da e-Devlet üzerinden alınmış barkotlu mezuniyet belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir), c) Yabancı okul mezunları için denklik belgesinin aslı veya noter onaylı örneği (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir), ç) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir), d) KPSS sonuç belgesinin ÖSYM sitesinden alınan doğrulama kodlu bilgisayar çıktısı, e) Son altı ay içerisinde çekilmiş 2 adet biyometrik fotoğraf (1 adedi forma yapıştırılacak), Belirtilen başvuru tarihlerinde elektronik ortamda veya posta yoluyla yapılan başvurularda fotokopisi gönderilen belgelerin aslı",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlanda sadece Mimarlık programından mezun olanlar için Mimar kadrosu açılmıştır. Elektrik-Elektronik Mühendisliği veya 4001 (Tüm Lisans) mezunlarının başvurabileceği herhangi bir kadro bulunmamaktadır.",
+        "kurumAdi": "ADIYAMAN BELEDİYE BAŞKANLIĞI",
+        "pozisyonAdi": "Mimar",
+        "kontenjan": "3",
+        "kpssSarti": "KPSSP3 En az 65 Puan",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+        "basvuruTarihleri": "Belirtilmemiş",
+        "basvuruYeri": "Adıyaman Belediye Başkanlığı (www.adiyaman.bel.tr)",
+        "onemliNotlar": "İlan sadece Mimarlık fakültesi mezunlarını kapsamaktadır."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "821cbfd814",
+      "createdAt": "2026-12-18T07:14:31.423Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2330442",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "MERSİN BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
+      "title": "Mersin Büyükşehir Belediye Başkanlığı 40 Zabıta Memuru Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2330442/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mersin-buyuksehir-belediye-baskanligi-40-zabita-memuru-alim-ilani",
+      "date": "18.12.2026",
+      "content": "KURUM: MERSİN BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI\nBAŞLIK: Mersin Büyükşehir Belediye Başkanlığı 40 Zabıta Memuru Alım İlanı\nŞEHİR: MERSİN\nTARİH: 18.12.2026\nLİNK: https://www.ilan.gov.tr/ilan/2330442/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mersin-buyuksehir-belediye-baskanligi-40-zabita-memuru-alim-ilani\nİÇERİK:\nMersin Büyükşehir Belediye Başkanlığından: İLK DEFA ATANMAK ÜZERE İTFAİYE ERİ ALIM İLANI Mersin Büyükşehir Belediye Başkanlığı bünyesinde 657 sayılı Devlet Memurları Kanununa tabi olarak istihdam edilmek üzere; Belediye İtfaiye Yönetmeliği hükümlerine göre aşağıda unvanı, sınıfı, derecesi, adedi, nitelikleri, KPSS puan türü, KPSS taban puanı ve diğer şartları taşımak kaydıyla belirtilen boş kadrolara açıktan atama yoluyla itfaiye eri alınacaktır. Sıra No Kadro Ünvanı Hizmet Sınıfı Kadro Derecesi Kadro Adedi Niteliği Cinsiyeti KPSS Puan Türü KPSS Puanı 1 İtfaiye Eri GİH 10 40 -İtfaiyecilik ve Sivil Savunma, İtfaiyecilik ve Yangın Güvenliği, Sivil Savunma ve İtfaiyecilik önlisans programlarının birinden mezun olmak, -En az (C) sınıfı sürücü belgesine sahip olmak Erkek/Kadın P93 En az 60 Puan BAŞVURU GENEL VE ÖZEL ŞARTLARI: Mersin Büyükşehir Belediye Başkanlığının boş bulunan itfaiye eri kadroları için yapılacak başvurularda aranan genel ve özel şartlar aşağıdadır. 1- BAŞVURU GENEL ŞARTLARI: İlan edilen boş itfaiye eri kadrolarına atanmak için başvuracak adayların, 657 sayılı Devlet Memurları Kanununun 40 ıncı maddesi ile 48 inci maddesinin birinci fıkrasının (A) bendinde belirtilen aşağıdaki şartlara sahip olmaları gerekmektedir; a)Türk vatandaşı olmak b) Kamu haklarından mahrum bulunmamak c)Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile; kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama veya kaçakçılık suçlarından mahkûm olmamak ç)Erkek adaylar için askerlik durumu itibariyle; askerlikle ilgisi bulunmamak veya askerlik çağına gelmemiş bulunmak ya da askerlik çağına gelmiş ise muvazzaf askerlik hizmetini yapmış yahut ertelenmiş veya yedek sınıfa geçirilmiş olmak d) Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak, e)İlan edilen kadrolar için aranan diğer başvuru şartlarını taşımak. 2- BAŞVURU ÖZEL ŞARTLARI: a)İlan edilen kadrolar için, mezun olunan okul itibariyle öğrenim şartlarını taşımak ve bu öğrenimle ilgili olarak 2026 yılı Kamu Personeli Seçme Sınavından (KPSS (B) grubu) alım yapılacak kadroların karşısındaki puan türünden, belirtilen asgari KPSS puanını almış olmak, b) 657 sayılı Kanunun 48 inci maddesinin (A) fıkrasında belirtilen genel şartların yanı sıra Belediye İtfaiye Yönetmeliğinin 15/A maddesindeki özel şartlara göre itfaiye eri kadrolarına başvuru yapılabilmesi için; tartılma ve ölçülme aç karnına, soyunuk ve çıplak ayakla olmak kaydıyla erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak ve boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kilogramdan fazla fark olmaması, (Boy ve kilo tespitleri Belediyemizce yapılacaktır.) c)Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak, ç)Sağlık açısından kapalı mekân, dar alan ve yükseklik gibi fobisi olmamak kaydıyla itfaiye teşkilatının çalışma şartlarına uygun olmak, d) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve tablonun nitelik kısmında belirtilen en az (C) sınıfı sürücü belgesine sahip olmak. 3- BAŞVURU ESNASINDA ADAYLARDAN İSTENİLEN BELGELER: Başvuru sırasında; Sınava girmek isteyen adaylar, Kurumumuzdan veya Belediyemizin www.mersin.bel.tr adresi üzerinden temin edecekleri başvuru formunu doldurup, imzalayarak başvuru formuna aşağıdaki belgeleri ekleyeceklerdir. a)Nüfus cüzdanı veya kimlik kartının aslı ve fotokopisi ya da barkodlu/karekodlu geçici kimlik belgesi, (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir) b) Diploma veya Mezuniyet belgesinin aslı, noter onaylı örneği veya e-Devlet üzerinden alınmış karekodlu mezuniyet belgesi,(Aslı ibraz edilmek kaydıyla sure",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan metninde yer alan kadro sadece 'İtfaiye Eri' olup, özel şartlarda 'İtfaiyecilik ve Sivil Savunma, İtfaiyecilik ve Yangın Güvenliği, Sivil Savunma ve İtfaiyecilik önlisans programlarının birinden mezun olmak' şartı aranmaktadır. Lisans düzeyinde Elektrik-Elektronik Mühendisliği veya 4001 genel lisans kadrosu içermemektedir.",
+        "kurumAdi": "MERSİN BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
+        "pozisyonAdi": "İtfaiye Eri (Önlisans)",
+        "kontenjan": "40",
+        "kpssSarti": "KPSSP93 en az 60 Puan",
+        "yasSiniri": "30 yaşını doldurmamış olmak",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "En az (C) sınıfı sürücü belgesine sahip olmak, Boy ve kilo şartlarını taşımak",
+        "basvuruTarihleri": "Belirtilmemiş",
+        "basvuruYeri": "www.mersin.bel.tr",
+        "onemliNotlar": "Sadece önlisans mezunlarının başvurusuna uygundur."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "a4dc9d8312",
+      "createdAt": "2026-12-18T07:14:33.158Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2330431",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "ERZİNCAN BİNALİ YILDIRIM ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Erzincan Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2330431/kamu-akademik-personel-akademik-personel-alimlari-erzincan-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+      "date": "18.12.2026",
+      "content": "KURUM: ERZİNCAN BİNALİ YILDIRIM ÜNİVERSİTESİ REKTÖRLÜĞÜ\nBAŞLIK: Erzincan Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı\nŞEHİR: ERZİNCAN\nTARİH: 18.12.2026\nLİNK: https://www.ilan.gov.tr/ilan/2330431/kamu-akademik-personel-akademik-personel-alimlari-erzincan-universitesi-rektorlugu-ogretim-uyesi-alim-ilani\nİÇERİK:\nErzincan Binali Yıldırım Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanunu, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliğinin ilgili maddeleri ile yürürlükteki Erzincan Binali Yıldırım Üniversitesi Öğretim Üyeliği Kadrolarına Atanma ve Yükseltilme Uygulama Esasları kapsamında öğretim üyesi alınacaktır. Tüm başvurular https://personelbasvuru.ebyu.edu.tr/ adresi üzerinden elektronik ortamda e-Devlet şifresi ile alınacak olup şahsen veya posta yoluyla yapılacak başvurular kabul edilmeyecektir. Profesör kadroları için Personel Daire Başkanlığından, doktor öğretim üyesi kadrosu için ilgili birimlerden bilgi edinilebilir. Online Başvuru Sistemi ile ilgili sorularınız için ekose@erzincan.edu.tr mail adresinden iletişime geçebilirsiniz. GENEL ŞARTLAR VE BİLGİLER 1-Müracaat edecek adayların 657 Sayılı Devlet Memurları Kanununun 48. maddesinde belirtilen Devlet hizmetine girmekte aranılan genel şartlara haiz olmaları gerekmektedir. 2-Profesör kadrosuna müracaat edecek adaylar daimi statüde çalıştırılacaktır. 3-2547 sayılı Kanunun ek 38. maddesi uyarınca belirlenen %30’luk kota kapsamında başvuru yapılabilecek doktor öğretim üyesi kadrosu bulunmamaktadır. 4- İlan özel şartlarında sertifika/belge istenmiş ise bu belge ve/veya sertifikalar https://personelbasvuru.ebyu.edu.tr/ adresi üzerinden elektronik ortamda başvuru evrakı ile birlikte PDF formatında sisteme yüklenecektir. 5- Doktor Öğretim Üyesi Kadrosuna; Profesör ve Doçentler Müracaat edemezler. 6-17.04.2021 tarihli ve 31457 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu gereğince ilk defa ve yeniden atanmaya hak kazanan adaylar hakkında arşiv araştırması yaptırılacaktır. 7- Tıp ve Diş Hekimliği Fakültelerine alımı yapılacak öğretim üye/üyeleri; Erzincan Binali Yıldırım Üniversitesi Öğretim Üyeliği Kadrolarına Atanma ve Yükseltilme Uygulama Esaslarında belirtilen puan ve diğer şartları sağlayamayan aday/adaylar da başvuruda bulunabilecek olup, puan ve diğer şartları sağlayan aday/adaylar bulunmaması halinde bu aday/adayların başvuruları değerlendirmeye alınacaktır. Bu kapsamdaki aday/adayların başvuruları ilgili Usul Esasların 4/o maddesi kapsamında değerlendirilecektir. PROFESÖR VE DOKTOR ÖĞRETİM ÜYESİ KADROSU İÇİN İSTENİLEN BELGELER 1-Öğretim Üyesi İlanı Başvuru Formu https://personelbasvuru.ebyu.edu.tr/ adresinde bulunan dilekçe ilgili sekmeden indirilerek elektronik ortamda doldurulduktan sonra ıslak imzalı şekliyle taranarak PDF formatında sisteme yüklenecektir. 2-Özgeçmiş (YÖK formatında) PDF formatında sisteme yüklenecektir. 3-Lisans Mezuniyet Belgesi PDF formatında sisteme yüklenecektir. 4-Yüksek Lisans Mezuniyet Belgesi PDF formatında sisteme yüklenecektir. 5-Doktora veya Sanatta Yeterlik veya Uzmanlık Belgesi PDF formatında sisteme yüklenecektir. 6-Doçentlik Belgesi (Profesör ve Doçent kadrosu için) PDF formatında sisteme yüklenecektir. 7-Yabancı Dil Sonuç Belgesi (Doktor Öğretim Üyesi kadrosu için) PDF formatında sisteme yüklenecektir. 8-Başlıca Araştırma Eserleri ile Bilimsel Çalışma ve Yayınlar PDF formatında sisteme yüklenecektir. 9-Puanlama Tablosu (Profesör ve Doktor Öğretim Üyesi kadrosu için)https://personelbasvuru.ebyu.edu.tr/ adresinde bulunan puanlama tablosu ilgili sekmeden indirilerek elektronik ortamda doldurulup (Tarih, Ünvan ve Ad-Soyad Yazılıp) imzalandıktan sonra PDF formatında taranarak sisteme yüklenecektir. 10-Nüfus Cüzdanı Fotokopisi PDF formatında sisteme yüklenecektir. 11-Fotoğraf güncel olmak kaydıyla, mevzuata uygun vesikalık bir adet fotoğrafın sisteme yüklenmesi gerekmektedir. (Kamu Kurum ve Kuruluşlarında Çalışan Personelin Kılık ve Kıyafetine Dair Yönetmeliğine uygun olarak son 6 ay içinde çekilmiş) 12-Erkek Adaylar için Askerlikle ilgili Terhis, Tecil veya Muaf Olduğunu Belirten Belge PDF formatında sisteme yüklenecektir. 13-Adli Sicil Belgesi PDF formatında sisteme yüklenecektir. 14-Hizmet ",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan, Erzincan Binali Yıldırım Üniversitesi Rektörlüğü'nün öğretim üyesi alım ilanına ilişkindir. Öğretim üyesi kadroları (Profesör, Doçent, Doktor Öğretim Üyesi) lisans mezuniyetinin ötesinde doktora, uzmanlık veya doçentlik gibi akademik unvan şartları gerektirdiğinden, genel EEM veya 4001 lisans kadroları kapsamında değerlendirilmemektedir.",
+        "kurumAdi": "ERZİNCAN BİNALİ YILDIRIM ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+        "pozisyonAdi": "Öğretim Üyesi (Akademik Kadro)",
+        "kontenjan": "Belirtilmemiş",
+        "kpssSarti": "Aranmıyor (Akademik Kadro)",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Doktor Öğretim Üyesi kadrosu için yabancı dil sonuç belgesi istenmektedir.",
+        "tecrubeVeSertifika": "Akademik unvanlara uygun akademik yayın ve çalışmalar",
+        "basvuruTarihleri": "18.12.2026",
+        "basvuruYeri": "https://personelbasvuru.ebyu.edu.tr/",
+        "onemliNotlar": "Başvurular online olarak e-Devlet şifresi ile yapılacaktır."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "76822b1965",
+      "createdAt": "2026-12-18T07:14:35.717Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2330430",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "BURSA TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Bursa Teknik Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2330430/kamu-akademik-personel-akademik-personel-alimlari-bursa-teknik-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+      "date": "18.12.2026",
+      "content": "KURUM: BURSA TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ\nBAŞLIK: Bursa Teknik Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı\nŞEHİR: BURSA\nTARİH: 18.12.2026\nLİNK: https://www.ilan.gov.tr/ilan/2330430/kamu-akademik-personel-akademik-personel-alimlari-bursa-teknik-universitesi-rektorlugu-ogretim-uyesi-alim-ilani\nİÇERİK:\nBursa Teknik Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine, 657 sayılı Devlet Memurları Kanunu’nun 48. maddesi, 2547 ve 2914 sayılı Kanun ve bu Kanunlara dayalı olarak çıkarılan ilgili yönetmelik hükümleri ile“Bursa Teknik Üniversitesi Öğretim Üyeliğine Yükseltilme ve Atanma Yönergesi” doğrultusunda Öğretim Üyesi alınacaktır. Başvuru süresi ilanın Resmî Gazete'de yayımlandığı tarih itibariyle başlar 15 inci günü saat 23:59 da sona erer. Başvurular https://basvuru.btu.edu.tr adresinden yapılacak olup şahsen ya da posta yoluyla yapılacak başvurular kabul edilmeyecektir. Başvuru Başlama Tarihi : 18 Aralık 2026 Başvuru Bitiş Tarihi : 01 Ocak 2027 İlan No Fakülte Bölüm Anabilim Dalı Ünvanı K/D Ad Özel Şartlar A26-04/01 İnsan ve Toplum Bilimleri Uluslararası İlişkiler Siyasi Tarih Doçent 3 1 Doçentliğini Uluslararası İlişkiler alanında almış olmak, Orta Doğu, İran, İsrail, Jeopolitik ve Türk Dış Politikası konularında çalışmalar yapmış olmak. NOTLAR: 1. Doçent kadroları daimi statüdedir. 2. Rektörlük, gerekli gördüğü takdirde ilanın her aşamasını iptal edebilir. 3. Adayların tümünü ilgilendiren, başvuru ve atama sürecindeki bilgilendirmeler https://idari.btu.edu.tr/pdb adresinden yapılacak olup ayrıca yazılı bildirim yapılmayacaktır. İlan olunur. 12979/1-1",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan, Bursa Teknik Üniversitesi Rektörlüğü'nün İnsan ve Toplum Bilimleri Fakültesi Uluslararası İlişkiler Bölümü için Doçent alımına yöneliktir. Mühendislik fakültesi veya 4001 genel lisans kadrosu içermediği için uygun değildir.",
+        "kurumAdi": "BURSA TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+        "pozisyonAdi": "Öğretim Üyesi (Doçent)",
+        "kontenjan": "1",
+        "kpssSarti": "Aranmıyor (Akademik Kadro)",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Doçentlik için gerekli yabancı dil şartı",
+        "tecrubeVeSertifika": "Doçentliğini Uluslararası İlişkiler alanında almış olmak, Orta Doğu, İran, İsrail, Jeopolitik ve Türk Dış Politikası konularında çalışmalar yapmış olmak.",
+        "basvuruTarihleri": "18 Aralık 2026 - 01 Ocak 2027",
+        "basvuruYeri": "https://basvuru.btu.edu.tr",
+        "onemliNotlar": "Şahsen veya posta yoluyla başvurular kabul edilmemektedir."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "56a083ed4d",
+      "createdAt": "2026-12-18T07:14:38.897Z",
       "notifiedChatIds": []
     }
   ],
