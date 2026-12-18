@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-18T07:14:39.329Z",
+  "lastRun": "2026-12-18T09:05:36.133Z",
   "subscribers": [
     "5204394626"
   ],
@@ -20237,6 +20237,216 @@
       "notifiedTelegram": false,
       "shortId": "56a083ed4d",
       "createdAt": "2026-12-18T07:14:38.897Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_b08c92f13935",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "BEL-PA ANKARA EĞT.SAĞ.HİZ.İNŞ.ENERJİ GIDA TEM.İTH.İHR.TİC.A.Ş",
+      "title": "BEL-PA ANKARA EĞT.SAĞ.HİZ.İNŞ.ENERJİ GIDA TEM.İTH.İHR.TİC.A.Ş",
+      "link": "https://www.iskur.gov.tr/medya/nc0brfdi/kep-iletisi-ilan-hk_ek_457407_kurumdışı-kamu-işçi-alım-ilan-formu-4.pdf",
+      "date": "19.12.2026 23:59 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "BEL-PA ANKARA EĞT.SAĞ.HİZ.İNŞ.ENERJİ GIDA TEM.İTH.İHR.TİC.A.Ş"
+      },
+      "shortId": "fe500202c1",
+      "createdAt": "2026-12-18T09:02:22.574Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_063e3ee789f0",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "ÇANKAYA İLÇESİ SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI",
+      "title": "ÇANKAYA İLÇESİ SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI",
+      "link": "https://www.iskur.gov.tr/medya/fp1aw5hj/dv.pdf",
+      "date": "25.12.2026 23:59",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "ÇANKAYA İLÇESİ SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI"
+      },
+      "shortId": "b93ecc3cb7",
+      "createdAt": "2026-12-18T09:02:22.628Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_59c10168c5e3",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Bitlis Güroymak Belediyesi",
+      "title": "Bitlis Güroymak Belediyesi Personel Hizmetleri Limited Şirketi",
+      "link": "https://www.iskur.gov.tr/medya/g5wplnpr/gueroymak-belediyesi-personel-hizmetleri-limited-şirketi.pdf",
+      "date": "18.12.2026 17:00 (bugün sona eriyor)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Bitlis Güroymak Belediyesi"
+      },
+      "shortId": "5872ca3d58",
+      "createdAt": "2026-12-18T09:02:38.113Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_cdaf10c6c0f7",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Çankırı Merkez Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "title": "Çankırı Merkez Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "link": "https://www.iskur.gov.tr/medya/xbknv2ny/çankırı-merkez-sosyal-yardımlaşma-ve-dayanışma-vakfı-25122026.pdf",
+      "date": "25.12.2026 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Çankırı Merkez Sosyal Yardımlaşma ve Dayanışma Vakfı"
+      },
+      "shortId": "7490ed31bf",
+      "createdAt": "2026-12-18T09:02:38.375Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_1bd361255a26",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Denizli Beyağaç Esbey İnşaat Maden Temz.Hizmetleri Limited Şirketi",
+      "title": "Denizli Beyağaç Esbey İnşaat Maden Temz.Hizmetleri Limited Şirketi",
+      "link": "https://www.iskur.gov.tr/medya/3a1bi1zl/denizli-beyağaç-esbey-inşaat-maden-temzhizmetleri-limited-şirketi.pdf",
+      "date": "23.12.2026 00:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde yalnızca önlisans/ortaöğretim şartı yer almakta, lisans kadrosu bulunmamaktadır.",
+        "kurumAdi": "Denizli Beyağaç Esbey İnşaat Maden Temz.Hizmetleri Limited Şirketi"
+      },
+      "shortId": "b1247fdf84",
+      "createdAt": "2026-12-18T09:02:47.395Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_411a81680aee",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "ARGEN ORGANİZASYON TAŞIMACILIK İNŞAAT GIDA SOSYAL HİZMETLER SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+      "title": "ARGEN ORGANİZASYON TAŞIMACILIK İNŞAAT GIDA SOSYAL HİZMETLER SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+      "link": "https://www.iskur.gov.tr/medya/rcjhpn5u/1-argen.docx",
+      "date": "21.12.2026 00:00 (son 2 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "ARGEN ORGANİZASYON TAŞIMACILIK İNŞAAT GIDA SOSYAL HİZMETLER SANAYİ VE TİCARET ANONİM ŞİRKETİ"
+      },
+      "shortId": "1b6f75f1d3",
+      "createdAt": "2026-12-18T09:03:01.919Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_4934019e1009",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Samsun Kavak Öğretmenevi ve ASO Müdürlüğü",
+      "title": "Samsun Kavak Öğretmenevi ve ASO Müdürlüğü",
+      "link": "https://www.iskur.gov.tr/medya/qbwbs2cu/kavak-aso2.pdf",
+      "date": "18.12.2026 23:59 (bugün sona eriyor)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Samsun Kavak Öğretmenevi ve ASO Müdürlüğü"
+      },
+      "shortId": "271ccb01b1",
+      "createdAt": "2026-12-18T09:03:07.525Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_9e8ef866410e",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Sivas Gölova Sosyal Yardımlaşma ve Dayanışma Vakfı 25.12.2026",
+      "title": "Sivas Gölova Sosyal Yardımlaşma ve Dayanışma Vakfı 25.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/xgmn1tn0/sivas-goelova-sosyal-yardımlaşma-ve-dayanışma-vakfı-25122026.pdf",
+      "date": "25.12.2026 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Sivas Gölova Sosyal Yardımlaşma ve Dayanışma Vakfı 25.12.2026"
+      },
+      "shortId": "1a0f253692",
+      "createdAt": "2026-12-18T09:03:07.597Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2330586",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "KADİR HAS ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Kadir Has Üniversitesi Öğretim Üyesi Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2330586/kamu-akademik-personel-akademik-personel-alimlari-kadir-has-universitesi-ogretim-uyesi-alim-ilani",
+      "date": "18.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya Tüm Lisans (4001) kadrosu yer almamaktadır.",
+        "kurumAdi": "KADİR HAS ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "cf36fda69e",
+      "createdAt": "2026-12-18T09:03:14.117Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2330529",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "T.C. HAZİNE VE MALİYE BAKANLIĞI",
+      "title": "Hazine ve Maliye Bakanlığı Teftiş Başkanlığı Müfettiş Yardımcılığı Giriş Sınav İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2330529/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hazine-ve-maliye-bakanligi-teftis-baskanligi-mufettis-yardimciligi-giris-sinav-ilani",
+      "date": "18.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya Tüm Lisans (4001) kadrosu yer almamaktadır.",
+        "kurumAdi": "T.C. HAZİNE VE MALİYE BAKANLIĞI"
+      },
+      "shortId": "d8bceaa22f",
+      "createdAt": "2026-12-18T09:03:14.440Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2330543",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "İZMİR YÜKSEK TEKNOLOJİ ENSTİTÜSÜ REKTÖRLÜĞÜ",
+      "title": "İzmir Yüksek Teknoloji Enstitüsü Rektörlüğü Öğretim Üyesi Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2330543/kamu-akademik-personel-akademik-personel-alimlari-izmir-yuksek-teknoloji-enstitusu-rektorlugu-ogretim-uyesi-alim-ilani",
+      "date": "18.12.2026",
+      "content": "KURUM: İZMİR YÜKSEK TEKNOLOJİ ENSTİTÜSÜ REKTÖRLÜĞÜ\nBAŞLIK: İzmir Yüksek Teknoloji Enstitüsü Rektörlüğü Öğretim Üyesi Alım İlanı\nŞEHİR: İZMİR\nTARİH: 18.12.2026\nLİNK: https://www.ilan.gov.tr/ilan/2330543/kamu-akademik-personel-akademik-personel-alimlari-izmir-yuksek-teknoloji-enstitusu-rektorlugu-ogretim-uyesi-alim-ilani\nİÇERİK:\nİzmir Yüksek Teknoloji Enstitüsü Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Aşağıda anabilim dalı itibariyle ünvan ve şartları belirtilen, Enstitümüz birimlerinde açık bulunan kadrolara 2547 sayılı Yükseköğretim Kanunu’nun, 12/06/2018 tarihli Resmî Gazete’de yayımlanan \"Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği\"nin ilgili maddeleri, Enstitümüzün Minimum Akademik Yükseltme ve Atama Ölçütleri ile İlgili Esasları ve “Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik ve Enstitümüz Senatosu'nun 27.08.2021 tarih ve 26/1 sayılı Kararı hükümlerine göre öğretim üyeleri alınacaktır. <!--td {border: 1px solid #cccccc;overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;}br {mso-data-placement:same-cell;}--> İLAN NO FAKÜLTE ANABİLİM DALI ÜNVAN ADT DRC AÇIKLAMA 2026-27 Fen Moleküler Biyoloji ve Genetik Doktor Öğretim Üyesi 1 5 İmmünoloji alanında doktora öğrenimi görmüş olmak. Primer immün yetmezlik hastalıklarının genetik temelleri, moleküler mekanizmaları ve bu hastalıkların immün sistemin gelişimi ve fonksiyonları üzerindeki etkileri konularında bilimsel çalışmalar yürütmüş ve uluslararası bilimsel yayınlar yapmış olmak. 2026-28 Mühendislik Bilgisayar Mühendisliği Doktor Öğretim Üyesi 1 5 Bilişim alanlarından birinden (Bilgisayar Mühendisliği, Bilgisayar Bilimleri, Yazılım Mühendisliği, Elektrik Mühendisliği ve Bilgisayar Bilimleri, Bilişim Sistemleri) doktora öğrenimi görmüş olmak. Siber güvenlik konusunda bilimsel çalışmalar yürütmüş ve uluslararası bilimsel yayınlar yapmış olmak. 2026-29 Bilgisayar Mühendisliği Doktor Öğretim Üyesi 1 1 Bilişim alanlarından birinden (Bilgisayar Mühendisliği, Bilgisayar Bilimleri, Yazılım Mühendisliği, Elektrik Mühendisliği ve Bilgisayar Bilimleri, Bilişim Sistemleri) doktora öğrenimi görmüş olmak. Yazılım mühendisliği ve kuantum bilişim konularında bilimsel çalışmalar yürütmüş ve uluslararası dergilerde bilimsel yayınlar yapmış olmak. 2026-30 Çevre Mühendisliği Doktor Öğretim Üyesi 1 4 Çevre Teknolojisi alanında doktora öğrenimi görmüş. İleri arıtma süreçleriyle güncel mikrokirleticilerin, organiklerin ve mikroorganizmaların sudan giderilmesi konularında bilimsel çalışmalar yürütmüş ve uluslararası dergilerde bilimsel yayınlar yapmış olmak. 2026-31 Mühendislik Gıda Mühendisliği Profesör 1 1 Gıda Bilimleri ve Mühendisliği Bilim Alanında doçent ünvanına sahip olmak. Titreşim spektroskopisi teknikleri ile gıda matrisleri, fosfolipit tabanlı model membranlar ve hücresel sistemlerin yapısal ve biyofiziksel karakterizasyonu ve bitki kaynaklı proteinlerin izolasyonu konularında bilimsel çalışmalar yürütmüş ve uluslararası dergilerde bilimsel yayınlar yapmış olmak. 2026-32 İnşaat Mühendisliği Doktor Öğretim Üyesi 1 5 İnşaat Mühendisliği alanında doktora öğrenimi görmüş. Alkali ile aktive edilmiş bağlayıcılar, geopolimerler, lif takviyeli kompozitler ve sürdürülebilir yapı malzemeleri ile bu malzemelerin deneysel karakterizasyonu konularında bilimsel çalışmalar yürütmüş ve uluslararası dergilerde bilimsel yayınlar yapmış olmak. Diğer Şartlar: 1-Başvuracakların 657 sayılı Kanun’un 48. maddesinde belirtilen şartları taşımaları gerekmektedir. 2-Profesör ve Doçent kadrosuna atamalar, daimi statüde yapılacaktır. 3-Yabancı ülkelerden alınan diplomaların Üniversitelerarası Kurulca denkliğinin onaylanmış olması şarttır. 4-Profesör kadrosu adaylarının, doçent ünvanını aldıktan sonraki eserlerinden birini \"Başlıca Eser\" olarak belirtmeleri zorunludur. 5-Başvuracaklar, Özgeçmiş, Yayın Listesi, Öğrenim Belgeleri (Lisans, yüksek lisans, doktora, doçentlik), Doktora Tezi, Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavı veya eşdeğerliği kabul edilen sınava ilişkin sonuç belgesi, Fotoğraf, Niyet Mektubu (İYTE Minimum Akademik Yükseltme ve Atama Ölçütleri İle ilgili Esaslar Madde-2 uyarınca), İYTE Minimum Akademik Yükseltme ve Atama Ölçütleri İle ilgili Esaslar uyarınca Başvurulan kadroya ilişkin Puanlama Formu v",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan, İzmir Yüksek Teknoloji Enstitüsü Rektörlüğü tarafından yayımlanan Öğretim Üyesi alım ilanına (Profesör, Doçent, Doktor Öğretim Üyesi) ilişkindir. Aday profili lisans mezuniyetine yönelik genel veya mühendislik kadrolarını hedeflediğinden, doktora derecesi ve akademik unvan şartı arayan bu akademik kadro ilanı lisans düzeyindeki adaylar için uygun değildir.",
+        "kurumAdi": "İZMİR YÜKSEK TEKNOLOJİ ENSTİTÜSÜ REKTÖRLÜĞÜ",
+        "pozisyonAdi": "Öğretim Üyesi (Doktor Öğretim Üyesi / Profesör)",
+        "kontenjan": "6",
+        "kpssSarti": "Aranmıyor (Akademik Kadro)",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavı veya eşdeğerliği kabul edilen sınava ilişkin sonuç belgesi",
+        "tecrubeVeSertifika": "İlgili alanlarda doktora yapmış olmak ve uluslararası bilimsel yayınlar sunmak",
+        "basvuruTarihleri": "18.12.2026",
+        "basvuruYeri": "İzmir Yüksek Teknoloji Enstitüsü Rektörlüğü",
+        "onemliNotlar": "Akademik kadro alımıdır, 2547 sayılı Kanun hükümlerine göre yapılacaktır."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "4019420828",
+      "createdAt": "2026-12-18T09:05:35.689Z",
       "notifiedChatIds": []
     }
   ],
