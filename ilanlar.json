@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-18T13:16:53.309Z",
+  "lastRun": "2026-12-18T15:04:30.678Z",
   "subscribers": [
     "5204394626"
   ],
@@ -20806,6 +20806,60 @@
       },
       "shortId": "21167c0eca",
       "createdAt": "2026-12-18T13:14:34.945Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_3cd5e7590ffb",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "MEZİTLİ SOSYAL YARDIMLAŞMA VE  DAYANIŞMA VAKFI",
+      "title": "MEZİTLİ SOSYAL YARDIMLAŞMA VE  DAYANIŞMA VAKFI",
+      "link": "https://www.iskur.gov.tr/medya/cuajultv/mezitli-sydv-personel-alımı-ilanı-2.pdf",
+      "date": "24.12.2026 23:59",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "MEZİTLİ SOSYAL YARDIMLAŞMA VE  DAYANIŞMA VAKFI"
+      },
+      "shortId": "1a6b8343cc",
+      "createdAt": "2026-12-18T15:02:03.742Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_ba958fb70104",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Ayancık Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "title": "Ayancık Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "link": "https://www.iskur.gov.tr/medya/4a0d01r0/ayancık-sydv.pdf",
+      "date": "25.12.2026 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Ayancık Sosyal Yardımlaşma ve Dayanışma Vakfı"
+      },
+      "shortId": "f1c7d63db1",
+      "createdAt": "2026-12-18T15:02:08.934Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_a00354930db1",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Sivas Şarkışla Köylere Hizmet Götürme Birliği 23.12.2026",
+      "title": "Sivas Şarkışla Köylere Hizmet Götürme Birliği 23.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/gtkppfo0/sivas-şarkışla-koeylere-hizmet-goetuerme-birliği-23122026.pdf",
+      "date": "23.12.2026 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Sivas Şarkışla Köylere Hizmet Götürme Birliği 23.12.2026"
+      },
+      "shortId": "97cb7c423c",
+      "createdAt": "2026-12-18T15:02:09.013Z",
       "notifiedTelegram": false,
       "notifiedChatIds": []
     }
