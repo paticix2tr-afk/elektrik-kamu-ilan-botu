@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-18T09:14:27.688Z",
+  "lastRun": "2026-12-18T11:15:13.918Z",
   "subscribers": [
     "5204394626"
   ],
@@ -20447,6 +20447,60 @@
       "notifiedTelegram": false,
       "shortId": "4019420828",
       "createdAt": "2026-12-18T09:14:27.250Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_43e885c684f3",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Çanakkale Ezine 22 Eylül Destek Turizm San.Tic.Ltd.Şti",
+      "title": "Çanakkale Ezine 22 Eylül Destek Turizm San.Tic.Ltd.Şti",
+      "link": "https://www.iskur.gov.tr/medya/cl0jzfgc/ezine-22-eyluel-temizlik-çoep-kamyon-sueruecue.pdf",
+      "date": "20.12.2026 17:00 (son 2 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Çanakkale Ezine 22 Eylül Destek Turizm San.Tic.Ltd.Şti"
+      },
+      "shortId": "0029945918",
+      "createdAt": "2026-12-18T11:12:20.767Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_12ed32d033ec",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Hatay Payas Sosyal Yardımlaşma ve Dayanışma Vakfı 23.12.2026",
+      "title": "Hatay Payas Sosyal Yardımlaşma ve Dayanışma Vakfı 23.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/xapb1lzh/payas-syvd.pdf",
+      "date": "23.12.2026 15:59",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Hatay Payas Sosyal Yardımlaşma ve Dayanışma Vakfı 23.12.2026"
+      },
+      "shortId": "4c08d86338",
+      "createdAt": "2026-12-18T11:12:35.502Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_f6a7bcff8965",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Muğla Büyükşehir Belediyesi Emek",
+      "title": "Muğla Büyükşehir Belediyesi Emek Personel Ltd.Şti.-22.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/nwjegqkx/muğla-bueyuekşehir-belediyesi-emek-personel-ltdşti-22122026.pdf",
+      "date": "22.12.2026 17:30",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Muğla Büyükşehir Belediyesi Emek"
+      },
+      "shortId": "92bd2bf086",
+      "createdAt": "2026-12-18T11:12:51.359Z",
+      "notifiedTelegram": false,
       "notifiedChatIds": []
     }
   ],
