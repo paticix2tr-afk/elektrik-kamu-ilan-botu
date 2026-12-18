@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-18T15:04:30.678Z",
+  "lastRun": "2026-12-18T17:16:25.656Z",
   "subscribers": [
     "5204394626"
   ],
@@ -20860,6 +20860,42 @@
       },
       "shortId": "97cb7c423c",
       "createdAt": "2026-12-18T15:02:09.013Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_b00864d691b4",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "MERSİN İL SAĞLIK MÜDÜRLÜĞÜ YEMEKHANE İŞLETMESİ",
+      "title": "MERSİN İL SAĞLIK MÜDÜRLÜĞÜ YEMEKHANE İŞLETMESİ",
+      "link": "https://www.iskur.gov.tr/medya/s0ind3po/mersin-il-sağlik-3.pdf",
+      "date": "20.12.2026 23:59 (son 2 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "MERSİN İL SAĞLIK MÜDÜRLÜĞÜ YEMEKHANE İŞLETMESİ"
+      },
+      "shortId": "c6e2ccb66f",
+      "createdAt": "2026-12-18T17:13:51.354Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_0cfca5766346",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "MERSİN MEZİTLİ SOSYAL YARDIMLAŞMA VE  DAYANIŞMA VAKFI",
+      "title": "MERSİN MEZİTLİ SOSYAL YARDIMLAŞMA VE  DAYANIŞMA VAKFI",
+      "link": "https://www.iskur.gov.tr/medya/1qgha2qt/m-s-y-d-v.pdf",
+      "date": "24.12.2026 23:59",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "MERSİN MEZİTLİ SOSYAL YARDIMLAŞMA VE  DAYANIŞMA VAKFI"
+      },
+      "shortId": "c71d347911",
+      "createdAt": "2026-12-18T17:13:51.386Z",
       "notifiedTelegram": false,
       "notifiedChatIds": []
     }
