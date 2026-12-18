@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-18T13:05:37.320Z",
+  "lastRun": "2026-12-18T13:16:53.309Z",
   "subscribers": [
     "5204394626"
   ],
@@ -20517,7 +20517,7 @@
         "kurumAdi": "Merzifon Sosyal Yardımlaşma ve Dayanışma Vakfı"
       },
       "shortId": "99dec06372",
-      "createdAt": "2026-12-18T13:02:15.161Z",
+      "createdAt": "2026-12-18T13:13:15.369Z",
       "notifiedTelegram": false,
       "notifiedChatIds": []
     },
@@ -20535,7 +20535,7 @@
         "kurumAdi": "GÜDÜL SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI"
       },
       "shortId": "103d0a90df",
-      "createdAt": "2026-12-18T13:02:15.241Z",
+      "createdAt": "2026-12-18T13:13:15.463Z",
       "notifiedTelegram": false,
       "notifiedChatIds": []
     },
@@ -20553,7 +20553,7 @@
         "kurumAdi": "Demre Hizmet Turizm İnşaat Sanayi ve Ticaret Limited Şirketi"
       },
       "shortId": "ee7d7bbf41",
-      "createdAt": "2026-12-18T13:02:23.457Z",
+      "createdAt": "2026-12-18T13:13:24.056Z",
       "notifiedTelegram": false,
       "notifiedChatIds": []
     },
@@ -20571,7 +20571,7 @@
         "kurumAdi": "Finike Sosyal Yardımlaşma ve Dayanışma Vakfı"
       },
       "shortId": "ab15e5469e",
-      "createdAt": "2026-12-18T13:02:23.496Z",
+      "createdAt": "2026-12-18T13:13:24.084Z",
       "notifiedTelegram": false,
       "notifiedChatIds": []
     },
@@ -20589,7 +20589,7 @@
         "kurumAdi": "ESKİŞEHİR HALK EKMEK 21.12.2026"
       },
       "shortId": "60f2cbd376",
-      "createdAt": "2026-12-18T13:02:38.200Z",
+      "createdAt": "2026-12-18T13:13:41.228Z",
       "notifiedTelegram": false,
       "notifiedChatIds": []
     },
@@ -20607,7 +20607,7 @@
         "kurumAdi": "ESPARK ESKİŞEHİR PARK BAHÇE PEYZAJ TEMİZLİK A.Ş. 21.12.2026"
       },
       "shortId": "2a98e5ef60",
-      "createdAt": "2026-12-18T13:02:41.853Z",
+      "createdAt": "2026-12-18T13:13:44.868Z",
       "notifiedTelegram": false,
       "notifiedChatIds": []
     },
@@ -20625,7 +20625,7 @@
         "kurumAdi": "KARAMAN İL ÖZEL İDARESİ"
       },
       "shortId": "3625836283",
-      "createdAt": "2026-12-18T13:02:55.822Z",
+      "createdAt": "2026-12-18T13:14:01.437Z",
       "notifiedTelegram": false,
       "notifiedChatIds": []
     },
@@ -20643,7 +20643,7 @@
         "kurumAdi": "Turgutlu Belediye Başkanlığı-Turgutlu Turistik ve Tarımsal Tesisler A.Ş-20.12.2026"
       },
       "shortId": "0b27d769cc",
-      "createdAt": "2026-12-18T13:03:03.444Z",
+      "createdAt": "2026-12-18T13:14:10.702Z",
       "notifiedTelegram": false,
       "notifiedChatIds": []
     },
@@ -20661,7 +20661,7 @@
         "kurumAdi": "Turgutlu Belediye Başkanlığı-Turgutlu Gıda Turz  Taah İşleri-20.12.2026"
       },
       "shortId": "4d4b2c3029",
-      "createdAt": "2026-12-18T13:03:05.900Z",
+      "createdAt": "2026-12-18T13:14:12.772Z",
       "notifiedTelegram": false,
       "notifiedChatIds": []
     },
@@ -20679,7 +20679,7 @@
         "kurumAdi": "Turgutlu Belediye Başkanlığı-İnşaat Taah A.Ş-20.12.2026"
       },
       "shortId": "869cb53897",
-      "createdAt": "2026-12-18T13:03:07.431Z",
+      "createdAt": "2026-12-18T13:14:14.388Z",
       "notifiedTelegram": false,
       "notifiedChatIds": []
     },
@@ -20697,7 +20697,7 @@
         "kurumAdi": "Turgutlu Belediye"
       },
       "shortId": "f352be0d91",
-      "createdAt": "2026-12-18T13:03:11.462Z",
+      "createdAt": "2026-12-18T13:14:18.416Z",
       "notifiedTelegram": false,
       "notifiedChatIds": []
     },
@@ -20715,7 +20715,7 @@
         "kurumAdi": "Turgutlu Sosyal Yardımlaşma  ve Dayanışma Vakfı Başkanlığı 24.12.2026"
       },
       "shortId": "1f7a1f823f",
-      "createdAt": "2026-12-18T13:03:11.490Z",
+      "createdAt": "2026-12-18T13:14:18.442Z",
       "notifiedTelegram": false,
       "notifiedChatIds": []
     },
@@ -20733,7 +20733,43 @@
         "kurumAdi": "MERSİN İL SAĞLIK MÜDÜRLÜĞÜ YEMEKHANE İŞLETMECİSİ"
       },
       "shortId": "cf3d0ebda2",
-      "createdAt": "2026-12-18T13:03:15.106Z",
+      "createdAt": "2026-12-18T13:14:22.160Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_bb429f8a3082",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "ŞANLIURFA HALFETİ SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI (3)",
+      "title": "ŞANLIURFA HALFETİ SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI (3)",
+      "link": "https://www.iskur.gov.tr/medya/hg4pyd4q/şanliurfa-halfeti-sosyal-yardimlaşma-ve-dayanişma-vakfi-3.pdf",
+      "date": "28.12.2026 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "ŞANLIURFA HALFETİ SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI (3)"
+      },
+      "shortId": "1c7b5d9a60",
+      "createdAt": "2026-12-18T13:14:29.233Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_28b632576227",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "ŞANLIURFA HALFETİ SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI (1)",
+      "title": "ŞANLIURFA HALFETİ SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI (1)",
+      "link": "https://www.iskur.gov.tr/medya/qe1jlwld/şanliurfa-halfeti-sosyal-yardimlaşma-ve-dayanişma-vakfi-1.pdf",
+      "date": "28.12.2026 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "ŞANLIURFA HALFETİ SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI (1)"
+      },
+      "shortId": "e96d1083a2",
+      "createdAt": "2026-12-18T13:14:29.264Z",
       "notifiedTelegram": false,
       "notifiedChatIds": []
     },
@@ -20751,7 +20787,7 @@
         "kurumAdi": "Zonguldak Merkez Sosyal Yardımlaşma ve Dayanışma Vakfı"
       },
       "shortId": "9619a46c65",
-      "createdAt": "2026-12-18T13:03:22.777Z",
+      "createdAt": "2026-12-18T13:14:34.928Z",
       "notifiedTelegram": false,
       "notifiedChatIds": []
     },
@@ -20769,7 +20805,7 @@
         "kurumAdi": "Zonguldak Devrek Kaymakamlığı Sosyal Yardımlaşma ve Dayanışma Vakfı"
       },
       "shortId": "21167c0eca",
-      "createdAt": "2026-12-18T13:03:22.815Z",
+      "createdAt": "2026-12-18T13:14:34.945Z",
       "notifiedTelegram": false,
       "notifiedChatIds": []
     }
