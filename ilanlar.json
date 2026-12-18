@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-18T03:13:36.849Z",
+  "lastRun": "2026-12-18T05:14:07.645Z",
   "subscribers": [
     "5204394626"
   ],
@@ -19919,6 +19919,42 @@
       "notifiedTelegram": false,
       "shortId": "df4f344852",
       "createdAt": "2026-12-18T01:14:05.769Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_f0e833cbd25e",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Konya Selçuklu Yardımlaşma ve Dayanışma Vakfı",
+      "title": "Konya Selçuklu Yardımlaşma ve Dayanışma Vakfı",
+      "link": "https://www.iskur.gov.tr/medya/xhefalus/selçuklu-sydv.pdf",
+      "date": "18.12.2026 17:00 (bugün sona eriyor)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Konya Selçuklu Yardımlaşma ve Dayanışma Vakfı"
+      },
+      "shortId": "5b7096dc8b",
+      "createdAt": "2026-12-18T05:11:41.532Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_3ab5935ea3bd",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Konya Yunak Belediyesi",
+      "title": "Konya Yunak Belediyesi Personel Hizmetleri Ltd. Şti.",
+      "link": "https://www.iskur.gov.tr/medya/qvkblvcn/yunak-belediyesi-personel-hizmetleri-ltd-şti-kurum-dişi-kamu-işçi-alimi.pdf",
+      "date": "19.12.2026 17:00 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Konya Yunak Belediyesi"
+      },
+      "shortId": "660a656ddd",
+      "createdAt": "2026-12-18T05:11:45.567Z",
+      "notifiedTelegram": false,
       "notifiedChatIds": []
     }
   ],
