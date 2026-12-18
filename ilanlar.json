@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-18T11:15:13.918Z",
+  "lastRun": "2026-12-18T13:05:37.320Z",
   "subscribers": [
     "5204394626"
   ],
@@ -20500,6 +20500,276 @@
       },
       "shortId": "92bd2bf086",
       "createdAt": "2026-12-18T11:12:51.359Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_4e1345c06d49",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Merzifon Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "title": "Merzifon Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "link": "https://www.iskur.gov.tr/medya/pkiby5rg/merzifon-sydv.pdf",
+      "date": "23.12.2026 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Merzifon Sosyal Yardımlaşma ve Dayanışma Vakfı"
+      },
+      "shortId": "99dec06372",
+      "createdAt": "2026-12-18T13:02:15.161Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_e238cb00271b",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "GÜDÜL SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI",
+      "title": "GÜDÜL SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI",
+      "link": "https://www.iskur.gov.tr/medya/zoagi15d/kep-iletisi-geçici-işçi-alimi_ek_geçici-işçi-ilan.pdf",
+      "date": "25.12.2026 23:59",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "GÜDÜL SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI"
+      },
+      "shortId": "103d0a90df",
+      "createdAt": "2026-12-18T13:02:15.241Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_8615b986acce",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Demre Hizmet Turizm İnşaat Sanayi ve Ticaret Limited Şirketi",
+      "title": "Demre Hizmet Turizm İnşaat Sanayi ve Ticaret Limited Şirketi",
+      "link": "https://www.iskur.gov.tr/medya/fd2ekkmc/demre-hiz-tur-inş-ve-tic-ltd-şti-21122026.pdf",
+      "date": "21.12.2026 17:30 (son 3 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Demre Hizmet Turizm İnşaat Sanayi ve Ticaret Limited Şirketi"
+      },
+      "shortId": "ee7d7bbf41",
+      "createdAt": "2026-12-18T13:02:23.457Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_8cca7a43a921",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Finike Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "title": "Finike Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "link": "https://www.iskur.gov.tr/medya/omuk1bzh/finike-sydv-25122026.pdf",
+      "date": "25.12.2026 17:30",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Finike Sosyal Yardımlaşma ve Dayanışma Vakfı"
+      },
+      "shortId": "ab15e5469e",
+      "createdAt": "2026-12-18T13:02:23.496Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_179e0d9557f6",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "ESKİŞEHİR HALK EKMEK 21.12.2026",
+      "title": "ESKİŞEHİR HALK EKMEK 21.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/spydoe4t/19-21-aralik-2026.pdf",
+      "date": "22.12.2026 00:01 (son 3 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "ESKİŞEHİR HALK EKMEK 21.12.2026"
+      },
+      "shortId": "60f2cbd376",
+      "createdAt": "2026-12-18T13:02:38.200Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_5fe3c62f5b46",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "ESPARK ESKİŞEHİR PARK BAHÇE PEYZAJ TEMİZLİK A.Ş. 21.12.2026",
+      "title": "ESPARK ESKİŞEHİR PARK BAHÇE PEYZAJ TEMİZLİK A.Ş. 21.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/sddj1bvw/espark-19-21-aralık-2026.pdf",
+      "date": "22.12.2026 00:01 (son 3 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "ESPARK ESKİŞEHİR PARK BAHÇE PEYZAJ TEMİZLİK A.Ş. 21.12.2026"
+      },
+      "shortId": "2a98e5ef60",
+      "createdAt": "2026-12-18T13:02:41.853Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_fbe0dd68ee28",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "KARAMAN İL ÖZEL İDARESİ",
+      "title": "KARAMAN İL ÖZEL İDARESİ PERSONEL ANONİM ŞİRKETİ",
+      "link": "https://www.iskur.gov.tr/medya/ogedndyx/il-oezel-idare-18122026.pdf",
+      "date": "18.12.2026 17:00 (bugün sona eriyor)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "KARAMAN İL ÖZEL İDARESİ"
+      },
+      "shortId": "3625836283",
+      "createdAt": "2026-12-18T13:02:55.822Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_9ddfad1a0bd3",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Turgutlu Belediye Başkanlığı-Turgutlu Turistik ve Tarımsal Tesisler A.Ş-20.12.2026",
+      "title": "Turgutlu Belediye Başkanlığı-Turgutlu Turistik ve Tarımsal Tesisler A.Ş-20.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/1zadjhdv/turgutlu-bld-1.pdf",
+      "date": "20.12.2026 17:30 (son 2 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Turgutlu Belediye Başkanlığı-Turgutlu Turistik ve Tarımsal Tesisler A.Ş-20.12.2026"
+      },
+      "shortId": "0b27d769cc",
+      "createdAt": "2026-12-18T13:03:03.444Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_15010e3a46c4",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Turgutlu Belediye Başkanlığı-Turgutlu Gıda Turz  Taah İşleri-20.12.2026",
+      "title": "Turgutlu Belediye Başkanlığı-Turgutlu Gıda Turz  Taah İşleri-20.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/gstj22dm/turgutlu-bld-2.pdf",
+      "date": "20.12.2026 17:30 (son 2 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Turgutlu Belediye Başkanlığı-Turgutlu Gıda Turz  Taah İşleri-20.12.2026"
+      },
+      "shortId": "4d4b2c3029",
+      "createdAt": "2026-12-18T13:03:05.900Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_ac26d50948ab",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Turgutlu Belediye Başkanlığı-İnşaat Taah A.Ş-20.12.2026",
+      "title": "Turgutlu Belediye Başkanlığı-İnşaat Taah A.Ş-20.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/joebtaer/turgutlu-bld-3.pdf",
+      "date": "20.12.2026 17:30 (son 2 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Turgutlu Belediye Başkanlığı-İnşaat Taah A.Ş-20.12.2026"
+      },
+      "shortId": "869cb53897",
+      "createdAt": "2026-12-18T13:03:07.431Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_7e9a0d180e36",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Turgutlu Belediye",
+      "title": "Turgutlu Belediye Personel A.Ş-20.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/qhrbkinn/turgutlu-bld-4.pdf",
+      "date": "20.12.2026 17:30 (son 2 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Turgutlu Belediye"
+      },
+      "shortId": "f352be0d91",
+      "createdAt": "2026-12-18T13:03:11.462Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_08fb7111adfe",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Turgutlu Sosyal Yardımlaşma  ve Dayanışma Vakfı Başkanlığı 24.12.2026",
+      "title": "Turgutlu Sosyal Yardımlaşma  ve Dayanışma Vakfı Başkanlığı 24.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/srllgwxa/sydv-ilan-formu-24122026.pdf",
+      "date": "24.12.2026 17:30",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Turgutlu Sosyal Yardımlaşma  ve Dayanışma Vakfı Başkanlığı 24.12.2026"
+      },
+      "shortId": "1f7a1f823f",
+      "createdAt": "2026-12-18T13:03:11.490Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_d86250e45dee",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "MERSİN İL SAĞLIK MÜDÜRLÜĞÜ YEMEKHANE İŞLETMECİSİ",
+      "title": "MERSİN İL SAĞLIK MÜDÜRLÜĞÜ YEMEKHANE İŞLETMECİSİ",
+      "link": "https://www.iskur.gov.tr/medya/s0ind3po/mersin-il-sağlik-3.pdf",
+      "date": "20.12.2026 23:59 (son 2 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "MERSİN İL SAĞLIK MÜDÜRLÜĞÜ YEMEKHANE İŞLETMECİSİ"
+      },
+      "shortId": "cf3d0ebda2",
+      "createdAt": "2026-12-18T13:03:15.106Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_f18b60335f4d",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Zonguldak Merkez Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "title": "Zonguldak Merkez Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "link": "https://www.iskur.gov.tr/medya/mrwjstcq/zonguldak-merkez-sydv.pdf",
+      "date": "23.12.2026 17:30",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Zonguldak Merkez Sosyal Yardımlaşma ve Dayanışma Vakfı"
+      },
+      "shortId": "9619a46c65",
+      "createdAt": "2026-12-18T13:03:22.777Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_b36dd323a3d7",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Zonguldak Devrek Kaymakamlığı Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "title": "Zonguldak Devrek Kaymakamlığı Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "link": "https://www.iskur.gov.tr/medya/au1hbgfa/devrek-sydv-ek-1.pdf",
+      "date": "23.12.2026 17:30",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Zonguldak Devrek Kaymakamlığı Sosyal Yardımlaşma ve Dayanışma Vakfı"
+      },
+      "shortId": "21167c0eca",
+      "createdAt": "2026-12-18T13:03:22.815Z",
       "notifiedTelegram": false,
       "notifiedChatIds": []
     }
