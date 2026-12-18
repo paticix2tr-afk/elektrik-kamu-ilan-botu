@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-18T21:15:37.991Z",
+  "lastRun": "2026-12-18T23:15:35.208Z",
   "subscribers": [
     "5204394626"
   ],
@@ -20961,6 +20961,23 @@
       "createdAt": "2026-12-18T17:13:51.386Z",
       "notifiedTelegram": false,
       "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_tarim-ve-orman-bakanligi-3-sozlesmeli-gemi-adami-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "00:11 Tarım ve Orman Bakanlığı 3 sözleşmeli gemi adamı alacak",
+      "link": "https://ilan.memurlar.net/ilan/87288/tarim-ve-orman-bakanligi-3-sozlesmeli-gemi-adami-alacak.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "5f48f3bb53",
+      "createdAt": "2026-12-18T23:12:15.772Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-18T23:12:20.554Z"
     }
   ],
   "reminders": [
