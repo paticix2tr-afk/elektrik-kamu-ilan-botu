@@ -141,8 +141,9 @@ function isJobExpired(job, customTodayStr = null) {
 }
 
 function deduplicateJobs(jobsList) {
-  if (!Array.isArray(jobsList)) return jobsList;
+  if (!Array.isArray(jobsList)) return 0;
 
+  let dupsFound = 0;
   const suitableJobs = jobsList.filter(j => j.isSuitable && !j.isExpired);
 
   for (let i = 0; i < suitableJobs.length; i++) {
@@ -179,13 +180,17 @@ function deduplicateJobs(jobsList) {
           const primary = scoreA >= scoreB ? jobA : jobB;
           const secondary = scoreA >= scoreB ? jobB : jobA;
 
-          secondary.isDuplicate = true;
-          secondary.isSuitable = false;
-          secondary.duplicateOf = primary.id;
+          if (!secondary.isDuplicate || secondary.isSuitable) {
+            secondary.isDuplicate = true;
+            secondary.isSuitable = false;
+            secondary.duplicateOf = primary.id;
+            dupsFound++;
+          }
 
           // Merge notification flags so we don't re-notify
-          if (secondary.notifiedTelegram) {
+          if (secondary.notifiedTelegram && !primary.notifiedTelegram) {
             primary.notifiedTelegram = true;
+            dupsFound++;
           }
           if (Array.isArray(secondary.notifiedChatIds)) {
             primary.notifiedChatIds = Array.from(new Set([...(primary.notifiedChatIds || []), ...secondary.notifiedChatIds]));
@@ -195,19 +200,23 @@ function deduplicateJobs(jobsList) {
     }
   }
 
-  return jobsList;
+  return dupsFound;
 }
 
 function sanitizeDatabase(db) {
   if (!db || !Array.isArray(db.ilanlar)) return db;
 
   const todayStr = getTurkeyDateStr();
+  let changed = false;
 
   // 1. Filter out expired jobs, internal announcements, and validate kadroTuru
   for (const job of db.ilanlar) {
     if (isJobExpired(job, todayStr)) {
-      job.isSuitable = false;
-      job.isExpired = true;
+      if (job.isSuitable !== false || job.isExpired !== true) {
+        job.isSuitable = false;
+        job.isExpired = true;
+        changed = true;
+      }
     }
 
     if (job.isSuitable) {
@@ -223,6 +232,7 @@ function sanitizeDatabase(db) {
           job.aiResult.uygunMu = false;
           job.aiResult.uygunlukNedeni = 'Yalnızca kurum içi personele / çalışanlara yönelik duyurudur. Genel başvuruya açık değildir.';
         }
+        changed = true;
         continue;
       }
 
@@ -231,6 +241,7 @@ function sanitizeDatabase(db) {
       if (job.kadroTuru === 'TUM_LISANS_4001' && isGraduateOrSpecificFaculty) {
         job.kadroTuru = 'EEM';
         if (job.aiResult) job.aiResult.kadroTuru = 'EEM';
+        changed = true;
       }
 
       // Ensure kadroTuru is defined
@@ -246,12 +257,18 @@ function sanitizeDatabase(db) {
           }
           if (job.aiResult) job.aiResult.kadroTuru = job.kadroTuru;
         }
+        changed = true;
       }
     }
   }
 
   // 2. Deduplicate cross-source duplicates
-  deduplicateJobs(db.ilanlar);
+  const dupsFound = deduplicateJobs(db.ilanlar);
+  if (dupsFound > 0) changed = true;
+
+  if (changed) {
+    saveDatabase(db);
+  }
 
   return db;
 }
@@ -377,9 +394,10 @@ function normalizeTitle(t = '') {
 function isAlreadyProcessed(id, title = '') {
   const db = loadDatabase();
   const norm = normalizeTitle(title);
+  const shortId = id ? getShortId(id) : null;
   return db.ilanlar.some(item => {
-    if (item.id === id) return true;
-    if (id && item.id && (item.id.includes(id) || id.includes(item.id))) return true;
+    if (id && item.id === id) return true;
+    if (shortId && (item.shortId === shortId || item.id === shortId)) return true;
     if (norm && normalizeTitle(item.title) === norm) return true;
     return false;
   });
@@ -434,6 +452,11 @@ function addOrUpdateIlan(ilan) {
   const shortId = getShortId(ilan.id);
   const fullIlan = { ...ilan, shortId };
 
+  if (isJobExpired(fullIlan)) {
+    fullIlan.isSuitable = false;
+    fullIlan.isExpired = true;
+  }
+
   if (index >= 0) {
     const existing = db.ilanlar[index];
     const wasNotified = existing.notifiedTelegram || (Array.isArray(db.sentJobIds) && (db.sentJobIds.includes(ilan.id) || db.sentJobIds.includes(shortId)));
@@ -454,11 +477,8 @@ function addOrUpdateIlan(ilan) {
       notifiedChatIds: [] 
     });
   }
-  if (isJobExpired(fullIlan)) {
-    fullIlan.isSuitable = false;
-    fullIlan.isExpired = true;
-  }
-  deduplicateJobs(db.ilanlar);
+  
+  sanitizeDatabase(db);
   db.lastRun = new Date().toISOString();
   saveDatabase(db);
 }
