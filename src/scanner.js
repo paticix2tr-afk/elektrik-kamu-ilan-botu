@@ -71,10 +71,15 @@ async function runBot() {
     try {
       const aiResult = await evaluateJob(job.title, job.content, job.source, job.kurumAdi);
       
+      const kadroTuru = aiResult.kadroTuru || job.kadroTuru || 'EEM';
       const processedJob = {
         ...job,
         kurumAdi: aiResult.kurumAdi || job.kurumAdi,
-        aiResult: aiResult,
+        kadroTuru: kadroTuru,
+        aiResult: {
+          ...aiResult,
+          kadroTuru: kadroTuru
+        },
         isSuitable: aiResult.uygunMu
       };
 
