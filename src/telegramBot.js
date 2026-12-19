@@ -276,9 +276,15 @@ function buildJobsListMenu(jobs, filterType = 'all', page = 1) {
   } else if (filterType === 'withyds') {
     filtered = jobs.filter(j => getYdsStatusInfo(j.aiResult).isYdsRequired);
   } else if (filterType === 'eem') {
-    filtered = jobs.filter(j => (j.aiResult?.kadroTuru || 'EEM') === 'EEM' || j.aiResult?.kadroTuru === 'EEM_VE_4001');
+    filtered = jobs.filter(j => {
+      const kt = j.kadroTuru || j.aiResult?.kadroTuru || 'EEM';
+      return kt === 'EEM' || kt === 'EEM_VE_4001';
+    });
   } else if (filterType === '4001') {
-    filtered = jobs.filter(j => j.aiResult?.kadroTuru === 'TUM_LISANS_4001' || j.aiResult?.kadroTuru === 'EEM_VE_4001');
+    filtered = jobs.filter(j => {
+      const kt = j.kadroTuru || j.aiResult?.kadroTuru || 'EEM';
+      return kt === 'TUM_LISANS_4001' || kt === 'EEM_VE_4001';
+    });
   }
 
   const PAGE_SIZE = 10;
@@ -290,8 +296,14 @@ function buildJobsListMenu(jobs, filterType = 'all', page = 1) {
   const startIndex = (currentPage - 1) * PAGE_SIZE;
   const pageJobs = filtered.slice(startIndex, startIndex + PAGE_SIZE);
 
-  const eemCount = jobs.filter(j => (j.aiResult?.kadroTuru || 'EEM') === 'EEM' || j.aiResult?.kadroTuru === 'EEM_VE_4001').length;
-  const lisans4001Count = jobs.filter(j => j.aiResult?.kadroTuru === 'TUM_LISANS_4001' || j.aiResult?.kadroTuru === 'EEM_VE_4001').length;
+  const eemCount = jobs.filter(j => {
+    const kt = j.kadroTuru || j.aiResult?.kadroTuru || 'EEM';
+    return kt === 'EEM' || kt === 'EEM_VE_4001';
+  }).length;
+  const lisans4001Count = jobs.filter(j => {
+    const kt = j.kadroTuru || j.aiResult?.kadroTuru || 'EEM';
+    return kt === 'TUM_LISANS_4001' || kt === 'EEM_VE_4001';
+  }).length;
   const noYdsCount = jobs.filter(j => !getYdsStatusInfo(j.aiResult).isYdsRequired).length;
 
   let pageInfoText = '';
@@ -419,10 +431,15 @@ async function executeScanAndNotify(bot, targetChatId = null) {
 
     if (!existing || !existing.aiResult) {
       const aiResult = await evaluateJob(job.title, job.content, job.source, job.kurumAdi);
+      const kadroTuru = aiResult.kadroTuru || job.kadroTuru || 'EEM';
       processed = {
         ...job,
         kurumAdi: aiResult.kurumAdi || job.kurumAdi,
-        aiResult,
+        kadroTuru: kadroTuru,
+        aiResult: {
+          ...aiResult,
+          kadroTuru: kadroTuru
+        },
         isSuitable: aiResult.uygunMu,
         notifiedTelegram: false
       };
@@ -452,7 +469,7 @@ async function executeScanAndNotify(bot, targetChatId = null) {
     let eemCount = 0;
     let lisansCount = 0;
     for (const job of allSuitable) {
-      const kt = job.aiResult?.kadroTuru;
+      const kt = job.kadroTuru || job.aiResult?.kadroTuru || 'EEM';
       if (kt === 'TUM_LISANS_4001') lisansCount++;
       else if (kt === 'EEM_VE_4001') { eemCount++; lisansCount++; }
       else eemCount++;
