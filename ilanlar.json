@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-18T23:58:43.783Z",
+  "lastRun": "2026-12-19T01:16:25.785Z",
   "subscribers": [
     "5204394626"
   ],
@@ -16858,7 +16858,7 @@
         "basvuruYeri": "memuralim.konya.bel.tr",
         "onemliNotlar": "Sözlü sınav 23 Mart 2027 tarihinde yapılacaktır."
       },
-      "isSuitable": true,
+      "isSuitable": false,
       "notifiedTelegram": true,
       "shortId": "dace7a7f92",
       "createdAt": "2026-12-16T15:10:24.187Z",
@@ -16866,7 +16866,9 @@
         "5204394626"
       ],
       "notifiedAt": "2026-12-16T15:10:25.156Z",
-      "kadroTuru": "EEM"
+      "kadroTuru": "EEM",
+      "isDuplicate": true,
+      "duplicateOf": "rg_20261219_20261219_4_12_pdf"
     },
     {
       "id": "memurlar_samsun-universitesi-ogretim-uyesi-ve-elemani-alim-ilani",
@@ -20978,6 +20980,245 @@
       "notifiedTelegram": false,
       "notifiedChatIds": [],
       "updatedAt": "2026-12-18T23:12:20.554Z"
+    },
+    {
+      "id": "rg_20261219_20261219_4_1_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Kırşehir Ahi Evran Üniversitesi Rektörlüğünden: (19.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-1.pdf",
+      "date": "19.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "23d58eab97",
+      "createdAt": "2026-12-19T01:12:35.657Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261219_20261219_4_2_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Milli Eğitim Bakanlığı Destek Hizmetleri Genel Müdürlüğünden: (19.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-2.pdf",
+      "date": "19.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "de0a7cc0c0",
+      "createdAt": "2026-12-19T01:12:36.136Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261219_20261219_4_3_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Milli Eğitim Bakanlığı İnşaat ve Emlak Genel Müdürlüğünden: (19.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-3.pdf",
+      "date": "19.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "62a8fdf2a5",
+      "createdAt": "2026-12-19T01:12:38.945Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261219_20261219_4_4_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Millî Savunma Bakanlığı Askeri Fabrikalar Genel Müdürlüğünden: (19.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-4.pdf",
+      "date": "19.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "9c58df9f4c",
+      "createdAt": "2026-12-19T01:12:39.196Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261219_20261219_4_5_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Millî Savunma Bakanlığı Tedarik Hizmetleri Genel Müdürlüğünden: (19.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-5.pdf",
+      "date": "19.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "c9a4702775",
+      "createdAt": "2026-12-19T01:12:39.427Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261219_20261219_4_6_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Sivas Cumhuriyet Üniversitesi Rektörlüğünden: (19.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-6.pdf",
+      "date": "19.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "6763836b84",
+      "createdAt": "2026-12-19T01:12:39.668Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261219_20261219_4_7_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Tarım ve Orman Bakanlığı Tarım İşletmeleri Genel Müdürlüğünden: (19.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-7.pdf",
+      "date": "19.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "eebbedfe44",
+      "createdAt": "2026-12-19T01:12:39.908Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261219_20261219_4_8_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Adalet Bakanlığından: (19.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-8.pdf",
+      "date": "19.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "2fe82b8465",
+      "createdAt": "2026-12-19T01:12:40.147Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261219_20261219_4_9_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Necmettin Erbakan Üniversitesi Rektörlüğünden: (19.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-9.pdf",
+      "date": "19.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "d90081dce8",
+      "createdAt": "2026-12-19T01:12:40.391Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261219_20261219_4_10_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Türkiye Barolar Birliği Başkanlığından: (19.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-10.pdf",
+      "date": "19.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "420d9138d7",
+      "createdAt": "2026-12-19T01:12:40.624Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261219_20261219_4_13_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Kültür ve Turizm Bakanlığından: (19.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-13.pdf",
+      "date": "19.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "7db9b2e7a6",
+      "createdAt": "2026-12-19T01:12:42.363Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261219_20261219_4_11_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Afyonkarahisar İli Emirdağ Belediye Başkanlığından: (19.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-11.pdf",
+      "date": "19.12.2026",
+      "content": "RESMÎ GAZETE PERSONEL ALIM İLANI\nKurum: Afyonkarahisar İli Emirdağ Belediye Başkanlığından:\nTarih: 19.12.2026\nLink: https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-11.pdf\n\nİLAN METNİ:\n\n\n \nAfyonkarahisar İli Emirdağ Belediye Başkanlığından: \nİLK DEFA ATANMAK ÜZERE SÖZLEŞMELİ PERSONEL ALIM İLANI \nAfyonkarahisar  ili  Emirdağ  Belediye  Başkanlığı  bünyesinde,  5393  sayılı  Belediye \nKanununun 49 uncu maddesi ile Mahalli İdarelere İlk Defa Atanacaklara Dair Sınav ve Atama \nYönetmeliği hükümlerine göre aşağıda unvanı, sınıfı, derecesi, adedi, nitelikleri, KPSS puan türü, \nKPSS taban puanı ve diğer şartları taşımak kaydıyla belirtilen boş pozisyonlara tam zamanlı \nsözleşmeli personel alınacaktır. \nSıra \nNo \nPozisyon \nÜnvanı \nHizmet \nSınıfı \nPozisyon \nDerecesi \nPozisyon \nAdedi \nNiteliği                             Cinsiyeti                             \nKPSS \nPuan \nTürü \nKPSS \nTaban \nPuanı \n1          Mühendis           TH          5          1          \n-Lisans düzeyinde eğitim veren \nfakültelerin inşaat mühendisliği \nprogramından mezun olmak. \n-En az (B) sınıfı sürücü \nbelgesine sahip olmak. \nKadın/Erkek          P3          70          \n2          Mühendis           TH          5          1          \n-Lisans düzeyinde eğitim veren \nfakültelerin jeodezi ve \nfotogrametri mühendisliği, \njeodezi ve haritacılık \nmühendisliği, harita \nmühendisliği, geomatik \nmühendisliği programından \nmezun olmak. \n-En az (B) sınıfı sürücü \nbelgesine sahip olmak. \nKadın/Erkek          P3          70          \nBAŞVURU GENEL VE ÖZEL ŞARTLARI \nBelediyemizin  yukarıda  belirtilen  boş  sözleşmeli  personel  pozisyonları  için  yapılacak \nbaşvurularda aranan genel ve özel şartlar aşağıda belirtilmiştir. \n1- BAŞVURU GENEL ŞARTLARI: \nİlan edilen boş sözleşmeli personel pozisyonlarına atanmak için başvuracak adayların, \n657 sayılı Devlet Memurları Kanununun 40 ıncı maddesi ile 48 inci maddesinin birinci fıkrasının \n(A) bendinde belirtilen aşağıdaki genel şartlara sahip olmaları gerekmektedir; \na) Türk vatandaşı olmak, \nb) Kamu haklarından mahrum bulunmamak, \nc)  Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile; kasten \nişlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına ya da affa uğramış olsa bile \ndevletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, \nirtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye \nfesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama \nveya kaçakçılık suçlarından mahkûm olmamak, \nd) Erkek  adaylar  için  askerlik  durumu  itibariyle;  askerlikle  ilgisi  bulunmamak  veya \naskerlik çağına gelmemiş bulunmak ya da askerlik çağına gelmiş ise muvazzaf askerlik hizmetini \nyapmış yahut ertelenmiş veya yedek sınıfa geçirilmiş olmak, \ne) Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak, \nf) İlan edilen pozisyonlar için aranan diğer başvuru şartlarını taşımak. \n2- BAŞVURU ÖZEL ŞARTLARI: \na) İlan edilen pozisyonlar için, mezun olunan okul itibarıyla öğrenim şartını taşımak ve bu \nöğrenimle  ilgili  olarak  2026  yılı  Kamu  Personel  Seçme  Sınavından  (KPSS)  alım  yapılacak \npozisyonların karşısındaki puan türünden, belirtilen asgari KPSS puanını almış olmak, \nb) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve \ntablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak, \n\n \n3. BAŞVURU ESNASINDA ADAYLARDAN İSTENİLEN BELGELER: \nBaşvuru sırasında; \nSınava girmek isteyen adaylar, Kurumumuzdan veya Belediyemizin https://www.emirdag.bel.tr \nadresi  üzerinden  temin  edecekleri  başvuru  formunu  doldurup,  imzalayarak  başvuru  formuna \naşağıdaki belgeleri ekleyeceklerdir. \na)  Nüfus cüzdanı veya kimlik kartının fotokopisi (Aslı ibraz edilmek kaydıyla suretleri \nBelediyemizce tasdik edilebilir), \nb) Diploma  veya  mezuniyet  belgesinin  aslı  veya  noter  onaylı  örneği  ya  da  e-Devlet \nüzerinden  alınmış  barkotlu  mezuniyet  belgesi  (Aslı  ibraz  edilmek  kaydıyla  suretleri \nBelediyemizce tasdik edilebilir), \nc) Yabancı okul mezunları için denklik belgesinin aslı veya noter onaylı örneği (Aslı ibraz \nedilmek kaydıyla suretleri Belediyemizce tasdik edilebilir), \nç) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici \nsürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir), \nd) KPSS sonuç belgesinin ÖSYM sitesinden alınan doğrulama kodlu bilgisayar çıktısı, \ne) Son altı ay içerisinde çekilmiş 2 adet biyometrik fotoğraf (1 adedi forma yapıştırılacak), \nf) Hangi pozisyona başvuracağına dair dilekçe (Adaylar şartlarını sağladığı yalnızca bir \npozisyona başvuru yapabileceklerdir). \nBelirtilen  başvuru  tarihlerinde  elektronik  ortamda  veya  posta  yoluyla  yapılan \nbaşvurularda  fotokopisi  gönderilen  belgelerin  aslının  sınav  tarihine  kadar  Kurumumuza  ibraz \nedilmesi gerekmektedir. (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilecektir.) \n4- BAŞVURU YERİ, TARİHİ, ŞEKLİ VE SÜRESİ: \nAdaylar, sözlü sınava katılabilmek için; \na) Başvurular elektronik ortamda, 20/01/2027 - 22/01/2027 tarihleri arasında istenilen \nbelgeler eklenmek suretiyle Belediyemizin info@emirdag.bel.tr adresine yapılacaktır. \nb) Şahsen veya iadeli taahhütlü posta yolu ile yapılacak başvurular, yukarıdaki başvuru \ntarihleri arasında mesai bitimine kadar (mesai günlerinde saat 09:00 - 17:00 arasında) başvuru \nformu  eksiksiz  ve  doğru  şekilde  doldurularak  ve  başvuru  esnasında  istenilen  diğer  belgeler \neklenmek  suretiyle  Cumhuriyet  Mahallesi  5006.  Sok  No:  10  Emirdağ  Belediyesi  Emirdağ/ \nAfyonkarahisar  adresindeki  Emirdağ  Belediye  Başkanlığı  Yazı  İşleri  müdürlüğüne \nyapılabilecektir. \nTüm adayların, başvuru formunu eksiksiz ve doğru olarak doldurmaları gerekmektedir. \nEksik bilgi ve belgelerle ya da nitelikleri uygun olmadığı halde yapılan başvurular ile postadaki \ngecikmeler  ve  duyuruda  belirtilen  süre  içinde  yapılmayan  başvurular  Belediyemizce \ndeğerlendirmeye alınmayacaktır. \n5- BAŞVURULARIN DEĞERLENDİRİLMESİ - BAŞVURUSU KABUL EDİLENLERİN \nİLANI: \na) T.C. Kimlik numarası ile ÖSYM kayıtlarının uyumunu kontrol etmek suretiyle adaylar \nKPSS puanlarına göre sıralanarak, en yüksek puanlı adaydan başlamak üzere atama yapılacak her \nbir unvan için boş pozisyon sayısının beş katı oranında aday sözlü sınava çağrılacaktır. \nb) Sınava çağrılacak son sıradaki adayla aynı puana sahip olan diğer adaylar da sınava \nçağrılacaktır. \nc)  Sınava  girmeye  hak  kazanan  adaylar  KPSS  puanları  ile  sınav yeri  ve  zamanı \nbaşvuruların  değerlendirilmesini  müteakip  25/01/2027  tarihinde Belediyemizin  web  sayfası \nhttps://www.emirdag.bel.tr adresinde ilan edilecektir. \nd) Sınava  katılma  hakkı  elde  edemeyen  adaylara  herhangi  bir  bildirimde \nbulunulmayacaktır. \ne) Sınav giriş belgeleri sınava girmeye hak kazanan adaylara, adayların başvuru formunun \niletişim bilgileri bölümünde belirtilmiş olduğu adrese gönderil\necektir. Bu belge sınava girişte \nibraz edilecektir. \n\n \nf)  Başvuru formunda belirtilmiş olan adres tebligat adresi olarak kabul edilecek olup, \nhatalı adres bildirimleri başvuranın sorumluluğundadır. \ng) Hatalı  adres  bildirimi  sebebiyle  postada  oluşabilecek  gecikmeler  veya  postanın \nulaşmamasından Belediyemiz sorumlu tutulamayacaktır. \n6- SINAVIN YERİ, ZAMANI VE KONULARI: \nSözleşmeli personel alımı için sözlü sınav 28/01/2027 tarihinde saat 10:00’da başlamak \nüzere Cumhuriyet Mahallesi 5006. Sokak No: 10 Emirdağ Belediyesi Emirdağ/Afyonkarahisar \nadresinde bulunan Emirdağ Belediye Başkanlığı Meclis toplantı salonunda yapılacaktır. \nSınava girmeye hak kazandığı halde ilan edilen sınav tarihinde sınava katılmayan ve/veya \nmazeretine binaen katılamayan adaylar sınav hakkını kaybetmiş sayılacaktır. \nSınav aynı gün içerisinde bitirilemez ise ertesi günlerde devam edilecektir. \nSınav Konuları: \nSözlü Sınav; \na) Türkiye Cumhuriyeti Anayasası, \nb) Atatürk İlkeleri ve İnkılâp Tarihi, \nc) 657 sayılı Devlet Memurları Kanunu, \nç) Mahalli İdareler ile ilgili temel mevzuat konuları ile pozisyon unvanına ilişkin mesleki \nve uygulamalı bilgi ve yeteneğin ölçülmesini kapsar. \n7- SINAVIN DEĞERLENDİRİLMESİ VE SINAV SONUÇLARINA İTİRAZ: \nSınavda değerlendirme; \na) Sözlü sınav; Türkiye Cumhuriyeti Anayasası, Atatürk İlkeleri ve İnkılâp Tarihi, 657 \nsayılı Devlet Memurları Kanunu ve mahalli idarelerle ilgili temel mevzuat konularında 15’er \npuan, pozisyon unvanına ilişkin mesleki ve uygulamalı bilgi ve yeteneğin ölçülmesinde ise 40 \npuan olmak üzere toplam 100 tam puan üzerinden yapılır. Sınav kurulu üyelerince verilen puanlar \nayrı  ayrı  tutanağa  geçirilir.  Sınavda  başarılı  sayılmak  için  sınav  kurulu  üyelerince  verilen \npuanların aritmetik ortalamasının en az 60 olması şarttır. \nb) Adayların atamaya esas başarı puanı, belediye tarafından yapılan sözlü sınav puanı ile \nKPSS puanının aritmetik ortalaması alınmak suretiyle belirlenir ve Belediyenin internet adresinde \n(https://www.emirdag.bel.tr) ilan edilir. \nc) Adayların atanmaya esas başarı puanlarının aynı olması halinde KPSS puanı yüksek \nolana öncelik tanınır. En yüksek başarı puanından başlamak üzere atama yapılacak pozisyon \nsayısı kadar asil aday ve asil aday sayısı kadar da yedek aday belirlenecektir. Asil ve yedek aday \nlisteleri Belediyemizin internet adresinde (https://www.emirdag.bel.tr) ilan edilecek ve listede yer \nalanlara ayrıca yazılı tebligat yapılacaktır. \nd) Sınav Kurulu; sınav sonunda personel alımı için ilana çıktığı pozisyonlardan, başarı \npuanlarını düşük bulduğu veya yeterli bulmadığı takdirde sınav duyurusunda ilan edilenlerin bir \nkısmını ya da hiçbirini alıp almama hakkına sahiptir. \ne)  Başvuru ve işlemler sırasında gerçeğe aykırı beyanda bulunduğu veya herhangi bir \nşekilde  gerçeği  sakladığı  tespit  edilenlerin  sınavları  geçersiz  sayılır  ve  bunların  atamaları \nyapılmaz. Bu gibi durumları tespit edilenlerin atamaları yapılmış olsa dahi atamaları iptal edilir. \nBu kişiler hiçbir hak talep edemezler ve haklarında Cumhuriyet Başsavcılığına suç duyurusunda \nbulunulacaktır. \nf) Sınav sonuçlarına, başarı listesinin Belediyemizin internet adresinde (https://www.emirdag.bel.tr) \nilanından itibaren yedi gün içinde yazılı olarak itiraz edilebilir. İtirazlar, sınav kurulu tarafından \nyedi gün içerisinde sonuçlandırılır ve ilgiliye yazılı olarak bilgi verilir. \nİlan Olunur. 13068/1-1\n ",
+      "kurumAdi": "Emirdağ Belediye Başkanlığı",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlanda sadece İnşaat Mühendisliği ve Harita/Jeodezi Mühendisliği kadroları yer almaktadır. Elektrik-Elektronik Mühendisliği veya 4001 (Tüm Lisans) kadrosu bulunmamaktadır.",
+        "kurumAdi": "Emirdağ Belediye Başkanlığı",
+        "pozisyonAdi": "İnşaat Mühendisi / Harita Mühendisi",
+        "kontenjan": "2",
+        "kpssSarti": "KPSSP3 en az 70 puan",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "En az (B) sınıfı sürücü belgesine sahip olmak",
+        "basvuruTarihleri": "20/01/2027 - 22/01/2027",
+        "basvuruYeri": "info@emirdag.bel.tr veya Emirdağ Belediye Başkanlığı Yazı İşleri Müdürlüğü",
+        "onemliNotlar": "Sözlü sınav 28/01/2027 tarihinde yapılacaktır."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "77bbddf0bd",
+      "createdAt": "2026-12-19T01:16:23.467Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261219_20261219_4_12_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Konya Büyükşehir Belediye Başkanlığından: (19.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-12.pdf",
+      "date": "19.12.2026",
+      "content": "RESMÎ GAZETE PERSONEL ALIM İLANI\nKurum: Konya Büyükşehir Belediye Başkanlığından:\nTarih: 19.12.2026\nLink: https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-12.pdf\n\nİLAN METNİ:\n\n\n \nKonya Büyükşehir Belediye Başkanlığından: \nİLK DEFA ATANMAK ÜZERE MEMUR ALIM İLANI \nKonya  Büyükşehir  Belediye  Başkanlığı  bünyesinde,  657  sayılı  Devlet  Memurları \nKanununa tabi olarak istihdam edilmek üzere; Mahalli İdarelere İlk Defa Atanacaklara Dair Sınav \nve Atama Yönetmeliği hükümlerine göre aşağıda unvanı, sınıfı, derecesi, adedi, nitelikleri, KPSS \npuan türü, KPSS taban puanı ve diğer şartları taşımak kaydıyla belirtilen boş kadrolara açıktan \natama yoluyla memur alımı yapılacaktır. \nSıra \nNo \nKadro \nÜnvanı \nHizmet \nSınıfı \nKadro \nDerecesi \nKadro \nAdedi \nNiteliği                         Cinsiyeti                         \nKPSS \nPuan \nTürü \nKPSS \nTaban \nPuanı \n1         Mühendis          TH         5         10         \n-Lisans düzeyinde eğitim \nveren fakültelerin \nbilgisayar mühendisliği, \nyazılım mühendisliği, \nyapay zeka mühendisliği, \nyapay zeka ve veri \nmühendisliği lisans \nprogramlarının birinden \nmezun olmak, \n-En az (B) sınıfı sürücü \nbelgesine sahip olmak. \nKadın/Erkek          P3            70          \n2         Mühendis          TH         5         2         \n-Lisans düzeyinde eğitim \nveren fakültelerin çevre \nmühendisliği lisans \nprogramından mezun \nolmak, \n-En az (B) sınıfı sürücü \nbelgesine sahip olmak. \nKadın/Erkek          P3            70          \n3         Mühendis          TH         5         3         \n-Lisans düzeyinde eğitim \nveren fakültelerin elektrik-\nelektronik mühendisliği \nlisans programından \nmezun olmak, \n-En az (B) sınıfı sürücü \nbelgesine sahip olmak. \nKadın/Erkek          P3            70          \n4         Mühendis          TH         5         1         \n-Lisans düzeyinde eğitim \nveren fakültelerin \nelektronik ve haberleşme \nmühendisliği lisans \nprogramından mezun \nolmak, \n-En az (B) sınıfı sürücü \nbelgesine sahip olmak. \nKadın/Erkek          P3            70          \n\n \n5         Mühendis          TH         5         4         \n-Lisans düzeyinde eğitim \nveren fakültelerin elektrik \nmühendisliği lisans \nprogramından mezun \nolmak, \n-En az (B) sınıfı sürücü \nbelgesine sahip olmak. \nKadın/Erkek          P3            70          \n6         Mühendis          TH         5         3         \n-Lisans düzeyinde eğitim \nveren fakültelerin endüstri \nmühendisliği lisans \nprogramından mezun \nolmak, \n-En az (B) sınıfı sürücü \nbelgesine sahip olmak. \nKadın/Erkek          P3            70          \n7         Mühendis          TH         5         2         \n-Lisans düzeyinde eğitim \nveren fakültelerin harita \nmühendisliği lisans \nprogramından mezun \nolmak, \n-En az (B) sınıfı sürücü \nbelgesine sahip olmak. \nKadın/Erkek          P3            70          \n8         Mühendis          TH         5         15         \n-Lisans düzeyinde eğitim \nveren fakültelerin inşaat \nmühendisliği lisans \nprogramından mezun \nolmak, \n-En az (B) sınıfı sürücü \nbelgesine sahip olmak. \nKadın/Erkek          P3            70          \n9         Mühendis          TH         5         3         \n-Lisans düzeyinde eğitim \nveren fakültelerin kimya \nmühendisliği lisans \nprogramından mezun \nolmak, \n-En az (B) sınıfı sürücü \nbelgesine sahip olmak. \nKadın/Erkek          P3            70          \n10        Mühendis          TH        5        9        \n-Lisans düzeyinde eğitim \nveren fakültelerin makine \nmühendisliği lisans \nprogramından mezun \nolmak, \n-En az (B) sınıfı sürücü \nbelgesine sahip olmak. \nKadın/Erkek          P3            70          \n\n \n11          Mimar            TH          5          6          \n-Lisans düzeyinde eğitim \nveren fakültelerin mimarlık \nlisans programından \nmezun olmak, \n-En az (B) sınıfı sürücü \nbelgesine sahip olmak. \nKadın/Erkek          P3            70          \n12 İç Mimar TH 5 2 \n-Lisans düzeyinde eğitim \nveren fakültelerin iç \nmimarlık lisans \nprogramından mezun \nolmak, \n-En az (B) sınıfı sürücü \nbelgesine sahip olmak. \nKadın/Erkek          P3            70          \n13 \nPeyzaj \nMimarı \nTH               5                1               \n-Lisans düzeyinde eğitim \nveren fakültelerin peyzaj \nmimarlığı lisans \nprogramından mezun \nolmak, \n-En az (B) sınıfı sürücü \nbelgesine sahip olmak. \nKadın/Erkek          P3            70          \n14 \nŞehir \nPlancısı \nTH               5                3               \n-Lisans düzeyinde eğitim \nveren fakültelerin Şehir ve \nBölge Planlama lisans \nprogramından mezun \nolmak, \n-En az (B) sınıfı sürücü \nbelgesine sahip olmak. \nKadın/Erkek          P3            70          \n15       Tercüman        GİH              6               2              \n-Lisans düzeyinde eğitim \nveren fakültelerin İngilizce \nmütercim ve tercümanlık \nlisans programından \nmezun olmak, \n-YDS (İngilizce) en az (A) \ndüzeyinde puan almış \nolmak, \n-En az (B) sınıfı sürücü \nbelgesine sahip olmak. \nKadın/Erkek          P3            70          \n16        Tekniker          TH        7        1        \n-Bilgisayar programcılığı, \nbilgisayar programlama, \nbilgisayar teknolojisi, \nbilgisayar teknolojisi ve \nprogramlama önlisans \nprogramlarının birinden \nmezun olmak, \n-En az (B) sınıfı sürücü \nbelgesine sahip olmak. \nKadın/Erkek         P93           70         \n\n \n17        Tekniker          TH        7        1        \n-Çevre, çevre sağlığı, \nçevre koruma, çevre \nkoruma ve kontrol \nönlisans programlarının \nbirinden mezun olmak, \n-En az (B) sınıfı sürücü \nbelgesine sahip olmak. \nKadın/Erkek         P93           70         \n18        Tekniker          TH        7        1        \n-Elektrik önlisans \nprogramından mezun \nolmak, \n-En az (B) sınıfı sürücü \nbelgesine sahip olmak. \nKadın/Erkek         P93           70         \n19        Tekniker          TH        7        6        \n-Harita, harita ve \nkadastro, harita \nteknikerliği önlisans \nprogramlarının birinden \nmezun olmak, \n-En az (B) sınıfı sürücü \nbelgesine sahip olmak. \nKadın/Erkek         P93           65         \n20        Tekniker          TH        7        11        \n-İnşaat, inşaat teknikerliği, \ninşaat teknolojisi önlisans \nprogramlarının birinden \nmezun olmak, \n-En az (B) sınıfı sürücü \nbelgesine sahip olmak. \nKadın/Erkek         P93           65         \n21        Tekniker          TH        7        8        \n-Makine önlisans \nprogramından mezun \nolmak, \n-En az (B) sınıfı sürücü \nbelgesine sahip olmak. \nKadın/Erkek         P93           65         \n22          Memur           GİH             10              36             \n-Fakültelerin kamu \nyönetimi, siyaset bilimi, \nsiyaset bilimi ve kamu \nyönetimi, işletme, iktisat \nlisans programlarının \nbirinden mezun olmak, \n-En az (B) sınıfı sürücü \nbelgesine sahip olmak. \nKadın/Erkek          P3            60          \n23          Memur           GİH             10              16             \n-Mahalli idareler, adalet, \nhukuk büro yönetimi ve \nsekreterliği önlisans \nprogramlarının birinden \nmezun olmak, \n-En az (B) sınıfı sürücü \nbelgesine sahip olmak. \nKadın/Erkek         P93           60         \n\n \nBAŞVURU GENEL VE ÖZEL ŞARTLARI \nBelediyemizin yukarıda belirtilen boş memur kadroları için yapılacak başvurularda aranan \ngenel ve özel şartlar aşağıda belirtilmiştir. \n1- BAŞVURU GENEL ŞARTLARI: \nİlan edilen boş memur kadrolarına atanmak için başvuracak adayların, 657 sayılı Devlet \nMemurları Kanununun 40 ıncı maddesi ile 48 inci maddesinin birinci fıkrasının (A) bendinde \nbelirtilen aşağıdaki genel şartlara sahip olmaları gerekmektedir; \na) Türk vatandaşı olmak, \nb) Kamu haklarından mahrum bulunmamak, \nc)  Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile; kasten \nişlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına ya da affa uğramış olsa bile \ndevletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, \nirtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye \nfesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama \nveya kaçakçılık suçlarından mahkûm olmamak, \nd) Erkek  adaylar  için  askerlik  durumu  itibariyle;  askerlikle  ilgisi  bulunmamak  veya \naskerlik çağına gelmemiş bulunmak ya da askerlik çağına gelmiş ise muvazzaf askerlik hizmetini \nyapmış yahut ertelenmiş veya yedek sınıfa geçirilmiş olmak, \ne) Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak, \nf) İlan edilen kadrolar için aranan diğer başvuru şartlarını taşımak. \n2- BAŞVURU ÖZEL ŞARTLARI: \na) İlan edilen kadrolar için, mezun olunan okul itibarıyla öğrenim şartını taşımak ve bu \nöğrenimle  ilgili  olarak  2026  yılı  Kamu  Personel  Seçme  Sınavından  (KPSS)  alım  yapılacak \nkadroların karşısındaki puan türünden, belirtilen asgari KPSS puanını almış olmak, \nb) Tablonun  nitelik  kısmında  belirtilen  yabancı  dil  şartı  olan kadrolar  için,  YDS’den \n(İngilizce) en az (A) düzeyinde puan almış olmak veya buna denk kabul edilen ve uluslararası \ngeçerliliği bulunan bir belgeye sahip olmak, \nb) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve \ntablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak, \n3- BAŞVURU ESNASINDA ADAYLARDAN İSTENİLEN BELGELER: \nBaşvuru sırasında; \nSınava girmek isteyen adaylar, Kurumumuzdan veya Belediyemizin https://www.konya.bel.tr/ \nadresi  üzerinden  temin  edecekleri  başvuru  formunu  doldurup,  imzalayarak  başvuru  formuna \naşağıdaki belgeleri ekleyeceklerdir. \na) Nüfus cüzdanı veya kimlik kartının fotokopisi (Aslı ibraz edilmek kaydıyla suretleri \nBelediyemizce tasdik edilebilir), \nb) Diploma  veya  mezuniyet  belgesinin  aslı  veya  noter  onaylı  örneği  ya  da  e-Devlet \nüzerinden  alınmış  barkotlu  mezuniyet  belgesi  (Aslı  ibraz  edilmek  kaydıyla  suretleri \nBelediyemizce tasdik edilebilir), \n\n \nc)  Yabancı okul mezunları için denklik belgesinin aslı veya noter onaylı örneği (Aslı ibraz \nedilmek kaydıyla suretleri Belediyemizce tasdik edilebilir), \nç)  Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici \nsürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir), \nd) Tablonun  nitelik  kısmında  belirtilen  yabancı  dil  şartı  olan kadrolar  için,  YDS \n(İngilizce) sonuç belgesinin doğrulama kodlu bilgisayar çıktısı veya buna denk kabul edilen ve \nuluslararası geçerliliği bulunan bir belgenin aslı veya noter onaylı örneği (Aslı ibraz edilmek \nkaydıyla suretleri Belediyemizce tasdik edilebilir), \ne) KPSS sonuç belgesinin ÖSYM sitesinden alınan doğrulama kodlu bilgisayar çıktısı, \nf) Son altı ay içerisinde çekilmiş 2 adet biyometrik fotoğraf (1 adedi forma yapıştırılacak), \ng) Hangi kadroya başvuracağına dair dilekçe (Adaylar şartlarını sağladığı yalnızca bir \nkadroya başvuru yapabileceklerdir). \nBelirtilen  başvuru  tarihlerinde  elektronik  ortamda  yapılan  başvurularda  fotokopisi \ngönderilen belgelerin aslının sınav tarihine kadar Kurumumuza ibraz edilmesi gerekmektedir. \n(Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilecektir.) \n4- BAŞVURU YERİ, TARİHİ, ŞEKLİ VE SÜRESİ: \nAdaylar, sözlü sınava katılabilmek için; \na)  Elektronik  ortamda  başvurular,  09/02/2027-11/02/2027  tarihleri  arasında  istenilen \nbelgeler eklenmek suretiyle Belediyemizin https://memuralim.konya.bel.tr/ adresine yapılacaktır. \nb) Adayların,  başvuru  formunu  eksiksiz  ve  doğru  olarak  doldurmaları  gerekmektedir. \nEksik bilgi ve belgelerle ya da nitelikleri uygun olmadığı halde yapılan başvurular Belediyemizce \ndeğerlendirmeye alınmayacaktır. \n5- BAŞVURULARIN DEĞERLENDİRİLMESİ - BAŞVURUSU KABUL EDİLENLERİN \nİLANI: \na) T.C. Kimlik numarası ile ÖSYM kayıtlarının uyumunu kontrol etmek suretiyle adaylar \nKPSS puanlarına göre sıralanarak, en yüksek puanlı adaydan başlamak üzere atama yapılacak her \nbir unvan için boş kadro sayısının beş katı oranında aday sözlü sınava çağrılacaktır. \nb) Sınava çağrılacak son sıradaki adayla aynı puana sahip olan diğer adaylar da sınava \nçağrılacaktır. \nc)  Sınava  girmeye  hak  kazanan  adaylar  KPSS  puanları  ile  sınav yeri  ve  zamanı \nbaşvuruların  değerlendirilmesini  müteakip  18/02/2027  tarihinde Belediyemizin  web  sayfası \nhttps://www.konya.bel.tr/ adresinde ilan edilecektir. \nd) Sınava  katılma  hakkı  elde  edemeyen  adaylara  herhangi  bir  bildirimde \nbulunulmayacaktır. \ne)  Başvuruları  kabul  edilip  sınava  çağrılan  adaylar,  Belediyemizce  düzenlenen  ve \nadayların  kimlik  bilgileri  ile  sınav  yeri  ve  tarihinin  bulunduğu  \"Sınav  Giriş  Belgesi\"ni \nBelediyemizin  resmi  internet  sayfasından  temin  edeceklerdir.  Bu  belge  sınava  girişte  ibraz \nedilecektir. \n\n \n6- SINAVIN YERİ, ZAMANI VE KONULARI: \nMemur  kadroları  alımı  için  sözlü  sınav  23/03/2027  tarihinde  saat  08:30’da  başlamak \nüzere Konya Büyükşehir Belediyesi Konevi Ek Hizmet Binası Toplantı Salonu (Konevi Mah. \nMillet Cad. No: 14 Meram/KONYA) adresinde yapılacaktır. \nSınava girmeye hak kazandığı halde ilan edilen sınav tarihinde sınava katılmayan ve/veya \nmazeretine binaen katılamayan adaylar sınav hakkını kaybetmiş sayılacaktır. \nSınav aynı gün içerisinde bitirilemez ise ertesi günlerde devam edilecektir. \nSınav Konuları: \nSözlü Sınav; \na) Türkiye Cumhuriyeti Anayasası, \nb) Atatürk İlkeleri ve İnkılâp Tarihi, \nc) 657 sayılı Devlet Memurları Kanunu, \nç) Mahalli İdareler ile ilgili temel mevzuat konuları ile kadro unvanına ilişkin mesleki ve \nuygulamalı bilgi ve yeteneğin ölçülmesini kapsar. \n7- SINAVIN DEĞERLENDİRİLMESİ VE SINAV SONUÇLARINA İTİRAZ: \nSınavda değerlendirme; \na) Sözlü sınav; Türkiye Cumhuriyeti Anayasası, Atatürk İlkeleri ve İnkılâp Tarihi, 657 \nsayılı Devlet Memurları Kanunu ve mahalli idarelerle ilgili temel mevzuat konularında 15’er \npuan, kadro unvanına ilişkin mesleki ve uygulamalı bilgi ve yeteneğin ölçülmesinde ise 40 puan \nolmak üzere toplam 100 tam puan üzerinden yapılır. Sınav kurulu üyelerince verilen puanlar ayrı \nayrı tutanağa geçirilir. Sınavda başarılı sayılmak için sınav kurulu üyelerince verilen puanların \naritmetik ortalamasının en az 60 olması şarttır. \nb) Adayların atamaya esas başarı puanı, belediye tarafından yapılan sözlü sınav puanı ile \nKPSS puanının aritmetik ortalaması alınmak suretiyle belirlenir ve Belediyenin internet adresinde \n(https://www.konya.bel.tr/) ilan edilir. \nc)  Adayların atanmaya esas başarı puanlarının aynı olması halinde KPSS puanı yüksek \nolana öncelik tanınır. En yüksek başarı puanından başlamak üzere atama yapılacak kadro sayısı \nkadar asil aday ve asil aday sayısı kadar da yedek aday belirlenecektir. Asil ve yedek aday listeleri \nBelediyemizin internet adresinde (https://www.konya.bel.tr/) ilan edilecek ve listede yer alanlara \nayrıca yazılı tebligat yapılacaktır. \nd) Sınav  Kurulu;  sınav  sonunda  personel  alımı  için  ilana  çıktığı  kadrolardan,  başarı \npuanlarını düşük bulduğu veya yeterli bulmadığı takdirde sınav duyurusunda ilan edilenlerin bir \nkısmını ya da hiçbirini alıp almama hakkına sahiptir. \ne)  Başvuru ve işlemler sırasında gerçeğe aykırı beyanda bulunduğu veya herhangi bir \nşekilde  gerçeği  sakladığı  tespit  edilenlerin  sınavları  geçersiz  sayılır  ve  bunların  atamaları \nyapılmaz. Bu gibi durumları tespit edilenlerin atamaları yapılmış olsa dahi atamaları iptal edilir. \nBu kişiler hiçbir hak talep edemezler ve haklarında Cumhuriyet Başsavcılığına suç duyurusunda \nbulunulacaktır. \nf) Sınav sonuçlarına, başarı listesinin Belediyemizin internet adresinde (https://www.konya.bel.tr/) \nilanından itibaren yedi gün içinde yazılı olarak itiraz edilebilir. İtirazlar, sınav kurulu tarafından \nyedi gün içerisinde sonuçlandırılır ve ilgiliye yazılı olarak bilgi verilir. \nİlan Olunur. 13106/1-1\n \n\n \nKonya Büyükşehir Belediye Başkanlığından: \nİLK DEFA ATANMAK ÜZERE İTFAİYE ERİ ALIM İLANI \nKonya  Büyükşehir  Belediye  Başkanlığı  bünyesinde,  657  sayılı  Devlet  Memurları \nKanununa tabi olarak istihdam edilmek üzere; Belediye İtfaiye Yönetmeliği hükümlerine göre \naşağıda unvanı, sınıfı, derecesi, adedi, nitelikleri, KPSS puan türü, KPSS taban puanı ve diğer \nşartları  taşımak  kaydıyla  belirtilen  boş  kadrolara  açıktan  atama  yoluyla  itfaiye  eri  alımı \nyapılacaktır. \nSıra\n \nNo \nKadro \nÜnvanı \nHizmet \nSınıfı \nKadro \nDerecesi \nKadro \nAdedi \nNiteliği                            Cinsiyeti \nKPSS \nPuan \nTürü \nKPSS \nTaban \nPuanı \n1 \nİtfaiye \nEri \nGİH          10           91          \n-İtfaiyecilik     ve     Yangın     Güvenliği, \nİtfaiyecilik    ve    Sivil    Savunma,    Sivil    \nSavunma    ve    İtfaiyecilik    ön    lisans    \nprogramlarının birinden mezun olmak. \n-En az (C) sınıfı sürücü belgesine sahip \nolmak. \nErkek      P93         65      \n2 \nİtfaiye \nEri \nGİH           8            6           \n-Mekatronik,    Mekatronik    Teknolojisi,    \nOtomotiv    Teknolojisi,    Oto    Elektrik-\nElektronik,     Motor,     Makine     Motor     \nönlisans programlarının birinden mezun \nolmak. \n-En az (B) sınıfı sürücü belgesine sahip \nolmak. \nErkek      P93         65      \n3 \nİtfaiye \nEri \nGİH           8            3           \n-Elektronik     Haberleşme     Teknolojisi,     \nElektronik    Haberleşme,    Haberleşme, \nHaberleşme       Teknolojisi       önlisans       \nprogramlarının birinden mezun olmak. \n-En az (B) sınıfı sürücü belgesine sahip \nolmak. \nErkek      P93         65      \nBAŞVURU GENEL VE ÖZEL ŞARTLARI \nBelediyemizin yukarıda belirtilen boş itfaiye eri kadroları için yapılacak başvurularda \naranan genel ve özel şartlar aşağıda belirtilmiştir. \n1. BAŞVURU GENEL ŞARTLARI: \nİlan edilen boş itfaiye eri kadrolarına  atanmak  için  başvuracak  adayların,  657  sayılı \nDevlet  Memurları  Kanununun  40  ıncı  maddesi  ile  48  inci  maddesinin  birinci  fıkrasının  (A) \nbendinde belirtilen aşağıdaki genel şartlara sahip olmaları gerekmektedir; \na) Türk vatandaşı olmak, \nb) Kamu haklarından mahrum bulunmamak, \n\n \nc) Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile; kasten \nişlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına ya da affa uğramış olsa bile \ndevletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, \nirtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye \nfesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama \nveya kaçakçılık suçlarından mahkûm olmamak, \nd)  Erkek  adaylar  için  askerlik  durumu  itibariyle;  askerlikle  ilgisi  bulunmamak  veya \naskerlik çağına gelmemiş bulunmak ya da askerlik çağına gelmiş ise muvazzaf askerlik hizmetini \nyapmış yahut ertelenmiş veya yedek sınıfa geçirilmiş olmak, \ne) Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak, \nf) İlan edilen kadrolar için aranan diğer başvuru şartlarını taşımak. \n2. BAŞVURU ÖZEL ŞARTLARI: \na) İlan edilen kadrolar için, mezun olunan okul itibarıyla öğrenim şartını taşımak ve bu \nöğrenimle  ilgili  olarak  2026  yılı  Kamu  Personel  Seçme  Sınavından  (KPSS)  alım  yapılacak \nkadroların karşısındaki puan türünden, belirtilen asgari KPSS puanını almış olmak, \nb) 657 sayılı Devlet Memurları Kanununun 48 inci maddesinin (A) fıkrasında belirtilen \ngenel şartların yanı sıra Belediye İtfaiye Yönetmeliğinin 15/A maddesinde yer alan özel şartlara \ngöre, itfaiye eri kadrolarına başvuru yapılabilmesi için; tartılma ve ölçülme aç karnına, soyunuk \nve  çıplak  ayakla  olmak  kaydıyla  erkeklerde  en  az  1.67  metre,  kadınlarda  en  az  1.60  metre \nboyunda olmak ve boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg’dan fazla \nfark olmamak (Boy ve kilo tespitleri Belediyemizce başvuru sırasında yapılacaktır), \nc) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak, \nç) Sağlık açısından kapalı mekân, dar alan ve yükseklik gibi fobisi olmamak kaydıyla \nitfaiye teşkilatının çalışma şartlarına uygun olmak, \nd) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve \ntablonun nitelik kısmında ilgili unvan için belirtilen sürücü belgesi sınıfına sahip olmak, \n3. BAŞVURU ESNASINDA ADAYLARDAN İSTENİLEN BELGELER: \nBaşvuru sırasında; \nSınava girmek isteyen adaylar, Kurumumuzdan veya Belediyemizin https://www.konya.bel.tr/ \nadresi  üzerinden  temin  edecekleri  başvuru  formunu  doldurup,  imzalayarak  başvuru  formuna \naşağıdaki belgeleri ekleyeceklerdir. \na) Nüfus cüzdanı veya kimlik kartının fotokopisi (Aslı ibraz edilmek kaydıyla suretleri \nBelediyemizce tasdik edilebilir), \nb)  Diploma  veya  mezuniyet  belgesinin  aslı  veya  noter  onaylı  örneği  ya  da  e-Devlet \nüzerinden  alınmış  barkotlu  mezuniyet  belgesi  (Aslı  ibraz  edilmek  kaydıyla  suretleri \nBelediyemizce tasdik edilebilir), \nc) Yabancı okul mezunları için denklik belgesinin aslı veya noter onaylı örneği (Aslı ibraz \nedilmek kaydıyla suretleri Belediyemizce tasdik edilebilir), \nç) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici \nsürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir), \n\n \nd) KPSS sonuç belgesinin ÖSYM sitesinden alınan doğrulama kodlu bilgisayar çıktısı, \ne) Son altı ay içerisinde çekilmiş 2 adet biyometrik fotoğraf (1 adedi forma yapıştırılacak), \nf) Hangi kadroya başvuracağına dair dilekçe (Adaylar şartlarını sağladığı yalnızca bir \nkadroya başvuru yapabileceklerdir). \n4. BAŞVURU YERİ, TARİHİ, ŞEKLİ VE SÜRESİ: \nAdaylar, sözlü ve uygulamalı sınava katılabilmek için; \na)  25/01/2027  tarihinden  29/01/2027  tarihi  mesai  bitimine  kadar,  yukarıda  sayılan \nbelgeler  ile  birlikte,  boy  ve  kilo  ölçümünü  yapmak  üzere  Kosova  Mah.  Veysel  Karani  Cad. \nNo:156 Selçuklu/KONYA adresindeki Konya Büyükşehir Belediyesi İtfaiye Dairesi Başkanlığı \nSancak İtfaiye Merkezi’ne şahsen müracaat ederek başvuru sürecini tamamlayacaklardır. \nb) Başvurular şahsen yapılacaktır. Posta veya diğer şekillerde yapılan başvurular kabul \nedilmeyecektir. \nc) Eksik bilgi ve belgelerle ya da nitelikleri uygun olmadığı halde yapılan başvurular, \nBelediyemizce değerlendirmeye alınmayacaktır. \n5. BAŞVURULARIN DEĞERLENDİRİLMESİ - BAŞVURUSU KABUL EDİLENLERİN \nİLANI: \na) T.C. Kimlik numarası ile ÖSYM kayıtlarının uyumunu kontrol etmek suretiyle adaylar \nKPSS puanlarına göre sıralanarak, en yüksek puanlı adaydan başlamak üzere atama yapılacak her \nbir unvan için boş kadro sayısının beş katı oranında aday sözlü ve uygulamalı sınava çağrılacaktır. \nb) Sınava çağrılacak son sıradaki adayla aynı puana sahip olan diğer adaylar da sınava \nçağrılacaktır. \nc)  Sınava  girmeye  hak  kazanan  adaylar  KPSS  puanları  ile  sınav  yeri  ve  zamanı \nbaşvuruların  değerlendirilmesini  müteakip  18/02/2027  tarihinde Belediyemizin  web  sayfası \nhttps://www.konya.bel.tr/ adresinde ilan edilecektir. \nd)  Sınava  katılma  hakkı  elde  edemeyen  adaylara  herhangi  bir  bildirimde \nbulunulmayacaktır. \ne)  Başvuruları  kabul  edilip  sınava  çağrılan  adaylar,  Belediyemizce  düzenlenen  ve \nadayların  kimlik  bilgileri  ile  sınav  yeri  ve  tarihinin  bulunduğu  \"Sınav  Giriş  Belgesi\"ni \nBelediyemizin  resmi  internet  sayfasından  temin  edeceklerdir.  Bu  belge  sınava  girişte  ibraz \nedilecektir. \n6. SINAVIN YERİ, ZAMANI VE KONULARI: \nİtfaiye  Eri  alımı  için  sözlü  ve  uygulamalı  sınav  22/02/2027  tarihinde  saat  09:00’da \nbaşlamak üzere Kosova Mah. Veysel Karani Cad. No:156 Selçuklu/KONYA adresinde bulunan \nKonya  Büyükşehir  Belediyesi  İtfaiye  Dairesi  Başkanlığı  Sancak  İtfaiye  Merkezi  binasında \nyapılacaktır. \nSınava girmeye hak kazandığı halde ilan edilen sınav tarihinde sınava katılmayan ve/veya \nmazeretine binaen katılamayan adaylar sınav hakkını kaybetmiş sayılacaktır. \nSınavlar aynı gün içerisinde bitirilemez ise ertesi günlerde devam edilecektir. ",
+      "kurumAdi": "Konya Büyükşehir Belediye Başkanlığı",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlanda lisans düzeyinde elektrik-elektronik mühendisliği, elektronik ve haberleşme mühendisliği ve elektrik mühendisliği kadroları yer almaktadır.",
+        "kurumAdi": "Konya Büyükşehir Belediye Başkanlığı",
+        "pozisyonAdi": "Mühendis (Elektrik-Elektronik, Elektrik, Elektronik ve Haberleşme)",
+        "kontenjan": "6",
+        "kpssSarti": "KPSSP3 en az 70 puan",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "En az (B) sınıfı sürücü belgesine sahip olmak",
+        "basvuruTarihleri": "09/02/2027 - 11/02/2027",
+        "basvuruYeri": "https://memuralim.konya.bel.tr/",
+        "onemliNotlar": "Adaylar şartlarını sağladığı yalnızca bir kadroya başvuru yapabileceklerdir. Sözlü sınav 23/03/2027 tarihinde yapılacaktır."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "f884c97d30",
+      "createdAt": "2026-12-19T01:16:25.352Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "kadroTuru": "EEM"
     }
   ],
   "reminders": [
@@ -21161,7 +21402,9 @@
     "memurlar_atilim-universitesi-ogretim-uyesi-ve-elemani-alim-ilani",
     "058a7b504e",
     "rg_20261218_20261218_4_5_pdf",
-    "644c449e88"
+    "644c449e88",
+    "rg_20261219_20261219_4_12_pdf",
+    "f884c97d30"
   ],
   "notifiedJobs": [
     {
