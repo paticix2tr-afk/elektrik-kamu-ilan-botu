@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-19T19:15:35.893Z",
+  "lastRun": "2026-12-19T21:18:09.158Z",
   "subscribers": [
     "5204394626"
   ],
@@ -11115,7 +11115,8 @@
       "shortId": "c13f547de2",
       "createdAt": "2026-12-15T20:05:18.872Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_17f1c7f63903",
@@ -11433,7 +11434,8 @@
       "shortId": "223b4bf92c",
       "createdAt": "2026-12-15T20:05:59.764Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_ceb88db328a4",
@@ -16417,7 +16419,8 @@
       "shortId": "3f5d51c84d",
       "createdAt": "2026-12-16T09:07:26.753Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2327530",
@@ -17896,7 +17899,8 @@
       "shortId": "6367ff81d9",
       "createdAt": "2026-12-17T09:09:40.228Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_69c72e9365fb",
@@ -20009,7 +20013,8 @@
       "shortId": "660a656ddd",
       "createdAt": "2026-12-18T05:11:45.567Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_d11e7da2f6d8",
@@ -20314,7 +20319,8 @@
       "shortId": "fe500202c1",
       "createdAt": "2026-12-18T09:11:22.502Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_063e3ee789f0",
@@ -20995,7 +21001,8 @@
       "shortId": "23d58eab97",
       "createdAt": "2026-12-19T01:12:35.657Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261219_20261219_4_2_pdf",
@@ -21011,7 +21018,8 @@
       "shortId": "de0a7cc0c0",
       "createdAt": "2026-12-19T01:12:36.136Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261219_20261219_4_3_pdf",
@@ -21027,7 +21035,8 @@
       "shortId": "62a8fdf2a5",
       "createdAt": "2026-12-19T01:12:38.945Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261219_20261219_4_4_pdf",
@@ -21043,7 +21052,8 @@
       "shortId": "9c58df9f4c",
       "createdAt": "2026-12-19T01:12:39.196Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261219_20261219_4_5_pdf",
@@ -21059,7 +21069,8 @@
       "shortId": "c9a4702775",
       "createdAt": "2026-12-19T01:12:39.427Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261219_20261219_4_6_pdf",
@@ -21075,7 +21086,8 @@
       "shortId": "6763836b84",
       "createdAt": "2026-12-19T01:12:39.668Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261219_20261219_4_7_pdf",
@@ -21091,7 +21103,8 @@
       "shortId": "eebbedfe44",
       "createdAt": "2026-12-19T01:12:39.908Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261219_20261219_4_8_pdf",
@@ -21107,7 +21120,8 @@
       "shortId": "2fe82b8465",
       "createdAt": "2026-12-19T01:12:40.147Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261219_20261219_4_9_pdf",
@@ -21123,7 +21137,8 @@
       "shortId": "d90081dce8",
       "createdAt": "2026-12-19T01:12:40.391Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261219_20261219_4_10_pdf",
@@ -21139,7 +21154,8 @@
       "shortId": "420d9138d7",
       "createdAt": "2026-12-19T01:12:40.624Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261219_20261219_4_13_pdf",
@@ -21155,7 +21171,8 @@
       "shortId": "7db9b2e7a6",
       "createdAt": "2026-12-19T01:12:42.363Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261219_20261219_4_11_pdf",
