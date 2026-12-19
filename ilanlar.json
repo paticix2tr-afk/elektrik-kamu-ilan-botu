@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-19T01:16:25.785Z",
+  "lastRun": "2026-12-19T03:15:41.643Z",
   "subscribers": [
     "5204394626"
   ],
@@ -21219,6 +21219,173 @@
         "5204394626"
       ],
       "kadroTuru": "EEM"
+    },
+    {
+      "id": "memurlar_tunceli-gemisgezek-belediyesi-2-isci-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "04:26 Tunceli Gemişgezek Belediyesi 2 İşçi Alacak",
+      "link": "https://ilan.memurlar.net/ilan/87299/tunceli-gemisgezek-belediyesi-2-isci-alacak.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "41019e1e88",
+      "createdAt": "2026-12-19T03:12:14.298Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-19T03:12:26.979Z"
+    },
+    {
+      "id": "memurlar_adana-yuregir-sydv-gecici-2-isci-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "04:19 Adana Yüreğir SYDV Geçici 2 İşçi Alacak",
+      "link": "https://ilan.memurlar.net/ilan/87297/adana-yuregir-sydv-gecici-2-isci-alacak.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "f67de5e2b5",
+      "createdAt": "2026-12-19T03:12:14.524Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-19T03:12:27.309Z"
+    },
+    {
+      "id": "memurlar_hatay-payas-sydv-gecici-3-isci-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "04:13 Hatay Payas SYDV Geçici 3 İşçi Alacak",
+      "link": "https://ilan.memurlar.net/ilan/87295/hatay-payas-sydv-gecici-3-isci-alacak.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "93cc916572",
+      "createdAt": "2026-12-19T03:12:14.690Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-19T03:12:27.638Z"
+    },
+    {
+      "id": "memurlar_mugla-buyuksehir-belediyesi-1-isci-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "04:10 Muğla Büyükşehir Belediyesi 1 İşçi Alacak",
+      "link": "https://ilan.memurlar.net/ilan/87294/mugla-buyuksehir-belediyesi-1-isci-alacak.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "c8b55cc7b0",
+      "createdAt": "2026-12-19T03:12:14.862Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-19T03:12:25.819Z"
+    },
+    {
+      "id": "memurlar_izmir-karaburun-belediyesi-1-isci-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "04:04 İzmir Karaburun Belediyesi 1 İşçi Alacak",
+      "link": "https://ilan.memurlar.net/ilan/87292/izmir-karaburun-belediyesi-1-isci-alacak.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "a789d0d890",
+      "createdAt": "2026-12-19T03:12:15.034Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-19T03:12:25.982Z"
+    },
+    {
+      "id": "memurlar_zonguldak-merkez-sydv-gecici-1-isci-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "04:23 Zonguldak Merkez SYDV Geçici 1 İşçi Alacak",
+      "link": "https://ilan.memurlar.net/ilan/87298/zonguldak-merkez-sydv-gecici-1-isci-alacak.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "fab75862c5",
+      "createdAt": "2026-12-19T03:12:15.214Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-19T03:12:27.140Z"
+    },
+    {
+      "id": "memurlar_sivas-sarkisla-koylere-hizmet-goturme-birligi-gecici-1-isci-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "04:16 Sivas Şarkışla Köylere Hizmet Götürme Birliği Geçici 1 İşçi Alacak",
+      "link": "https://ilan.memurlar.net/ilan/87296/sivas-sarkisla-koylere-hizmet-goturme-birligi-gecici-1-isci-alacak.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "8b2d06b1fb",
+      "createdAt": "2026-12-19T03:12:15.397Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-19T03:12:27.471Z"
+    },
+    {
+      "id": "memurlar_mersin-il-saglik-mudurlugu-gecici-1-isci-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Mersin İl Sağlık Müdürlüğü Geçici 1 İşçi Alacak",
+      "link": "https://ilan.memurlar.net/ilan/87293/mersin-il-saglik-mudurlugu-gecici-1-isci-alacak.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "39538d2251",
+      "createdAt": "2026-12-19T03:12:15.573Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_kahramanmaras-dulkadiroglu-sydv-gecici-1-isci-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Kahramanmaraş Dulkadiroğlu SYDV Geçici 1 İşçi Alacak",
+      "link": "https://ilan.memurlar.net/ilan/87291/kahramanmaras-dulkadiroglu-sydv-gecici-1-isci-alacak.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "1d44419a80",
+      "createdAt": "2026-12-19T03:12:15.752Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_antalya-demre-hizmet-gecici-1-isci-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Antalya Demre Hizmet Geçici 1 İşçi Alacak",
+      "link": "https://ilan.memurlar.net/ilan/87290/antalya-demre-hizmet-gecici-1-isci-alacak.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "58b65ced97",
+      "createdAt": "2026-12-19T03:12:15.916Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
     }
   ],
   "reminders": [
