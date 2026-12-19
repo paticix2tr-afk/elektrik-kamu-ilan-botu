@@ -1,7 +1,7 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 18.12.2026 23:58:43  
-> **Taranan Toplam Aday İlan:** 0  
+> **Son Güncelleme:** 19.12.2026 01:16:25  
+> **Taranan Toplam Aday İlan:** 2  
 > **Başvurulabilecek Uygun İlan:** 36  
 
 ## 📋 Hızlı Bakış Tablosu
@@ -29,7 +29,7 @@
 | **İPEKYOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ** | Uzman Personel (Mühendislik) | 1 | KPSSP1, KPSSP2 veya KPSSP3 en az 80 puan | 06.01.2027 - 20.01.2027 | [İlana Git](https://www.ilan.gov.tr/ilan/2324522/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ipekyolu-kalkinma-ajansi-personel-alim-ilani) |
 | **İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.** | Bilişim / Mühendislik Personeli | Belirtilmemiş | Belirtilmemiş | Son Başvuru: 25.01.2027 | [İlana Git](https://www.iskur.gov.tr/medya/i4sc5v0b/kurum-dışı-kamu-işçi-alımı_ek_kurum-dışı-kamu-işçi-alımı-ilan-formu.pdf) |
 | **SAĞLIK BAKANLIĞI SAĞLIK BİLGİ SİSTEMLERİ GENEL MÜDÜRLÜĞÜ** | Sözleşmeli Bilişim Personeli | 9 | 2025 veya 2026 yıllarında yapılan KPSSP3 puanının yüzde yetmişi (%70) | 20/01/2027 - 29/01/2027 (Mülakat tarihleri) | [İlana Git](https://www.ilan.gov.tr/ilan/2329288/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-saglik-bakanligi-saglik-bilgi-sistemleri-sozlesmeli-bilisim-personeli-alim-ilani) |
-| **Konya Büyükşehir Belediyesi** | Elektrik / Elektrik-Elektronik Mühendisi | 7 | KPSSP3 en az 70 puan | 9-11 Şubat 2027 | [İlana Git](https://ilan.memurlar.net/ilan/87269/konya-buyuksehir-belediyesi-246-memur-muhendis-ve-itfaiye-eri-alacak.html) |
+| **Konya Büyükşehir Belediye Başkanlığı** | Mühendis (Elektrik-Elektronik, Elektrik, Elektronik ve Haberleşme) | 6 | KPSSP3 en az 70 puan | 09/02/2027 - 11/02/2027 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-12.pdf) |
 | **Hazine ve Maliye Bakanlığı** | Vergi Müfettiş Yardımcılığı | 20 (Mühendislik kontenjanı) | KPSSP1, KPSSP2 ve KPSSP3 puan türlerinin herhangi birinden 80 ve üzeri puan | 1 Mart 2027 Pazartesi saat 09.00 - 12 Mart 2027 Cuma saat 17.30 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-3.pdf) |
 | **İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.** | Mühendis / Bilişim Personeli | Belirtilmemiş | Belirtilmemiş | Son Başvuru: 30.05.2027 23:59 | [İlana Git](https://www.iskur.gov.tr/medya/i43lfreq/isbak1.pdf) |
 | **Ege Üniversitesi** | Sözleşmeli Personel | 273 | Belirtilmemiş | 17 Aralık - 24 Aralık | [İlana Git](https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=yENFduw7unFlkDjgSv9EDMCcBlFE2AEQAPJZ1JBop7GDEcZbDbZ85ssUvP%2bUmo1qh6uzoksFAuuVY3oHymJpduSnkI%2bpdWiJBOGVc1rEYYCv25f0iXCLm85c%2bAYg41L1) |
@@ -427,21 +427,21 @@
 
 ---
 
-### 22. Konya Büyükşehir Belediyesi
+### 22. Konya Büyükşehir Belediye Başkanlığı
 
-- **Pozisyon:** Elektrik / Elektrik-Elektronik Mühendisi
-- **Kaynak:** Memurlar.Net (ilan.memurlar.net)
-- **Kontenjan:** 7
+- **Pozisyon:** Mühendis (Elektrik-Elektronik, Elektrik, Elektronik ve Haberleşme)
+- **Kaynak:** T.C. Resmî Gazete
+- **Kontenjan:** 6
 - **KPSS Şartı:** KPSSP3 en az 70 puan
 - **Yaş Sınırı:** Belirtilmemiş
 - **Yabancı Dil:** Aranmıyor
-- **Özel Şartlar / Tecrübe:** En az B sınıfı sürücü belgesi
-- **Başvuru Tarihleri:** 9-11 Şubat 2027
-- **Başvuru Yeri / Şekli:** memuralim.konya.bel.tr
-- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanda Elektrik Mühendisliği (4 kişi) ve Elektrik-Elektronik Mühendisliği (3 kişi) mezunlarına yönelik Teknik Hizmetler sınıfında mühendis kadroları açılmıştır.
-- **Önemli Notlar:** Sözlü sınav 23 Mart 2027 tarihinde yapılacaktır.
+- **Özel Şartlar / Tecrübe:** En az (B) sınıfı sürücü belgesine sahip olmak
+- **Başvuru Tarihleri:** 09/02/2027 - 11/02/2027
+- **Başvuru Yeri / Şekli:** https://memuralim.konya.bel.tr/
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanda lisans düzeyinde elektrik-elektronik mühendisliği, elektronik ve haberleşme mühendisliği ve elektrik mühendisliği kadroları yer almaktadır.
+- **Önemli Notlar:** Adaylar şartlarını sağladığı yalnızca bir kadroya başvuru yapabileceklerdir. Sözlü sınav 23/03/2027 tarihinde yapılacaktır.
 
-👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://ilan.memurlar.net/ilan/87269/konya-buyuksehir-belediyesi-246-memur-muhendis-ve-itfaiye-eri-alacak.html)**
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-12.pdf)**
 
 ---
 
