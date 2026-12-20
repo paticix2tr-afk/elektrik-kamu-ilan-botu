@@ -1,7 +1,7 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 20.12.2026 05:15:19  
-> **Taranan Toplam Aday İlan:** 2  
+> **Son Güncelleme:** 20.12.2026 07:15:16  
+> **Taranan Toplam Aday İlan:** 1  
 > **Başvurulabilecek Uygun İlan:** 23  
 
 ## 📋 Hızlı Bakış Tablosu
