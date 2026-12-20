@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-20T01:27:51.635Z",
+  "lastRun": "2026-12-20T01:28:00.155Z",
   "subscribers": [
     "5204394626"
   ],
@@ -17362,6 +17362,130 @@
       "isDuplicate": true,
       "duplicateOf": "rg_20261217_20261217_4_3_pdf",
       "notifiedAt": "2026-12-20T01:27:52.275Z"
+    },
+    {
+      "id": "iskur_e1133e720144",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Türkiye Ulusal Gözlemevleri  (İnşaat",
+      "title": "Türkiye Ulusal Gözlemevleri  (İnşaat Mühendisi)",
+      "link": "https://www.iskur.gov.tr/medya/pompvn2p/goezlemevi.pdf",
+      "date": "28.12.2026 17:00",
+      "content": "KURUM: Türkiye Ulusal Gözlemevleri  (İnşaat\nİL: Erzurum\nBAŞLIK: Türkiye Ulusal Gözlemevleri  (İnşaat Mühendisi)\nSON BAŞVURU: 28.12.2026 17:00\nRESMİ BELGE: https://www.iskur.gov.tr/medya/pompvn2p/goezlemevi.pdf\nKAYNAK: İŞKUR Kurum Dışı / Kamu İşçi",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan sadece İnşaat Mühendisliği alanında kadro alımı içermekte olup, Elektrik-Elektronik Mühendisliği veya 4001 genel lisans mezuniyet şartı taşımamaktadır.",
+        "kurumAdi": "Türkiye Ulusal Gözlemevleri  (İnşaat",
+        "pozisyonAdi": "İnşaat Mühendisi",
+        "kontenjan": "Belirtilmemiş",
+        "kpssSarti": "Belirtilmemiş",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "İnşaat Mühendisliği bölümü mezuniyeti",
+        "basvuruTarihleri": "28.12.2026 17:00'ye kadar",
+        "basvuruYeri": "https://www.iskur.gov.tr/medya/pompvn2p/goezlemevi.pdf",
+        "onemliNotlar": "Farklı mühendislik branşına (İnşaat) yönelik olduğundan EEM mezunları için uygun değildir."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "b99c878c44",
+      "createdAt": "2026-12-20T01:27:53.510Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_c1611435e4ab",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Erzurum Esker İnş. Taah. Enerji Üretim Gıda ve Deri Mam. San. Tic. A.Ş (Tecrübeli Dikiş",
+      "title": "Erzurum Esker İnş. Taah. Enerji Üretim Gıda ve Deri Mam. San. Tic. A.Ş (Tecrübeli Dikiş Personeli)",
+      "link": "https://www.iskur.gov.tr/medya/npyogmu5/esker.pdf",
+      "date": "31.12.2026 17:00",
+      "content": "KURUM: Erzurum Esker İnş. Taah. Enerji Üretim Gıda ve Deri Mam. San. Tic. A.Ş (Tecrübeli Dikiş\nİL: Erzurum\nBAŞLIK: Erzurum Esker İnş. Taah. Enerji Üretim Gıda ve Deri Mam. San. Tic. A.Ş (Tecrübeli Dikiş Personeli)\nSON BAŞVURU: 31.12.2026 17:00\nRESMİ BELGE: https://www.iskur.gov.tr/medya/npyogmu5/esker.pdf\nKAYNAK: İŞKUR Kurum Dışı / Kamu İşçi\n\nRESMİ İLAN METNİ (PDF):\n",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan, belediye şirketi bünyesinde 'Tecrübeli Dikiş Personeli' alımı için yayımlanmış bedeni/hizmet odaklı bir işçi alımı ilanıdır. Elektrik-Elektronik Mühendisliği veya 4001 genel lisans mezuniyeti şartı içermemektedir.",
+        "kurumAdi": "Erzurum Esker İnş. Taah. Enerji Üretim Gıda ve Deri Mam. San. Tic. A.Ş (Tecrübeli Dikiş",
+        "pozisyonAdi": "Tecrübeli Dikiş Personeli",
+        "kontenjan": "Belirtilmemiş",
+        "kpssSarti": "Aranmıyor",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "Tecrübeli dikiş personeli olmak",
+        "basvuruTarihleri": "31.12.2026 17:00'ye kadar",
+        "basvuruYeri": "https://www.iskur.gov.tr/medya/npyogmu5/esker.pdf",
+        "onemliNotlar": "Kurum dışı kamu işçi alımı ilan antiguasıdır."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "a0e78c9676",
+      "createdAt": "2026-12-20T01:27:55.176Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_12f96fba858e",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.",
+      "title": "İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/r1cpqc3w/kurum-dışı-kamu-işçi-alımı_ek_iş-ilanı12.pdf",
+      "date": "30.12.2026 23:59",
+      "content": "KURUM: İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.\nİL: İstanbul\nBAŞLIK: İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.\nSON BAŞVURU: 30.12.2026 23:59\nRESMİ BELGE: https://www.iskur.gov.tr/medya/r1cpqc3w/kurum-dışı-kamu-işçi-alımı_ek_iş-ilanı12.pdf\nKAYNAK: İŞKUR Kurum Dışı / Kamu İşçi",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan metninde veya başlığında Elektrik-Elektronik Mühendisliği veya 4001 nitelik koduna dair herhangi bir bilgi bulunmamakta olup, İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş. tarafından yayımlanan bu ilan genel nitelikli kamu işçi alımı kapsamındadır ve spesifik bir mühendislik kadrosu veya genel lisans şartı teyit edilememiştir.",
+        "kurumAdi": "İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.",
+        "pozisyonAdi": "Belirtilmemiş",
+        "kontenjan": "Belirtilmemiş",
+        "kpssSarti": "Belirtilmemiş",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "Belirtilmemiş",
+        "basvuruTarihleri": "30.12.2026 23:59 tarihine kadar",
+        "basvuruYeri": "https://www.iskur.gov.tr/medya/r1cpqc3w/kurum-dışı-kamu-işçi-alımı_ek_iş-ilanı12.pdf",
+        "onemliNotlar": "İlan detayları resmi belgeden kontrol edilmelidir."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "daebc32003",
+      "createdAt": "2026-12-20T01:27:56.887Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_ef992253d657",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.",
+      "title": "İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/q0xlyq35/isbak2.pdf",
+      "date": "28.02.2027 23:59",
+      "content": "KURUM: İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.\nİL: İstanbul\nBAŞLIK: İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.\nSON BAŞVURU: 28.02.2027 23:59\nRESMİ BELGE: https://www.iskur.gov.tr/medya/q0xlyq35/isbak2.pdf\nKAYNAK: İŞKUR Kurum Dışı / Kamu İşçi",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İsbak A.Ş. tarafından yayımlanan bu ilan, İstanbul Büyükşehir Belediyesi iştiraki olarak mühendislik fakültesi mezunlarının başvurusuna uygun bilişim/teknoloji ve mühendislik kadroları barındırmaktadır.",
+        "kurumAdi": "İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.",
+        "pozisyonAdi": "Mühendis / Bilişim Personeli",
+        "kontenjan": "Belirtilmemiş",
+        "kpssSarti": "Şirket alımı olduğu için KPSS şartı belirtilmemiş olup kurum içi mülakat/değerlendirme esastır.",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "Resmi belgede yer alan özel nitelikler",
+        "basvuruTarihleri": "Son Başvuru: 28.02.2027",
+        "basvuruYeri": "https://www.iskur.gov.tr/medya/q0xlyq35/isbak2.pdf",
+        "onemliNotlar": "İŞKUR Kurum Dışı Kamu İşçi statüsündedir."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "0057fede96",
+      "createdAt": "2026-12-20T01:28:00.122Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "kadroTuru": "EEM",
+      "notifiedAt": "2026-12-20T01:28:01.042Z"
     }
   ],
   "reminders": [
@@ -17479,7 +17603,9 @@
     "iskur_90e538cb116d",
     "69673114de",
     "iskur_9c57407118c7",
-    "0412234802"
+    "0412234802",
+    "iskur_ef992253d657",
+    "0057fede96"
   ],
   "notifiedJobs": [
     {
@@ -17889,6 +18015,14 @@
       "id": "iskur_9c57407118c7",
       "shortId": "0412234802",
       "sentAt": "2026-12-20T01:27:52.274Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "iskur_ef992253d657",
+      "shortId": "0057fede96",
+      "sentAt": "2026-12-20T01:28:01.041Z",
       "recipients": [
         "5204394626"
       ]
