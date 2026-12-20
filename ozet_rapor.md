@@ -1,8 +1,8 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 20.12.2026 15:15:13  
+> **Son Güncelleme:** 20.12.2026 17:15:21  
 > **Taranan Toplam Aday İlan:** 1  
-> **Başvurulabilecek Uygun İlan:** 23  
+> **Başvurulabilecek Uygun İlan:** 24  
 
 ## 📋 Hızlı Bakış Tablosu
 
@@ -31,6 +31,7 @@
 | **Sağlık Bakanlığı** | Sözleşmeli Bilişim Personeli | 9 | KPSSP3 puanı ve KPSS dışındaki kadrolar için ilgili mevzuattaki şartlar | İlan detaylarında belirtilen tarihler arasındadır | [İlana Git](https://ilan.memurlar.net/ilan/87272/saglik-bakanligi-9-sozlesmeli-bilisim-personeli-alacak.html) |
 | **Yükseköğretim Kalite Kurulu Başkanlığı** | Uzman Yardımcısı | 5 | Belirtilmemiş | Belirtilmemiş | [İlana Git](https://ilan.memurlar.net/ilan/86967/yuksekogretim-kalite-kurulu-baskanligi-5-uzman-yardimcisi-alacak.html) |
 | **Doğu Karadeniz Kalkınma Ajansı** | Uzman Personel | 1 | Belirtilmemiş (Genellikle YDS/KPSS şartı aranmaktadır) | Belirtilmemiş | [İlana Git](https://ilan.memurlar.net/ilan/86852/dogu-karadeniz-kalkinma-ajansi-1-uzman-personel-alacak.html) |
+| **Merkezi Finans ve İhale Birimi** | Uzman Yardımcısı / Uzman | Belirtilmemiş | KPSS şartı ilanın detaylarında yer almaktadır | Belirtilmemiş | [İlana Git](https://ilan.memurlar.net/ilan/85835/merkezi-finans-ve-ihale-birimi-uzman-alacak.html) |
 
 ---
 
@@ -447,6 +448,24 @@
 - **Önemli Notlar:** İlan metni detay içermediğinden başvuru şartları için kurumun resmi duyurusu mutlaka incelenmelidir.
 
 👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://ilan.memurlar.net/ilan/86852/dogu-karadeniz-kalkinma-ajansi-1-uzman-personel-alacak.html)**
+
+---
+
+### 24. Merkezi Finans ve İhale Birimi
+
+- **Pozisyon:** Uzman Yardımcısı / Uzman
+- **Kaynak:** Memurlar.Net (ilan.memurlar.net)
+- **Kontenjan:** Belirtilmemiş
+- **KPSS Şartı:** KPSS şartı ilanın detaylarında yer almaktadır
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** Belirtilmemiş
+- **Özel Şartlar / Tecrübe:** Detaylar ilan metninde yer almaktadır
+- **Başvuru Tarihleri:** Belirtilmemiş
+- **Başvuru Yeri / Şekli:** Memurlar.Net ilan detayı
+- **Yapay Zeka Uygunluk Değerlendirmesi:** Merkezi Finans ve İhale Birimi tarafından yayımlanan uzman alım ilanı genel nitelikli uzmanlık pozisyonları içerebileceğinden ve metin içeriği özet olduğundan içerik yetersiz olarak işaretlenmiş, ancak genel idari/mühendislik uzmanlık kadroları ihtimali nedeniyle uygun kabul edilmiştir.
+- **Önemli Notlar:** İlan metni özet olduğundan başvuru şartları için kurumun resmi duyurusu incelenmelidir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://ilan.memurlar.net/ilan/85835/merkezi-finans-ve-ihale-birimi-uzman-alacak.html)**
 
 ---
 

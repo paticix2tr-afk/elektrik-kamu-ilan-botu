@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-20T15:15:13.525Z",
+  "lastRun": "2026-12-20T17:15:21.961Z",
   "subscribers": [
     "5204394626"
   ],
@@ -17962,6 +17962,58 @@
       ],
       "kadroTuru": "TUM_LISANS_4001",
       "notifiedAt": "2026-12-20T05:15:18.244Z"
+    },
+    {
+      "id": "iskur_1797c1b3ebe5",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Bilecik Gölpazarı Sosyal Yardımlaşma ve Dayanışma Vakfı Temizlik Görevlisi",
+      "title": "Bilecik Gölpazarı Sosyal Yardımlaşma ve Dayanışma Vakfı Temizlik Görevlisi",
+      "link": "https://www.iskur.gov.tr/medya/gkndujcm/goelpazarı-sydv.pdf",
+      "date": "23.12.2026 17:30 (son 2 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Bilecik Gölpazarı Sosyal Yardımlaşma ve Dayanışma Vakfı Temizlik Görevlisi"
+      },
+      "shortId": "deec93f5ae",
+      "createdAt": "2026-12-20T17:12:31.019Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_merkezi-finans-ve-ihale-birimi-uzman-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Merkezi Finans ve İhale Birimi Uzman alacak",
+      "link": "https://ilan.memurlar.net/ilan/85835/merkezi-finans-ve-ihale-birimi-uzman-alacak.html",
+      "date": "İlan detayında",
+      "content": "Merkezi Finans ve İhale Birimi Uzman alacak",
+      "kurumAdi": "Merkezi Finans ve İhale Birimi",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": true,
+        "kadroTuru": "EEM_VE_4001",
+        "uygunlukNedeni": "Merkezi Finans ve İhale Birimi tarafından yayımlanan uzman alım ilanı genel nitelikli uzmanlık pozisyonları içerebileceğinden ve metin içeriği özet olduğundan içerik yetersiz olarak işaretlenmiş, ancak genel idari/mühendislik uzmanlık kadroları ihtimali nedeniyle uygun kabul edilmiştir.",
+        "kurumAdi": "Merkezi Finans ve İhale Birimi",
+        "pozisyonAdi": "Uzman Yardımcısı / Uzman",
+        "kontenjan": "Belirtilmemiş",
+        "kpssSarti": "KPSS şartı ilanın detaylarında yer almaktadır",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Belirtilmemiş",
+        "tecrubeVeSertifika": "Detaylar ilan metninde yer almaktadır",
+        "basvuruTarihleri": "Belirtilmemiş",
+        "basvuruYeri": "Memurlar.Net ilan detayı",
+        "onemliNotlar": "İlan metni özet olduğundan başvuru şartları için kurumun resmi duyurusu incelenmelidir."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "8920c0e9fc",
+      "createdAt": "2026-12-20T17:15:21.178Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "kadroTuru": "EEM_VE_4001",
+      "notifiedAt": "2026-12-20T17:15:21.920Z"
     }
   ],
   "reminders": [
@@ -18093,7 +18145,9 @@
     "memurlar_yuksekogretim-kalite-kurulu-baskanligi-5-uzman-yardimcisi-alacak",
     "ae5b82e55b",
     "memurlar_dogu-karadeniz-kalkinma-ajansi-1-uzman-personel-alacak",
-    "03bdab426f"
+    "03bdab426f",
+    "memurlar_merkezi-finans-ve-ihale-birimi-uzman-alacak",
+    "8920c0e9fc"
   ],
   "notifiedJobs": [
     {
@@ -18543,6 +18597,14 @@
       "id": "memurlar_dogu-karadeniz-kalkinma-ajansi-1-uzman-personel-alacak",
       "shortId": "03bdab426f",
       "sentAt": "2026-12-20T05:15:18.242Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "memurlar_merkezi-finans-ve-ihale-birimi-uzman-alacak",
+      "shortId": "8920c0e9fc",
+      "sentAt": "2026-12-20T17:15:21.919Z",
       "recipients": [
         "5204394626"
       ]
