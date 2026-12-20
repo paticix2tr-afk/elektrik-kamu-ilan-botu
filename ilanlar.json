@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-20T01:16:59.426Z",
+  "lastRun": "2026-12-20T01:17:05.294Z",
   "subscribers": [
     "5204394626"
   ],
@@ -15873,6 +15873,40 @@
       ],
       "kadroTuru": "TUM_LISANS_4001",
       "notifiedAt": "2026-12-20T01:17:00.023Z"
+    },
+    {
+      "id": "memurlar_saglik-bakanligi-9-sozlesmeli-bilisim-personeli-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Sağlık Bakanlığı 9 Sözleşmeli Bilişim Personeli Alacak",
+      "link": "https://ilan.memurlar.net/ilan/87272/saglik-bakanligi-9-sozlesmeli-bilisim-personeli-alacak.html",
+      "date": "İlan detayında",
+      "content": "Sağlık Bakanlığı 9 Sözleşmeli Bilişim Personeli Alacak",
+      "kurumAdi": "Sağlık Bakanlığı",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "Sağlık Bakanlığı tarafından yayımlanan Sözleşmeli Bilişim Personeli alım ilanında, Elektrik-Elektronik Mühendisliği ve mühendislik fakültelerinin ilgili bölümlerinden mezun adayların başvurabileceği bilişim pozisyonları yer almaktadır.",
+        "kurumAdi": "Sağlık Bakanlığı",
+        "pozisyonAdi": "Sözleşmeli Bilişim Personeli",
+        "kontenjan": "9",
+        "kpssSarti": "KPSS P3 puanı ve YDS şartı (Bilişim personeli alım yönetmeliğine göre)",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "İngilizce dil şartı aranmaktadır",
+        "tecrubeVeSertifika": "Özel şartlar ve pozisyonlara göre değişen mesleki tecrübe ile sertifika gereksinimleri aranmaktadır.",
+        "basvuruTarihleri": "İlan detaylarında belirtilmiştir",
+        "basvuruYeri": "Kariyer Kapısı (isealimkariyerkapisi.cbiko.gov.tr)",
+        "onemliNotlar": "Bilişim personeli alımlarında genellikle yazılı/sözlü sınav veya mülakat uygulanmaktadır."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "81abea9a0f",
+      "createdAt": "2026-12-20T01:17:05.273Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "kadroTuru": "EEM",
+      "notifiedAt": "2026-12-20T01:17:06.201Z"
     }
   ],
   "reminders": [
@@ -15958,7 +15992,9 @@
     "memurlar_yuksekogretim-kalite-kurulu-baskanligi-5-uzman-yardimcisi-alacak",
     "ae5b82e55b",
     "memurlar_dogu-karadeniz-kalkinma-ajansi-1-uzman-personel-alacak",
-    "03bdab426f"
+    "03bdab426f",
+    "memurlar_saglik-bakanligi-9-sozlesmeli-bilisim-personeli-alacak",
+    "81abea9a0f"
   ],
   "notifiedJobs": [
     {
@@ -16240,6 +16276,14 @@
       "id": "memurlar_dogu-karadeniz-kalkinma-ajansi-1-uzman-personel-alacak",
       "shortId": "03bdab426f",
       "sentAt": "2026-12-20T01:17:00.023Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "memurlar_saglik-bakanligi-9-sozlesmeli-bilisim-personeli-alacak",
+      "shortId": "81abea9a0f",
+      "sentAt": "2026-12-20T01:17:06.200Z",
       "recipients": [
         "5204394626"
       ]
