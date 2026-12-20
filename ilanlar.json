@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-20T01:30:53.062Z",
+  "lastRun": "2026-12-20T03:15:09.904Z",
   "subscribers": [
     "5204394626"
   ],
@@ -17894,6 +17894,40 @@
       "shortId": "dad017fdfa",
       "createdAt": "2026-12-20T01:30:52.126Z",
       "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_yuksekogretim-kalite-kurulu-baskanligi-5-uzman-yardimcisi-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Yükseköğretim Kalite Kurulu Başkanlığı 5 Uzman Yardımcısı Alacak",
+      "link": "https://ilan.memurlar.net/ilan/86967/yuksekogretim-kalite-kurulu-baskanligi-5-uzman-yardimcisi-alacak.html",
+      "date": "İlan detayında",
+      "content": "Yükseköğretim Kalite Kurulu Başkanlığı 5 Uzman Yardımcısı Alacak",
+      "kurumAdi": "Yükseköğretim Kalite Kurulu Başkanlığı",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": true,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "Yükseköğretim Kalite Kurulu Başkanlığı tarafından 5 Uzman Yardımcısı alımı yapılacağı duyurulmuş olup, uzman yardımcılığı kadrolarında genellikle tüm lisans mezunlarının veya ilgili mühendislik fakültesi mezunlarının başvurabileceği genel şartlar yer alabilmektedir. Detaylı nitelik şartları metinde yer almadığı için içerik yetersiz olarak işaretlenmiştir ancak başvuru potansiyeli barındırmaktadır.",
+        "kurumAdi": "Yükseköğretim Kalite Kurulu Başkanlığı",
+        "pozisyonAdi": "Uzman Yardımcısı",
+        "kontenjan": "5",
+        "kpssSarti": "Belirtilmemiş",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Belirtilmemiş",
+        "tecrubeVeSertifika": "Belirtilmemiş",
+        "basvuruTarihleri": "Belirtilmemiş",
+        "basvuruYeri": "Memurlar.Net ilan detayları",
+        "onemliNotlar": "İlan metninin tamamı ve detaylı şartlar için resmi ilan metninin incelenmesi gerekmektedir."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "ae5b82e55b",
+      "createdAt": "2026-12-20T03:15:05.918Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "kadroTuru": "EEM",
+      "notifiedAt": "2026-12-20T03:15:06.716Z"
     }
   ],
   "reminders": [
@@ -18021,7 +18055,9 @@
     "ilangov_2329137",
     "cb2b6696cc",
     "iskur_tpao_20261215_172_personel",
-    "f801a87c4f"
+    "f801a87c4f",
+    "memurlar_yuksekogretim-kalite-kurulu-baskanligi-5-uzman-yardimcisi-alacak",
+    "ae5b82e55b"
   ],
   "notifiedJobs": [
     {
@@ -18455,6 +18491,14 @@
       "id": "iskur_tpao_20261215_172_personel",
       "shortId": "f801a87c4f",
       "sentAt": "2026-12-20T01:30:52.999Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "memurlar_yuksekogretim-kalite-kurulu-baskanligi-5-uzman-yardimcisi-alacak",
+      "shortId": "ae5b82e55b",
+      "sentAt": "2026-12-20T03:15:06.714Z",
       "recipients": [
         "5204394626"
       ]

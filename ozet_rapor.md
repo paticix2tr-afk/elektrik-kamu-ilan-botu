@@ -1,8 +1,8 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 20.12.2026 01:30:53  
-> **Taranan Toplam Aday İlan:** 73  
-> **Başvurulabilecek Uygun İlan:** 21  
+> **Son Güncelleme:** 20.12.2026 03:15:09  
+> **Taranan Toplam Aday İlan:** 3  
+> **Başvurulabilecek Uygun İlan:** 22  
 
 ## 📋 Hızlı Bakış Tablosu
 
@@ -29,6 +29,7 @@
 | **Hazine ve Maliye Bakanlığı** | Vergi Müfettiş Yardımcısı | 20 (Mühendislik Mezunları İçin, Toplam: 100) | 2025 veya 2026 KPSSP1, KPSSP2 veya KPSSP3 puan türünden en az 80 puan | 1 Mart 2027 - 12 Mart 2027 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-3.pdf) |
 | **İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.** | Mühendis / Bilişim Personeli | Belirtilmemiş | Aranmıyor (Kurum dışı kamu işçi alımı) | 30.05.2027 tarihine kadar | [İlana Git](https://www.iskur.gov.tr/medya/i43lfreq/isbak1.pdf) |
 | **Sağlık Bakanlığı** | Sözleşmeli Bilişim Personeli | 9 | KPSSP3 puanı ve KPSS dışındaki kadrolar için ilgili mevzuattaki şartlar | İlan detaylarında belirtilen tarihler arasındadır | [İlana Git](https://ilan.memurlar.net/ilan/87272/saglik-bakanligi-9-sozlesmeli-bilisim-personeli-alacak.html) |
+| **Yükseköğretim Kalite Kurulu Başkanlığı** | Uzman Yardımcısı | 5 | Belirtilmemiş | Belirtilmemiş | [İlana Git](https://ilan.memurlar.net/ilan/86967/yuksekogretim-kalite-kurulu-baskanligi-5-uzman-yardimcisi-alacak.html) |
 
 ---
 
@@ -144,10 +145,10 @@
 
 ### 7. Kırklareli Üniversitesi
 
-- **Pozisyon:** Öğretim Görevlisi (Ders Verecek)
+- **Pozisyon:** Öğretim Görevlisi (Elektrik Enerjisi Üretim, İletim ve Dağıtımı)
 - **Kaynak:** T.C. Resmî Gazete
 - **Kontenjan:** 1
-- **KPSS Şartı:** ALES en az 70 puan (SAY)
+- **KPSS Şartı:** ALES En az 70 puan (SAY)
 - **Yaş Sınırı:** Belirtilmemiş
 - **Yabancı Dil:** Aranmıyor
 - **Özel Şartlar / Tecrübe:** Elektrik Mühendisliği veya Elektrik-Elektronik Mühendisliği vb. lisans mezunu olup bu alanlardan birinde tezli yüksek lisans yapmış olmak ve lisans mezuniyeti sonrasında belgelendirmek kaydıyla ilgili alanda en az 2 (iki) yıl sektör deneyimine sahip olmak.
@@ -342,7 +343,7 @@
 
 ### 18. Konya Büyükşehir Belediye Başkanlığı
 
-- **Pozisyon:** Mühendis (Elektrik-Elektronik, Elektronik ve Haberleşme, Elektrik)
+- **Pozisyon:** Mühendis (Elektrik-Elektronik, Elektrik, Elektronik ve Haberleşme)
 - **Kaynak:** T.C. Resmî Gazete
 - **Kontenjan:** 6
 - **KPSS Şartı:** KPSSP3 en az 70 puan
@@ -378,7 +379,7 @@
 
 ### 20. İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
 
-- **Pozisyon:** Mühendis / Teknik Personel
+- **Pozisyon:** Mühendis / Bilişim Personeli
 - **Kaynak:** İŞKUR Kurum Dışı / Kamu İşçi
 - **Kontenjan:** Belirtilmemiş
 - **KPSS Şartı:** Aranmıyor (Kurum dışı kamu işçi alımı)
@@ -409,6 +410,24 @@
 - **Önemli Notlar:** Sözleşmeli bilişim personeli alımlarında özel şartlar ve yazılım/donanım tecrübesi aranabilmektedir.
 
 👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://ilan.memurlar.net/ilan/87272/saglik-bakanligi-9-sozlesmeli-bilisim-personeli-alacak.html)**
+
+---
+
+### 22. Yükseköğretim Kalite Kurulu Başkanlığı
+
+- **Pozisyon:** Uzman Yardımcısı
+- **Kaynak:** Memurlar.Net (ilan.memurlar.net)
+- **Kontenjan:** 5
+- **KPSS Şartı:** Belirtilmemiş
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** Belirtilmemiş
+- **Özel Şartlar / Tecrübe:** Belirtilmemiş
+- **Başvuru Tarihleri:** Belirtilmemiş
+- **Başvuru Yeri / Şekli:** Memurlar.Net ilan detayları
+- **Yapay Zeka Uygunluk Değerlendirmesi:** Yükseköğretim Kalite Kurulu Başkanlığı tarafından 5 Uzman Yardımcısı alımı yapılacağı duyurulmuş olup, uzman yardımcılığı kadrolarında genellikle tüm lisans mezunlarının veya ilgili mühendislik fakültesi mezunlarının başvurabileceği genel şartlar yer alabilmektedir. Detaylı nitelik şartları metinde yer almadığı için içerik yetersiz olarak işaretlenmiştir ancak başvuru potansiyeli barındırmaktadır.
+- **Önemli Notlar:** İlan metninin tamamı ve detaylı şartlar için resmi ilan metninin incelenmesi gerekmektedir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://ilan.memurlar.net/ilan/86967/yuksekogretim-kalite-kurulu-baskanligi-5-uzman-yardimcisi-alacak.html)**
 
 ---
 
