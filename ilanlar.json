@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-20T20:21:59.581Z",
+  "lastRun": "2026-12-20T21:14:21.355Z",
   "subscribers": [
     "5204394626"
   ],
@@ -7560,7 +7560,8 @@
       "notifiedTelegram": false,
       "shortId": "95887c21c0",
       "createdAt": "2026-12-07T19:45:33.566Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261201_20261201_4_4_pdf",
@@ -11239,7 +11240,8 @@
       "shortId": "143f3c2e2c",
       "createdAt": "2026-12-15T20:05:36.947Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_5690cd5b305e",
@@ -11596,7 +11598,8 @@
       "shortId": "b5243681bf",
       "createdAt": "2026-12-15T20:06:15.707Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_8d5effbcf8de",
@@ -12116,7 +12119,8 @@
       "shortId": "61f7862843",
       "createdAt": "2026-12-15T20:10:52.440Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_f41f27b011e8",
@@ -13099,7 +13103,8 @@
       "shortId": "fb9ce60eb8",
       "createdAt": "2026-12-19T23:35:48.389Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261219_20261219_4_1_pdf",
@@ -13833,7 +13838,8 @@
       "shortId": "d94be98203",
       "createdAt": "2026-12-19T23:36:17.728Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_43e885c684f3",
@@ -13851,7 +13857,8 @@
       "shortId": "0029945918",
       "createdAt": "2026-12-19T23:36:18.583Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_1dc0f4041c5a",
@@ -14085,7 +14092,8 @@
       "shortId": "3552f392f7",
       "createdAt": "2026-12-19T23:36:28.990Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_b62b39262fe8",
@@ -14103,7 +14111,8 @@
       "shortId": "8271162cf2",
       "createdAt": "2026-12-19T23:36:29.267Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_f1e63d65f5c2",
@@ -14121,7 +14130,8 @@
       "shortId": "21e8c0836f",
       "createdAt": "2026-12-19T23:36:35.513Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_cbafef728211",
@@ -14247,7 +14257,8 @@
       "shortId": "0b27d769cc",
       "createdAt": "2026-12-19T23:36:41.204Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_15010e3a46c4",
@@ -14265,7 +14276,8 @@
       "shortId": "4d4b2c3029",
       "createdAt": "2026-12-19T23:36:41.603Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_ac26d50948ab",
@@ -14283,7 +14295,8 @@
       "shortId": "869cb53897",
       "createdAt": "2026-12-19T23:36:41.976Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_7e9a0d180e36",
@@ -14301,7 +14314,8 @@
       "shortId": "f352be0d91",
       "createdAt": "2026-12-19T23:36:42.861Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_08fb7111adfe",
@@ -14337,7 +14351,8 @@
       "shortId": "c6e2ccb66f",
       "createdAt": "2026-12-19T23:36:43.512Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_0cfca5766346",
@@ -14391,7 +14406,8 @@
       "shortId": "1ff1bcb167",
       "createdAt": "2026-12-19T23:36:44.287Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_ba958fb70104",
@@ -14553,7 +14569,8 @@
       "shortId": "d3b1ce889e",
       "createdAt": "2026-12-19T23:36:52.503Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_f18b60335f4d",
@@ -15867,7 +15884,7 @@
         "basvuruYeri": "www.pa.edu.tr",
         "onemliNotlar": "Genel Müdürlükçe belirlenen kontenjanın 8 katı kadar aday şahsen müracaata çağrılacaktır."
       },
-      "isSuitable": true,
+      "isSuitable": false,
       "notifiedTelegram": true,
       "shortId": "13b0d41fed",
       "createdAt": "2026-12-20T01:16:22.966Z",
@@ -15875,7 +15892,8 @@
         "5204394626"
       ],
       "kadroTuru": "EEM",
-      "notifiedAt": "2026-12-20T01:16:23.585Z"
+      "notifiedAt": "2026-12-20T01:16:23.585Z",
+      "isExpired": true
     },
     {
       "id": "rg_20261220_20261220_4_2_pdf",
@@ -15935,7 +15953,8 @@
       "notifiedTelegram": false,
       "shortId": "83ad33d470",
       "createdAt": "2026-12-20T01:16:26.938Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261219_20261219_4_11_pdf",
