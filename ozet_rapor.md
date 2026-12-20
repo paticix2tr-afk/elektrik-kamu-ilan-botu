@@ -144,10 +144,10 @@
 
 ### 7. Kırklareli Üniversitesi
 
-- **Pozisyon:** Öğretim Görevlisi (Elektrik Enerjisi Üretim, İletim ve Dağıtımı)
+- **Pozisyon:** Öğretim Görevlisi (Ders Verecek)
 - **Kaynak:** T.C. Resmî Gazete
 - **Kontenjan:** 1
-- **KPSS Şartı:** ALES En az 70 puan (SAY)
+- **KPSS Şartı:** ALES en az 70 puan (SAY)
 - **Yaş Sınırı:** Belirtilmemiş
 - **Yabancı Dil:** Aranmıyor
 - **Özel Şartlar / Tecrübe:** Elektrik Mühendisliği veya Elektrik-Elektronik Mühendisliği vb. lisans mezunu olup bu alanlardan birinde tezli yüksek lisans yapmış olmak ve lisans mezuniyeti sonrasında belgelendirmek kaydıyla ilgili alanda en az 2 (iki) yıl sektör deneyimine sahip olmak.
@@ -342,7 +342,7 @@
 
 ### 18. Konya Büyükşehir Belediye Başkanlığı
 
-- **Pozisyon:** Mühendis (Elektrik-Elektronik, Elektrik, Elektronik ve Haberleşme)
+- **Pozisyon:** Mühendis (Elektrik-Elektronik, Elektronik ve Haberleşme, Elektrik)
 - **Kaynak:** T.C. Resmî Gazete
 - **Kontenjan:** 6
 - **KPSS Şartı:** KPSSP3 en az 70 puan
@@ -378,7 +378,7 @@
 
 ### 20. İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
 
-- **Pozisyon:** Mühendis / Bilişim Personeli
+- **Pozisyon:** Mühendis / Teknik Personel
 - **Kaynak:** İŞKUR Kurum Dışı / Kamu İşçi
 - **Kontenjan:** Belirtilmemiş
 - **KPSS Şartı:** Aranmıyor (Kurum dışı kamu işçi alımı)
