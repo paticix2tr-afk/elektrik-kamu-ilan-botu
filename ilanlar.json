@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-20T01:30:36.796Z",
+  "lastRun": "2026-12-20T01:30:53.062Z",
   "subscribers": [
     "5204394626"
   ],
@@ -10866,8 +10866,11 @@
       },
       "shortId": "f801a87c4f",
       "createdAt": "2026-12-15T19:55:47.393Z",
-      "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedTelegram": true,
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "notifiedAt": "2026-12-20T01:30:53.000Z"
     },
     {
       "id": "ilangov_2326246",
@@ -17705,32 +17708,32 @@
       "notifiedChatIds": []
     },
     {
-      "id": "ilangov_2329141",
+      "id": "ilangov_2329137",
       "source": "İlan.gov.tr Kamu",
       "kurumAdi": "İSTANBUL GELİŞİM ÜNİVERSİTESİ REKTÖRLÜĞÜ",
       "title": "İstanbul Gelişim Üniversitesi Akademik Personel Alım İlanı",
-      "link": "https://www.ilan.gov.tr/ilan/2329141/kamu-akademik-personel-akademik-personel-alimlari-istanbul-gelisim-universitesi-akademik-personel-alim-ilani",
+      "link": "https://www.ilan.gov.tr/ilan/2329137/kamu-akademik-personel-akademik-personel-alimlari-istanbul-gelisim-universitesi-akademik-personel-alim-ilani",
       "date": "17.12.2026",
-      "content": "KURUM: İSTANBUL GELİŞİM ÜNİVERSİTESİ REKTÖRLÜĞÜ\nBAŞLIK: İstanbul Gelişim Üniversitesi Akademik Personel Alım İlanı\nŞEHİR: İSTANBUL\nTARİH: 17.12.2026\nLİNK: https://www.ilan.gov.tr/ilan/2329141/kamu-akademik-personel-akademik-personel-alimlari-istanbul-gelisim-universitesi-akademik-personel-alim-ilani\nİÇERİK:\nİstanbul Gelişim Üniversitesi Rektörlüğünden AKADEMİK PERSONEL ALIM İLANI (ÖĞRETİM GÖREVLİSİ) Üniversitemiz, 2547 sayılı Kanun ve “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav İle Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmeliğin” ilgili maddelerine göre aşağıda belirtilen akademik birimlere karşılarında belirtilen unvanlarda Öğretim Elemanları alınacaktır. Duyuru Başlama Tarihi : 17.12.2026 Son Başvuru Tarihi : 31.12.2026 Ön Değerlendirme Tarihi : 04.01.2027 Sınav Giriş Tarihi : 06.01.2027 Sonuç Açıklama Tarihi : 08.01.2027 Sonuçların İlan Edileceği İnternet Sitesi : www.gelisim.edu.tr Başvuru Şekli : Şahsen veya Posta Yolu. Başvuru Koşulu : Adaylar ilan edilen kadrolardan sadece 1 (bir) kadro ilanına başvuru yapabilir. Atanma Koşulu : Nihai değerlendirme sonucunda asil olarak atanmaya hak kazanan adayın atama dosyasında, diplomanın aslı/aslı gibidir veya noter onaylı diploma suretinin bulunması gerekmektedir. BAŞVURU YERİ : Her bölüm/program bağlı bulunduğu Dekanlık/Müdürlüğe başvuru yapacaktır. BAŞVURU EVRAKLARI; -Başvuru Dilekçesi (İlgili Dekanlık veya Müdürlüğe hitaben yazılmış başvuru dilekçesinde ilan başvuru numarası belirtilerek başvuru yapılmaktadır.) -2 Adet Fotoğraf, Nüfus Cüzdan Fotokopisi -Lisans Mezuniyet Belgesi (Şahsen ve posta ile yapılan başvurularda, diplomanın aslı ya da www.turkiye.gov.tr adresinden alınacak “Yükseköğretim Mezun Belgesi” gerekmektedir). -Yüksek Lisans Mezuniyet Belgesi (Şahsen ve posta ile yapılan başvurularda, diplomanın aslı ya da www.turkiye.gov.tr adresinden alınacak “Yükseköğretim Mezun Belgesi” gerekmektedir). -Lisans Transkript Belgesi (Şahsen veya posta ile başvurularda transkriptin aslı ya da www.turkiye.gov.tr adresinden alınacak “Transkript Belgesi” gerekmektedir). -ALES Belgesi -Yabancı Dil Belgesi (Yükseköğretim Kurulu Başkanlığınca kabul edilen sınav belgesi gerekmektedir). -YÖK Formatlı Özgeçmiş -SGK 4A Hizmet Dökümü (YÖK'ün yayınladığı ALES'ten muaf olan programlara yapılacak başvurular için gereklidir). <!--td {border: 1px solid #cccccc;overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;}br {mso-data-placement:same-cell;}--> İLAN NO İSTANBUL GELİŞİM MESLEK YÜKSEKOKULU ÖZEL ŞARTLAR KADRO SAYISI KADRO ÜNVANI ALES PUAN TÜRÜ ALES PUAN ŞARTI YDS / EŞDEĞERİ PUAN ŞARTI 20261216 Bilgisayar Programcılığı (İngilizce)* Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar Teknolojisi ve Bilişim Sistemleri ya da Bilgisayar ve Öğretim Teknolojileri Öğretmenliği bölümlerinin birinden lisans mezunu olup, ilgili alanlardan birinden tezli yüksek lisans yapmış olmak. 2 Öğretim Görevlisi SAY 70 85 (İngilizce)* 20261217 Bilişim Güvenliği Teknolojisi Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar Teknolojisi ve Bilişim Sistemleri ya da Bilgisayar ve Öğretim Teknolojileri Öğretmenliği bölümlerinin birinden lisans mezunu olup, ilgili alanlardan birinden tezli yüksek lisans yapmış olmak. 2 Öğretim Görevlisi SAY 70 - 20261218 Elektrik Enerjisi Üretim, İletim ve Dağıtımı Elektrik Mühendisliği veya Elektrik-Elektronik Mühendisliği bölümlerinden birinden lisans mezunu olup, ilgili alanlardan birinden tezli yüksek lisans yapmış olmak. 1 Öğretim Görevlisi SAY 70 - 20261219 Mekatronik Mekatronik Mühendisliği, Makine Mühendisliği veya Kontrol ve Otomasyon Mühendisliği bölümlerinin birinden lisans mezunu olmak ve bu alanların birinde tezli yüksek lisans yapmış olmak. 1 Öğretim Görevlisi SAY 70 - 20261220 Sivil Havacılık Kabin Hizmetleri (İngilizce)* Havacılık Yönetimi, Havacılık İşletmeciliği veya Sivil Hava Ulaştırma İşletmeciliği bölümlerinin birinden lisans mezunu olup, alanında tezli yüksek lisans mezunu olmak ya da lisans mezuniyeti sonrası belgelendirmek kaydıyla alanında en az 2 yıllık deneyime sahip olmak. 1 Öğretim Görevlisi YÖK 29.06.2026/E- 44484 Sayılı Yazı MUAF 85 (İngilizce)* 20261221 Oyun Geliştirme ve Programlama Dijital Oyun Ta",
+      "content": "KURUM: İSTANBUL GELİŞİM ÜNİVERSİTESİ REKTÖRLÜĞÜ\nBAŞLIK: İstanbul Gelişim Üniversitesi Akademik Personel Alım İlanı\nŞEHİR: İSTANBUL\nTARİH: 17.12.2026\nLİNK: https://www.ilan.gov.tr/ilan/2329137/kamu-akademik-personel-akademik-personel-alimlari-istanbul-gelisim-universitesi-akademik-personel-alim-ilani\nİÇERİK:\nİstanbul Gelişim Üniversitesi Rektörlüğünden AKADEMİK PERSONEL ALIM İLANI (PROFESÖR, DOÇENT, DOKTOR ÖĞRETİM ÜYESİ) Üniversitemize; 2547 sayılı Yükseköğretim Kanunu \"Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği” ve “İstanbul Gelişim Üniversitesi Öğretim Üyeliğine Atama ve Yükseltilme Ölçütleri” hükümlerinde aranan koşulları yerine getirmiş olmak kaydı ile aylık ve özlük hakları yönünden 4857 Sayılı İş Kanunu hükümlerine tabi olarak aşağıda belirtilen bölümlere öğretim üyeleri alınacaktır. İlana konu olan kadrolar tam zamanlıdır. 2547 sayılı Kanunun 26. maddesinde belirtilen şartları taşıyan Profesör adaylarının; nüfus cüzdanı fotokopisi, 2 adet fotoğraf, YÖK formatlı özgeçmiş, öğrenim durumunu gösteren belgeler (onaylı suret ve yurt dışından alınan diplomalar için denklik belgesi) kadro başvuru dilekçesi, doçentlik belgesi, yayın listesi, bilimsel yayınlarını, kongre ve konferans tebliğleri ile bunlara yapılan atıfları, yönetimlerinde devam eden ve biten doktora ve yüksek lisans çalışmalarını, Üniversite Yönetimine katkılarını kapsayan belge ve bilgileri içeren 7 (yedi) adet jüri dosyasını dijital ortamda taratılmış şekilde (PDF formatında) CD/USB flash belleğe aktarılmış şekilde İstanbul Gelişim Üniversitesi Rektörlüğüne başvurmaları gerekmektedir. 2547 sayılı Kanunun 24. maddesinde belirtilen şartları taşıyan Doçent adaylarının; nüfus cüzdanı fotokopisi, 2 adet fotoğraf, YÖK formatlı özgeçmiş, öğrenim durumunu gösteren belgeler (onaylı suret ve yurt dışından alınan diplomalar için denklik belgesi) kadro başvuru dilekçesi, doçentlik belgesi, yayın listesi, bilimsel çalışma ve yayınlarını kapsayan 5 (beş) adet jüri dosyasını dijital ortamda taratılmış şekilde (PDF formatında) CD/USB flash belleğe aktarılmış şekilde İstanbul Gelişim Üniversitesi Rektörlüğüne başvurmaları gerekmektedir. 2547 sayılı Kanunun 23. maddesinde belirtilen şartları taşıyan Doktor Öğretim Üyesi adaylarının; kadro başvuru dilekçesi, nüfus cüzdanı fotokopisi, 2 adet fotoğraf, YÖK formatlı özgeçmiş, lisans, yüksek lisans ve doktora/tıpta uzmanlık/sanatta yeterlilik belgesi (mezuniyet belgesinin aslı veya noter onaylı suret ve yurt dışından alınan diplomalar için denklik belgesi) bilimsel çalışmalarını ve yayınlarını kapsayan 5 (beş) adet jüri dosyasını dijital ortamda taratılmış şekilde (PDF formatında) CD/USB flash belleğe aktarılmış şekilde ilan edilen dekanlık ya da müdürlüklere başvurmaları gerekmektedir. Profesör ve Doçent kadrosuna başvurular için İstanbul Gelişim Üniversitesi Rektörlüğüne, Doktor Öğretim Üyesi kadrosuna başvurular için ise İstanbul Gelişim Üniversitesi ilgili Dekanlık/Müdürlüklere şahsen yapılması gerekmektedir. Posta/kargo ve internet üzerinden yapılan başvurular kabul edilmez. Duyuru Başlama Tarihi : 17.12.2026 Son Başvuru Tarihi : 31.12.2026 Başvuru Koşulu : Öğretim üyesi kadrolarına başvuracak adaylar ilan edilen kadrolardan sadece 1 (bir) kadro ilanına başvuru yapabilir. Kadro detayları www.gelisim.edu.tr adresimizde bulunmaktadır. Adres : Cihangir Mah. Şehit Jandarma Komando Er Hakan Öner Sok. No:1 Avcılar/İstanbul -- Tel: 0212 422 70 00 <!--td {border: 1px solid #cccccc;overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;}br {mso-data-placement:same-cell;}--> İLAN NO UYGULAMALI BİLİMLER FAKÜLTESİ ARANAN NİTELİK KADRO ÜNVANI - ADEDİ Profesör Doçent Doktor Öğretim Üyesi 20261201 Bilişim Sistemleri ve Teknolojileri Bilişim Sistemleri ve Teknolojileri, Bilgisayar Bilimleri, Bilgisayar ve Öğretim Teknolojileri, Bilgi Teknolojileri, Bilgisayar Bilimleri ve Mühendisliği veya Bilgisayar Mühendisliği alanlarının birinde doktorasını yapmış olmak. - - 2 20261202 Veri Bilimi ve Analitiği Veri Bilimi, Veri Bilimi ve Yapay Zekâ, Bilgi Teknolojileri, Bilgi Güvenliği Mühendisliği, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Enformatik Eğitim Teknolojileri veya Bilgisayar ve Öğretim Teknolojileri anabilim dallarından birinde doktorasını yapmış olmak - - 2 20261203 Yönetim Bilişim Sistemleri Yönetim Bilişim Sistemleri, Bil",
       "aiResult": {
-        "uygunMu": true,
+        "uygunMu": false,
         "icerikYetersiz": false,
         "kadroTuru": "EEM",
-        "uygunlukNedeni": "İlanda İstanbul Gelişim Meslek Yüksekokulu bünyesinde Elektrik Enerjisi Üretim, İletim ve Dağıtımı programı için Elektrik Mühendisliği veya Elektrik-Elektronik Mühendisliği bölümlerinden mezuniyet şartı arayan Öğretim Görevlisi kadrosu bulunmaktadır.",
+        "uygunlukNedeni": "İlan, İstanbul Gelişim Üniversitesi tarafından yayımlanan akademik personel (Profesör, Doçent, Doktor Öğretim Üyesi) alım ilanıdır. Kadrolar için ilgili alanlarda doktora yapmış olmak ve akademik unvan şartı aranmaktadır. Genel lisans (4001) veya Elektrik-Elektronik Mühendisliği lisans kadrosu içermediği için uygun değildir.",
         "kurumAdi": "İSTANBUL GELİŞİM ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-        "pozisyonAdi": "Öğretim Görevlisi",
-        "kontenjan": "1",
-        "kpssSarti": "ALES En az 70 Puan (SAY)",
+        "pozisyonAdi": "Doktor Öğretim Üyesi / Doçent / Profesör",
+        "kontenjan": "Belirtilmemiş",
+        "kpssSarti": "Aranmıyor (Akademik Kadro)",
         "yasSiniri": "Belirtilmemiş",
-        "yabanciDil": "Aranmıyor",
-        "tecrubeVeSertifika": "Elektrik Mühendisliği veya Elektrik-Elektronik Mühendisliği bölümlerinden birinden lisans mezunu olup, ilgili alanlardan birinden tezli yüksek lisans yapmış olmak",
+        "yabanciDil": "İlgili yönetmelik şartları",
+        "tecrubeVeSertifika": "İlgili ana bilim dalında doktorasını yapmış olmak ve akademik kadro şartlarını taşımak",
         "basvuruTarihleri": "17.12.2026 - 31.12.2026",
-        "basvuruYeri": "Her bölüm/program bağlı bulunduğu Dekanlık/Müdürlüğe şahsen veya posta yoluyla",
-        "onemliNotlar": "Ön değerlendirme 04.01.2027, Sınav giriş tarihi 06.01.2027"
+        "basvuruYeri": "İstanbul Gelişim Üniversitesi Rektörlüğü / İlgili Dekanlıklar",
+        "onemliNotlar": "Posta/kargo ve internet üzerinden yapılan başvurular kabul edilmemektedir, şahsen başvuru gereklidir."
       },
       "isSuitable": false,
       "notifiedTelegram": true,
-      "shortId": "4f0cdd3405",
+      "shortId": "cb2b6696cc",
       "createdAt": "2026-12-20T01:30:36.769Z",
       "notifiedChatIds": [
         "5204394626"
@@ -17738,7 +17741,159 @@
       "kadroTuru": "EEM",
       "isDuplicate": true,
       "duplicateOf": "rg_20261217_20261217_4_10_pdf",
-      "notifiedAt": "2026-12-20T01:30:37.692Z"
+      "notifiedAt": "2026-12-20T01:30:37.692Z",
+      "updatedAt": "2026-12-20T01:30:39.196Z"
+    },
+    {
+      "id": "ilangov_2329060",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI",
+      "title": "Cumhurbaşkanlı��ı Diyanet İşleri Başkanlığı Diyanet İşleri Uzman Yardımcısı Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2329060/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-diyanet-isleri-uzman-yardimcisi-alim-ilani",
+      "date": "17.12.2026",
+      "content": "KURUM: T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI\nBAŞLIK: Cumhurbaşkanlı��ı Diyanet İşleri Başkanlığı Diyanet İşleri Uzman Yardımcısı Alım İlanı\nŞEHİR: ANKARA\nTARİH: 17.12.2026\nLİNK: https://www.ilan.gov.tr/ilan/2329060/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-diyanet-isleri-uzman-yardimcisi-alim-ilani\nİÇERİK:\nCumhurbaşkanlığı Diyanet İşleri Başkanlığından: Diyanet İşleri Başkanlığı Merkez Teşkilatında münhal bulunan ve aşağıdaki tabloda bilgileri yer alan Diyanet işleri uzman yardımcısı kadrolarına açıktan atama yapılmak üzere yarışma sınavı açılacaktır. MÜNHAL KADROLARA AİT BİLGİLER BULUNDUĞU YER ÜNVANI SINIFI PUAN TÜRÜ KADRO DERECESİ ADEDİ Merkez Teşkilatı Diyanet İşleri Uzman Yardımcısı Genel İdare Hizmetleri KPSSP3 9 10 I. BAŞVURU ŞARTLARI 1. 657 sayılı Devlet Memurları Kanunu’nun 48’inci maddesinin (A) bendindeki genel şartları taşımak, 2. Diyanet İşleri Başkanlığı Atama ve Yer Değiştirme Yönetmeliği’nin 5’inci maddesinin (B) bendinde belirtilen “Ortak Nitelik” şartını taşımak, 3. En az dört yıllık dini yükseköğrenim mezunu olmak, 4. Sınavın yapılacağı yılın ilk günü itibarıyla 35 (otuz beş) yaşını doldurmamış olmak (01.01.1992 tarihi ve sonrasında doğmuş olmak), 5. 2025 veya 2026 yıllarında yapılan Kamu Personel Seçme Sınavı’nın (KPSS) P3 puan türünden en az 70 (yetmiş) puan almış olmak, 6. Daha önce yapılmış Diyanet işleri uzman yardımcılığı yarışma sınavlarında iki defa başarısız olmamak. ● 2025 ve 2026 yıllarına ait KPSS puanı bulunan adayların yüksek olan puanı dikkate alınacaktır. II. BAŞVURU İŞLEMLERİ 1. Müracaatlar, başvuru şartlarını taşıyan adaylar tarafından 18.12.2026-28.12.2026 (saat 16.30’a kadar) tarihleri arasında “sinav.diyanet.gov.tr” adresi aracılığı ile yapılacaktır. 2. Başvuru yapan adayların, başvuru tarihlerinde sınavın yazılı aşaması için 750 (yediyüzelli) TL sınav ücreti ödemeleri gerekmektedir. Adayların sınav ücretini ödeyebilmeleri için öncelikle DİBBYS programı üzerinden başvuru yapmaları gerekmektedir. 3. Ödeme işlemi, “sinavodeme.diyanet.gov.tr” adresi üzerinden kredi kartı veya banka/bankomat kartı ile gerçekleştirilecektir. Sınav ücretini yatıran adayların başvuruları sistem tarafından otomatik olarak onaylanacaktır. 4. Başvuru tarihleri içerisinde sınav ücretini ödemeyen adayların başvuruları kabul edilmeyecektir. 5. Bu duyurunun “IV. SINAVA ÇAĞIRMA, SINAVIN YERİ, TARİHİ, ŞEKLİ VE KONULARI” başlığı altında belirtilen usulde yazılı sınava çağrılmaya hak kazanamayan adayların sınav ücretleri başvuru ekranında beyan ettikleri IBAN hesabına müracaatların sona ermesinden sonra 30 gün içerisinde iade edilecektir. 6. Adaylar, başvuru ekranındaki ilgili alana 1000 karakteri aşmayacak şekilde öz geçmişlerini yazacaklardır. 7. Başvuru işlemlerinin hatasız, eksiksiz ve duyuruda belirtilen hususlara uygun olarak yapılmasından adayların kendileri sorumlu olacaktır. 8. Müracaatların sona ermesinden sonra adayların başvuru bilgilerinde hiçbir şekilde değişiklik yapılmayacaktır. 9. Yazılı sınava çağrılmaya hak kazandığı halde başvuru şartlarını taşımadığı sonradan anlaşılan, duyuruda belirtilen şekilde başvurusunu yapmayan, başvurusu geçersiz sayılan, sınava girmeyen/giremeyen, sınava alınmayan, sınavdan çıkarılan, sınavda başarısız olan veya sınavı geçersiz sayılan adaylara ücret iadesi yapılmayacaktır. 10. Bu duyuruda belirlenen esaslara uygun olmayan başvurular kabul edilmeyecektir. Engelli adaylar; 11. Sınava başvuran adaylardan sürekli/geçici engelli veya sağlık sorunu olanlar, okuyucu/işaretleyici desteği, ayrı sınav salonu, özel araç/gereç kullanma vb. taleplerini başvuru ekranında belirteceklerdir. Engel durumlarına ilişkin taleplerini başvuru ekranında belirtmeyen adayların bu konudaki talepleri dikkate alınamayacaktır. 12. Engel durumuna ilişkin talepte bulunan adaylar, Başkanlıkça yapılacak değerlendirme sonucunda, engel durumlarına uygun görülen şekilde sınava alınacaktır. III. SINAVA İLİŞKİN TEBLİGAT VE DUYURULAR 1. Sınav ve sonuçları ile ilgili bütün duyurular Başkanlığımız internet sitesinde ve aynı sitedeki İnsan Kaynakları Genel Müdürlüğü sayfasında ilan edilecektir. Adaylara ayrıca tebligat yapılmayacaktır. 2. “Sınav Giriş Belgesi” alma ve sınav sonuç öğrenme işlemleri adaylar tarafından sinav.diyanet.gov.tr adresi aracılığıyla gerçekleştirilecektir. IV. SINAVA ÇAĞIRMA, SINAVIN YERİ, TARİHİ,",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "TUM_LISANS_4001",
+        "uygunlukNedeni": "İlanda Diyanet İşleri Uzman Yardımcısı kadrosu için 'En az dört yıllık dini yükseköğrenim mezunu olmak' şartı arandığından, Elektrik-Elektronik Mühendisliği veya 4001 genel lisans mezunları bu kadroya başvuramaz.",
+        "kurumAdi": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI",
+        "pozisyonAdi": "Diyanet İşleri Uzman Yardımcısı",
+        "kontenjan": "10",
+        "kpssSarti": "2025 veya 2026 KPSSP3 puan türünden en az 70 puan",
+        "yasSiniri": "Sınavın yapılacağı yılın ilk günü itibarıyla 35 yaşını doldurmamış olmak (01.01.1992 ve sonrasında doğmuş olmak)",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "En az dört yıllık dini yükseköğrenim mezunu olmak",
+        "basvuruTarihleri": "18.12.2026 - 28.12.2026 (saat 16.30’a kadar)",
+        "basvuruYeri": "sinav.diyanet.gov.tr",
+        "onemliNotlar": "Sınav ücreti 750 TL'dir."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "58e0c27530",
+      "createdAt": "2026-12-20T01:30:40.739Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2329053",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI",
+      "title": "Cumhurbaşkanlığı Diyanet İşleri Başkanlığı Din İşleri Yüksek Kurulu Uzman Yardımcısı Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2329053/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-din-isleri-yuksek-kurulu-uzman-yardimcisi-alim-ilani",
+      "date": "17.12.2026",
+      "content": "KURUM: T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI\nBAŞLIK: Cumhurbaşkanlığı Diyanet İşleri Başkanlığı Din İşleri Yüksek Kurulu Uzman Yardımcısı Alım İlanı\nŞEHİR: ANKARA\nTARİH: 17.12.2026\nLİNK: https://www.ilan.gov.tr/ilan/2329053/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-din-isleri-yuksek-kurulu-uzman-yardimcisi-alim-ilani\nİÇERİK:\nCumhurbaşkanlığı Diyanet İşleri Başkanlığından: Diyanet İşleri Başkanlığı Merkez Teşkilatında münhal bulunan ve aşağıdaki tabloda bilgileri yer alan Din İşleri Yüksek Kurulu uzman yardımcısı kadrolarına açıktan atama yapılmak üzere yarışma sınavı açılacaktır. MÜNHAL KADROLARA AİT BİLGİLER BULUNDUĞU YER ÜNVAN SINIFI PUAN TÜRÜ KADRO DERECESİ ADEDİ Merkez Teşkilatı Din İşleri Yüksek Kurulu Uzman Yardımcısı Genel İdare Hizmetleri KPSSP3 9 7 I. BAŞVURU ŞARTLARI 1. 657 sayılı Devlet Memurları Kanunu’nun 48’inci maddesinin (A) bendindeki genel şartları taşımak, 2. Diyanet İşleri Başkanlığı Atama ve Yer Değiştirme Yönetmeliği’nin 5’inci maddesinin (B) bendinde belirtilen “Ortak Nitelik” şartını taşımak, 3. En az dört yıllık dini yükseköğrenim mezunu olmak, 4. Sınavın yapılacağı yılın ilk günü itibariyle 35 (otuz beş) yaşını doldurmamış olmak (01.01.1992 tarihi ve sonrasında doğmuş olmak), 5. 2025 veya 2026 yıllarında yapılan Kamu Personel Seçme Sınavı’nın (KPSS) P3 puan türünden en az 70 (yetmiş) puan almış olmak, 6. Daha önce yapılmış Din İşleri Yüksek Kurulu uzman yardımcılığı yarışma sınavlarında iki defa başarısız olmamak. • 2025 ve 2026 yıllarına ait KPSS puanı bulunan adayların yüksek olan puanı dikkate alınacaktır. II. BAŞVURU İŞLEMLERİ 1. Müracaatlar, başvuru şartlarını taşıyan adaylar tarafından 18.12.2026-28.12.2026 (saat 16.30’a kadar) tarihleri arasında “sinav.diyanet.gov.tr” adresi aracılığı ile yapılacaktır. 2. Başvuru yapan adayların, başvuru tarihlerinde sınavın yazılı aşaması için 750 (yediyüzelli) TL sınav ücretini ödemeleri gerekmektedir. Adayların sınav ücretini ödeyebilmeleri için öncelikle DİBBYS programı üzerinden başvuru yapmaları gerekmektedir. 3. Ödeme işlemi, “sinavodeme.diyanet.gov.tr” adresi üzerinden sadece kredi kartı veya banka/bankomat kartı ile gerçekleştirilecektir. Sınav ücretini yatıran adayların başvuruları sistem tarafından otomatik olarak onaylanacaktır. 4. Sınav ücretini başvuru tarihleri içerisinde ödemeyen adayların başvuruları kabul edilmeyecektir. 5. Bu duyurunun “IV. SINAVA ÇAĞIRMA, SINAVIN YERİ, TARİHİ, ŞEKLİ VE KONULARI” başlığı altında belirtilen usulde yazılı sınava çağrılmaya hak kazanamayan adayların sınav ücretleri başvuru ekranında beyan ettikleri IBAN hesabına müracaatların sona ermesinden sonra 30 gün içerisinde iade edilecektir. 6. Adaylar, başvuru ekranındaki ilgili alana 1.000 karakteri aşmayacak şekilde öz geçmişlerini yazacaklardır. 7. Başvuru işlemlerinin hatasız, eksiksiz ve duyuruda belirtilen hususlara uygun olarak yapılmasından adayların kendileri sorumlu olacaktır. 8. Müracaatların sona ermesinden sonra adayların başvuru bilgilerinde hiçbir şekilde değişiklik yapılmayacaktır. 9. Yazılı sınava çağrılmaya hak kazandığı halde başvuru şartlarını taşımadığı sonradan anlaşılan, duyuruda belirtilen şekilde başvurusunu yapmayan, başvurusu geçersiz sayılan, sınava girmeyen/giremeyen, sınava alınmayan, sınavdan çıkarılan, sınavda başarısız olan veya sınavı geçersiz sayılan adaylara ücret iadesi yapılmayacaktır. 10. Bu duyuruda belirlenen esaslara uygun olmayan başvurular kabul edilmeyecektir. Engelli adaylar; 11. Sınava başvuran adaylardan sürekli/geçici engelli veya sağlık sorunu olanlar, okuyucu/işaretleyici desteği, ayrı sınav salonu, özel araç/gereç kullanma vb. taleplerini başvuru ekranında belirteceklerdir. Engel durumlarına ilişkin taleplerini başvuru ekranında belirtmeyen adayların bu konudaki talepleri dikkate alınamayacaktır. 12. Engel durumuna ilişkin talepte bulunan adaylar, Başkanlıkça yapılacak değerlendirme sonucunda, engel durumlarına uygun görülen şekilde sınava alınacaktır. III. SINAVA İLİŞKİN TEBLİGAT VE DUYURULAR 1. Sınav ve sonuçları ile ilgili bütün duyurular Başkanlığımızın internet sitesinde ve aynı sitedeki İnsan Kaynakları Genel Müdürlüğü sayfasında ilan edilecektir. Adaylara ayrıca tebligat yapılmayacaktır. 2. “Sınav Giriş Belgesi” alma ve sınav sonuç öğrenme işlemleri adaylar tarafından “sinav.diyanet.gov.tr” adresi aracılığıyla gerçekleştirilecektir.",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan özel şartlarında en az dört yıllık dini yükseköğrenim mezunu olma şartı arandığından, Elektrik-Elektronik Mühendisliği veya tüm lisans mezunlarına (4001) uygun değildir.",
+        "kurumAdi": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI",
+        "pozisyonAdi": "Din İşleri Yüksek Kurulu Uzman Yardımcısı",
+        "kontenjan": "Belirtilmemiş",
+        "kpssSarti": "2025 veya 2026 KPSSP3 en az 70 puan",
+        "yasSiniri": "Sınavın yapılacağı yılın ilk günü itibariyle 35 yaşını doldurmamış olmak",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "En az dört yıllık dini yükseköğrenim mezunu olmak, daha önce yapılmış Din İşleri Yüksek Kurulu uzman yardımcılığı yarışma sınavlarında iki defa başarısız olmamak",
+        "basvuruTarihleri": "18.12.2026 - 28.12.2026",
+        "basvuruYeri": "sinav.diyanet.gov.tr",
+        "onemliNotlar": "Yarışma sınavı (yazılı ve sözlü) ile alım yapılacaktır."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "987be14f8d",
+      "createdAt": "2026-12-20T01:30:42.493Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2329050",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI",
+      "title": "Cumhurbaşkanlığı Diyanet İşleri başkanlığı Personel Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2329050/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-personel-alim-ilani",
+      "date": "17.12.2026",
+      "content": "KURUM: T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI\nBAŞLIK: Cumhurbaşkanlığı Diyanet İşleri başkanlığı Personel Alım İlanı\nŞEHİR: ANKARA\nTARİH: 17.12.2026\nLİNK: https://www.ilan.gov.tr/ilan/2329050/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-personel-alim-ilani\nİÇERİK:\nCumhurbaşkanlığı Diyanet İşleri Başkanlığından: Diyanet İşleri Başkanlığı Döner Sermaye İşletme Müdürlüğünde münhal bulunan ve aşağıdaki tabloda bilgileri yer alan muhasebeci kadrolarına Kamu Personel Seçme Sınavı (KPSS) puan sırası esas alınarak tabloda belirtilen boş kadro sayısının 3 (üç) katı kadar çağrılacak adaylar için yapılacak sözlü sınav başarı sırasına göre açıktan alım yapılacaktır. MÜNHAL KADROLARA AİT BİLGİLER BULUNDUĞU YER ÜNVANI SINIFI ÖĞRENİM DURUMU (LİSANS PROGRAMI) ADEDİ Merkez Teşkilatı Muhasebeci Genel İdare Hizmetleri Muhasebe ve Finans Yönetimi, Maliye 3 I. BAŞVURU ŞARTLARI 1. 657 sayılı Devlet Memurları Kanun’un 48 inci maddesinde belirtilen şartları taşımak, 2. Üniversitelerin lisans düzeyinde eğitim veren tabloda belirtilen bölümlerden veya bu bölümlere eş değerliği Yükseköğretim Kurulu (YÖK) tarafından kabul edilmiş bölümlerden mezun olmak, 3. 2026 yılında yapılan Kamu Personel Seçme Sınavı’nın KPSSP3 puan türünden en az 60 (altmış) puan almış olmak. II. BAŞVURU ŞEKLİ, YERİ VE ZAMANI 1. Müracaatlar, başvuru şartlarını taşıyan adaylar tarafından 18.12.2026-28.12.2026 (saat 16.30’a kadar) tarihleri arasında “sinav.diyanet.gov.tr” adresi üzerinden yapılacaktır. 2. Adayların öğrenim durumları elektronik ortamda tespit edilecektir. Öğrenim bilgileri elektronik ortamda bulunmayan adaylar, başvuru işlemlerinden önce mezuniyet bilgilerini ilgili kurumlar (üniversiteler) aracılığıyla elektronik ortama kaydettireceklerdir. 3. Adaylar, başvuru ekranındaki ilgili alana 1.000 karakteri aşmayacak şekilde öz geçmişlerini yazacaklardır. 4. Başvuru işlemlerinin hatasız, eksiksiz ve duyuruda belirtilen hususlara uygun olarak yapılmasından adayların kendileri sorumlu olacaktır. 5. Müracaatların sona ermesinden sonra adayların başvuru bilgilerinde hangi nedenle olursa olsun kesinlikle değişiklik yapılmayacaktır. 6. Bu duyuruda belirlenen esaslara uygun olmayan başvurular kabul edilmeyecektir. III. SINAVA İLİŞKİN TEBLİGAT VE DUYURULAR 1. Sınav ve sonuçları ile ilgili bütün duyurular Başkanlığımızın internet sitesinde ve aynı sitedeki İnsan Kaynakları Genel Müdürlüğü sayfasında ilan edilecektir. Adaylara ayrıca tebligat yapılmayacaktır. 2. “Sınav Giriş Belgesi” alma ve sınav sonuç öğrenme işlemleri adaylar tarafından “sinav.diyanet.gov.tr” adresi aracılığıyla gerçekleştirilecektir. IV. SINAVA ÇAĞIRMA, SINAVIN ŞEKLİ, YERİ VE KONULARI 1. Sınav sözlü olarak Ankara’da yapılacaktır. 2. 2026 yılı lisans düzeyi Kamu Personel Seçme Sınavı (KPSS) sonuçlarına göre yapılan başvurular arasından en yüksek puana sahip adaydan başlamak suretiyle atama yapılacak kadro sayısının 3 (üç) katı aday, son sıradaki adayla aynı puanı alanlar dahil sözlü sınava çağrılacaktır. 3. Sınav Konuları; a) Mesleki bilgi düzeyi (70 puan), b) Bilimsel ve teknolojik gelişmelere açıklığı, bir konuyu kavrayıp özetleme, ifade yeteneği ve muhakeme gücü (15 puan), c) Genel kültürü ve genel yeteneği, liyakati, temsil kabiliyeti, tutum ve davranışlarının göreve uygunluğu, özgüveni, ikna kabiliyeti ve inandırıcılığı (15 puan). 4. Sınav tarihi, başvuruların tamamlanmasından sonra yapılacak gerekli hazırlıkların ardından ilan edilecektir. 5. Sınava girmeye hak kazandığı halde ilan edilen sınav tarihlerinde sınava katılmayan adaylar sınav hakkını kaybetmiş sayılacaktır. Bu durumdaki adaylara ikinci bir sınav hakkı verilmeyecektir. 6. Adaylar sınava gelirken “Sınav Giriş Belgesi” ile birlikte kimlik belgesini (nüfus cüzdanı, kimlik kartı veya pasaport) yanlarında bulunduracaklardır. Kimlik belgesi ile sınav giriş belgesi ibraz edemeyen adaylar sınava alınmayacaktır. Nüfus cüzdanı, kimlik kartı veya pasaport dışında başka bir belge kimlik belgesi olarak kabul edilmeyecektir. V. DEĞERLENDİRME VE BAŞARI SIRALAMASI 1. Sınavda başarılı sayılabilmek için en az 70 (yetmiş) puan almak gerekmektedir. 2. Başarı sıralaması sözlü sınav puanı esas alınarak yapılacaktır. Sözlü sınav puanların eşit olması halinde; sırasıyla KPSS puanı yüksek olana, KPSS’ye katıldığı öğrenim belgesinin",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "TUM_LISANS_4001",
+        "uygunlukNedeni": "İlanda Muhasebeci kadrosu için yalnızca Muhasebe ve Finans Yönetimi, Maliye bölümleri mezunları arandığından, EEM veya genel 4001 lisans şartı bulunmamaktadır.",
+        "kurumAdi": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI",
+        "pozisyonAdi": "Muhasebeci",
+        "kontenjan": "3",
+        "kpssSarti": "KPSSP3 en az 60 puan",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "Muhasebe ve Finans Yönetimi, Maliye mezunu olmak",
+        "basvuruTarihleri": "18.12.2026 - 28.12.2026",
+        "basvuruYeri": "sinav.diyanet.gov.tr",
+        "onemliNotlar": "Sözlü sınav Ankara'da yapılacaktır."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "410ab7fd26",
+      "createdAt": "2026-12-20T01:30:43.816Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2329035",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "BEYKOZ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Beykoz Üniversitesi Rektörlüğü Akademik Personel Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2329035/kamu-akademik-personel-akademik-personel-alimlari-beykoz-universitesi-rektorlugu-akademik-personel-alim-ilani",
+      "date": "17.12.2026",
+      "content": "KURUM: BEYKOZ ÜNİVERSİTESİ REKTÖRLÜĞÜ\nBAŞLIK: Beykoz Üniversitesi Rektörlüğü Akademik Personel Alım İlanı\nŞEHİR: İSTANBUL\nTARİH: 17.12.2026\nLİNK: https://www.ilan.gov.tr/ilan/2329035/kamu-akademik-personel-akademik-personel-alimlari-beykoz-universitesi-rektorlugu-akademik-personel-alim-ilani\nİÇERİK:\nBeykoz Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ VE ÖĞRETİM GÖREVLİSİ ALIM İLANI Üniversitemiz çeşitli bölümlerine 2547 sayılı Yükseköğretim Kanunu ve Öğretim Üyeliğine Yükseltilme ve Atama Yönetmeliğinin ilgili maddelerine göre Öğretim Üyeleri (profesör, doçent, doktor öğretim üyesi) ve 09.11.2018 Tarihli 30590 Sayılı Resmî Gazete ’de yayınlanan “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik” hükümleri uyarınca, Öğretim Görevlisi alınacaktır. Başvurular ilanın Resmî Gazete ’de yayın tarihinden itibaren 15 gün içerisinde Beykoz Üniversitesi Rektörlüğü, İnsan Kaynakları Direktörlüğü’ne şahsen veya posta yolu ile yapılacak olup, süresi içinde yapılmayan başvurular ve e-posta yolu ile yapılan başvurular kabul edilmeyecektir. Başvurular için gerekli bilgi, belge ve başvuru şartlarına ayrıca www.ilan.gov.tr insan kaynakları kategorisinden veya www.beykoz.edu.tr adresinden ulaşılabilir. Adres: Beykoz Üniversitesi İnsan Kaynakları Direktörlüğü Orhan Veli Kanık Caddesi No: 114 34805 Kavacık, Beykoz, İSTANBUL Tel: 0216 912 2252 Akademik Birim Bölüm / Program Ünvan Aranan Şartlar Sayı İşletme ve Yönetim Bilimleri Fakültesi Yönetim Bilişim Sistemleri (İngilizce)* Prof. Dr. Bilgisayar Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilişim Sistemleri ve Teknolojileri, Teknoloji ve Bilgi Yönetimi, Veri Bilimi Analitiği, Yazılım Geliştirme, Yazılım Mühendisliği, Endüstri Mühendisliği, Veri Bilimi ve Analitiği, Sayısal Yöntemler, Yönetim Bilişim Sistemleri alanlarından birinden doçent unvanına sahip olmak. Yükseköğretim Kurulunca eşdeğerliği kabul edilen bir sınavdan en az 85 (İngilizce) dil puanı almış olmak. 1 İşletme ve Yönetim Bilimleri Fakültesi Lojistik Yönetimi (İngilizce)* Prof. Dr. Lojistik Yönetimi, Ulaştırma ve Lojistik Yönetimi, Uluslararası Ticaret ve Lojistik Yönetimi, Lojistik ve Tedarik Zinciri Yönetimi, Tedarik Zinciri Yönetimi, Ulaştırma Yönetimi, Endüstri Mühendisliği veya Havacılık Yönetimi alanlarından birinde doktora derecesine sahip olmak veya doçent ünvanını bu alanlardan birinde almış olmak. Yükseköğretim Kurulunca eşdeğerliği kabul edilen bir sınavdan en az 85 (İngilizce) dil puanı almış olmak. 1 Mühendislik ve Mimarlık Fakültesi Yapay Zekâ Mühendisliği (İngilizce)* Prof. Dr. Bilgisayar Mühendisliği, Bilgisayar Bilimleri, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Yapay Zekâ ve Veri Mühendisliği, Siber Güvenlik, Veri Bilimi, Yönetim Bilişim Sistemleri veya Uygulamalı Matematik ve Bilgisayar alanlarından birinde doçent unvanına sahip olmak ve yapay zekâ alanında çalışmalar yapmış olmak. Yükseköğretim Kurulunca eşdeğerliliği kabul edilen bir sınavdan en az 85 (İngilizce) dil puanı almış olmak. 2 Mühendislik ve Mimarlık Fakültesi Bilgisayar Mühendisliği (İngilizce)* Prof. Dr., Doç. Dr. Bilgisayar Mühendisliği, Bilgisayar Bilimleri, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Yapay Zekâ ve Veri Mühendisliği, Siber Güvenlik, Veri Bilimi, Yönetim Bilişim Sistemleri veya Uygulamalı Matematik ve Bilgisayar alanlarından birinde doçent unvanına sahip olmak. Yükseköğretim Kurulunca eşdeğerliliği kabul edilen bir sınavdan en az 85 (İngilizce) dil puanı almış olmak. 1 Mühendislik ve Mimarlık Fakültesi Yazılım Mühendisliği Prof. Dr., Doç. Dr. Bilgisayar Mühendisliği, Bilgisayar Bilimleri, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Yapay Zekâ ve Veri Mühendisliği, Siber Güvenlik, Veri Bilimi, Yönetim Bilişim Sistemleri veya Uygulamalı Matematik ve Bilgisayar alanlarından birinde doçent unvanına sahip olmak. Tercihen Yükseköğretim Kurulunca eşdeğerliliği kabul edilen bir sınavdan en az 85 (İngilizce) dil puanı almış olmak. 1 Sanat ve Tasarım Fakültesi Dijital Oyun Tasarımı Prof. Dr. Grafik Tasarım veya Görsel İletişim Tasarımı alanlarından birinden doçent unvanına sahip olmak. Unity ve/veya Unreal Engine Oyun Motorları, Oyun Geliştirme, 3D Modelleme, Hareketli Grafik ve Animasyon ",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlanın son başvuru tarihi geçmiş veya eski tarihli arşiv ilanıdır.",
+        "kurumAdi": "BEYKOZ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+        "pozisyonAdi": "Öğretim Üyesi",
+        "kontenjan": "6",
+        "kpssSarti": "Aranmıyor (Akademik Kadro)",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Yükseköğretim Kurulunca eşdeğerliği kabul edilen bir sınavdan en az 85 İngilizce dil puanı",
+        "tecrubeVeSertifika": "Doktora derecesine sahip olmak veya doçent unvanını ilgili alanlarda almış olmak",
+        "basvuruTarihleri": "Resmî Gazete'de yayın tarihinden itibaren 15 gün",
+        "basvuruYeri": "Beykoz Üniversitesi Rektörlüğü, İnsan Kaynakları Direktörlüğü",
+        "onemliNotlar": "Başvurular şahsen veya posta yolu ile yapılacaktır."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "865f0c66d5",
+      "isExpired": true,
+      "createdAt": "2026-12-20T01:30:48.707Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2327734",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO)",
+      "title": "TPAO Genel Müdürlüğünden 118 Personel Alımı Hakkında Duyuru",
+      "link": "https://www.ilan.gov.tr/ilan/2327734/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-genel-mudurlugunden-118-personel-alimi-hakkinda-duyuru",
+      "date": "2026-12-15",
+      "content": "KURUM: TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO)\nBAŞLIK: TPAO Genel Müdürlüğünden 118 Personel Alımı Hakkında Duyuru\nŞEHİR: ANKARA\nTARİH: 2026-12-15\nLİNK: https://www.ilan.gov.tr/ilan/2327734/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-genel-mudurlugunden-118-personel-alimi-hakkinda-duyuru\nİÇERİK:\nTPAO MERKEZ VE TEŞKİLATLARINA 118 PERSONEL ALIMI HAKKINDA DUYURU Türkiye Petrolleri Anonim Ortaklığı, Ülkemizin enerji bağımsızlığına giden yolda hız kesmeden arama ve üretim faaliyetlerini sürdürerek, hidrokarbon kaynaklarımızın milletin emrine sunulması görevini yürütmeye azim ve kararlılıkla devam etmektedir. Yürütülen yoğun faaliyetlerle birlikte artan üretim miktarlarına bağlı olarak yeni personel istihdamına ihtiyaç duyan TPAO Merkez ve Taşra Teşkilatlarına 118 Lisans mezunu personel alımı yapılacaktır. ALIMLARDA UYGULANACAK USUL VE ESASLAR 1. Yeni personel alımı, Kamu Kurum ve Kuruluşlarına İşçi Alınmasında Uygulanacak Usul ve Esaslar Hakkında Yönetmelik hükümleri uyarınca, KPSS ilgili Puan Türü ve belirlenen diğer şartlar dikkate alınarak gerçekleştirilecektir. 2. 118 Lisans mezunu için başvurular Ulusal düzeyde, Türkiye İş Kurumunun ilgili İl/Şube Müdürlüklerine ve Türkiye İş Kurumu web sitesi www.iskur.gov.tr üzerinden 15.12.2026 – 21.12.2026 tarihleri arasında yapılabilecektir. 3. Yeni personel alımına ilişkin gerekli şartlar www.iskur.gov.tr üzerinden yayımlanan ilanda yer almaktadır. İlanen duyurulur. EK: KONTENJAN VE ŞARTLAR <!--td {border: 1px solid #cccccc;overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;}br {mso-data-placement:same-cell;}--> İŞ GÜCÜ TALEP FORMU S.NO İŞYERİ TÜRÜ İŞÇİNİN ÇALIŞACAĞI YER (ÜNİTE) VE ADRES İSTİHDAM GÖRÜŞMESİ YAPILACAK YER VE AÇIK ADRES İSTENİLEN İŞÇİ SAYISI KPSS İSTENİLEN ELEMANIN İŞYERİNDE YAPACAĞI İŞ İŞÇİNİN BU İŞTEKİ POZİSYONU İŞÇİDE ARANAN YAŞ HADDİ (Asgari,Azami,Yaş Sınırı) ÖĞRENİM (Asgari veya Azami Durumu) İŞÇİDE TECRÜBE ARANIYORSA ARANAN TECRÜBE SÜRESİ İLAN YERİ İŞÇİDE ARANAN DİĞER NİTELİKLER Genel Şartlar Tüm Branşlara Geçerlidir. Genel Şartlar: - İŞKUR'da ilan edilen işgücü talebinde belirtilen son başvuru tarihi itibariyle adayların belirtilen okul bölüm/pragramlarından mezun olmaları gerekmektedir. - İŞKUR tarafından bildirilen nihai listelerde yer alan adaylara evrak teslimi telefon/e-mail yoluyla, sözlü sınav tarihi ise www.tpao.gov.tr internet adresinden duyurulacak olup ayrıca tebligat yapılmayacaktır. - Seyahat engeli ve arazi çalışmasına mani hali bulunmamak. - Erkek adaylar için askerlik ile ilişiği bulunmamak - Mülakat Tarihi adaylara bilahare bildirilecektir. - Başvurular İlan Yerinde belirtilen Düzeyde yapılacaktır. 1 KAMU TPAO'nun Merkez Teşkilatı (Ankara-Üretim DB., Yurt Dışı Projeler DB.) Türkiye Petrolleri A.O. Genel Müdürlüğü Söğütözü Mah. Nizami Gencevi Cad. No: 10 Çankaya/ANKARA 7 KPSSP3 Petrol ve Doğal Gaz Mühendisliği Petrol ve Doğal Gaz Mühendisi (Kod.100M) (İŞKUR Kod/00009933076) Sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak, Üniversitelerin Petrol veya Petrol ve Doğal Gaz Mühendisliği Lisans programından mezun olmak --- Ulusal Düzeyde Asıl Şartlar: - Eğitim öğretim dili %100 İngilizce olan üniversitelerin lisans programından mezun olmak ya da son başvuru tarihi itibarıyla geriye dönük son beş yıl içerisinde alınmış olmak kaydıyla, YDS/e-YDS İngilizce sınavından en az (C) düzeyinde puan almış veya ÖSYM tarafından dil yeterliliği bakımından söz konusu sınavlara denkliği kabul edilen uluslararası geçerliliğe sahip bir yabancı dil belgesine sahip olmak. Tercih Sebebi: - B sınıfı sürücü belgesine sahip olmak, - Microsoft Office uygulamalarını iyi derecede kullanabilmek (Word, Excel, Outlook, vb.) 2 KAMU TPAO'nun Taşra Teşkilatı (Batman-Mühendislik Müdürlüğü, Üretim Müdürlüğü) Türkiye Petrolleri A.O. Genel Müdürlüğü Söğütözü Mah. Nizami Gencevi Cad. No: 10 Çankaya/ANKARA 4 KPSSP3 Petrol ve Doğal Gaz Mühendisliği Petrol ve Doğal Gaz Mühendisi (Kod.100.1M) (İŞKUR Kod/00009933101) Sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak, Üniversitelerin Petrol veya Petrol ve Doğal Gaz Mühendisliği Lisans programından mezun olmak --- Ulusal Düzeyde Asıl Şartlar: Son başvuru tarihi itibarıyla geriye dönük son beş yıl içerisinde alınmış olmak kaydıyla, YDS/e-YDS İngilizce sınavından en az (C) düzeyinde puan almış veya ÖSYM tarafından ",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlanda sadece Petrol ve Doğal Gaz Mühendisliği lisans mezunları aranmakta olup, Elektrik-Elektronik Mühendisliği veya 4001 (Tüm Lisans) kadrosu bulunmamaktadır.",
+        "kurumAdi": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO)",
+        "pozisyonAdi": "Petrol ve Doğal Gaz Mühendisi",
+        "kontenjan": "11",
+        "kpssSarti": "KPSSP3",
+        "yasSiniri": "35 yaşını doldurmamış olmak",
+        "yabanciDil": "YDS/e-YDS İngilizce en az (C) düzeyi",
+        "tecrubeVeSertifika": "Eğitim öğretim dili %100 İngilizce olan üniversitelerin ilgili lisans programından mezun olmak veya YDS şartı",
+        "basvuruTarihleri": "15.12.2026 – 21.12.2026",
+        "basvuruYeri": "www.iskur.gov.tr",
+        "onemliNotlar": "Başvurular İŞKUR üzerinden alınacaktır."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "dad017fdfa",
+      "createdAt": "2026-12-20T01:30:52.126Z",
+      "notifiedChatIds": []
     }
   ],
   "reminders": [
@@ -17862,7 +18017,11 @@
     "iskur_d701eadb30f1",
     "8ec542652e",
     "ilangov_2329141",
-    "4f0cdd3405"
+    "4f0cdd3405",
+    "ilangov_2329137",
+    "cb2b6696cc",
+    "iskur_tpao_20261215_172_personel",
+    "f801a87c4f"
   ],
   "notifiedJobs": [
     {
@@ -18288,6 +18447,14 @@
       "id": "ilangov_2329141",
       "shortId": "4f0cdd3405",
       "sentAt": "2026-12-20T01:30:37.691Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "iskur_tpao_20261215_172_personel",
+      "shortId": "f801a87c4f",
+      "sentAt": "2026-12-20T01:30:52.999Z",
       "recipients": [
         "5204394626"
       ]
