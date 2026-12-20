@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-20T17:15:21.961Z",
+  "lastRun": "2026-12-20T19:15:27.132Z",
   "subscribers": [
     "5204394626"
   ],
@@ -18014,6 +18014,23 @@
       ],
       "kadroTuru": "EEM_VE_4001",
       "notifiedAt": "2026-12-20T17:15:21.920Z"
+    },
+    {
+      "id": "memurlar_paem-8-donem-sivil-kaynakli-ilan-75-komiser-yardimcisi-alinacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "PAEM 8. dönem sivil kaynaklı ilan: 75 komiser yardımcısı alınacak",
+      "link": "https://ilan.memurlar.net/ilan/87300/paem-8-donem-sivil-kaynakli-ilan-75-komiser-yardimcisi-alinacak.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "f196892323",
+      "createdAt": "2026-12-20T19:12:01.054Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-20T19:12:01.110Z"
     }
   ],
   "reminders": [
