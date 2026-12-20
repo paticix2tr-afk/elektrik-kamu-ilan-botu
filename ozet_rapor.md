@@ -1,8 +1,8 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 20.12.2026 03:15:09  
-> **Taranan Toplam Aday İlan:** 3  
-> **Başvurulabilecek Uygun İlan:** 22  
+> **Son Güncelleme:** 20.12.2026 05:15:19  
+> **Taranan Toplam Aday İlan:** 2  
+> **Başvurulabilecek Uygun İlan:** 23  
 
 ## 📋 Hızlı Bakış Tablosu
 
@@ -30,6 +30,7 @@
 | **İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.** | Mühendis / Bilişim Personeli | Belirtilmemiş | Aranmıyor (Kurum dışı kamu işçi alımı) | 30.05.2027 tarihine kadar | [İlana Git](https://www.iskur.gov.tr/medya/i43lfreq/isbak1.pdf) |
 | **Sağlık Bakanlığı** | Sözleşmeli Bilişim Personeli | 9 | KPSSP3 puanı ve KPSS dışındaki kadrolar için ilgili mevzuattaki şartlar | İlan detaylarında belirtilen tarihler arasındadır | [İlana Git](https://ilan.memurlar.net/ilan/87272/saglik-bakanligi-9-sozlesmeli-bilisim-personeli-alacak.html) |
 | **Yükseköğretim Kalite Kurulu Başkanlığı** | Uzman Yardımcısı | 5 | Belirtilmemiş | Belirtilmemiş | [İlana Git](https://ilan.memurlar.net/ilan/86967/yuksekogretim-kalite-kurulu-baskanligi-5-uzman-yardimcisi-alacak.html) |
+| **Doğu Karadeniz Kalkınma Ajansı** | Uzman Personel | 1 | Belirtilmemiş (Genellikle YDS/KPSS şartı aranmaktadır) | Belirtilmemiş | [İlana Git](https://ilan.memurlar.net/ilan/86852/dogu-karadeniz-kalkinma-ajansi-1-uzman-personel-alacak.html) |
 
 ---
 
@@ -428,6 +429,24 @@
 - **Önemli Notlar:** İlan metninin tamamı ve detaylı şartlar için resmi ilan metninin incelenmesi gerekmektedir.
 
 👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://ilan.memurlar.net/ilan/86967/yuksekogretim-kalite-kurulu-baskanligi-5-uzman-yardimcisi-alacak.html)**
+
+---
+
+### 23. Doğu Karadeniz Kalkınma Ajansı
+
+- **Pozisyon:** Uzman Personel
+- **Kaynak:** Memurlar.Net (ilan.memurlar.net)
+- **Kontenjan:** 1
+- **KPSS Şartı:** Belirtilmemiş (Genellikle YDS/KPSS şartı aranmaktadır)
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** Belirtilmemiş
+- **Özel Şartlar / Tecrübe:** Ajansın resmi web sitesindeki detaylı ilan metninden incelenmelidir.
+- **Başvuru Tarihleri:** Belirtilmemiş
+- **Başvuru Yeri / Şekli:** Doğu Karadeniz Kalkınma Ajansı Resmi Web Sitesi
+- **Yapay Zeka Uygunluk Değerlendirmesi:** Doğu Karadeniz Kalkınma Ajansı uzman personel alım ilanlarında genellikle kalkınma ajanslarının uzmanlık kadroları mühendislik dahil olmak üzere çeşitli lisans fakültesi mezunlarına (veya 4001 nitelik benzeri geniş lisans bölümlerine) açık olabilmektedir. Metin içeriği özet olduğundan icerikYetersiz true olarak işaretlenmiştir ancak başvuru ihtimali nedeniyle uygundur.
+- **Önemli Notlar:** İlan metni detay içermediğinden başvuru şartları için kurumun resmi duyurusu mutlaka incelenmelidir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://ilan.memurlar.net/ilan/86852/dogu-karadeniz-kalkinma-ajansi-1-uzman-personel-alacak.html)**
 
 ---
 
