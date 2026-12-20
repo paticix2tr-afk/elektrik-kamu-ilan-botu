@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-20T01:16:55.666Z",
+  "lastRun": "2026-12-20T01:16:59.426Z",
   "subscribers": [
     "5204394626"
   ],
@@ -15839,6 +15839,40 @@
       ],
       "kadroTuru": "EEM",
       "notifiedAt": "2026-12-20T01:16:56.591Z"
+    },
+    {
+      "id": "memurlar_dogu-karadeniz-kalkinma-ajansi-1-uzman-personel-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Doğu Karadeniz Kalkınma Ajansı 1 uzman personel alacak",
+      "link": "https://ilan.memurlar.net/ilan/86852/dogu-karadeniz-kalkinma-ajansi-1-uzman-personel-alacak.html",
+      "date": "İlan detayında",
+      "content": "Doğu Karadeniz Kalkınma Ajansı 1 uzman personel alacak",
+      "kurumAdi": "Doğu Karadeniz Kalkınma Ajansı",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": true,
+        "kadroTuru": "TUM_LISANS_4001",
+        "uygunlukNedeni": "Doğu Karadeniz Kalkınma Ajansı uzman personel alım ilanı olup, kalkınma ajansları uzman yardımcılığı/uzmanlık kadroları genellikle çeşitli lisans fakültesi mezunlarına (veya belirli mühendislik/iktisadi idari bilimler fakültelerine) açık olabilmektedir. Metin detayında spesifik bölüm şartı henüz belirtilmediği ancak genel lisans düzeyinde uzman alımı olduğu için içerik yetersiz işaretiyle birlikte lisans mezunu adaylar için incelenmeye uygundur.",
+        "kurumAdi": "Doğu Karadeniz Kalkınma Ajansı",
+        "pozisyonAdi": "Uzman Personel",
+        "kontenjan": "1",
+        "kpssSarti": "Belirtilmemiş",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Belirtilmemiş",
+        "tecrubeVeSertifika": "İlan metninin devamındaki detaylar incelenmelidir.",
+        "basvuruTarihleri": "Belirtilmemiş",
+        "basvuruYeri": "Belirtilmemiş",
+        "onemliNotlar": "Kalkınma ajansı ilanlarında genellikle YDS ve KPSS şartı aranmaktadır; detaylar kurumun resmi web sitesinden kontrol edilmelidir."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "03bdab426f",
+      "createdAt": "2026-12-20T01:16:59.408Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "kadroTuru": "TUM_LISANS_4001",
+      "notifiedAt": "2026-12-20T01:17:00.023Z"
     }
   ],
   "reminders": [
@@ -15922,7 +15956,9 @@
     "kk_54ca1398-d1f3-4153-b224-432afdb2fbfc",
     "52a3d09bed",
     "memurlar_yuksekogretim-kalite-kurulu-baskanligi-5-uzman-yardimcisi-alacak",
-    "ae5b82e55b"
+    "ae5b82e55b",
+    "memurlar_dogu-karadeniz-kalkinma-ajansi-1-uzman-personel-alacak",
+    "03bdab426f"
   ],
   "notifiedJobs": [
     {
@@ -16196,6 +16232,14 @@
       "id": "memurlar_yuksekogretim-kalite-kurulu-baskanligi-5-uzman-yardimcisi-alacak",
       "shortId": "ae5b82e55b",
       "sentAt": "2026-12-20T01:16:56.590Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "memurlar_dogu-karadeniz-kalkinma-ajansi-1-uzman-personel-alacak",
+      "shortId": "03bdab426f",
+      "sentAt": "2026-12-20T01:17:00.023Z",
       "recipients": [
         "5204394626"
       ]
