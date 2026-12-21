@@ -1,8 +1,8 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 20.12.2026 23:51:34  
-> **Taranan Toplam Aday İlan:** 0  
-> **Başvurulabilecek Uygun İlan:** 23  
+> **Son Güncelleme:** 21.12.2026 01:58:30  
+> **Taranan Toplam Aday İlan:** 8  
+> **Başvurulabilecek Uygun İlan:** 24  
 
 ## 📋 Hızlı Bakış Tablosu
 
@@ -24,6 +24,7 @@
 | **İstanbul Gelişim Üniversitesi** | Doktor Öğretim Üyesi / Öğretim Görevlisi | Belirtilmemiş | Aranmıyor (Akademik Kadro / ALES ve YDS şartları aranmaktadır) | 17.12.2026 - 31.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-10.pdf) |
 | **Atılım Üniversitesi** | Dr. Öğretim Üyesi (Elektrik-Elektronik Mühendisliği Bölümü) | 1 | KPSS şartı aranmıyor (Akademik Kadro) | Son başvuru tarihi 04/01/2027 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-5.pdf) |
 | **Sağlık Bakanlığı** | Sözleşmeli Bilişim Personeli (Kıdemli Yazılım Uzmanı, Yapay Zekâ Uzmanı, Sızma Testi Uzmanı, Windows Sistem Uzmanı, Linux Sistem Uzmanı) | 9 | KPSSP3 puanının %70'i ve YDS puanının %30'u (Puanı olmayan veya belge ibraz etmeyen adayın KPSS puanı 70 olarak dikkate alınacaktır) | 17/12/2026 - 04/01/2027 saat 15:00 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-4.pdf) |
+| **İzmir Demokrasi Üniversitesi** | Öğretim Görevlisi (UB) | 1 | Merkezi sınav (ALES) puanı en az 70 | 21.12.2026 - 04.01.2027 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-8.pdf) |
 | **Konya Büyükşehir Belediye Başkanlığı** | Mühendis (Elektrik-Elektronik, Elektrik, Elektronik ve Haberleşme) | 6 | KPSSP3 en az 70 puan | 09/02/2027 - 11/02/2027 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-12.pdf) |
 | **Hazine ve Maliye Bakanlığı** | Vergi Müfettiş Yardımcısı | 20 (Mühendislik Mezunları İçin, Toplam: 100) | 2025 veya 2026 KPSSP1, KPSSP2 veya KPSSP3 puan türünden en az 80 puan | 1 Mart 2027 - 12 Mart 2027 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-3.pdf) |
 | **İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.** | Mühendis / Bilişim Personeli | Belirtilmemiş | Aranmıyor (Kurum dışı kamu işçi alımı) | 30.05.2027 tarihine kadar | [İlana Git](https://www.iskur.gov.tr/medya/i43lfreq/isbak1.pdf) |
@@ -324,7 +325,25 @@
 
 ---
 
-### 17. Konya Büyükşehir Belediye Başkanlığı
+### 17. İzmir Demokrasi Üniversitesi
+
+- **Pozisyon:** Öğretim Görevlisi (UB)
+- **Kaynak:** T.C. Resmî Gazete
+- **Kontenjan:** 1
+- **KPSS Şartı:** Merkezi sınav (ALES) puanı en az 70
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** En az 65 puan (ÖSYM tarafından kabul edilen merkezi yabancı dil sınavı)
+- **Özel Şartlar / Tecrübe:** Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilgisayar ve Öğretim Teknolojileri Eğitimi, Bilgisayar Bilimleri, Yapay Zekâ Mühendisliği veya Elektrik-Elektronik Mühendisliği lisans programlarının birinden mezun olmak ve bu alanların birinde tezli yüksek lisans yapmış olmak. Tercihen Unix tabanlı sunucuların uzaktan yönetimi, sistem kaynaklarının ve performansının izlenmesi ve sistem sürekliliğinin sağlanması konularında deneyimli olmak.
+- **Başvuru Tarihleri:** 21.12.2026 - 04.01.2027
+- **Başvuru Yeri / Şekli:** https://ubys.idu.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris?sistemgiristip=1
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İzmir Demokrasi Üniversitesi Rektörlüğü Uzaktan Eğitim Uygulama ve Araştırma Merkezi Öğretim Görevlisi (UB) kadrosu için Elektrik-Elektronik Mühendisliği lisans mezunu olmak ve bu alanda tezli yüksek lisans yapmış olmak şartı aranmaktadır.
+- **Önemli Notlar:** Başvurular Üniversite Bilgi Yönetimi Sistemi (ÜBYS) üzerinden elektronik olarak yapılacaktır. Şahsen veya posta ile yapılan başvurular kabul edilmeyecektir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-8.pdf)**
+
+---
+
+### 18. Konya Büyükşehir Belediye Başkanlığı
 
 - **Pozisyon:** Mühendis (Elektrik-Elektronik, Elektrik, Elektronik ve Haberleşme)
 - **Kaynak:** T.C. Resmî Gazete
@@ -342,7 +361,7 @@
 
 ---
 
-### 18. Hazine ve Maliye Bakanlığı
+### 19. Hazine ve Maliye Bakanlığı
 
 - **Pozisyon:** Vergi Müfettiş Yardımcısı
 - **Kaynak:** T.C. Resmî Gazete
@@ -360,7 +379,7 @@
 
 ---
 
-### 19. İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
+### 20. İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
 
 - **Pozisyon:** Mühendis / Bilişim Personeli
 - **Kaynak:** İŞKUR Kurum Dışı / Kamu İşçi
@@ -378,7 +397,7 @@
 
 ---
 
-### 20. Sağlık Bakanlığı
+### 21. Sağlık Bakanlığı
 
 - **Pozisyon:** Sözleşmeli Bilişim Personeli
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
@@ -396,7 +415,7 @@
 
 ---
 
-### 21. Yükseköğretim Kalite Kurulu Başkanlığı
+### 22. Yükseköğretim Kalite Kurulu Başkanlığı
 
 - **Pozisyon:** Uzman Yardımcısı
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
@@ -414,7 +433,7 @@
 
 ---
 
-### 22. Doğu Karadeniz Kalkınma Ajansı
+### 23. Doğu Karadeniz Kalkınma Ajansı
 
 - **Pozisyon:** Uzman Personel
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
@@ -432,7 +451,7 @@
 
 ---
 
-### 23. Merkezi Finans ve İhale Birimi
+### 24. Merkezi Finans ve İhale Birimi
 
 - **Pozisyon:** Uzman Yardımcısı / Uzman
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
