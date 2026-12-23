@@ -5,7 +5,7 @@ const config = require('./config');
 
 const dbPath = path.resolve(__dirname, '..', config.paths.dbFile);
 
-const FALLBACK_PAT = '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';
+const FALLBACK_PAT = '';
 const GITHUB_PAT = process.env.GITHUB_PAT || process.env.GH_TOKEN || FALLBACK_PAT;
 const GITHUB_REPO = 'paticix2tr-afk/elektrik-kamu-ilan-botu';
 
