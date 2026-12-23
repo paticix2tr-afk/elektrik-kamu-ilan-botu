@@ -102,7 +102,7 @@ async function handler(req, res) {
   // 4. Cron & Zamanlanmış Tarama Tetikleyici (GitHub Actions dispatch)
   if (url === '/api/cron' || url === '/cron' || url === '/api/trigger-scan' || url.startsWith('/api/cron') || url.startsWith('/api/trigger-scan')) {
     try {
-      const pat = process.env.GITHUB_PAT || process.env.GH_TOKEN || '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';
+      const pat = process.env.GITHUB_PAT || process.env.GH_TOKEN || '';
       const ghRes = await fetch('https://api.github.com/repos/paticix2tr-afk/elektrik-kamu-ilan-botu/actions/workflows/scheduled-bot.yml/dispatches', {
         method: 'POST',
         headers: {
