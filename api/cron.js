@@ -1,7 +1,7 @@
 module.exports = async (req, res) => {
   try {
     console.log('⏰ Vercel Cron tetiklendi -> GitHub Actions başlatılıyor...');
-    const pat = process.env.GITHUB_PAT || process.env.GH_TOKEN || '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';
+    const pat = process.env.GITHUB_PAT || process.env.GH_TOKEN || '';
     const ghRes = await fetch('https://api.github.com/repos/paticix2tr-afk/elektrik-kamu-ilan-botu/actions/workflows/scheduled-bot.yml/dispatches', {
       method: 'POST',
       headers: {
