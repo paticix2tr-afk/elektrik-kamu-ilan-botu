@@ -380,7 +380,7 @@ const mainMenu = Markup.keyboard([
 
 async function triggerCloudScan(chatId = '') {
   try {
-    const pat = process.env.GITHUB_PAT || process.env.GH_TOKEN || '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';
+    const pat = process.env.GITHUB_PAT || process.env.GH_TOKEN || '';
     if (pat) {
       const body = {
         ref: 'main'
