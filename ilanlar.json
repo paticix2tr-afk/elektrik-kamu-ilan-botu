@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-24T09:15:17.354Z",
+  "lastRun": "2026-12-24T17:37:01.843Z",
   "subscribers": [
     "5204394626"
   ],
@@ -22150,6 +22150,324 @@
       "notifiedTelegram": false,
       "shortId": "91f27d9ef0",
       "createdAt": "2026-12-24T09:15:16.922Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_16e7d2224564",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Sarıyahşi Sosyal Yardımlaşma ve Dayanışma Vakfı Müdürlüğü 28.12.2026",
+      "title": "Sarıyahşi Sosyal Yardımlaşma ve Dayanışma Vakfı Müdürlüğü 28.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/ueefm11w/kurum-dışı-kamu-işçi-alımı-ilan-formu-hk_ustyazi.pdf",
+      "date": "28.12.2026 23:59",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Sarıyahşi Sosyal Yardımlaşma ve Dayanışma Vakfı Müdürlüğü 28.12.2026"
+      },
+      "shortId": "77f26920c5",
+      "createdAt": "2026-12-24T17:32:56.341Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_afcfe4a5190a",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "NALLIHAN SOSYAL YARDIMLAŞMA VE DAYUANIŞMA VAKFI 28.12.2026",
+      "title": "NALLIHAN SOSYAL YARDIMLAŞMA VE DAYUANIŞMA VAKFI 28.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/fhxgszrv/u-st-yazılı-hasta-ve-yas-lı-bakım-elemanı.pdf",
+      "date": "28.12.2026 17:00 (son 3 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "NALLIHAN SOSYAL YARDIMLAŞMA VE DAYUANIŞMA VAKFI 28.12.2026"
+      },
+      "shortId": "6339f5c4fa",
+      "createdAt": "2026-12-24T17:32:59.863Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_3f153981036d",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Balıkesir Gönen Sosyal Yardımlaşma ve Dayanışma Vakfı Başkanlığı 25.12.2026",
+      "title": "Balıkesir Gönen Sosyal Yardımlaşma ve Dayanışma Vakfı Başkanlığı 25.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/czzbi25v/goenen-sydv.pdf",
+      "date": "25.12.2026 17:30 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Balıkesir Gönen Sosyal Yardımlaşma ve Dayanışma Vakfı Başkanlığı 25.12.2026"
+      },
+      "shortId": "f0792245f7",
+      "createdAt": "2026-12-24T17:33:06.877Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_6dfb762a858f",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Bartın Ulus Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "title": "Bartın Ulus Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "link": "https://www.iskur.gov.tr/medya/155mafrh/bartın-ulus-sosyal-yardımlaşma-ve-dayanışma-vakfı.pdf",
+      "date": "28.12.2026 17:30 (son 3 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Bartın Ulus Sosyal Yardımlaşma ve Dayanışma Vakfı"
+      },
+      "shortId": "7eab3348fb",
+      "createdAt": "2026-12-24T17:33:06.939Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_3a9ab72ebe4a",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Burdur Mehmet Akif Ersoy Öğretmenevi ve ASO İktisadi İşletmesi 28.12.2026",
+      "title": "Burdur Mehmet Akif Ersoy Öğretmenevi ve ASO İktisadi İşletmesi 28.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/15ajm4k4/burdur-mehmet-akif-ersoy-oeğretmenevi-ve-aso-iktisadi-işletmesi-28122026.pdf",
+      "date": "28.12.2026 23:59",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Burdur Mehmet Akif Ersoy Öğretmenevi ve ASO İktisadi İşletmesi 28.12.2026"
+      },
+      "shortId": "6f822ed8ce",
+      "createdAt": "2026-12-24T17:33:13.486Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_b77f322f6e47",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Çankırı Ilgaz Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "title": "Çankırı Ilgaz Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "link": "https://www.iskur.gov.tr/medya/ikppbygi/çankırı-ilgaz-sosyal-yardımlaşma-ve-dayanışma-vakfı-29122026.pdf",
+      "date": "29.12.2026 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Çankırı Ilgaz Sosyal Yardımlaşma ve Dayanışma Vakfı"
+      },
+      "shortId": "bffa1094bd",
+      "createdAt": "2026-12-24T17:33:20.311Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_3427a008fb15",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Diyarbakır Kulp Bld.",
+      "title": "Diyarbakır Kulp Bld. Personel Ltd. Şti. 24.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/a3ejpjyi/diyarbakır-kulp-bld-personel-ltd-şti-24122026.pdf",
+      "date": "25.12.2026 17:00 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Diyarbakır Kulp Bld."
+      },
+      "shortId": "9c01b2dfeb",
+      "createdAt": "2026-12-24T17:33:23.790Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_2ef3a8e85fea",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "KADIKÖY SAĞ.TUR.EĞİTİM ÇEVRE TEM. OTOPARK HİZMETLERİ İNŞ.YAY.SAN. VE TİC. A.Ş.",
+      "title": "KADIKÖY SAĞ.TUR.EĞİTİM ÇEVRE TEM. OTOPARK HİZMETLERİ İNŞ.YAY.SAN. VE TİC. A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/ilijzboy/kurum-dışı-kamu-ilanı-hk-kasdaş-kadıkoey-sağtureğitim-çevre-tem-otopark-hizmetleri-inşyaysan-ve-tic-aş_ek_kasdaş-kad-ikoey-sağlık-turizm-eğitim-çevre-temizliği-otopark-hizmetleri-inşaat-y.pdf",
+      "date": "28.12.2026 23:59",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "KADIKÖY SAĞ.TUR.EĞİTİM ÇEVRE TEM. OTOPARK HİZMETLERİ İNŞ.YAY.SAN. VE TİC. A.Ş."
+      },
+      "shortId": "6cae62580e",
+      "createdAt": "2026-12-24T17:33:37.500Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_fe34494521e6",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "İzmir Ödemiş Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "title": "İzmir Ödemiş Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "link": "https://www.iskur.gov.tr/medya/3vvfx30i/izmir-oedemiş-sosyal-yardımlaşma-ve-dayanışma-vakfı.pdf",
+      "date": "31.12.2026 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "İzmir Ödemiş Sosyal Yardımlaşma ve Dayanışma Vakfı"
+      },
+      "shortId": "f98a0ff027",
+      "createdAt": "2026-12-24T17:33:43.785Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_ce3d5b85d72d",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Muğla Büyükşehir Belediyesi Emek",
+      "title": "Muğla Büyükşehir Belediyesi Emek Personel Ltd.Şti.-29.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/eeddtomr/muğla-bueyuekşehir-belediyesi-emek-personel-ltdşti-29122026.pdf",
+      "date": "29.12.2026 17:30",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Muğla Büyükşehir Belediyesi Emek"
+      },
+      "shortId": "394994391a",
+      "createdAt": "2026-12-24T17:33:58.853Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_4b4f98bb4050",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Ordu Su Ve Kanalizasyon İdaresi",
+      "title": "Ordu Su Ve Kanalizasyon İdaresi Personel A.Ş. 26.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/ryvcs52a/oski-24122026-ilan-formu.pdf",
+      "date": "26.12.2026 17:00 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Ordu Su Ve Kanalizasyon İdaresi"
+      },
+      "shortId": "b485ca5dd9",
+      "createdAt": "2026-12-24T17:34:02.951Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_b1d195249bb4",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Trabzon Dernekpazarı Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "title": "Trabzon Dernekpazarı Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "link": "https://www.iskur.gov.tr/medya/wsinqxvu/dernekpazari.pdf",
+      "date": "30.12.2026 23:59",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Trabzon Dernekpazarı Sosyal Yardımlaşma ve Dayanışma Vakfı"
+      },
+      "shortId": "7d26d690ab",
+      "createdAt": "2026-12-24T17:34:15.913Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_88ac07fe5e37",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Ulubey Sosyal Yardımlaşma ve Dayanışma Vakfı (28/12/2026)",
+      "title": "Ulubey Sosyal Yardımlaşma ve Dayanışma Vakfı (28/12/2026)",
+      "link": "https://www.iskur.gov.tr/medya/ot3prrvn/ulubey-sydv.pdf",
+      "date": "28.12.2026 17:30 (son 3 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Ulubey Sosyal Yardımlaşma ve Dayanışma Vakfı (28/12/2026)"
+      },
+      "shortId": "2c9a9df523",
+      "createdAt": "2026-12-24T17:34:21.514Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_4d6ccc3d6b3f",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Yalova Yabeltaş İnş.  Otomotiv UIaşım Çevre Reklam Turizm Kültür Sanat Tarım ve Hayvancılık Taah. San. Tic. A.Ş. 28.12.2026",
+      "title": "Yalova Yabeltaş İnş.  Otomotiv UIaşım Çevre Reklam Turizm Kültür Sanat Tarım ve Hayvancılık Taah. San. Tic. A.Ş. 28.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/diomdwn3/yalova-yabeltaş-inş-otomotiv-uiaşım-çevre-reklam-turizm-kueltuer-sanat-tarım-ve-hayvancılık-taah-san-tic-aş-28122026.pdf",
+      "date": "28.12.2027 23:59",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Yalova Yabeltaş İnş.  Otomotiv UIaşım Çevre Reklam Turizm Kültür Sanat Tarım ve Hayvancılık Taah. San. Tic. A.Ş. 28.12.2026"
+      },
+      "shortId": "ae7f4fe035",
+      "createdAt": "2026-12-24T17:34:25.579Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_03023d3644c7",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Sarbel İnş. San. Tic. Ltd. Şti.",
+      "title": "Sarbel İnş. San. Tic. Ltd. Şti.",
+      "link": "https://www.iskur.gov.tr/medya/lkzeibhz/sarbel241226.pdf",
+      "date": "25.12.2026 17:30 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Sarbel İnş. San. Tic. Ltd. Şti."
+      },
+      "shortId": "d2767091f6",
+      "createdAt": "2026-12-24T17:34:29.651Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_115223d7b7fe",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Zonguldak Ormanlı Belediyesi",
+      "title": "Zonguldak Ormanlı Belediyesi Personel Limited Şirketi",
+      "link": "https://www.iskur.gov.tr/medya/ks1fwwhm/ormanlı-lmtd-şti.pdf",
+      "date": "29.12.2026 17:30",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Zonguldak Ormanlı Belediyesi"
+      },
+      "shortId": "5bc24ee123",
+      "createdAt": "2026-12-24T17:34:33.715Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_8f5254ad938d",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "ASFAT Askeri Fabrika ve Tersane İşletme  A.Ş.",
+      "title": "ASFAT Askeri Fabrika ve Tersane İşletme  A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/fxcnltos/kurum-dışı-personel-talep-ilanı-asfat-aş_ek_24122026-asfat-kurum-dışı-kamu-işçi-alımı-ilan-formu-itk.pdf",
+      "date": "24.12.2026 23:59 (bugün sona eriyor)",
+      "content": "KURUM: ASFAT Askeri Fabrika ve Tersane İşletme  A.Ş.\nİL: İstanbul\nBAŞLIK: ASFAT Askeri Fabrika ve Tersane İşletme  A.Ş.\nSON BAŞVURU: 24.12.2026 23:59 (bugün sona eriyor)\nRESMİ BELGE: https://www.iskur.gov.tr/medya/fxcnltos/kurum-dışı-personel-talep-ilanı-asfat-aş_ek_24122026-asfat-kurum-dışı-kamu-işçi-alımı-ilan-formu-itk.pdf\nKAYNAK: İŞKUR Kurum Dışı / Kamu İşçi\n\nRESMİ İLAN METNİ (PDF):\n",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan metninde ASFAT A.Ş. tarafından yayımlanan kadroların detayları ve branş dağılımı verilmemiş olup İŞKUR kurum dışı kamu işçi alımı kapsamında özel mühendislik veya lisans şartları yer almamaktadır.",
+        "kurumAdi": "ASFAT Askeri Fabrika ve Tersane İşletme  A.Ş.",
+        "pozisyonAdi": "Kamu İşçisi",
+        "kontenjan": "Belirtilmemiş",
+        "kpssSarti": "Belirtilmemiş",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "Belirtilmemiş",
+        "basvuruTarihleri": "Son başvuru: 24.12.2026",
+        "basvuruYeri": "İŞKUR",
+        "onemliNotlar": "İlan metni içeriği detaylı olarak sağlanmamıştır."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "c5d8183123",
+      "createdAt": "2026-12-24T17:37:01.414Z",
       "notifiedChatIds": []
     }
   ],
