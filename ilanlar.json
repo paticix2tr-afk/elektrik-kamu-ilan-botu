@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-24T00:42:35.738Z",
+  "lastRun": "2026-12-24T09:15:11.353Z",
   "subscribers": [
     "5204394626"
   ],
@@ -21589,6 +21589,508 @@
       ],
       "kadroTuru": "EEM",
       "notifiedAt": "2026-12-24T00:42:35.685Z"
+    },
+    {
+      "id": "iskur_a83f6ad6e92b",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Afyonkarahisar Susuz Bel. Tur. Taş. Ltd. Şti. 28.12.2026",
+      "title": "Afyonkarahisar Susuz Bel. Tur. Taş. Ltd. Şti. 28.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/g5tfhefu/afyonkarahisar-susuz-bel-tur-taş-ltd-şti-28122026.pdf",
+      "date": "29.12.2026 00:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Afyonkarahisar Susuz Bel. Tur. Taş. Ltd. Şti. 28.12.2026"
+      },
+      "shortId": "8a895ddf94",
+      "createdAt": "2026-12-24T09:09:11.052Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_48fda2766e58",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Ağrı Ağrı İbrahim Çeçen Üniversitesi SKS Başkanlığı 24.12.2026",
+      "title": "Ağrı Ağrı İbrahim Çeçen Üniversitesi SKS Başkanlığı 24.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/vyrlzafk/ağrı-ağrı-ibrahim-çeçen-ueniversitesi-sks-başkanlığı-24122026.pdf",
+      "date": "24.12.2026 17:00 (bugün sona eriyor)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Ağrı Ağrı İbrahim Çeçen Üniversitesi SKS Başkanlığı 24.12.2026"
+      },
+      "shortId": "34800c2243",
+      "createdAt": "2026-12-24T09:09:15.218Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_adedae0111e6",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Ankara İnovatif Teknoloji ve Bilim A.Ş.",
+      "title": "Ankara İnovatif Teknoloji ve Bilim A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/gokl32ob/ınovat.pdf",
+      "date": "25.12.2026 17:00 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Ankara İnovatif Teknoloji ve Bilim A.Ş."
+      },
+      "shortId": "747f3daab7",
+      "createdAt": "2026-12-24T09:09:19.290Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_132b1d170bf1",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Türkiye Belediyeler Birliği",
+      "title": "Türkiye Belediyeler Birliği  Personel A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/vr1beazb/tbb-24.pdf",
+      "date": "25.12.2026 18:00 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Türkiye Belediyeler Birliği"
+      },
+      "shortId": "e16e1d6d3f",
+      "createdAt": "2026-12-24T09:09:22.726Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_0cd6f88c9b25",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "ETİMESGUT SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI 27.12.2026",
+      "title": "ETİMESGUT SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI 27.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/qrij1odh/etimesgut-sosyal.pdf",
+      "date": "27.12.2026 23:00 (son 3 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "ETİMESGUT SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI 27.12.2026"
+      },
+      "shortId": "0840e40a3a",
+      "createdAt": "2026-12-24T09:09:22.758Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_54fd24f9bf48",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Çanakkale Küçükkuyu Kent Hiz. San. ve Tic. A.Ş.",
+      "title": "Çanakkale Küçükkuyu Kent Hiz. San. ve Tic. A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/3isbftft/doc09796520261224064205.pdf",
+      "date": "28.12.2026 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Çanakkale Küçükkuyu Kent Hiz. San. ve Tic. A.Ş."
+      },
+      "shortId": "1698d540d0",
+      "createdAt": "2026-12-24T09:09:42.938Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_fe65c919c479",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Denizli Serinhisar SYDV",
+      "title": "Denizli Serinhisar SYDV",
+      "link": "https://www.iskur.gov.tr/medya/21ijge2c/denizli-serinhisar-sydv.pdf",
+      "date": "29.12.2026 00:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Denizli Serinhisar SYDV"
+      },
+      "shortId": "c7336d6c9a",
+      "createdAt": "2026-12-24T09:09:50.044Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_6fb096190bc3",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Nurdağı SYDV Geçici",
+      "title": "Nurdağı SYDV Geçici İşçi Alımı",
+      "link": "https://www.iskur.gov.tr/medya/y3bhdwr4/vefa-personel-alım-ilanı-hk-449-nurdaği-sosyal-yardimlaşma-ve-dayanişma-vakfi-başkanliği_ek_alım-ilan-formu-ek.pdf",
+      "date": "31.12.2026 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Nurdağı SYDV Geçici"
+      },
+      "shortId": "861ec062b2",
+      "createdAt": "2026-12-24T09:09:56.852Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_8f387d7094ae",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Hatay İskenderun Kent Hizmetleri A.Ş.",
+      "title": "Hatay İskenderun Kent Hizmetleri A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/ni1mvhjy/brnb42200828b27_005565.pdf",
+      "date": "24.12.2026 23:59 (bugün sona eriyor)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Hatay İskenderun Kent Hizmetleri A.Ş."
+      },
+      "shortId": "e627fc449b",
+      "createdAt": "2026-12-24T09:10:00.337Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_caf5f68951ac",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "İstanbul Çevre Yönetimi San. Ve Tic. A.Ş. (İSTAÇ A.Ş.)",
+      "title": "İstanbul Çevre Yönetimi San. Ve Tic. A.Ş. (İSTAÇ A.Ş.)",
+      "link": "https://www.iskur.gov.tr/medya/rmmjhg0i/kurum-dışı-kamu-işçi-alımı_ek_kurum-dışı-kamu-işçi-alımı-ilan-formu.pdf",
+      "date": "30.12.2026 23:59",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "İstanbul Çevre Yönetimi San. Ve Tic. A.Ş. (İSTAÇ A.Ş.)"
+      },
+      "shortId": "c9c1555cc1",
+      "createdAt": "2026-12-24T09:10:06.945Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_e5fe7acf35f7",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Kahramanmaraş Afşin Belediyesi",
+      "title": "Kahramanmaraş Afşin Belediyesi Personel Hizmetleri Ltd. Şti.",
+      "link": "https://www.iskur.gov.tr/medya/jjjngp0a/afşin-belediyesi-personel-hizmetleri-ltd-şti.pdf",
+      "date": "24.12.2026 17:00 (bugün sona eriyor)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Kahramanmaraş Afşin Belediyesi"
+      },
+      "shortId": "d6810c7c01",
+      "createdAt": "2026-12-24T09:10:17.043Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_f8de76899636",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Kastamonu Taşköprü Bel. Per. Ltd. Şti.",
+      "title": "Kastamonu Taşköprü Bel. Per. Ltd. Şti.",
+      "link": "https://www.iskur.gov.tr/medya/2fqpp5nn/taşkoeprue-belediyesi-per-ltd-şti-24122026.pdf",
+      "date": "24.12.2026 17:30 (bugün sona eriyor)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Kastamonu Taşköprü Bel. Per. Ltd. Şti."
+      },
+      "shortId": "c9d3d0ae17",
+      "createdAt": "2026-12-24T09:10:21.131Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_a43b774f81b7",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Konya Beyşehir Öğretmenevi ve A.S.O. Müdürlüğü İktisadi İşletmesi",
+      "title": "Konya Beyşehir Öğretmenevi ve A.S.O. Müdürlüğü İktisadi İşletmesi",
+      "link": "https://www.iskur.gov.tr/medya/liqjoh45/beyşehir-kurum-dışı.pdf",
+      "date": "24.12.2026 17:00 (bugün sona eriyor)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Konya Beyşehir Öğretmenevi ve A.S.O. Müdürlüğü İktisadi İşletmesi"
+      },
+      "shortId": "b58c666f17",
+      "createdAt": "2026-12-24T09:10:28.434Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_8a12cae16c76",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Konya Karapınar Sosyal Yardımlaşma ve Dayanışma Vakfı Başkanlığı",
+      "title": "Konya Karapınar Sosyal Yardımlaşma ve Dayanışma Vakfı Başkanlığı",
+      "link": "https://www.iskur.gov.tr/medya/hfohsjax/image10664.pdf",
+      "date": "25.12.2026 17:00 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Konya Karapınar Sosyal Yardımlaşma ve Dayanışma Vakfı Başkanlığı"
+      },
+      "shortId": "b75ea56a1e",
+      "createdAt": "2026-12-24T09:10:28.482Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_489874acb79a",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Malatya Su ve Kanalizasyon İdaresi",
+      "title": "Malatya Su ve Kanalizasyon İdaresi Personel A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/yvcccolh/malatya-su-ve-kanalizasyon-idaresi-personel-aş.pdf",
+      "date": "27.12.2026 17:00 (son 3 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Malatya Su ve Kanalizasyon İdaresi"
+      },
+      "shortId": "c1106a9ef4",
+      "createdAt": "2026-12-24T09:10:32.570Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_fc7718cfaff6",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Rize Ardeşen Öğretmenevi ve Akşam Sanat Okulu  İktisadi İşletmesi 24.12.2026",
+      "title": "Rize Ardeşen Öğretmenevi ve Akşam Sanat Okulu  İktisadi İşletmesi 24.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/u4sdyku4/ilan.pdf",
+      "date": "24.12.2026 23:55 (bugün sona eriyor)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Rize Ardeşen Öğretmenevi ve Akşam Sanat Okulu  İktisadi İşletmesi 24.12.2026"
+      },
+      "shortId": "2ad358c1dd",
+      "createdAt": "2026-12-24T09:10:45.229Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_7d204e30e1d2",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Sakarya",
+      "title": "Sakarya - SAPAŞ Tur. Gıda İnş. ve Tic. A.Ş.- 25.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/adibjrr5/sakarya-sapaş-tur-gıda-inş-ve-tic-aş-25122026.pdf",
+      "date": "25.12.2026 23:59 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Sakarya"
+      },
+      "shortId": "bda6fdc61f",
+      "createdAt": "2026-12-24T09:10:49.336Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_84a8cfcd742a",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Samsun Canik İmar İnş. Tic. Ltd. Şti",
+      "title": "Samsun Canik İmar İnş. Tic. Ltd. Şti",
+      "link": "https://www.iskur.gov.tr/medya/sxmi5hgt/canik-imar7.pdf",
+      "date": "24.12.2026 23:59 (bugün sona eriyor)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Samsun Canik İmar İnş. Tic. Ltd. Şti"
+      },
+      "shortId": "cf6cecb3e9",
+      "createdAt": "2026-12-24T09:10:53.484Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_da14b3a9524c",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "İdil Belediyesi",
+      "title": "İdil Belediyesi Personel Limited Şirketi-30.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/aunkqt0i/idil-belediyesi-personel-limited-şirketi-30122026.pdf",
+      "date": "30.12.2026 23:59",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "İdil Belediyesi"
+      },
+      "shortId": "eb9811e67c",
+      "createdAt": "2026-12-24T09:11:04.129Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_4807f9872c36",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Cizre Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "title": "Cizre Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "link": "https://www.iskur.gov.tr/medya/p2ipiflb/cizre-sosyal-yardımlaşma-ve-dayanışma-vakfı-08012027.pdf",
+      "date": "08.01.2027 23:59",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Cizre Sosyal Yardımlaşma ve Dayanışma Vakfı"
+      },
+      "shortId": "7d604e2553",
+      "createdAt": "2026-12-24T09:11:04.157Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_57940f30677f",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Yalova Belediyesi",
+      "title": "Yalova Belediyesi Personel Anonim Şirketi 26.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/jcihhodv/yalova-belediyesi-personel-anonim-şirketi-26122026.pdf",
+      "date": "26.12.2026 12:00 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Yalova Belediyesi"
+      },
+      "shortId": "6ef70347ac",
+      "createdAt": "2026-12-24T09:11:14.048Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_c37b7706d3e1",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Yalova Arjemek Jeotermal İşletme Meyvecilik Turizm Sanayi ve Ticaret A.Ş. 26.12.2026",
+      "title": "Yalova Arjemek Jeotermal İşletme Meyvecilik Turizm Sanayi ve Ticaret A.Ş. 26.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/f5bpr3ui/yalova-arjemek-jeotermal-işletme-meyvecilik-turizm-sanayi-ve-ticaret-aş-25122026-26122026.pdf",
+      "date": "26.12.2026 12:00 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Yalova Arjemek Jeotermal İşletme Meyvecilik Turizm Sanayi ve Ticaret A.Ş. 26.12.2026"
+      },
+      "shortId": "3e1fbd490b",
+      "createdAt": "2026-12-24T09:11:17.139Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2336880",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "SİİRT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Siirt Üniversitesi (Düzeltme İlanı)",
+      "link": "https://www.ilan.gov.tr/ilan/2336880/kamu-akademik-personel-akademik-personel-alimlari-siirt-universitesi-duzeltme-ilani-",
+      "date": "24.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya Tüm Lisans (4001) kadrosu yer almamaktadır.",
+        "kurumAdi": "SİİRT ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "21adacc3d2",
+      "createdAt": "2026-12-24T09:11:18.782Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2336854",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "IĞDIR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Iğdır Üniversitesi Rektörlüğü Öğretim Görevlisi Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2336854/kamu-akademik-personel-akademik-personel-alimlari-igdir-universitesi-rektorlugu-ogretim-gorevlisi-alim-ilani",
+      "date": "24.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya Tüm Lisans (4001) kadrosu yer almamaktadır.",
+        "kurumAdi": "IĞDIR ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "351c6de316",
+      "createdAt": "2026-12-24T09:11:19.394Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2336848",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Ankara Hacı Bayram Veli Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2336848/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ankara-haci-bayram-veli-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+      "date": "24.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya Tüm Lisans (4001) kadrosu yer almamaktadır.",
+        "kurumAdi": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "b5d5f6901e",
+      "createdAt": "2026-12-24T09:11:20.199Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2336844",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "SAMSUN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Samsun Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2336844/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-samsun universitesi rektorlugunden-sozlesmeli-personel-alim-ilani",
+      "date": "24.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya Tüm Lisans (4001) kadrosu yer almamaktadır.",
+        "kurumAdi": "SAMSUN ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "a17b617d98",
+      "createdAt": "2026-12-24T09:11:20.413Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2336877",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "İSTANBUL BEYKENT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "İstanbul Beykent Üniversitesi Öğretim Üyesi Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2336877/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-ogretim-uyesi-alim-ilani",
+      "date": "24.12.2026",
+      "content": "KURUM: İSTANBUL BEYKENT ÜNİVERSİTESİ REKTÖRLÜĞÜ\nBAŞLIK: İstanbul Beykent Üniversitesi Öğretim Üyesi Alım İlanı\nŞEHİR: İSTANBUL\nTARİH: 24.12.2026\nLİNK: https://www.ilan.gov.tr/ilan/2336877/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-ogretim-uyesi-alim-ilani\nİÇERİK:\nİstanbul Beykent Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemize 2547 sayılı Yükseköğretim Kanunu ve “Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği” ile “İstanbul Beykent Üniversitesi Öğretim Üyeliğine Yükseltme ve Atama Yönergesi” (https://www.beykent.edu.tr/yonetmelikler-yonergeler/yonergeler) hükümlerinde aranan koşulları yerine getirmiş olmak kaydı ile aylık ve özlük hakları yönünden 4857 sayılı İş Kanunu hükümlerine tabi Fen-Edebiyat Fakültesi, Mühendislik-Mimarlık Fakültesi, İktisadi ve İdari Bilimler Fakültesi, Sağlık Bilimleri Fakültesi ve Diş Hekimliği Fakültesi bünyesinde çeşitli alanlarda; 15 Öğretim Üyesi alınacaktır. İlana konu olan kadrolar tam zamanlıdır. İSTENEN BELGELER Profesör Kadrosuna Başvuracaklar; 1.Islak imzalı “Öğretim Üyesi Başvuru Formu”, 2.YÖK formatlı özgeçmiş, 3.Öğrenim durumunu gösteren belgeler (onaylı suret ve yurt dışından alınan diplomalar için denklik belgesi) ile doçentlik belgesi (e-Devlet üzerinden alınan belge), 4.Bilimsel yayın ve çalışmalarını kapsayan dosya (6 takım halinde cd yada flash bellek olacak şekilde) 5.6698 Sayılı Kişisel Verilerin Korunması Mevzuatı Uyarınca Akademik Personel Adayı Açık Rıza Metnini vermeleri gerekmektedir. Doçent Kadrosuna Başvuracaklar; 1.Islak imzalı “Öğretim Üyesi Başvuru Formu”, 2.YÖK formatlı özgeçmiş, 3.Öğrenim durumunu gösteren belgeler (onaylı suret ve yurt dışından alınan diplomalar için denklik belgesi) ile doçentlik belgesi (e-Devlet üzerinden alınan belge), 4.Bilimsel yayın ve çalışmalarını kapsayan dosya (4 takım halinde cd yada flash bellek olacak şekilde) 5.6698 Sayılı Kişisel Verilerin Korunması Mevzuatı Uyarınca Akademik Personel Adayı Açık Rıza Metnini vermeleri gerekmektedir. Doktor Öğretim Üyesi Kadrosuna Başvuracaklar; 1. “Islak imzalı Öğretim Üyesi Başvuru Formu”, 2.YÖK formatlı özgeçmiş, 3.Öğrenim durumunu gösteren belgeler (onaylı suret ve yurt dışından alınan diplomalar için denklik belgesi) ile doçentlik belgesi (e-Devlet üzerinden alınan belge), 4.Bilimsel yayın ve çalışmalarını kapsayan dosya (4 takım halinde cd yada flash bellek olacak şekilde) 5.6698 Sayılı Kişisel Verilerin Korunması Mevzuatı Uyarınca Akademik Personel Adayı Açık Rıza Metnini vermeleri gerekmektedir. Başvurular bu ilanın Resmi Gazete’de yayım tarihinden itibaren 15 gün içinde İstanbul Beykent Üniversitesi Yazı İşleri Müdürlüğü’ne şahsen veya posta aracılığı ile yapılabilir. Postadaki gecikmeler ve eksik belge ile yapılan başvurular dikkate alınmaz. İnternet üzerinden başvurular kabul edilmez. Başvuru için gerekli belgeler ve diğer tamamlayıcı bilgiler ilgili birimlerden öğrenilecektir. Adayların aşağıda belirtilen genel koşullara ek olarak tabloda yer alan özel koşulları da sağlamaları gerekmektedir. Belirtilen şartları taşımayan ve alan dışı olan başvurular dikkate alınmayacaktır. <!--td {border: 1px solid #cccccc;overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;}br {mso-data-placement:same-cell;}--> Fakülte / Yüksekokul / Enstitü/Birim Bölüm / Program / Anabilim Dalı Kadro Sayısı Kadro Ünvanı Özel Koşullar Fen Edebiyat Fakültesi *Psikoloji (İngilizce) 1 Profesör Psikoloji alanında lisans mezunu olup, Klinik Psikoloji, Uygulamalı Psikoloji, Deneysel Psikoloji veya Gelişim Psikolojisi alanlarından birinde doçentlik unvanını almış olmak. Yükseköğretim Kurumlarında en az 1 (bir) yıl ders vermiş olmak. 1 Doçent Psikoloji alanında lisans mezunu olup, Klinik Psikoloji, Uygulamalı Psikoloji, Deneysel Psikoloji veya Gelişim Psikolojisi alanlarından birinde doçentlik unvanını almış olmak. Yükseköğretim Kurumlarında en az 1 (bir) yıl ders vermiş olmak. 1 Doktor Öğretim Üyesi Psikoloji alanında lisans mezunu olup, Klinik Psikoloji, Uygulamalı Psikoloji, Deneysel Psikoloji veya Gelişim Psikolojisi alanlarından birinde doktora yapmış olmak. Yükseköğretim Kurumlarında en az 1 (bir) yıl ders vermiş olmak. Matematik ve Bilgisayar Bilimleri 1 Profesör Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilgisayar ve Öğretim Teknolojileri,",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": true,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan metninde Mühendislik-Mimarlık Fakültesi bünyesinde Öğretim Üyesi alınacağı belirtilmiş fakat kadro detay tablosu metinde eksik/yarıda kesilmiş durumdadır. Mühendislik Fakültesi bünyesinde Elektrik-Elektronik Mühendisliği veya ilgili bilişim/mühendislik kadroları yer alma potansiyeline sahip olduğundan tam listenin kurum duyurusundan incelenmesi gerekmektedir.",
+        "kurumAdi": "İSTANBUL BEYKENT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+        "pozisyonAdi": "Öğretim Üyesi (Profesör, Doçent, Dr. Öğretim Üyesi)",
+        "kontenjan": "15",
+        "kpssSarti": "Aranmıyor (Akademik Kadro)",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Programa göre YDS veya eşdeğer yabancı dil puanı gerekebilir",
+        "tecrubeVeSertifika": "2547 sayılı Kanun ve ilgili yönetmeliklerde belirtilen doktor unvanı, doçentlik veya profesörlük akademik şartları ve yayın dosyası",
+        "basvuruTarihleri": "Resmi Gazete'de yayım tarihinden itibaren 15 gün içinde",
+        "basvuruYeri": "İstanbul Beykent Üniversitesi Yazı İşleri Müdürlüğü (Şahsen veya Posta)",
+        "onemliNotlar": "Metindeki bölüm ve kadro tablosu teknik olarak kesintiye uğradığından Mühendislik-Mimarlık Fakültesi altındaki spesifik kadro detayları için üniversite web sitesi kontrol edilmelidir."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "a972023e9b",
+      "createdAt": "2026-12-24T09:15:11.334Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "kadroTuru": "EEM",
+      "notifiedAt": "2026-12-24T09:15:12.426Z"
     }
   ],
   "reminders": [
@@ -21728,7 +22230,9 @@
     "rg_20261222_20261222_4_13_pdf",
     "77077aa666",
     "rg_20261224_20261224_4_14_pdf",
-    "d23e4b1fca"
+    "d23e4b1fca",
+    "ilangov_2336877",
+    "a972023e9b"
   ],
   "notifiedJobs": [
     {
@@ -22210,6 +22714,14 @@
       "id": "rg_20261224_20261224_4_14_pdf",
       "shortId": "d23e4b1fca",
       "sentAt": "2026-12-24T00:42:35.682Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "ilangov_2336877",
+      "shortId": "a972023e9b",
+      "sentAt": "2026-12-24T09:15:12.422Z",
       "recipients": [
         "5204394626"
       ]
