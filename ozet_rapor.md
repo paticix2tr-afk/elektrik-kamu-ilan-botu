@@ -1,14 +1,13 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 23.12.2026 19:18:38  
-> **Taranan Toplam Aday İlan:** 0  
+> **Son Güncelleme:** 24.12.2026 00:42:35  
+> **Taranan Toplam Aday İlan:** 4  
 > **Başvurulabilecek Uygun İlan:** 22  
 
 ## 📋 Hızlı Bakış Tablosu
 
 | Kurum | Pozisyon | Kontenjan | KPSS Şartı | Son Başvuru | Bağlantı |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **İnönü Üniversitesi Rektörlüğü** | Öğretim Görevlisi (Elektrik Programı) | 1 | ALES'ten en az 70 puan (Sayısal) | 09.12.2026 - 23.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4-10.pdf) |
 | **SİBER GÜVENLİK BAŞKANLIĞI** | Mühendis (Elektrik) | 1 | 2026 yılı KPSS P3 puanı türünden en az 70 puan | 14.12.2026 - 25.12.2026 | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=54ca1398-d1f3-4153-b224-432afdb2fbfc) |
 | **Kırklareli Üniversitesi** | Öğretim Görevlisi (Elektrik Enerjisi Üretim, İletim ve Dağıtımı) | 1 | ALES En az 70 puan (SAY) | 12.12.2026 – 26.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4-8.pdf) |
 | **Doğa ve Milli Parklar Genel Müdürlüğü** | Sözleşmeli Bilişim Personeli | Belirtilmemiş | KPSSP3 puanı | Son başvuru: 27.12.2026 | [İlana Git](https://www.iskur.gov.tr/medya/mjhdlau5/doğa-ve-milli-parklar-genel-mueduerlueğue-soezleşmeli-bilişim-personeli-alım-ilanı-27122026.pdf) |
@@ -23,6 +22,7 @@
 | **Sağlık Bakanlığı** | Sözleşmeli Bilişim Personeli (Kıdemli Yazılım Uzmanı, Yapay Zekâ Uzmanı, Sızma Testi Uzmanı, Windows Sistem Uzmanı, Linux Sistem Uzmanı) | 9 | KPSSP3 puanının %70'i ve YDS puanının %30'u (Puanı olmayan veya belge ibraz etmeyen adayın KPSS puanı 70 olarak dikkate alınacaktır) | 17/12/2026 - 04/01/2027 saat 15:00 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-4.pdf) |
 | **İzmir Demokrasi Üniversitesi** | Öğretim Görevlisi (UB) | 1 | Merkezi sınav (ALES) puanı en az 70 | 21.12.2026 - 04.01.2027 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-8.pdf) |
 | **Ağrı İbrahim Çeçen Üniversitesi Rektörlüğü** | Öğretim Görevlisi | 1 | ALES En az 70 puan (SAY) | 22.12.2026 - 06.01.2027 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-13.pdf) |
+| **Giresun Üniversitesi** | Profesör (Bilgisayar Donanımı Anabilim Dalı) | 1 | Aranmıyor (Akademik Kadro) | 24.12.2026 - 08.01.2027 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261224-4-14.pdf) |
 | **Konya Büyükşehir Belediye Başkanlığı** | Mühendis (Elektrik-Elektronik, Elektrik, Elektronik ve Haberleşme) | 6 | KPSSP3 en az 70 puan | 09/02/2027 - 11/02/2027 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-12.pdf) |
 | **Hazine ve Maliye Bakanlığı** | Vergi Müfettiş Yardımcısı | 20 (Mühendislik Mezunları İçin, Toplam: 100) | 2025 veya 2026 KPSSP1, KPSSP2 veya KPSSP3 puan türünden en az 80 puan | 1 Mart 2027 - 12 Mart 2027 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-3.pdf) |
 | **İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.** | Mühendis / Bilişim Personeli | Belirtilmemiş | Aranmıyor (Kurum dışı kamu işçi alımı) | 30.05.2027 tarihine kadar | [İlana Git](https://www.iskur.gov.tr/medya/i43lfreq/isbak1.pdf) |
@@ -35,25 +35,7 @@
 
 ## 🔍 Detaylı İlan ve Başvuru Şartları Analizi
 
-### 1. İnönü Üniversitesi Rektörlüğü
-
-- **Pozisyon:** Öğretim Görevlisi (Elektrik Programı)
-- **Kaynak:** T.C. Resmî Gazete
-- **Kontenjan:** 1
-- **KPSS Şartı:** ALES'ten en az 70 puan (Sayısal)
-- **Yaş Sınırı:** Belirtilmemiş
-- **Yabancı Dil:** YDS, YÖKDİL veya eşdeğerinden en az 50 puan
-- **Özel Şartlar / Tecrübe:** Elektrik-elektronik mühendisliği lisans ve tezli yüksek lisans mezunu olmak. Yükseköğretim kurumlarında en az dört yıl ders verme deneyimine sahip olup elektrik makinaları alanında çalışmaları olmak.
-- **Başvuru Tarihleri:** 09.12.2026 - 23.12.2026
-- **Başvuru Yeri / Şekli:** Kadronun bulunduğu ilgili birimlere şahsen veya posta ile
-- **Yapay Zeka Uygunluk Değerlendirmesi:** Malatya OSB Meslek Yüksekokulu Elektrik Programı Öğretim Görevlisi kadrosu için Elektrik-Elektronik Mühendisliği lisans mezunu olma şartı aranmaktadır.
-- **Önemli Notlar:** Başvurular şahsen veya posta ile yapılacaktır. Adaylar sadece bir ana bilim dalına/programa müracaat edebilirler.
-
-👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4-10.pdf)**
-
----
-
-### 2. SİBER GÜVENLİK BAŞKANLIĞI
+### 1. SİBER GÜVENLİK BAŞKANLIĞI
 
 - **Pozisyon:** Mühendis (Elektrik)
 - **Kaynak:** Kariyer Kapısı (cbiko.gov.tr)
@@ -71,7 +53,7 @@
 
 ---
 
-### 3. Kırklareli Üniversitesi
+### 2. Kırklareli Üniversitesi
 
 - **Pozisyon:** Öğretim Görevlisi (Elektrik Enerjisi Üretim, İletim ve Dağıtımı)
 - **Kaynak:** T.C. Resmî Gazete
@@ -89,7 +71,7 @@
 
 ---
 
-### 4. Doğa ve Milli Parklar Genel Müdürlüğü
+### 3. Doğa ve Milli Parklar Genel Müdürlüğü
 
 - **Pozisyon:** Sözleşmeli Bilişim Personeli
 - **Kaynak:** İŞKUR Kamu
@@ -107,7 +89,7 @@
 
 ---
 
-### 5. Adalet Bakanlığı
+### 4. Adalet Bakanlığı
 
 - **Pozisyon:** Sözleşmeli Mühendis ve Sözleşmeli Bilişim Personeli
 - **Kaynak:** T.C. Resmî Gazete
@@ -125,7 +107,7 @@
 
 ---
 
-### 6. İstanbul Topkapı Üniversitesi
+### 5. İstanbul Topkapı Üniversitesi
 
 - **Pozisyon:** Doktor Öğretim Üyesi (Elektrik ve Elektronik Mühendisliği)
 - **Kaynak:** T.C. Resmî Gazete
@@ -143,7 +125,7 @@
 
 ---
 
-### 7. Orta Doğu Teknik Üniversitesi
+### 6. Orta Doğu Teknik Üniversitesi
 
 - **Pozisyon:** Araştırma Görevlisi (Bilgisayar Mühendisliği Bölümü / Elektrik-Elektronik Mühendisliği Lisans Mezunu)
 - **Kaynak:** T.C. Resmî Gazete
@@ -161,7 +143,7 @@
 
 ---
 
-### 8. Boğaziçi Üniversitesi Rektörlüğü
+### 7. Boğaziçi Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Öğretim Görevlisi (Uygulamalı Birim)
 - **Kaynak:** T.C. Resmî Gazete
@@ -179,7 +161,7 @@
 
 ---
 
-### 9. Bolu Abant İzzet Baysal Üniversitesi
+### 8. Bolu Abant İzzet Baysal Üniversitesi
 
 - **Pozisyon:** Doçent (Elektrik-Elektronik Mühendisliği)
 - **Kaynak:** T.C. Resmî Gazete
@@ -197,7 +179,7 @@
 
 ---
 
-### 10. Hacettepe Üniversitesi
+### 9. Hacettepe Üniversitesi
 
 - **Pozisyon:** Sözleşmeli Bilişim Personeli (Kıdemli Yazılım Geliştirme Uzmanı, Frontend Yazılım Geliştirme Uzmanı, Sistem Uzmanı)
 - **Kaynak:** T.C. Resmî Gazete
@@ -215,7 +197,7 @@
 
 ---
 
-### 11. İstanbul Gelişim Üniversitesi
+### 10. İstanbul Gelişim Üniversitesi
 
 - **Pozisyon:** Doktor Öğretim Üyesi / Öğretim Görevlisi
 - **Kaynak:** T.C. Resmî Gazete
@@ -233,7 +215,7 @@
 
 ---
 
-### 12. Atılım Üniversitesi
+### 11. Atılım Üniversitesi
 
 - **Pozisyon:** Dr. Öğretim Üyesi (Elektrik-Elektronik Mühendisliği Bölümü)
 - **Kaynak:** T.C. Resmî Gazete
@@ -251,7 +233,7 @@
 
 ---
 
-### 13. Sağlık Bakanlığı
+### 12. Sağlık Bakanlığı
 
 - **Pozisyon:** Sözleşmeli Bilişim Personeli (Kıdemli Yazılım Uzmanı, Yapay Zekâ Uzmanı, Sızma Testi Uzmanı, Windows Sistem Uzmanı, Linux Sistem Uzmanı)
 - **Kaynak:** T.C. Resmî Gazete
@@ -269,7 +251,7 @@
 
 ---
 
-### 14. İzmir Demokrasi Üniversitesi
+### 13. İzmir Demokrasi Üniversitesi
 
 - **Pozisyon:** Öğretim Görevlisi (UB)
 - **Kaynak:** T.C. Resmî Gazete
@@ -287,7 +269,7 @@
 
 ---
 
-### 15. Ağrı İbrahim Çeçen Üniversitesi Rektörlüğü
+### 14. Ağrı İbrahim Çeçen Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Öğretim Görevlisi
 - **Kaynak:** T.C. Resmî Gazete
@@ -302,6 +284,24 @@
 - **Önemli Notlar:** Öğretim elemanı alım ilanına ilişkindir.
 
 👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-13.pdf)**
+
+---
+
+### 15. Giresun Üniversitesi
+
+- **Pozisyon:** Profesör (Bilgisayar Donanımı Anabilim Dalı)
+- **Kaynak:** T.C. Resmî Gazete
+- **Kontenjan:** 1
+- **KPSS Şartı:** Aranmıyor (Akademik Kadro)
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** Aranmıyor
+- **Özel Şartlar / Tecrübe:** Doçentlik unvanını Bilgisayar Mühendisliği veya Elektrik-Elektronik Mühendisliği alanında almış olmak, kesir dereceli sistemler ve optimizasyon algoritmaları konularında çalışmaları olmak.
+- **Başvuru Tarihleri:** 24.12.2026 - 08.01.2027
+- **Başvuru Yeri / Şekli:** Giresun Üniversitesi Personel Dairesi Başkanlığına şahsen müracaat
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlan edilen Giresun Üniversitesi Mühendislik Fakültesi Bilgisayar Mühendisliği Bölümü Profesör kadrosu için, doçentlik unvanını Elektrik-Elektronik Mühendisliği alanında almış olma şartı arandığı için Elektrik-Elektronik Mühendisliği mezunlarının akademik kadro başvurusuna uygundur.
+- **Önemli Notlar:** Öğretim üyesi alım ilanı olup, başvurular şahsen yapılacaktır.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261224-4-14.pdf)**
 
 ---
 
