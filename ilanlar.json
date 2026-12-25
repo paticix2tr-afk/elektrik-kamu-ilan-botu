@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-24T23:12:26.198Z",
+  "lastRun": "2026-12-25T06:22:42.333Z",
   "subscribers": [
     "5204394626"
   ],
@@ -22513,6 +22513,785 @@
       "createdAt": "2026-12-24T17:37:01.414Z",
       "notifiedChatIds": [],
       "isExpired": true
+    },
+    {
+      "id": "rg_20261225_20261225_4_1_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Milli Emlak Genel Müdürlüğünden: (25.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-1.pdf",
+      "date": "25.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "b96ed5adc0",
+      "createdAt": "2026-12-25T06:15:34.629Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261225_20261225_4_2_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "İçişleri Bakanlığı İller İdaresi Genel Müdürlüğünden: (25.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-2.pdf",
+      "date": "25.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "b8e8b2986c",
+      "createdAt": "2026-12-25T06:15:34.912Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261225_20261225_4_3_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Sağlık Bakanlığı Strateji Geliştirme Başkanlığından: (25.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-3.pdf",
+      "date": "25.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "46e6824973",
+      "createdAt": "2026-12-25T06:15:37.722Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261225_20261225_4_5_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Eskişehir Osmangazi Üniversitesi Rektörlüğünden: (25.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-5.pdf",
+      "date": "25.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "9ca1029e19",
+      "createdAt": "2026-12-25T06:15:38.519Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261225_20261225_4_6_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Sanayi ve Teknoloji Bakanlığından: (25.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-6.pdf",
+      "date": "25.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "e1e2da1c90",
+      "createdAt": "2026-12-25T06:15:38.775Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261225_20261225_4_10_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Devlet Hava Meydanları İşletmesi Genel Müdürlüğünden: (25.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-10.pdf",
+      "date": "25.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "8d4a0d9d02",
+      "createdAt": "2026-12-25T06:15:40.348Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261225_20261225_4_11_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Kültür ve Turizm Bakanlığı Döner Sermaye İşletmesi Merkez Müdürlüğünden: (25.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-11.pdf",
+      "date": "25.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "538dfbb908",
+      "createdAt": "2026-12-25T06:15:41.386Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261225_20261225_4_12_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Milli Savunma Üniversitesi Rektörlüğünden: (25.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-12.pdf",
+      "date": "25.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "72fa07e0d8",
+      "createdAt": "2026-12-25T06:15:42.335Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261225_20261225_4_13_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Şırnak Üniversitesi Rektörlüğünden: (25.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-13.pdf",
+      "date": "25.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "1837e00668",
+      "createdAt": "2026-12-25T06:15:42.868Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261225_20261225_4_14_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Gebze Teknik Üniversitesi Rektörlüğünden: (25.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-14.pdf",
+      "date": "25.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "e7976a8e9d",
+      "createdAt": "2026-12-25T06:15:43.364Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261225_20261225_4_17_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "İhsan Doğramacı Bilkent Üniversitesi Rektörlüğünden: (25.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-17.pdf",
+      "date": "25.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "2d904320ee",
+      "createdAt": "2026-12-25T06:15:44.162Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261225_20261225_4_19_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Enerji ve Tabii Kaynaklar Bakanlığı Maden ve Petrol İşleri Genel Müdürlüğünden: (25.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-19.pdf",
+      "date": "25.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "e0a08cafca",
+      "createdAt": "2026-12-25T06:15:44.671Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261225_20261225_4_20_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Yapı İşleri Genel Müdürlüğünden: (25.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-20.pdf",
+      "date": "25.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "593725690b",
+      "createdAt": "2026-12-25T06:15:44.922Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261225_20261225_4_21_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Ankara İli Yenimahalle Belediye Başkanlığından: (25.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-21.pdf",
+      "date": "25.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "d23f94b822",
+      "createdAt": "2026-12-25T06:15:45.187Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261225_20261225_4_22_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Kültür ve Turizm Bakanlığı Vakıflar Genel Müdürlüğünden: (25.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-22.pdf",
+      "date": "25.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "dc94ed0567",
+      "createdAt": "2026-12-25T06:15:45.441Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261225_20261225_4_25_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Kültür ve Turizm Bakanlığından: (25.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-25.pdf",
+      "date": "25.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "85d7289fb7",
+      "createdAt": "2026-12-25T06:15:50.706Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261225_20261225_4_26_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Türkiye Cumhuriyet Merkez Bankasından: (25.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-26.pdf",
+      "date": "25.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "6fdeed776a",
+      "createdAt": "2026-12-25T06:15:52.271Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_2cbdf25ee5b5",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Afyonkarahisar Sultandağı Sosyal Yardımlaşma ve Dayanışma Vakfı 31.12.2026",
+      "title": "Afyonkarahisar Sultandağı Sosyal Yardımlaşma ve Dayanışma Vakfı 31.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/psjltawq/afyonkarahisar-sultandağı-sosyal-yardımlaşma-ve-dayanışma-vakfı-31122026.pdf",
+      "date": "01.01.2027 00:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Afyonkarahisar Sultandağı Sosyal Yardımlaşma ve Dayanışma Vakfı 31.12.2026"
+      },
+      "shortId": "e5fdf08dfe",
+      "createdAt": "2026-12-25T06:16:50.602Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_99627cf0be1d",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Ağrı Yücekapı Belediyesi Pers.Ltd.Şti 25.12.2026",
+      "title": "Ağrı Yücekapı Belediyesi Pers.Ltd.Şti 25.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/pntitvwv/ağrı-yuecekapı-belediyesi-persltdşti-25122026.pdf",
+      "date": "25.12.2026 17:00 (bugün sona eriyor)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Ağrı Yücekapı Belediyesi Pers.Ltd.Şti 25.12.2026"
+      },
+      "shortId": "f0e79e4689",
+      "createdAt": "2026-12-25T06:16:54.488Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_325c7e912e30",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Keçiören-SYDV",
+      "title": "Keçiören-SYDV",
+      "link": "https://www.iskur.gov.tr/medya/wxybjw2w/keçioeren-sydv.pdf",
+      "date": "31.12.2026 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Keçiören-SYDV"
+      },
+      "shortId": "1b42d90bca",
+      "createdAt": "2026-12-25T06:17:14.184Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_cb7e7a810d76",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Çanakkale Ezine SYDV Başkanlığı",
+      "title": "Çanakkale Ezine SYDV Başkanlığı",
+      "link": "https://www.iskur.gov.tr/medya/qdhhxvy3/doc09799320261225064158.pdf",
+      "date": "28.12.2026 17:00 (son 3 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Çanakkale Ezine SYDV Başkanlığı"
+      },
+      "shortId": "3d1e1eb643",
+      "createdAt": "2026-12-25T06:17:41.593Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_7c69db62adbf",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Erzincan Er İdare Tur. İnş. Gıda Tem. Hiz.",
+      "title": "Erzincan Er İdare Tur. İnş. Gıda Tem. Hiz. Alım San. Tic. A.Ş. Makine Bakım Onarımcısı",
+      "link": "https://www.iskur.gov.tr/medya/mhipipa4/er-idare.pdf",
+      "date": "28.12.2026 17:00 (son 3 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Erzincan Er İdare Tur. İnş. Gıda Tem. Hiz."
+      },
+      "shortId": "c19740d768",
+      "createdAt": "2026-12-25T06:18:00.238Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_0b8bbc33bd05",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Giresun Piraziz Öğretmenevi ve Akşam Sanat Okulu İktisadi İşletmesi",
+      "title": "Giresun Piraziz Öğretmenevi ve Akşam Sanat Okulu İktisadi İşletmesi",
+      "link": "https://www.iskur.gov.tr/medya/mbgccnaa/aşçı-yarrd.pdf",
+      "date": "29.12.2026 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Giresun Piraziz Öğretmenevi ve Akşam Sanat Okulu İktisadi İşletmesi"
+      },
+      "shortId": "e8859f91af",
+      "createdAt": "2026-12-25T06:18:00.431Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_0611c5ec0b20",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Osmaniye Hasanbeyli Sosyal Yardımlaşma ve Dayanışma Vakfı Başkanlığı 30.12.2026",
+      "title": "Osmaniye Hasanbeyli Sosyal Yardımlaşma ve Dayanışma Vakfı Başkanlığı 30.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/s0jecpfr/osmaniye-hasanbeyli-sosyal-yardımlaşma-ve-dayanışma-vakfı-başkanlığı-30122026.pdf",
+      "date": "30.12.2026 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Osmaniye Hasanbeyli Sosyal Yardımlaşma ve Dayanışma Vakfı Başkanlığı 30.12.2026"
+      },
+      "shortId": "12a773f286",
+      "createdAt": "2026-12-25T06:18:51.593Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_9acd27c7d1cb",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Erbaa Öğretmenevi ve Akşam Sanat Okulu Erbaa İktisadi İşletmesi",
+      "title": "Erbaa Öğretmenevi ve Akşam Sanat Okulu Erbaa İktisadi İşletmesi",
+      "link": "https://www.iskur.gov.tr/medya/iqohlo3c/erbaa-oeğretmenevi-aşçı-ilan-talep-formu-birleştirildi.pdf",
+      "date": "26.12.2026 23:59 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Erbaa Öğretmenevi ve Akşam Sanat Okulu Erbaa İktisadi İşletmesi"
+      },
+      "shortId": "8932ead7a7",
+      "createdAt": "2026-12-25T06:19:15.492Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_c9e6b5c54025",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Van Çaldıran Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "title": "Van Çaldıran Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "link": "https://www.iskur.gov.tr/medya/gxspmpdw/çaldiran-sydv-25122026.pdf",
+      "date": "11.01.2027 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Van Çaldıran Sosyal Yardımlaşma ve Dayanışma Vakfı"
+      },
+      "shortId": "32413c0ce6",
+      "createdAt": "2026-12-25T06:19:15.661Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261225_20261225_4_4_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Gençlik ve Spor Bakanlığı Yatırım ve İşletmeler Genel Müdürlüğünden: (25.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-4.pdf",
+      "date": "25.12.2026",
+      "content": "RESMÎ GAZETE PERSONEL ALIM İLANI\nKurum: Gençlik ve Spor Bakanlığı Yatırım ve İşletmeler Genel Müdürlüğünden:\nTarih: 25.12.2026\nLink: https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-4.pdf\n\nİLAN METNİ:\n\n\n \nGençlik ve Spor Bakanlığı Yatırım ve İşletmeler Genel Müdürlüğünden: \nİHALELERE KATILMAKTAN YASAKLAMA KARARININ YÜRÜTMESİNİN \nDURDURULMASININ KALDIRILMASINA İLİŞKİN İLAN \nGenel Müdürlüğümüz tarafından 18.06.2026 tarihinde 4734 sayılı Kamu İhale Kanunu \nkapsamında ihalesi yapılan 2026/867104 İhale Kayıt Numaralı “Manisa - Demirci 750 (500+250) \nKişilik Öğrenci Yurdu İnşaatı Yapım İşi” ihalesi kapsamında; \nFiba  Halı  Medikal  Temizlik  İnşaat  İthalat  İhracat  Sanayi  ve  Ticaret  Ltd.  Şti.  (Vergi \nKimlik No: 3870562009), Nurullah BALLI (T.C. Kimlik No: 21014547060), Nurullah Ballı Nuba \nİnşaat  Yapı  Taahhüt  Mühendislik  (Vergi  Kimlik  No:  21014547060),  Med  Plus  Danışmanlık \nSağlık Med. Turz. İnş. Nak. San. Tic. Ltd. Şti. (Vergi Kimlik No: 6141533661) ve Numa Yapı \nSanayi Tic. A.Ş. (Vergi Kimlik No: 6321428238) için; \n4734 sayılı Kamu İhale Kanunu’nun 17’nci maddesinin (b) bendi ve 58’inci maddesi \nhükümleri gereğince, 24.07.2026 tarihli ve 107 sayılı Bakanlık Makamı Oluru ile 1 (bir) yıl (365 \ngün)  süreyle  bütün  kamu  kurum  ve kuruluşlarının  ihalelerine  katılmaktan  yasaklama  kararı \n28.07.2026 tarihli ve 33323 sayılı Resmî Gazete’nin 89’uncu sayfasında yayımlanarak yürürlüğe \ngirmiştir. \nAnkara 23. İdare Mahkemesi 22.09.2026 tarihli ve E:2026/1543 sayılı kararıyla davacı \nFiba  Halı  Medikal  Temizlik  İnşaat  İthalat  İhracat  Sanayi  ve Ticaret Ltd.  Şti.  hakkında  dava \nkonusu  yasaklama  işleminin  yürütmesinin  durdurulmasına  karar  vermiştir.  Bu  karar \ndoğrultusunda alınan 13.10.2026 tarihli ve 144 sayılı Bakanlık Makamı Oluru ile adı geçen firma \nhakkındaki yasaklama işlemi durdurularak 15.10.2026 tarihli ve 33401 sayılı Resmî Gazete’nin \n131’inci sayfasında yayımlanmıştır. Firma hâkim ortağı Nurullah BALLI ve Nurullah Ballı’nın \nhâkim  ortağı  olduğu  Nurullah  Ballı  Nuba  İnşaat  Yapı  Taahhüt  Mühendislik,  Med  Plus \nDanışmanlık Sağlık Med. Turz. İnş. Nak. San. Tic. Ltd. Şti. ve Numa Yapı Sanayi Tic. A.Ş. \nhakkındaki yasaklama işlemleri durdurularak 31.10.2026 tarihli ve 33416 sayılı Resmî Gazete’nin \n168’inci sayfasında yayımlanmıştır. \nAnkara Bölge İdare Mahkemesi 8. İdari Dava Dairesinin 22.10.2026 tarihli ve 2026/1096 \nY.D. İtiraz No’lu kesin kararıyla Ankara 23. İdare Mahkemesinin  22.09.2026  tarihli  ve \nE:2026/1543 sayılı yürütmenin durdurulması kararının kaldırılmasına hükmedilmiştir. \nKarara istinaden 24/12/2026 tarih ve 184 sayılı Bakanlık Makam Oluru alınmak suretiyle \ndava konusu yasaklama işlemi; İhalelere katılmaktan yasaklama süresinin bir yıl olduğu dikkate \nalındığında, Fiba Halı Medikal Temizlik İnşaat İthalat İhracat Sanayi ve Ticaret Ltd. Şti. (Vergi \nKimlik No: 3870562009) hakkında 15.10.2026 tarihli Resmî Gazete’de yayımlanan durdurma \nkararına kadar geçen 79 günlük süre mahsup edilerek kalan 286 (iki yüz seksen altı) gün süreyle; \nNurullah BALLI (T.C. Kimlik No: 21014547060), Nurullah Ballı Nuba İnşaat Yapı Taahhüt \nMühendislik (Vergi Kimlik No: 21014547060), Med Plus Danışmanlık Sağlık Med. Turz. İnş. \nNak. San. Tic. Ltd. Şti. (Vergi Kimlik No: 6141533661) ve Numa Yapı Sanayi Tic. A.Ş. (Vergi \nKimlik No: 6321428238) hakkında ise 31.10.2026 tarihli Resmî Gazete’de yayımlanan durdurma \nkararına kadar geçen 95 günlük süre mahsup edilerek kalan 270 (iki yüz yetmiş) gün süreyle \nbütün kamu kurum ve kuruluşlarının ihalelerine katılmaktan yasaklanmıştır.  \nDuyurulur. \n       13440/1-1 \n\n \nGençlik ve Spor Bakanlığı Yatırım ve İşletmeler Genel Müdürlüğünden: \nİHALELERE KATILMAKTAN YASAKLAMA KARARI \n \n 13438/1/1-1 \n  \n\n \nGençlik ve Spor Bakanlığı Yatırım ve İşletmeler Genel Müdürlüğünden: \nİHALELERE KATILMAKTAN YASAKLAMA KARARI \n \n 13438/2/1-1 \n  \n\n \nGençlik ve Spor Bakanlığı Yatırım ve İşletmeler Genel Müdürlüğünden: \nİHALELERE KATILMAKTAN YASAKLAMA KARARI \n \n 13439/1-1 ",
+      "kurumAdi": "Gençlik ve Spor Bakanlığı Yatırım ve İşletmeler Genel Müdürlüğü",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan, ihale yasaklama kararları ve kaldırma kararlarını içeren bir Resmî Gazete duyurusu olup, herhangi bir personel alım kadrosu veya mühendislik/4001 lisans pozisyonu içermemektedir.",
+        "kurumAdi": "Gençlik ve Spor Bakanlığı Yatırım ve İşletmeler Genel Müdürlüğü",
+        "pozisyonAdi": "Belirtilmemiş",
+        "kontenjan": "Belirtilmemiş",
+        "kpssSarti": "Aranmıyor",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "Belirtilmemiş",
+        "basvuruTarihleri": "Belirtilmemiş",
+        "basvuruYeri": "Belirtilmemiş",
+        "onemliNotlar": "Bu ilan personel alım ilanı değil, ihalelere katılmaktan yasaklama ve yürütmenin durdurulması kararları duyurusudur."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "393810776c",
+      "createdAt": "2026-12-25T06:21:43.325Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261225_20261225_4_9_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "İçişleri Bakanlığından: (25.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-9.pdf",
+      "date": "25.12.2026",
+      "content": "RESMÎ GAZETE PERSONEL ALIM İLANI\nKurum: İçişleri Bakanlığından:\nTarih: 25.12.2026\nLink: https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-9.pdf\n\nİLAN METNİ:\n\n\n \nİçişleri Bakanlığından: \nİÇİŞLERİ BAKANLIĞI DERNEKLER DENETÇİ YARDIMCISI  \nGİRİŞ (SÖZLÜ) SINAV İLANI \nİçişleri Bakanlığı merkez teşkilatında Genel İdare Hizmetleri Sınıfında boş bulunan 15 \nadet İçişleri Bakanlığı Dernekler Denetçi Yardımcısı kadrosuna personel istihdam edilmek üzere \n03-04 Mayıs 2027 tarihleri arasında Ankara’da giriş(sözlü) sınavı yapılacaktır. \nA) GİRİŞ(SÖZLÜ) SINAVINA BAŞVURU ŞARTLARI \n1- 657 sayılı Devlet Memurları Kanunu’nun 48 inci maddesinin (A) fıkrasında sayılan \nşartları taşımak, \n2- En az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve \nidari bilimler fakültelerinden veya bunlara denkliği yetkili makamlarca kabul edilen yurt içi ve \nyurt dışındaki öğrenim kurumlarından birisini bitirmiş olmak, \n3- Giriş (sözlü) sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını \ndoldurmamış olmak (01.01.1992 tarihinden sonra doğanlar), \n4- Görev yapılmasına engel bir halin olmadığına dair yazılı beyanda bulunmuş olmak, \n5- Sınavın yapılacağı dönemde son başvuru tarihi itibariyle geçerlilik süresi dolmamış \n“Kamu Personel Seçme Sınavı KPSSP(23)” puan türünden en az 70 ve üzerinde KPSS puanı \nalmış  olmak  kaydıyla  ilan  edilen kadro  sayısının  en  fazla  dört katı  aday  arasına  girmek \n(sıralamaya giren son aday ile aynı puana sahip diğer adaylar da giriş (sözlü) sınavına alınır). \nB) GİRİŞ (SÖZLÜ) SINAV BAŞVURU ŞEKLİ, YERİ VE TARİHİ  \n1- Başvurular; e-Devlet şifresi ile yapılacaktır. Bu nedenle adayların www.turkiye.gov.tr \nhesabının bulunması zorunludur. Söz konusu hesabın kullanılabilmesi için, adayların e-Devlet \nşifresi  almaları  gerekmektedir.  Adaylar,  e-Devlet  şifresini  içeren  zarfı,  PTT  Merkez \nMüdürlüklerinden, şahsen başvuru ile üzerinde T.C. Kimlik numarasının bulunduğu kimliğini \nibraz ederek temin edebileceklerdir. \n2-  Başvurular;  29  Mart  –  02  Nisan  2027  tarihleri  arasında  Bakanlığımızın \nwww.icisleri.gov.tr  adresli  internet  sitesindeki  “Duyurular”  bölümünde  yayımlanacak  olan \n“İçişleri Bakanlığı Aday Profil Bilgileri Düzenleme ve Sınav Başvuru” linki aracılığıyla e-Devlet \nüzerinden elektronik ortamda alınacaktır. \n3- Başvurular elektronik ortamda alınacağından posta yolu ile ya da bizzat başvurular \nkabul edilmeyecektir.  \n4-  e-Devlet  üzerinden  “İçişleri  Bakanlığı  Aday  Profil  Bilgileri  Düzenleme  ve  Sınav \nBaşvuru”  linkine  erişim  sağlandığında,  kimlik,  öğrenim,  askerlik  ve  YDS  bilgileri  otomatik \nolarak  gelmektedir.  Profil  bilgileri  eksik  veya  hatalı  olan  adaylar  ilgili  kurumlarla  iletişime \ngeçerek, gerekli düzeltmeleri yaptırmak zorundadırlar. \n5-  Yükseköğrenim  mezuniyet  bilgileri  ile  başvuruda  bulunacak  adayların;  öğrenim \nbilgileri  e-Devlet  üzerinden  Yükseköğretim  Kurumundan  otomatik olarak  gelmektedir. \nBilgilerinde, hata/eksiklik olan veya Yükseköğretim Kurumundan mezuniyet bilgileri gelmeyen \nadaylar ekleme/düzeltme yapmak için mezun oldukları üniversitenin ilgili birimleri ile görüşerek \nYÖKSİS  üzerinden  bilgilerini  güncellettirmeleri  zorunludur.  Aksi  takdirde  bu  durumda  olan \nadaylar, sınava başvuruda bulunamayacaklardır.  \n\n \n6- Yurt içindeki veya yurt dışındaki öğretim kurumlarından mezun olup bu ilanda aranılan \nöğrenim durumuna ilişkin denkliği olan adayların, diploma veya mezuniyet belgesi yerine denklik \ngösterir belgelerini pdf ya da jpeg formatında sınav modülüne yüklemeleri gerekmektedir. \n7-  Erkek  adayların  askerlik  bilgileri  Milli  Savunma  Bakanlığından  otomatik  olarak \ngelmekte olup bilgilerinde hata olan adayların ilgili kutucuğu işaretleyip güncel bilgilerini manuel \nolarak  girmeleri,  askerlik  durum  belgelerini  pdf  ya  da  jpeg  formatında  sınav  modülüne \nyüklemeleri zorunludur. \n8-  E–Devlet  üzerinden  “İçişleri  Bakanlığı  Aday  Profil  Bilgileri  Düzenleme  ve  Sınav \nBaşvuru” linki aracılığı ile açılan uygulamada yer alan “Kişisel Bilgiler” sayfasında fotoğrafı \notomatik   gelmeyen   adayların,   Bakanlığımız   Personel   Genel   Müdürlüğünün \nhttps://www.icisleri.gov.tr/personel  internet  adresinin  “Personel  Kimlik  Kartı”  sekmesinin \n“Personel Kimlik Kartında Kullanılacak Fotoğraf Standartları” bölümünde yer alan özelliklere \nuygun olarak çektirilmiş fotoğrafını (600x800 boyutlarında 300 dpi çözünürlükte) pdf ya da jpeg \nformatında modüle yüklemeleri zorunludur. \n9-  Başvurusunu  tamamlayan  ve  bilgilerinin  doğruluğundan  emin  olan  adayların \n“Başvurumu  Tamamla”  butonuna  basmaları  zorunludur.  Aksi  takdirde  bu  işlemi \ngerçekleştirmeyen adayların başvuruları sisteme kaydedilmeyecek olup bu durumda olan adaylar \nherhangi bir hak talebinde bulunamayacaklardır. \n10- Başvurular 02 Nisan 2027 tarihinde saat 16.00’da sona ereceği ve modül kapanacağı \niçin, başvuru yapmayan adayların belirtilen tarih ve saate kadar “İçişleri Bakanlığı Aday Profil \nBilgileri Düzenleme ve Sınav Başvuru” linki aracılığıyla e-Devlet üzerinden elektronik ortamda \nyapmaları “Başvurumu Tamamla” butonuna basmaları gerekmektedir. Aksi takdirde bu işlemi \ngerçekleştirmeyen adayların başvuruları sisteme kaydedilmeyecek olup bu durumda olan adaylar \nherhangi bir hak talebinde bulunamayacaklardır. \n11- Başvuru tarihleri arasında bilgilerinde eksik veya hata olduğunu fark edip değişiklik \nyapmak isteyen adayların “Başvurumu İptal Et” butonuna basarak başvurularını iptal etmeleri \ngerekmektedir. Başvurusunu iptal eden adayın sistemdeki kayıtlı başvurusu silinmiş olacaktır. \nAdayların  tekrar  “Başvur”  butonuna  basarak  açılan  ekrandan  başvurularını  yenilemeleri \ngerekmektedir.  Başvurusunu  yenileyen  adayların  bu  işlemi  02  Nisan  2027  tarihinde  saat \n16.00’dan  önce  tamamlayarak  “Başvurumu  Tamamla”  butonuna  basmaları  zorunludur.  Aksi \ntakdirde  bu  işlemi  gerçekleştirmeyen  adayların  başvuruları  sisteme  kaydedilmeyecek  olup  bu \ndurumda olan adaylar herhangi bir hak talebinde bulunamayacaklardır. \n12-  Adaylar  başvurularını  tamamlayıp,  “Başvurumu  Tamamla”  butonuna  basıp \nbaşvurusunu modüle kaydettikten sonra “Başvurunuz tamamlanmıştır.” uyarısı ekrana gelecek \nolup aynı ekranda yer alan “İş Talep Formu İndir” butonuna basarak İş Talep Formunun çıktısını \nalabilecekleri gibi e-Devlet üzerinden “İçişleri Bakanlığı Aday Profil Bilgileri Düzenleme ve \nSınav Başvuru” linki aracılığı ile açılan uygulamadaki “Başvurularım” sekmesinden de İş Talep \nFormunun çıktısını istedikleri zaman alabileceklerdir.  \n13- Başvuru işleminin hatasız, eksiksiz ve bu ilanda belirtilen hususlara uygun olarak \nyapılmasından  ve  istenilen  belgelerin  modüle  yüklenmesinden  başvuruda  bulunan  adaylar \nsorumludur. Bu hususlara riayet etmeyen adaylar herhangi bir hak talebinde bulunamayacaklardır. \n14- Usulüne uygun ve/veya zamanında yapılmayan başvurular ile eksik veya hatalı sınav \nbaşvuru belgeleri kabul edilmeyecektir. \n\n \nC) ADAYLARA DUYURU ŞEKLİ \nAdaylar  sınav  sürecine  ait  durum  bilgilerini  (4  katı  aday  arasına  girip/giremediği, \nbaşvurusunun  kabul  edilip  edilmediği,  itiraz  sürecini,  giriş  (sözlü)  sınav  yeri/tarihi/saati \nbilgilerini, giriş (sözlü) sınava katılım durum bilgisini, giriş  (sözlü)  sınav  puanını,  asıl/yedek \nsonuç bilgisini) e-Devlet üzerinden “İçişleri Bakanlığı Aday Profil Bilgileri Düzenleme ve Sınav \nBaşvuru”  linki  aracılığı  ile  açılan  uygulamadaki  “Başvurularım”  sekmesinden  takip \nedebileceklerdir.  Ayrıca  sınav  sonuçları  ile  ilgili  adaylara  herhangi  bir  yazılı  bildirim \nyapılmayacaktır.  \n“İçişleri Bakanlığı Aday Profil Bilgileri Düzenleme ve Sınav Başvuru” linki aracılığı ile \naçılan  uygulamadaki  “Başvurularım”  sekmesinden  durum  bilgisinin  ve  duyuruların  takip \nedilmemesi nedeniyle oluşabilecek hak kayıplarından adayların kendileri sorumlu olacaktır. \nSınav  süreci  ile  ilgili  gerek  duyulması  halinde  İçişleri  Bakanlığının  resmi  internet \nadresinin “Duyurular” kısmında adayları bilgilendirme amacı ile duyuru yapılabilecektir. \nÇ) BAŞVURULARIN DEĞERLENDİRİLMESİ   \nSınavın  yapıldığı  dönem  itibarıyla  geçerliliği  bulunan  KPSSP(23)  puan  türü  ve \nsıralamasına göre ilan edilen kadro sayısının en fazla dört katı içerisine giren ve komisyonca \nyapılan  değerlendirme  sonucunda  başvuruları  kabul  edilen  adaylar, giriş (sözlü) sınava \nalınacaktır.  Son  sıradaki  aday  ile  aynı  puana  sahip  olan  adaylar  da  giriş  (sözlü)  sınavına \nalınacaktır.  \nAdayların  sınav  saatinden  en  az  yarım  saat  önce  sınava  girecekleri  yerde  hazır \nbulunmaları ve onaylı kimlik belgelerinden (T.C. kimlik kartı, nüfus cüzdanı, sürücü belgesi veya \ngeçerlilik süresi bitmemiş pasaport) herhangi birini yanlarında bulundurmaları gerekmektedir. \nSöz konusu belgeleri ibraz edemeyen adaylar sınava alınmayacak olup bu adaylar konu ile ilgili \nolarak herhangi bir hak talebinde bulunamayacaklardır. \nGerçeğe  aykırı  beyanda  bulunanlar,  atanma  şartlarını  taşımayanlar  ve/veya  atanma \nşartlarını kaybedenler ile başvuru aşamasında ilanda istenilen ilgili belgeler dışında farklı belgeler \nyükleyenler ve Bakanlıkça istenilmesi durumunda ilanda aranılan şartlara ilişkin ilgili belgeyi \nibraz  edemeyenler,  giriş  (sözlü)  sınavına  alınmayacaktır.  Bu  hususların  sonradan  anlaşılması \ndurumunda  ise  ilgili  adaylar  giriş  (sözlü)  sınavını  kazanmış  olsalar  dahi  sınavları  geçersiz \nsayılarak atamaları yapılmayacak, ataması yapılmış olanların da atamaları iptal edilecektir. Bu \nadaylar hakkında, ayrıca 5237 sayılı Türk Ceza Kanununun ilgili hükümleri uygulanmak üzere \nCumhuriyet Başsavcılığına suç duyurusunda bulunulacaktır. \nD) İTİRAZ \nKPSSP(23) başarı puan sıralamasına göre belirlenen değerlendirme sonuçlarına itirazlar; \n“İçişleri Bakanlığı Aday Profil Bilgileri Düzenleme ve Sınav Başvuru” linki aracılığı ile açılan \nuygulamadaki  “Başvurularım”  sekmesinden  ve  SMS  ile  başvurularının  reddedildiğine  ilişkin \nbilgilendirmenin adayların erişimine açıldığı tarihten itibaren üç iş günü içinde hafta içi (09.30-\n16.00)  mesai  saatleri  arasında  ilgili  Sınav  Komisyonuna  yazılı olarak,  itirazda  bulunulan \nhususların belgelendirilmesi şartı ile kabul edilecektir. \nGiriş (sözlü) sınav sonuçlarına itirazlar ise; sonuçların duyurulmasından itibaren üç iş \ngünü içinde hafta içi (09.30-16.00) mesai saatleri arasında ilgili Sınav Komisyonuna yazılı olarak, \nitirazda bulunulan hususların belgelendirilmesi şartı ile kabul edilecektir. \n\n \nİtiraz için belirtilen tarih ve saat aralığında Bakanlığımız evrak  kaydına  veya  faksına \niletilen  itirazlar  değerlendirilecek  olup  belirtilen  itiraz  tarihleri  ve  saati  dışında  Bakanlığımız \nevrak kaydına veya faksına iletilen itiraz dilekçeleri ise işleme alınmayacaktır. \nE) GİRİŞ (SÖZLÜ) SINAVININ ŞEKLİ VE KONULARI \nKPSSP(23) puanı en yüksek olan adaydan başlamak üzere ilan edilen kadro sayısının en \nfazla dört katı arasına belirlenen ve başvuruları komisyonca kabul edilen adaylar, KPSS puan \nsıralamasına  göre  giriş  (sözlü) sınavına  alınacaktır.  Giriş  (sözlü)  sınavında  adaylar,  sınav \nkonularına  ilişkin  bilgi  düzeyi  (50)  puan,  bir  konuyu  kavrayıp özetleme,  ifade  yeteneği  ve \nmuhakeme gücü (10) puan, liyakati, temsil kabiliyeti, davranış ve tepkilerinin mesleğe uygunluğu \n(10) puan, özgüveni, ikna kabiliyeti ve inandırıcılığı (10) puan, genel yetenek ve genel kültür (10) \npuan, bilimsel ve teknolojik gelişmelere açıklığı (10) puan üzerinden değerlendirilecektir.  \nF) GİRİŞ (SÖZLÜ) SINAV SONUÇLARININ DEĞERLENDİRİLMESİ  \nGiriş (sözlü) sınav 100 tam puan üzerinden değerlendirilir ve en az 70 puan alan adaylar \nbaşarılı  sayılır.  Giriş  (sözlü)  sınavda,  her  üyenin  vermiş  olduğu  puanın  aritmetik  ortalaması \nalınarak adayların giriş (sözlü) sınav puanı tespit edilecektir. Her aday için verilen giriş (sözlü) \nsınav puanı adayın başarı puanını oluşturur. Giriş (sözlü) puanları aynı olan adayların olması \ndurumunda, yabancı dil puanı en yüksek olan adaya öncelik verilecektir. \nGiriş (sözlü) sınavında değerlendirme tutanağı dışında sesli ve görüntülü herhangi bir \nkayıt sistemi kullanılmamaktadır. \nGiriş (sözlü) sınavından en az 70 puan almış olmak, sınav sonuçlarına göre asıl ve yedek \naday sıralamasına giremeyen adaylar için herhangi bir hak teşkil etmeyecektir. \nGiriş  (sözlü)  sınav  sonuçları,  asıl  ve  yedek  adaylar  ile  ilgili  bilgilendirmeler, \nBakanlığımızca belirlenecek tarihte e-Devlet üzerinden “İçişleri Bakanlığı Aday Profil Bilgileri \nDüzenleme  ve  Sınav  Başvuru”  linki  aracılığı  ile  açılan  uygulamadaki  “Başvurularım” \nsekmesinden adaylara bildirilecektir. \nG) ATAMA İŞLEMLERİNE ESAS İSTENİLECEK BELGELER \nGiriş (sözlü) sınavında başarılı olarak atanmaya hak kazanan adaylar; \n1- Diploma veya mezuniyet belgesinin aslı veya onaylı örneği (eğitimini yurt dışında \ntamamlamış  olanlar  için  Yükseköğretim  Kurulu  tarafından  onaylanmış  diploma  denklik \nbelgesinin aslı veya onaylı örneği), \n2- Aday tarafından imzalı İş Talep Formu çıktısı (Adaylar bu belgeleri sınav başvurularını \ntamamladıktan  sonra  hemen  alabilecekleri  gibi  e-  Devlet  üzerinden  “İçişleri  Bakanlığı  Aday \nProfil  Bilgileri  Düzenleme  ve  Sınav  Başvuru”  linki  aracılığı  ile  açılan  uygulamadaki \n“Başvurularım” sekmesinden başvuru süreci sonrasında da alabileceklerdir.) \n3-Bakanlığımız  Personel  Genel Müdürlüğünün  https://www.icisleri.gov.tr/personel \ninternet  adresinin  \"Örnek  Formlar  ve  Dilekçeler\"  linkinden  temin  edilip,  doldurulacak  ve \nimzalanacak  “Mal  Bildirim  Formu”,  “Kamu  Görevlileri  Etik  Sözleşmesi  Formu”  ve  “Devlet \nMemurluğuna  İlk  Defa  veya  Yeniden  Atama  Başvuru  Formu”nu  Bakanlığımızca  belirtilen \ntarihlerde İçişleri Bakanlığı Personel Genel Müdürlüğüne elden teslim etmeleri gerekmektedir. \n4- Bakanlığımızca belirtilen tarihlerde atama evraklarını teslim etmeyen adaylar atanma \nhakkından  vazgeçmiş  sayılacaklardır.  Bu  durumda  olan  adaylar  herhangi  bir  hak  talebinde \nbulunamayacaklardır. \nKamuoyuna ilanen duyurulur. \n       13274/1-1 ",
+      "kurumAdi": "İçişleri Bakanlığı",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "TUM_LISANS_4001",
+        "uygunlukNedeni": "İlanda belirtilen Dernekler Denetçi Yardımcısı kadrosu için sadece hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakülteleri mezunları başvurabilmektedir. EEM veya genel 4001 lisans şartı bulunmamaktadır.",
+        "kurumAdi": "İçişleri Bakanlığı",
+        "pozisyonAdi": "İçişleri Bakanlığı Dernekler Denetçi Yardımcısı",
+        "kontenjan": "15",
+        "kpssSarti": "KPSSP23 puan türünden en az 70 puan",
+        "yasSiniri": "01.01.1992 tarihinden sonra doğanlar (35 yaşını doldurmamış olmak)",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "Hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerinden mezun olmak",
+        "basvuruTarihleri": "29 Mart – 02 Nisan 2027",
+        "basvuruYeri": "e-Devlet üzerinden (www.turkiye.gov.tr)",
+        "onemliNotlar": "Giriş (sözlü) sınavı yapılacaktır."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "25945ab5c4",
+      "createdAt": "2026-12-25T06:21:45.056Z",
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-25T06:21:49.656Z"
+    },
+    {
+      "id": "rg_20261225_20261225_4_15_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Tekirdağ Namık Kemal Üniversitesi Rektörlüğünden: (25.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-15.pdf",
+      "date": "25.12.2026",
+      "content": "RESMÎ GAZETE PERSONEL ALIM İLANI\nKurum: Tekirdağ Namık Kemal Üniversitesi Rektörlüğünden:\nTarih: 25.12.2026\nLink: https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-15.pdf\n\nİLAN METNİ:\n\n\n \nTekirdağ Namık Kemal Üniversitesi Rektörlüğünden: \nAKADEMİK PERSONEL ALIM İLANI \n(Profesör, Doçent ve Doktor Öğretim Üyesi) \nÜniversitemizin  aşağıda  belirtilen  birimlerine,  2547  sayılı  Kanun,  Öğretim  Üyeliğine \nYükselme  ve  Atama  Yönetmeliği ve  Yükseköğretim  Kurulu  Başkanlığınca  onaylanan \nÜniversitemiz Öğretim Üyeliği Kadrolarına Başvuru İçin Gerekli Koşullar ve Uygulama Esasları \nYönergesi hükümlerine göre Öğretim Üyesi alınacaktır. \n657 sayılı Devlet Memurları Kanunu’nun 48.maddesindeki genel ve ilanda belirtilen diğer \nkoşulları taşıyan Profesör ve Doçent kadrolarına başvuracak adayların Üniversitemiz Personel \nDaire Başkanlığına, Doktor Öğretim Üyesi kadrolarına başvuracak adayların ise ilgili birimlere \nşahsen başvurmaları gerekmektedir. \nProfesör  ve  Doçent  kadrolarına  başvuruda  bulunacak  adaylar  başvuracakları  kadroyu \nbelirten dilekçelerine ekleyecekleri özgeçmişini, Yabancı Dil Sınav Puanını gösterir belgeyi, 2 \nadet fotoğrafını, nüfus cüzdan fotokopisini, Doçentlik Başarı Belgesini, Üniversitemiz Öğretim \nÜyeliği Kadrolarına Başvuru İçin Gerekli Koşullar ve Uygulama Esasları Yönergesinde yer alan \npuanlama kriterlerine göre hazırlanmış Akademik çalışmalarının puanlanmış listesini ve yayın \nlistesini (profesör adayları başlıca araştırma eserini belirtecek) ve bilimsel çalışma ve yayınlarını \nProfesör adayları (6) altı, Doçent adayları (4) dört adet taşınabilir bellek ve bir sayfaya 8 sayfa ve \nönlü arkalı olacak şekilde alınan çıktılardan oluşan 1 adet dosya halinde vereceklerdir. \nDoktor  Öğretim  Üyesi  kadrosuna  başvuracak  adaylar,  başvurdukları  kadroyu  belirten \ndilekçelerine,  ekleyecekleri,  özgeçmişini,  Yabancı  Dil  Sınav  Puanını  gösterir  belgeyi,  2  adet \nfotoğrafını, nüfus cüzdan fotokopisi, doktora/tıpta uzmanlık belgesi, Öğretim Üyeliği Kadrolarına \nBaşvuru İçin Gerekli Koşullar ve Uygulama Esasları Yönergesinde yer alan puanlama kriterlerine \ngöre  hazırlanmış  Akademik  çalışmalarının  puanlanmış  listesini  ve  yayın  listesini  (4)  adet \ntaşınabilir bellek ve bir sayfaya 8 sayfa ve önlü arkalı olacak şekilde alınan çıktılardan oluşan 1 \nadet dosya halinde vereceklerdir. \n• Yabancı ülkelerden alınan doktora diploması ile unvanların Üniversitelerarası  Kurul \ntarafından eşdeğerliliğinin onaylanmış olması gerekmektedir. \n• Herhangi  bir  kamu  kurumunda  çalışanlar  (daha  önce  çalışıp  ayrılmış  dahi  olsalar) \nçalıştıkları kurumdan alacakları onaylı hizmet belgesini müracaat belgelerine ekleyeceklerdir. \n• Adaylar,  Özgeçmiş  ve  yayınları  ile  diğer  akademik  çalışmalarını  puanlama  formu \nformatına  http://personel.nku.edu.tr  adresinde  yer  alan  Üniversitemiz  Öğretim  Üyeliği \nKadrolarına Başvuru İçin Gerekli Koşullar ve Uygulama Esasları Yönergesinden ulaşabilir. \n• İdare uygun gördüğü takdirde ilanın her aşaması iptal edilebilir. \nBİRİM          BÖLÜM          \nANABİLİM/ANASANAT \nDALI/PROGRAM \nKADRO \nÜNVANI \nKADRO \nDER. \nADET AÇIKLAMA \n Ziraat \nFakültesi \n Toprak Bilimi\n \nve Bitki \nBesleme \n Toprak Bilimi  Profesör  1  1 \nDoçent   unvanını   Toprak   Bilimi   alanında\n \nalmış     olmak.     Toprak     Fiziği,     arazi \nsınıflandırması  ve  coğrafi  bilgi  sistemleri \nkonularında çalışmaları olmak. \n\n \n Fen \nEdebiyat \nFakültesi \n Tarih \n Türkiye Cumhuriyeti \nTarihi \n Profesör\n  1  1 \nDoçent     unvanını     Atatürk     İlkeleri     ve\n \nCumhuriyet  Tarihi  alanında  almış  olmak. \n20.  Yüzyıl  Balkan  tarihi  ile  ilgili  sözlü  tarih \nve     Trakya’da     Milli     Mücadele     Tarihi \nçalışmaları yapmış olmak. \n Tıp \nFakültesi \n Cerrahi Tıp \nBilimleri \n Ortopedi ve \nTravmatoloji \n Profesör\n  1  1 \nDoçent  unvanını  Ortopedi  ve  Travmatoloji\n \nalanında     almış     olmak.     Ortopedi     ve \nTravmatoloji   alanında   hayvan   deneyleri \nçalışması,  derin  öğrenme  ve  yapay  zeka \ntemelli çalışmaları olmak \n Tıp \nFakültesi \n Cerrahi Tıp \nBilimleri \n Ortopedi ve \nTravmatoloji \n Profesör\n  1  1 \nDoçent  unvanını  Ortopedi  ve  Travmatoloji\n \nalanında almış olmak. Tendon snapping ve \nreverse  sural  flep  konularında  çalışmaları \nolmak. \n Tıp \nFakültesi \n Temel Tıp \nBilimleri \n Tıbbi Mikrobiyoloji  Profesör\n  1  1 \nTıp      Fakültesi      mezunu      olup      Tibbi\n \nMikrobiyoloji     alanında     tıpta     uzmanlık \neğitimi almış olmak. Doçent unvanını Tıbbi \nMikrobiyoloji     alanında     almış     olmak. \nZoonotik        enfeksiyonlar        konusunda \nçalışmaları olmak. \n Tıp \nFakültesi \n Dahili Tıp \nBilimleri \n Enfeksiyon Hastalıkları\n  Profesör  1  1 \nEnfeksiyon  Hastalıkları  Uzmanı  olmak  ve\n \nCOVID-19   hastalığı   ve   aşıları   ile   ilgili \nçalışmaları olmak. \n Tıp \nFakültesi \n Dahili Tıp \nBilimleri \n Ruh Sağlığı ve \nHastalıkları \n Profesör\n  1  1 \nGenitopelvik      Ağrı      ve      Penetrasyon\n \nBozukluğu  ve  Bozulmuş  Yeme  Davranışı \nilişkisinin  araştırılması  konularında  çalışma \nyapmış olmak. \n Fen \nEdebiyat \nFakültesi \n \nAlman Dili ve \nEdebiyatı \n Alman Dili ve Edebiyatı\n  Doçent  1  1 \nDoçent  unvanını  Alman  Dili  ve  Edebiyatı\n \nalanında  almış  olmak.  Çeviribilim,  19.  Ve \n20.  Yüzyıl  Alman  Edebiyatı,  Alman  kültür \ntairihi   ile   Türk-Alman   ilişkileri   ve   göç \nalanlarında çalışmaları bulunmak. \n Fen \nEdebiyat \nFakültesi \n \nAlman Dili ve \nEdebiyatı \n Alman Dili ve Edebiyatı\n  Doçent  1  1 \nDoçent  unvanını  Alman  Dili  ve  Edebiyatı\n \nalanında almış olmak. Alman Edebiyatında \nToplumsal  Cinsiyet  araştırmaları  alanında \nçalışmalar yapmış olmak. \n Tıp \nFakültesi \n Cerrahi Tıp \nBilimleri \n Anesteziyoloji ve \nReanimasyon \n Doçent  1  1 \nDoçent      unvanını      Anesteziyoloji      ve\n \nReanimasyon     alanında     almış     olmak. \nTrakeostomi İşleminde          Rejyonel \nAnestezinin Etkileri ile ilgili çalışma yapmış \nolmak. \n\n \n Tıp \nFakültesi \n Cerrahi Tıp \nBilimleri \n Üroloji  Doçent  1  1 \nDoçent   unvanını   Üroloji   alanında   almış\n \nolmak  Mesane  Ağrı  Sendromu,  Prematür \nEjekülasyon ve Erektil Disfonksiyon ile ilgili \nçalışmaları olmak. \n Tıp \nFakültesi \n Dahili Tıp \nBilimleri \n İç Hastalıkları  Doçent  1  1 \nDoçent  unvanını İç  Hastalıkları  alanında\n \nalmış      olmak.Yoğun      Bakım      Yandal \nUzmanlık  belgesine  sahip  olmak.  Yoğun \nbakım        hastalarında        ekokardiografi, \ndiyafram      ve      toraks      ultrasonografisi \nkonusunda çalışmaları olmak. \n Tıp \nFakültesi \n Dahili Tıp \nBilimleri \n Nükleer Tıp  Doçent  1  1      Nükleer Tıp Uzmanı olmak. \n İlahiyat \nFakültesi \n Temel İslam \nBilimleri \n Hadis  Doçent  1  1 \nDoçent   unvanını   Hadis   alanında   almış\n \nolmak.   Osmanlı   hadis   şerhleri   üzerine \ntahkik  ve  hadislerin  dil-belâgat  yönünden \nincelenmesi   üzerine   çalışmalar   yapmış \nolmak. \n İlahiyat \nFakültesi \n Temel İslam \nBilimleri \n Hadis  Doçent  1  1 \nDoçent   unvanını   Hadis   alanında   almış\n \nolmak.  Osmanlı  Hadis  Kaynakları  üzerine \ntahkik  ve  uydurma  rivayetler  konularında \nçalışmaları olmak. \n Muratlı \nMYO \n Yönetim ve \nOrganizasyon\n \n İşletme Yönetimi  Doçent  1  1 \nDoçent unvanını Muhasebe alanında almış\n \nolmak.   Uluslararası   Finansal   Raporlama \nStandartları     ve     Vergi     Usul     Kanunu \nUygulamaları          ile          Sürdürülebilirlik \nRaporlaması       konularında       çalışmalar \nyapmış olmak. \n Teknik \nBilimler \nMYO \n İnşaat                            Yapı Denetimi  Doçent  1  1 \nDoçent     unvanını     Çevre     Bilimleri     ve\n \nMühendisliği   alanında   almış   olmak.   Su \nkaynakları    yönetimi,    arıtma    ve    çevre \nkimyası konularında çalışmaları bulunmak. \n Teknik \nBilimler \nMYO \n İnşaat                            Yapı Denetimi  Doçent  1  1 \nDoçent  unvanını İnşaat  Mühendisliği  veya\n \nBiyosistem        Mühendisliği        alanlarının \nbirinden    almış    olmak.    Su    kaynakları \nyönetimi,   iklim   değişikliği   ve   modelleme \nkonularında çalışmaları bulunmak. \n Ziraat \nFakültesi \n Tarım \nEkonomisi \n Tarım İşletmeciliği \n Doktor \nÖğretim \nÜyesi \n 1  1 \nDoktora      eğitimini      Tarım      Ekonomisi\n \nalanında  tamamlamış  olmak.  Tarımsal  risk \nyönetimi       ve       tüketici       davranışları \nkonularında çalışmaları olmak. \n\n \n Tıp \nFakültesi \n Cerrahi Tıp \nBilimleri \n * Kadın Hastalıkları ve \nDoğum \n Doktor \nÖğretim \nÜyesi \n 1  1 \nKadın    Hastalıkları    ve    Doğum    uzmanı\n \nolmak.  Epizyotomi,  Normal  Vajinal  Doğum \nve     Sezeryan     Operasyonu     hakkında \nçalışması olmak. \n Tıp \nFakültesi \n Cerrahi Tıp \nBilimleri \n Beyin ve Sinir \nCerrahisi \n Doktor \nÖğretim \nÜyesi \n 1  1 \nBeyin  ve  Sinir  Cerrahisi  uzmanı  olmak.\n \nSpinal   ve   Kraniyal   alanda   travma   için \ndeneysel çalışmalar yapmış olmak. \n Tıp \nFakültesi \n Cerrahi Tıp \nBilimleri \n Genel Cerrahi \n Doktor \nÖğretim \nÜyesi \n 1  1 \nGenel   Cerrahi   uzmanı   olmak.   Robotik\n \nkolorektal    cerrahi    eğitimi    almış    olup \nminimal   invaziv   paratiroidektomi   sonrası \nsüpresif      hipoparatiroidizm      konusunda \nçalışmalar yapmış olmak. \n Tıp \nFakültesi \n Cerrahi Tıp \nBilimleri \n *Tıbbi Patoloji \nDoktor \nÖğretim \nÜyesi \n 1  1      Tıbbi Patoloji uzmanı olmak. \n Tıp \nFakültesi \n Cerrahi Tıp \nBilimleri \n Tıbbi Patoloji \nDoktor \nÖğretim \nÜyesi \n 1  1      Tıbbi Patoloji uzmanı olmak. \n Tıp \nFakültesi \n Cerrahi Tıp \nBilimleri \n Üroloji \n Doktor \nÖğretim \nÜyesi \n 1  1 \nÜroloji    uzmanı    olmak.    Mesane    Ağrı\n \nSendromu,  Ürodinamik  değerlendirme  ve \nPeyronie   Cerrahisi   ile   ilgili   çalışmaları \nolmak. \n Tıp \nFakültesi \n Dahili Tıp \nBilimleri \n Nöroloji \n Doktor \nÖğretim \nÜyesi \n 1  1 \nNöroloji  uzmanı  olmak.  Klinik  Nörofizyoloji\n \n(EEG - EMG) alanında çalışmaları olmak. \n Tıp \nFakültesi \n Dahili Tıp \nBilimleri \n Kardiyoloji \n Doktor \nÖğretim \nÜyesi \n 3  1 \nKardiyoloji    uzmanı    olmak.    Transradial\n \nKoroner  Anjiyografi  ve  İnfektif  Endokardit \nHastalarda İskemik     Stroke     ile     ilgili \nçalışmaları olmak \n Tıp \nFakültesi \n Dahili Tıp \nBilimleri \n Çocuk Sağlığı ve \nHastalıkları \n Doktor \nÖğretim \nÜyesi \n 1  1 \nÇocuk  Gastroenteroloji  Yan  Dal  Uzmanı\n \nolmak.     Çölyak     hastalığı     konusunda \nuluslararası çalışmaları olmak. \n*Tıp  ve  Diş  Hekimliği  Fakültelerinde  Tekirdağ  Namık  Kemal  Üniversitesi  Öğretim \nÜyeliği Kadrolarına Başvuru İçin Gerekli Koşullar ve Uygulama Esasları Yönergesinde belirtilen \npuan ve diğer şartları sağlamayan adayların da kadro ilanına başvurabileceğini, puan ve diğer \nşartları  sağlayan  aday  bulunmaması  halinde  bu  adayların  başvurusunun  değerlendirmeye \nalınacağını  ilgili  kadro  ilanında  belirtmek  şartıyla;  bu  fakültelerde  eğitim-öğretimin \nsürdürülebilmesi, uzmanlık eğitimi için belirlenen anabilim dalı bazında gerekli asgari öğretim \nüyesi sayısını karşılamak üzere öğretim üyesi eksiği olan anabilim dallarında Tekirdağ Namık \nKemal Üniversitesi Öğretim Üyeliği Kadrolarına Başvuru İçin Gerekli Koşullar ve Uygulama \nEsasları Yönergesinde belirtilen puan ve diğer şartları sağlayan aday olmaması durumunda, 2547 \nsayılı Kanunun 23, 24, ve 26 ncı maddelerindeki ve Öğretim Üyeliğine Yükseltilme ve Atanma \nYönetmeliğindeki  asgari  koşulları  sağlayanların  jüri  değerlendirmeleri  geldikten  sonra,  ilgili \nYönetim Kurulu Kararı ve Rektörün uygun görmesiyle atama işlemleri yapılabilir. \n       13252/1-1 ",
+      "kurumAdi": "Tekirdağ Namık Kemal Üniversitesi",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan, Tekirdağ Namık Kemal Üniversitesi'nin akademik personel (Profesör, Doçent, Doktor Öğretim Üyesi) alımına yöneliktir ve Elektrik-Elektronik Mühendisliği veya 4001 genel lisans kadrosu içermemektedir.",
+        "kurumAdi": "Tekirdağ Namık Kemal Üniversitesi",
+        "pozisyonAdi": "Öğretim Üyesi",
+        "kontenjan": "Belirtilmemiş",
+        "kpssSarti": "Aranmıyor",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Var",
+        "tecrubeVeSertifika": "İlgili alanlarda Doçent veya Doktor unvanı almış olmak",
+        "basvuruTarihleri": "25.12.2026 - İlan metninde belirtilen süreler",
+        "basvuruYeri": "Üniversite Personel Daire Başkanlığı / İlgili Birimler",
+        "onemliNotlar": "Akademik kadro ilanıdır."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "1ccc816326",
+      "createdAt": "2026-12-25T06:21:52.588Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261225_20261225_4_16_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Kırklareli Üniversitesi Rektörlüğünden: (25.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-16.pdf",
+      "date": "25.12.2026",
+      "content": "RESMÎ GAZETE PERSONEL ALIM İLANI\nKurum: Kırklareli Üniversitesi Rektörlüğünden:\nTarih: 25.12.2026\nLink: https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-16.pdf\n\nİLAN METNİ:\n\n\n \nKırklareli Üniversitesi Rektörlüğünden: \nÜniversitemiz  birimlerinde  açık bulunan  ve  aşağıda  bölümleri/anabilim  dalları-\nprogramları ile unvan ve koşulları belirtilen kadrolara 2547 sayılı Kanun'un ilgili maddeleri ile \n657  sayılı  Devlet  Memurları  Kanunu’nun  48.  maddesi,  Devlet  Yükseköğretim  Kurumlarında \nÖğretim  Elemanı  Norm  Kadrolarının  Belirlenmesine  ve  Kullanılmasına  İlişkin  Yönetmelik, \nÖğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ve Üniversitemiz Öğretim Üyeliğine \nYükseltilme ve Atanma Kriterlerine göre öğretim üyesi alınacaktır. \nBaşvurular profesör ve doçent kadroları için Rektörlüğümüz Personel Daire Başkanlığına; \ndoktor öğretim üyesi kadroları için ise ilgili Birimlere şahsen veya posta yolu ile yapılacaktır. \n(Postadaki  gecikmelerden  dolayı  sorumluluk  kabul  edilmeyecek  olup,  son  başvuru  tarihinden \nsonra gelen başvurular dikkate alınmayacaktır.) \nBaşvuru süresi ilanın Resmi Gazete ’de yayımlandığı tarihten itibaren (yayımlandığı tarih \ndâhil) 15 (on beş) gündür. \nYabancı ülkelerden alınan diplomaların denkliğinin Yükseköğretim Kurulunca ve/veya \nÜniversitelerarası Kurulca onaylanmış olması gereklidir. \nAdayların  başvurdukları  ilanın  niteliklerinde  belirtilen  şartları  sağladığını  gösteren \nbelgeleri sunmaları gerekmektedir. \nProfesör kadrosu başvurusunda istenen evraklar aşağıda gösterilen belgeler olup 6 adet \nUSB Bellek halinde hazırlanacak ve özgeçmiş ile yayınlar hariç 1 takım çıktı halinde teslim \nedilecektir. \n1. Üniversitemiz  Personel  Daire  Başkanlığının  internet  sitesindeki  Kalite/Formlar/ \nAkademik  Personel  Şb.  Md.  Formlar/Akademik  İlanlarla  İlgili  Formlar  menüsünde  yer  alan \nÖğretim Üyesi İlan Başvuru Formu, \n2. Üniversitemiz  Personel  Daire  Başkanlığının  internet  sitesindeki  Kalite/Formlar/ \nAkademik  Personel  Şb.  Md.  Formlar/Akademik  İlanlarla  İlgili  Formlar  menüsünde  yer  alan \nAkademik Personel Adayı Aydınlatma Metni, \n3. Üniversitemiz  Personel  Daire  Başkanlığının  internet  sitesindeki  Kalite/Formlar/ \nAkademik  Personel  Şb.  Md.  Formlar/Akademik  İlanlarla  İlgili  Formlar  menüsünde  yer  alan \nAkademik Personel Adayı Açık Rıza Metni, \n4. Nüfus cüzdanı/T.C. kimlik kartı fotokopisi, \n5. Lisans,  yüksek  lisans  ve  doktora/tıpta  uzmanlık/sanatta  yeterlik  diplomalarının \n/belgelerinin fotokopileri veya e-Devlet çıktıları, \n6. Doçentlik belgesi veya e-devlet çıktısı, \n7. Askerlik durum belgesi fotokopisi veya terhis belgesi fotokopisi veya e-Devlet çıktısı, \n8. Özgeçmiş ve yayın listesi (Başlıca araştırma eseri belirtilecek), \n9. Yayınlar, \n10. Bir (1) adet fotoğraf (Başvuru formuna yapıştırılması zorunludur), \n11. Üniversitemiz  Öğretim  Üyeliğine  Yükseltilme  ve  Atanma  Kriterleri  gereği  \"Aday \nEtkinlik-Puanlama Tablosu\" nun doldurulması gerekmektedir. \n12. Varsa kamu hizmetini gösterir hizmet belgesi aslı veya HİTAP Hizmet Dökümü e-\ndevlet çıktısı (Varsa mecburi hizmeti gösterir). \nDoçent kadrosu başvurusunda istenen evraklar aşağıda gösterilen belgeler olup 4 adet \nUSB Bellek halinde hazırlanacak ve özgeçmiş ile yayınlar hariç 1 takım çıktı halinde teslim \nedilecektir. \n1. Üniversitemiz  Personel  Daire  Başkanlığının  internet  sitesindeki  Kalite/Formlar/ \nAkademik  Personel  Şb.  Md.  Formlar/Akademik  İlanlarla  İlgili  Formlar  menüsünde  yer  alan \nÖğretim Üyesi İlan Başvuru Formu, \n2. Üniversitemiz  Personel  Daire  Başkanlığının  internet  sitesindeki  Kalite/Formlar/ \nAkademik  Personel  Şb.  Md.  Formlar/Akademik  İlanlarla  İlgili  Formlar  menüsünde  yer  alan \nAkademik Personel Adayı Aydınlatma Metni, \n\n \n3. Üniversitemiz  Personel  Daire  Başkanlığının  internet  sitesindeki  Kalite/Formlar/ \nAkademik  Personel  Şb.  Md.  Formlar/Akademik  İlanlarla  İlgili  Formlar  menüsünde  yer  alan \nAkademik Personel Adayı Açık Rıza Metni, \n4. Nüfus cüzdanı/T.C. kimlik kartı fotokopisi, \n5. Lisans,  yüksek  lisans  ve  doktora/tıpta  uzmanlık/sanatta  yeterlik  diplomalarının/ \nbelgelerinin fotokopileri veya e-Devlet çıktıları, \n6. Doçentlik belgesi veya e-Devlet çıktısı, \n7. Askerlik durum belgesi fotokopisi veya terhis belgesi fotokopisi veya e-Devlet çıktısı, \n8. Özgeçmiş ve yayın listesi, \n9. Yayınlar, \n10. Bir (1) adet fotoğraf (Başvuru formuna yapıştırılması zorunludur), \n11. Varsa  kamu  hizmetini  gösterir hizmet  belgesi  aslı  veya  HİTAP  Hizmet  Dökümü                  \ne-Devlet çıktısı (Varsa mecburi hizmeti gösterir). \nDoktor Öğretim Üyesi kadrosu başvurusunda istenen evraklar aşağıda gösterilen belgeler \nolup 4 adet USB Bellek halinde hazırlanacak ve özgeçmiş ile yayınlar hariç 1 takım çıktı halinde \nteslim edilecektir. \n1. Üniversitemiz  Personel  Daire  Başkanlığının  internet  sitesindeki  Kalite/Formlar/ \nAkademik  Personel  Şb.  Md.  Formlar/Akademik  İlanlarla  İlgili  Formlar  menüsünde  yer  alan \nÖğretim Üyesi İlan Başvuru Formu, \n2. Üniversitemiz  Personel  Daire  Başkanlığının  internet  sitesindeki  Kalite/Formlar/ \nAkademik  Personel  Şb.  Md.  Formlar/Akademik  İlanlarla  İlgili  Formlar  menüsünde  yer  alan \nAkademik Personel Adayı Aydınlatma Metni, \n3. Üniversitemiz  Personel  Daire  Başkanlığının  internet  sitesindeki  Kalite/Formlar/ \nAkademik  Personel  Şb.  Md.  Formlar/Akademik  İlanlarla  İlgili  Formlar  menüsünde  yer  alan \nAkademik Personel Adayı Açık Rıza Metni, \n4. Nüfus cüzdanı/T.C. kimlik kartı fotokopisi, \n5. Lisans,  yüksek  lisans  ve  doktora/tıpta  uzmanlık/sanatta  yeterlik  diplomalarının/ \nbelgelerinin fotokopileri veya e-Devlet çıktıları, \n6. Yabancı dil sınavı sonuç belgesi, \n7. Askerlik durum belgesi fotokopisi veya terhis belgesi fotokopisi veya e-Devlet çıktısı, \n8. Özgeçmiş ve yayın listesi, \n9. Yayınlar, \n10. Bir (1) adet fotoğraf (Başvuru formuna yapıştırılması zorunludur), \n11. Üniversitemiz  Öğretim  Üyeliğine  Yükseltilme  ve  Atanma  Kriterleri  gereği  \"Aday \nEtkinlik-Puanlama Tablosu\" nun doldurulması gerekmektedir. \n12. Varsa  kamu  hizmetini  gösterir hizmet  belgesi  aslı  veya  HİTAP  Hizmet  Dökümü                       \ne-Devlet çıktısı (Varsa mecburi hizmeti gösterir). \nAdayların  başvurdukları  ilanın  niteliklerinde  belirtilen  şartları  sağladığını  gösteren \nbelgeleri sunmaları gerekmektedir. \nİLAN \nSIRA \nNO \nBİRİM            BÖLÜM            \nANABİLİM DALI/ \nPROGRAM \nÜNVAN    ADET    NİTELİK \n1 \nFen-Edebiyat \nFakültesi \nSosyoloji \nUygulamalı \nSosyoloji \nProfesör        1        \nDijital medya sosyolojisi, sosyal medyada temsil ve algoritmik \nfarkındalık konularında bilimsel çalışmalar yapmış olmak. \n2 \nMühendislik \nFakültesi \nGıda \nMühendisliği \nGıda Mühendisliği\n Profesör        1        \nDoçent ünvanını Gıda Hijyeni ve Teknolojisi bilim alanında \nalmış olmak. Et ve süt ürünlerinde gıda patojenleri, fermente \ngıdalar ve gıda güvenliğini korumaya yönelik bilimsel \nçalışmalar yapmış olmak. \n3 \nSağlık \nHizmetleri \nMeslek \nYüksekokulu \nTıbbi \nHizmetler ve \nTeknikler \nOptisyenlik         Profesör         1         \nDoçent ünvanını Fizik bilim alanında almış olmak, optisyenlik \neğitimi ve nanoparçacıkların teranostik uygulamaları üzerine \nbilimsel çalışmalar yapmış olmak. \n\n \n4 \nMühendislik \nFakültesi \nElektrik-\nElektronik \nMühendisliği \nElektrik-Elektronik \nMühendisliği \nDoçent         1         \nDoçent ünvanını Elektrik-Elektronik ve Haberleşme \nMühendisliği bilim alanında almış olmak. Yeniden \nyapılandırılabilir antenler, MIMO anten sistemleri ve yeniden \nyapılandırılabilir frekans seçici yüzeyler konularında bilimsel \nçalışmalar yapmış olmak. \n5      Tıp Fakültesi \nDahili Tıp \nBilimleri \nTıbbi Farmakoloji\n Doçent         1         \nDoçent ünvanını Tıbbi Farmakoloji bilim alanında almış olmak. \nNörofarmakoloji, deneysel yaşlanma modelleri ve \nnöroinflamasyon alanlarında bilimsel çalışmalar yapmış olmak.\n \n6      Tıp Fakültesi \nCerrahi Tıp \nBilimleri \nGenel Cerrahi \nDoktor \nÖğretim \nÜyesi \n1 \nTıpta uzmanlık ünvanını Genel Cerrahi alanında almış olmak. \nKolorektal kanserlerin cerrahi tedavisi veya cerrahi sonrası \nmetastazların yönetimi konusunda bilimsel çalışma yapmış \nolmak. \n7      Tıp Fakültesi \nCerrahi Tıp \nBilimleri \nKadın Hastalıkları \nve Doğum \nDoktor \nÖğretim \nÜyesi \n1 \nTıpta uzmanlık ünvanını Kadın Hastalıkları ve Doğum alanında \nalmış olmak. Jinekolojik endoskopik cerrahi alanında bilimsel \nçalışmaları yapmış olmak ve sertifikalı eğitim almış olmak. \n8      Tıp Fakültesi \nCerrahi Tıp \nBilimleri \nKalp ve Damar \nCerrahisi \nDoktor \nÖğretim \nÜyesi \n1 \nTıpta uzmanlık ünvanını Kalp ve Damar Cerrahisi alanında \nalmış olmak. Kalp cerrahisi sonrası mekanik dolaşım desteği \nve postoperatif komplikasyonlar konusunda bilimsel çalışmalar \nyapmış olmak. \n9      Tıp Fakültesi \nCerrahi Tıp \nBilimleri \nÜroloji \nDoktor \nÖğretim \nÜyesi \n1 \nTıpta uzmanlık ünvanını Üroloji alanında almış olmak. \nFonksiyonel üroloji alanında klinik eğitim almış olmak. Aşırı \naktif mesane veya diğer alt üriner sistem işlev bozukluklarının \ntanı ve tedavisi konusunda bilimsel çalışmalar yapmış olmak. \n10     Tıp Fakültesi \nDahili Tıp \nBilimleri \nÇocuk Sağlığı ve \nHastalıkları \nDoktor \nÖğretim \nÜyesi \n1 \nTıpta uzmanlık ünvanını Çocuk Sağlığı ve Hastalıkları \nalanında almış olmak. Çocukluk çağında fungal \nenfeksiyonların tanı ve tedavisi ile çocuk yoğun bakım \nünitesinde sepsisli çocukların izlemi ve tedavi sonuçları \nkonularında bilimsel çalışmalar yapmış olmak. \n11     Tıp Fakültesi \nDahili Tıp \nBilimleri \nÇocuk Sağlığı ve \nHastalıkları \n(Çocuk \nEndokrinolojisi) \nDoktor \nÖğretim \nÜyesi \n1 \nTıpta uzmanlık ünvanını Çocuk Sağlığı ve Hastalıkları \nalanında almış olmak. Çocuk Endokrinolojisi yan dal uzmanlık \nünvanını almış olmak. Tiroid ultrasonografisi konusunda eğitim \nalmış olmak. Çocukluk çağı tiroid hastalıklarının tedavisi ve \ntedavi sonuçları konusunda bilimsel çalışmalar yapmış olmak. \n12     Tıp Fakültesi \nDahili Tıp \nBilimleri \nGöğüs Hastalıkları\n \nDoktor \nÖğretim \nÜyesi \n1 \nTıpta uzmanlık ünvanını Göğüs Hastalıkları alanında almış \nolmak. Kronik obstrüktif akciğer hastalığı, noninvaziv solunum \ndesteği, pulmoner tromboemboli ve solunumsal hastalıklarda \nbelirteçler konularında bilimsel çalışmalar yapmış olmak. Tütün \nBağımlılığı Tedavisi ve Eğitimi sertifikasına sahip olmak. \n13     Tıp Fakültesi \nDahili Tıp \nBilimleri \nGöğüs Hastalıkları\n \nDoktor \nÖğretim \nÜyesi \n1 \nTıpta uzmanlık ünvanını Göğüs Hastalıkları alanında almış \nolmak. Akciğer karsinoid tümörlerinin palyatif tedavisi ile ilgili \nbilimsel çalışmalar yapmış olmak. \n14     Tıp Fakültesi \nDahili Tıp \nBilimleri \nGöğüs Hastalıkları \nDoktor \nÖğretim \nÜyesi \n1 \nTıpta uzmanlık ünvanını Göğüs Hastalıkları alanında almış \nolmak. Uyku apnesi, uykuda solunum bozuklukları ve \npulmoner hipertansiyon konularında bilimsel çalışmalar yapmış \nolmak. \n15     Tıp Fakültesi \nDahili Tıp \nBilimleri \nİç Hastalıkları \n(Genel) \nDoktor \nÖğretim \nÜyesi \n1 \nTıpta uzmanlık ünvanını İç Hastalıkları alanında almış olmak. \nEndokrin ve metabolik hastalıkların klinik veya moleküler \nözellikleri konusunda bilimsel çalışmalar yapmış olmak. \n16     Tıp Fakültesi \nDahili Tıp \nBilimleri \nİç Hastalıkları \n(Geriatri) \nDoktor \nÖğretim \nÜyesi \n1 \nTıpta uzmanlık ünvanını İç Hastalıkları alanında almış olmak \nve Geriatri alanında yan dal uzmanlık ünvanı almış olmak. \nYaşlılarda malnütrisyon ve sarkopeni konularında bilimsel \nçalışmalar yapmış olmak. \n17     Tıp Fakültesi \nDahili Tıp \nBilimleri \nNöroloji \nDoktor \nÖğretim \nÜyesi \n1 \nTıpta uzmanlık ünvanını Nöroloji alanında almış olmak. \nNörodejeneratif hastalıklar ve baş ağrısı konularında bilimsel \nçalışmalar yapmış olmak. Sağlık Bakanlığı onaylı mezoterapi \nsertifikasına sahip olmak. \n      13289/1-1 ",
+      "kurumAdi": "Kırklareli Üniversitesi",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "Kırklareli Üniversitesi Mühendislik Fakültesi Elektrik-Elektronik Mühendisliği bölümüne Doçent kadrosu için alım yapılmaktadır.",
+        "kurumAdi": "Kırklareli Üniversitesi",
+        "pozisyonAdi": "Doçent (Elektrik-Elektronik Mühendisliği)",
+        "kontenjan": "1",
+        "kpssSarti": "Aranmıyor (Akademik Kadro)",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Üniversitelerarası Kurul kriterleri geçerlidir",
+        "tecrubeVeSertifika": "Doçent unvanını Elektrik-Elektronik ve Haberleşme Mühendisliği bilim alanında almış olmak. Yeniden yapılandırılabilir antenler, MIMO anten sistemleri ve yeniden yapılandırılabilir frekans seçici yüzeyler konularında bilimsel çalışmalar yapmış olmak.",
+        "basvuruTarihleri": "Resmi Gazete'de yayımlandığı tarihten itibaren 15 gündür (25.12.2026)",
+        "basvuruYeri": "Rektörlük Personel Daire Başkanlığı",
+        "onemliNotlar": "Akademik kadro ilanıdır, şartları taşıyan adaylar şahsen veya posta yoluyla başvurabilir."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": true,
+      "shortId": "fd82bfcb5c",
+      "createdAt": "2026-12-25T06:21:56.569Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "kadroTuru": "EEM",
+      "isDuplicate": true,
+      "duplicateOf": "rg_20261212_20261212_4_8_pdf",
+      "notifiedAt": "2026-12-25T06:21:57.553Z"
+    },
+    {
+      "id": "rg_20261225_20261225_4_18_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "İstanbul Kültür Üniversitesi Rektörlüğünden: (25.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-18.pdf",
+      "date": "25.12.2026",
+      "content": "RESMÎ GAZETE PERSONEL ALIM İLANI\nKurum: İstanbul Kültür Üniversitesi Rektörlüğünden:\nTarih: 25.12.2026\nLink: https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-18.pdf\n\nİLAN METNİ:\n\n\n \nİstanbul Kültür Üniversitesi Rektörlüğünden: \n2547  sayılı  Yükseköğretim  Kanunu  ve  Öğretim  Üyesi  Dışındaki  Öğretim  Elemanı \nKadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav İle Giriş Sınavlarına İlişkin Usul \nVe Esaslar Hakkında Yönetmeliğin ilgili maddelerine göre aşağıda belirtilen akademik birimlere \nkarşılarında belirtilen unvanlarda Öğretim Elemanları alınacaktır. \nMüracaat süresi ilanın yayım tarihinden itibaren 15 gün olup, başvurular kadro alımı \nyapacak olan ilgili Fakültelerin Dekanlığına ve Meslek Yüksekokullarının Müdürlüğüne istenen \nbelgeler ile birlikte şahsen veya posta yoluyla yapılacaktır. (Not: Süresi içerisinde yapılmayan ve \neksik belgesi olan başvurular ile internet üzerinden yapılacak başvurular kabul edilmeyecektir.) \nİlan Tarihi :  25.12.2026 \nSon Başvuru Tarihi :  08.01.2027 \nÖn Değerlendirme Duyuru Tarihi :  12.01.2027 \nGiriş Sınavı Tarihi :  15.01.2027 \nSonuç Açıklama Tarihi :  19.01.2027 \nSonuçların Açıklanacağı İnternet Adresi  :  https://www.iku.edu.tr \nBaşvuru Şekli :  Şahsen, Posta Yolu İle \nTelefon Numarası : 0212 498 41 41 (Santral) \n(İlanla  İlgili  Kadroya  Başvuru  Yapılacak  Fakülte  /  Rektörlüğe  Bağlı Bölüm / MYO \nSekreterliği İle Görüşülmesi Gerekmektedir.) \nBaşvuru Adresleri ve İletişim Bilgileri: \n1. Mühendislik  Fakültesi’nin  İlan  Edilen  İlgili  Kadrolarına  Başvurular  İçin  Ataköy \nYerleşkesi Adresi: E5 Karayolu üzeri, 34158 Bakırköy/İstanbul \n2. Meslek Yüksekokulu’nun İlan Edilen İlgili Kadrolarına Başvurular İçin Yolbaşı Sokak, \n34147 Bakırköy/İstanbul \nİlana Çıkılan Birim, Kadro Unvanı ve Özel Şartlara Ait Bilgiler: \nAkademik \nBirim Adı \n(Başvuru Yeri) \nBölüm / Anabilim \nDalı / Program Adı \nVe Eğitim Dili \nKadro \nÜnvanı \nKadro \nSayısı \nALES \nPuan \nŞartı \nTürü \nALES \nPuan \nŞartı \nYDS / \nEşdeğeri \nPuan Şartı \nÖzel Şartlar \nMeslek \nYüksekokulu \nUlaştırma \nHizmetleri Bölümü, \nSivil Havacılık \nKabin Hizmetleri \nProgramı \nÖğr. Gör. \n(Ders \nVerecek) \n1    Muaf    -    Aranmıyor \nTezli Yüksek Lisans \nMezunu Olmak. \nBelgelendirmek Kaydıyla, \nLisans Mezuniyeti \nSonrasında Sivil Havacılık \nKabin Hizmetleri Alanında \nEn Az 15 (On Beş) Yıl \nMesleki Çalışma \nTecrübesine Sahip Olmak. \nMühendislik \nFakültesi \nBilgisayar \nMühendisliği \nBölümü, \nBilgisayar \nMühendisliği \nProgramı \n(Eğitim Dili: \nİngilizce) \nArş. Gör.    1    SAY   70 50 \nBilgisayar Mühendisliği \nBölümü Lisans Mezunu \nOlmak. Bilgisayar \nMühendisliği veya Kontrol \nve Otomasyon \nMühendisliği Alanlarından \nBirinde Tezli Yüksek \nLisans Öğrenimine Devam \nEdiyor Olmak. \n\n \nGenel Şartlar: \n1. 657 Sayılı Kanun’un 48 İnci Maddesinde Belirtilen Şartları Taşımak Gerekmektedir. \nAraştırma  Görevlisi  kadrosuna  başvurabilmek  için  giriş  sınavının  yapıldığı  yılın  ocak  ayının \nbirinci günü itibarıyla otuz beş yaşını doldurmamış olmak gerekir. \n2. ALES’ten en az 70, Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil \nsınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan \nalmış olmak gerekir. Merkezi sınav muafiyetinden yararlanmayı talep edenlerin ön değerlendirme \nve nihai değerlendirme aşamalarında ALES puanı 70 olarak kabul edilir. \n3. Ön  değerlendirme  ve  nihai  değerlendirme  aşamalarında  lisans mezuniyeti  notunun \nhesaplanmasında kullanılacak 4’lük ve 5’lik not sistemlerinin 100’lük not sistemine eşdeğerliği \nYükseköğretim  Kurulu  kararıyla  belirlenir.  Diğer  not  sistemlerinin  100’lük  not  sistemine \neşdeğerliğine yükseköğretim kurumlarının senatoları karar verir. \n4. Adaylarda, yabancı dille eğitim ve öğretim yapılan programlardaki öğretim görevlisi \nkadrolarına yapılacak atamalarda atama yapılacak programın eğitim dilinde; bilim alanı yabancı \ndille ilgili kadrolara yapılacak öğretim görevlisi atamaları ile 4/11/1981 tarihli ve 2547 sayılı \nYükseköğretim  Kanununun  5  inci  maddesinin  birinci  fıkrasının  (ı)  bendi  uyarınca  zorunlu \nyabancı dil dersini vermek üzere öğretim görevlisi kadrolarına yapılacak atamalarda ilgili dilde; \nyükseköğretim kurumlarının uluslararası ilişkiler ile yabancı dille ilgili uygulamalı birimlerinde \nistihdam  edilecek  öğretim  görevlisi  atamalarında,  en  az  bir  dilde  Yükseköğretim  Kurulu \ntarafından  kabul  edilen  merkezi  yabancı  dil  sınavından  en  az  (Değişik  ibare:RG-18/5/2021-\n31485) 85 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puana sahip olma \nşartı aranır. \n5. Yabancı  Ülkelerden  Alınan  Diplomaların  Denkliğinin  Onaylanmış  Olması \nGerekmektedir. \n6. Adaylarda herhangi bir kuruma karşı hizmet yükümlülüğü bulunmaması, \n7. Müracaat  eden  tüm  adayların  her  ne  sebeple  olursa  olsun  disiplin  cezası  almamış \nolması, \n8. Müracaat  eden  tüm  adayların  her  ne  sebeple  olursa  olsun  adli sicil kaydı ve arşiv \nkayıtlarının bulunmaması, \n9. İlan  edilen  kadrolara  müracaat edecek  erkek  adayların  askerlik  yönünden  mahkeme \nveya bakaya durumunda olmamaları gerekmektedir. \n10. Müracaat edecek adayların sınavların aynı gün yapılacak olmasından dolayı tek bir \nkadro ilanına müracaat etmeleri gerekmektedir. Birden fazla kadroya başvuran adayların her iki \nbaşvuruları değerlendirmeye alınmayacaktır. (birden fazla kadro ilanı olması durumunda) \nMuafiyet: \n1. Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da \nsanatta yeterlik eğitimini tamamlamış olanlarda, meslek yüksekokullarının Yükseköğretim Kurulu \ntarafından  belirlenen  uzmanlık  alanlarına  atanacak  olanlarda,  yükseköğretim  kurumlarında \nöğretim elemanı kadrolarında çalışmış veya çalışmakta olanlarda merkezi sınav şartı aranmaz. \n2. Meslek  yüksekokullarının,  Öğretim  Üyesi  Dışındaki  Öğretim  Elemanı  Kadrolarına \nYapılacak Atamalarda Uygulanacak Merkezi Sınav İle Giriş Sınavlarına İlişkin Usul Ve Esaslar \nHakkında  Yönetmeliğin  6  ncı  maddesinin  dördüncü  fıkrası  kapsamındaki  öğretim  görevlisi \nkadroları  haricindeki  öğretim  elemanı  kadrolarına  yapılacak  baş\nvurularda  yabancı  dil  şartı \naranmaz. \nİstenen Belgeler: \n1. Adayların,  Başvuru  İçin  İnternet  Sitemizden  Temin  Edecekleri  Başvuru  Formunun \nİmzalanması Gerekmektedir. (Başvuru Dilekçesinde İlan Tarihi, Başvurulan Fakülte ve Bölüm \nAdı,  Başvurulan  Kadro  Unvanı,  Başvuran  Adayın  İletişim  Bilgileri  (İkamet  Adresi,  Telefon,               \n\n \nE-Mail  Adresi  Bilgisi  İle  Başvuruda  Teslim  Ettiği  Evraklarının Listesinin  Belirtilmesi \nGerekmektedir.  Ayrıca  Yönetmelik  Kapsamında  Merkezi  Sınav  Muafiyetinden  Yararlanmayı \nDilekçelerinde Talep Edenlerin Ön Değerlendirme Ve Nihai Değerlendirme Aşamalarında ALES \nPuanı 70 Olarak Kabul Edilir.), \n2. Dilekçelerinde  Merkezi  Sınav  Muafiyetinden  Faydalanmayı  Talep  Edenlerin, \nMuafiyetlerini İlgili Yönetmelik Uyarınca Kanıtlar Belgesi (Doktora Diploma Fotokopisi, Sanatta \nYeterlilik Diploma Fotokopisi veya Tam Zamanlı Öğretim Elemanı Kadrolarında Çalışmış veya \nÇalışmakta Olduklarını Gösterir Onaylı Çalışma Belgesi.), \n3. Nüfus Cüzdanı Fotokopisi (Ön ve Arka Yüzünden Okunaklı Halde Olacak.), \n4. Fotoğraflı Özgeçmiş (YÖK Formatında) veya Kişisel Özgeçmiş, \n5. 2 Adet Vesikalık Fotoğraf (Son Altı Ay İçinde Çekilmiş Olmalı), \n6. Başvuru  Yapılacak  Kadro  İçin  Özel  Şartlarda  Belirtilen  Mezuniyet  ve  Öğrenci \nBelgelerinin  e-Devlet  Üzerinden  Temin  Edilecek  Fotokopileri,  (e-Devlet  Üzerinden  Temin \nEdilemeyen  Mezuniyet  Belgeleri  Noter  Tasdikli,  Öğrenci  Belgesi İse  Öğrenim  Görülen \nÜniversitesinden Resmi Onaylı Şekilde Olmak Zorundadır. e-Devlet Üzerinden Temin Edilip \nİbraz  Edilen  Belgeler  Başvuru  Esnasında  Fakülte  Yetkilileri  Tarafından  e-Devlet  Üzerinden \nDoğrulanma İşlemi Yapılarak Kabul Edilecektir, \n7. Transkript Belgelerinin Fotokopileri, \n8. Merkezi  Sınav  (ALES)  Sonuç  Belgesi.  (Bu  sınavın  sonuçları,  açıklandığı  tarihten \nitibaren beş yıl için geçerlidir.), \n9. YÖK  Tarafından  Kabul  Edilen  veya  Eş  Değerliği  ÖSYM  Tarafından  Kabul  Edilen \nYabancı Dil Sınavı Sonuç Belgesi, \n10. Erkek  Adaylar  İçin  Askerlikle  İlgili  Terhis,  Tecil  Veya  Muaf  Olduğunu  Belirten                    \ne-Devletten Alınacak Belge, \n11. e-Devletten  Adli  Sicil  Sorgulaması  Yapılarak  Alınacak,  Resmi  Kuruma  Hitaben, \nBelge Verilme Nedeni Diğer Seçilerek Üniversitemize İbraz Edilmek Üzere “Adli Sicil Kaydı” \nVe “Arşiv Sicil Kaydı” Bulunmadığını Gösterir Barkotlu Belge, \n12. Yabancı  Ülkelerden  Alınan  Diploma  Belgelerin  Suretleri  İle Yeminli  Mütercim \nTercümesi ve Yükseköğretim Kurulu Onaylı Denklik Belgeleri, \n13. Adayların,  Başvuru  İçin  İnternet  Sitemizden  Temin  Edecekleri  Kişisel  Verilerin \nKorunması  Kanunu  Kapsamında  Aydınlatma  ve  Açık  Rıza  Metinlerinin  İmzalanması \nGerekmektedir, \n14. Varsa Yayınlanmış veya Yayın Kararı Olan Bilimsel Çalışmalar. \n      13328/1/1-1 \n—— • —— \nİstanbul Kültür Üniversitesi Rektörlüğünden: \nÜniversitemizin aşağıda bilgileri belirtilen akademik birimlerine, ilgili unvanlar için 2547 \nsayılı Yükseköğretim Kanunu, YÖK Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ile \nT.C.  İstanbul  Kültür  Üniversitesi  Öğretim  Üyeliğine  Yükseltilme  ve  Atanma  Yönergesinde \nbelirtilen koşulları yerine getirmiş olmak kaydı ile 657 sayılı Devlet Memurları Kanununun 48 \ninci  maddesindeki  genel  şartlara  sahip  olan,  aylık  ve  özlük  hakları  yönünden  4857  sayılı  İş \nKanunu  hükümlerine  tabi  olmak  üzere  devamlı  statüde  istihdam  edilecek  Öğretim  Üyesi \nalınacaktır. \nMüracaat  süresi  ilan  tarihinden  itibaren  15  gün  olup,  başvurular  Üniversitemiz \nRektörlüğü’ne  şahsen  veya  posta  yoluyla  yapılacaktır.  Belirtilen  şartları  taşımayan  ve  süresi \niçerisinde başvurmayan adayların başvuruları ile internet üzerinden elektronik posta ile yapılacak \nbaşvurular kabul edilmeyecektir. \n\n \nDuyuru Başlama Tarihi 25.12.2026 \nSon Başvuru Tarihi 08.01.2027 \n \nAkademik \nBirim Adı \nBölüm / Anabilim Dalı / \nProgram Adı Ve Eğitim \nDili \nKadro \nÜnvanı \nKadro \nSayısı \nÖzel Şartlar \nMeslek \nYüksekokulu \nUlaştırma Hizmetleri \nBölümü, \nUçuş Harekât \nYöneticiliği Programı \nDoktor \nÖğretim \nÜyesi \n1 \nHavacılık Yönetimi Bölümü Lisans Mezunu Olmak. İşletme \nYönetimi Alanında Tezli Yüksek Lisans Yapmış Olmak. İşletme \nAlanında Doktora Öğrenimini Tamamlamış Olmak. Havayolu \nİşletmeciliği, Havacılık Emniyeti veya Havacılıkta İnsan \nFaktörleri Alanlarında Bilimsel Çalışmaları Bulunmak. \nMeslek \nYüksekokulu \nTıbbi Hizmetler ve \nTeknikler Bölümü, \nTıbbi Dokümantasyon \nve Sekreterlik Programı \nDoktor \nÖğretim \nÜyesi \n1 \nSağlık Yönetimi Bölümü Lisans Mezunu Olmak. Sağlık \nYönetimi Alanında Tezli Yüksek Lisans Yapmış Olmak. Sağlık \nYönetimi Alanında Doktora Derecesine Sahip Olmak. Alanında \nBilimsel Çalışmaları İle Yayınlara Sahip Olmak. \nMeslek \nYüksekokulu \nElektronik ve \nOtomasyon Bölümü, \nElektronik Teknolojisi \nProgramı \nDoktor \nÖğretim \nÜyesi \n1 \nElektrik ve Elektronik Mühendisliği Bölümü Lisans Mezunu \nOlmak. Biyomedikal Mühendisliği Alanında Tezli Yüksek \nLisans Yapmış Olmak. Biyomedikal Mühendisliği Alanında \nDoktora Derecesine Sahip Olmak. Bilimsel Çalışmaları İle \nYayınlara Sahip Olmak. \nMühendislik \nFakültesi \nBilgisayar Mühendisliği \nBölümü, \nBilgisayar Mühendisliği \nProgramı \n(Eğitim Dili: İngilizce) \nDoktor \nÖğretim \nÜyesi \n1 \nBilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim \nSistemleri Mühendisliği, Bilgisayar Bilimleri, Elektrik-\nElektronik Mühendisliği veya Matematik ve Bilgisayar Bilimleri \nAlanlarından Birinden Lisans Mezun Olmak. Aynı Alanların \nBirinden Doktora Derecesine Sahip Olmak. İlgili Alanlardan \nBirinde Bilimsel Çalışmaları İle Yayınlara Sahip Olmak. \nHukuk \nFakültesi \nÖzel Hukuk Bölümü, \nMedeni Hukuk \nAnabilim Dalı \nProfesör   1 \nMedeni Hukuk Alanında Doçentlik Unvanını Aldıktan Sonra En \nAz Beş Yıl Süreyle Açık Bulunan Profesörlük Kadrosu İle İlgili \nBilim Alanında Çalışmış Olmak. Alanında Bilimsel Çalışmaları \nİle Yayınlara Sahip Olmak. \nGenel Şartlar \n1. 657 sayılı Devlet Memurları Kanunu’nun 48 inci maddesindeki genel şartlara sahip \nolunması, \n2. Adaylarda herhangi bir kuruma karşı hizmet yükümlülüğü bulunmaması, \n3. Yabancı ülkelerden alınan diplomaların denkliğinin onaylanmış olması, \n4. Erkek adaylar için askerlik hizmetini tamamlamış olması, \n5. Eğitim  dili  İngilizce  olan  programlara  yapılan  başvurularda,  başvuracak  adayların \nYükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille  Öğretim  Yapılmasında \nUyulacak Esaslara İlişkin Yönetmelikte belirtilen koşulları sağlaması, \n6. Adayların  Üniversitemiz  https://www.iku.edu.tr/tr/yonergeler  sayfasında  yayımlanan \nT.C.  İstanbul  Kültür  Üniversitesi  Öğretim  Üyeliğine  Yükseltilme ve Atanma Yönergesi \ndoğrultusunda Doktor Öğretim Üyesi, Doçent ve Profesör kadroları için değerlendirme Rektörlük \ntarafından  yapılır.  Adayın  başvurusu  ilgili  Rektör  Yardımcısının  yürütücülüğünde  Rektör \nYardımcılarından oluşan bir komisyon tarafından bir ön incelemeye tabi tutulur. Ön incelemede \n“En az ölçütler” i karşılamadığı tespit edilen başvurular değerlendirmeye alınmaz. \n\n \nTüm Başvurular İçin İstenen Ortak Belgeler: \n1. Adayların,  Üniversitemiz  Rektörlüğüne  hitaben  hazırlayacakları  ıslak  imzalı \ndilekçelerinde,  yayımlanan  ilan  tarihini,  akademik  birime  ait  bilgileri,  başvurdukları  kadro \nunvanı, yabancı dillerine ait bilgilerini, iletişim (GSM, E-posta, İkamet Adresi, Ev/İş Tel. vb.) \nbilgilerini, ayrıca haklarında bilimsel referans alınabilecek iki öğretim üyesinin Adı-Soyadı ve \niletişim  bilgilerini  (çalıştıkları  kurum,  adresleri,  GSM,  E-Mail,  iş  tel.  vb.)  ile  teslim  ettiği \nbelgelerine ait bilgileri listeleyerek belirtmeleri gerekmektedir, \n2. Son altı ay içerisinde çekilmiş 2 adet vesikalık fotoğraf, \n3. Fotoğraflı özgeçmiş YÖK formatında, \n4. Nüfus cüzdan fotokopisi, \n5. Erkek adaylar için; askerlik durumunu gösterir e-devletten alınacak barkotlu belge, \n6. E-devletten  adli  sicil  sorgulaması  yapılarak  alınacak,  resmi  kuruma  hitaben,  belge \nverilme nedeni diğer seçilerek Üniversitemize ibraz edilmek üzere “adli sicil kaydı” ve “arşiv sicil \nkaydı” bulunmadığını gösterir barkotlu belge, \n7. Lisans, yüksek Lisans, doktora mezuniyet belgeleri ile doçentlik belgesinin e-devlet \nuygulaması  üzerinden  alınacak  barkotlu  çıktıları,  e-devlet  üzerinden  alınamayan  mezuniyet \nbelgeleri için Üniversitesinden onaylı ya da noter tasdikli suretleri ile doçentlik belgesinin noter \ntasdikli sureti, \n8. Eğitim dili İngilizce olan programlara başvuran adaylar için İngilizce dilinden en az 85 \npuan alındığını gösterir YÖK tarafından kabul edilen merkezi yabancı dil sınavı veya eşdeğeri \nkabul edilen sınav sonuç belgesi, \n9. Başvuruda  bulunan  adayların  yayın  dosyalarının  içerisine  başvuru  formu  ekinde \nÜniversitemiz Öğretim Üyeliğine Yükseltilme ve Atanma Yönergesinin Ölçütleri ve Uygulama \nEsaslarında kullanılan puanlama tablolarına göre hazırlayacakları puanlama tablosu eklemeleri \ngerekmektedir, \n10. Adayların,  başvuru  için  internet  sitemizden  temin  edecekleri  Kişisel  Verilerin \nKorunması Kanunu kapsamında aydınlatma ve açık rıza metinlerinin imzalanması gerekmektedir, \n11. Adayların,  başvuru  için  internet  sitemizden  temin  edecekleri  başvuru  formunun \nimzalanması gerekmektedir. \nUnvanlara Göre İlave Olarak İstenen Dosya ve Elektronik Belgeler: \nAdayların, başvuru için internet sitemizden temin edecekleri Kişisel Verilerin Korunması \nKanunu  kapsamında  aydınlatma  ve  açık  rıza  metinlerinin  imzalanması  ve  başvuru  formunu, \nbaşvuru için istenilen gerekli belgelerini, YÖK Formatlı özgeçmişini, yayınlar listesini fiziksel \nolarak eklemeleri, bilimsel çalışma ve yayınlarını kapsayan PDF formatındaki dosyasını ise dijital \nformatta; Profesör kadrosu için 6 adet USB bellek, Doçent ve Doktor Öğretim Üyesi kadrosuna \nbaşvurular  için  ise  4  adet  USB  bellek  şeklinde  hazırlayarak,  Üniversitemiz  Fakülte \nDekanlığı/MYO Müdürlüğü veya İnsan Kaynakları Daire Başkanlığına şahsen veya posta yolu ile \niletmesi veya teslim etmesi gerekmektedir. \n1) Dr. Öğretim Üyesi Evrak Teslim Adresi: Meslek Yüksekokulu’nun İlan Edilen İlgili \nKadrolarına Başvurular İçin Yolbaşı Sokak, 34147 Bakırköy/İstanbul- İletişim Telefon Numarası: \n(0212) 498 41 41 \n2) Profesör  Evrak  Teslim  Adresi: Rektörlük  Makamı  Adına  İnsan  Kaynakları  Daire \nBaşkanlığı,   Halkalı   Merkez   Mahallesi,   Basın   Ekspres   Cad.   No:11,   34303 \nKüçükçekmece/İstanbul- İletişim Telefon Numarası: (0212) 498 40 31 \n3) Dr. Öğretim Üyesi Evrak Teslim Adresi: Mühendislik Fakültesi’nin İlan Edilen İlgili \nKadrolarına  Başvurular  İçin  Ataköy  Yerleşkesi  Adresi:  E5  Karayolu  üzeri  Bakırköy  34158 \nİstanbul İletişim Telefon Numarası: (0212) 498 41 41 \n      13328/2/1-1 ",
+      "kurumAdi": "İstanbul Kültür Üniversitesi",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İstanbul Kültür Üniversitesi Mühendislik Fakültesi Bilgisayar Mühendisliği Bölümü Doktor Öğretim Üyesi kadrosu için 'Elektrik-Elektronik Mühendisliği Bölümü Lisans Mezunu Olmak' şartı aranmaktadır.",
+        "kurumAdi": "İstanbul Kültür Üniversitesi",
+        "pozisyonAdi": "Doktor Öğretim Üyesi",
+        "kontenjan": "1",
+        "kpssSarti": "Aranmıyor (Akademik Kadro)",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "İngilizce programlar için ilgili yönetmelik şartları",
+        "tecrubeVeSertifika": "Biyomedikal Mühendisliği Alanında Tezli Yüksek Lisans ve Doktora Derecesine Sahip Olmak, Bilimsel Çalışmalar ve Yayınlar",
+        "basvuruTarihleri": "25.12.2026 - 08.01.2027",
+        "basvuruYeri": "Mühendislik Fakültesi Dekanlığı / Ataköy Yerleşkesi Bakırköy/İstanbul",
+        "onemliNotlar": "Başvurular şahsen veya posta yoluyla yapılacaktır."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "29eead82e2",
+      "createdAt": "2026-12-25T06:21:58.778Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "kadroTuru": "EEM",
+      "notifiedAt": "2026-12-25T06:21:59.415Z"
+    },
+    {
+      "id": "rg_20261225_20261225_4_23_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Boğaziçi Üniversitesi Rektörlüğünden: (25.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-23.pdf",
+      "date": "25.12.2026",
+      "content": "RESMÎ GAZETE PERSONEL ALIM İLANI\nKurum: Boğaziçi Üniversitesi Rektörlüğünden:\nTarih: 25.12.2026\nLink: https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-23.pdf\n\nİLAN METNİ:\n\n\n25.12.2026\n\t\n“CUMA”\n\t\nYALÇIN\n \n13253\n\t\n“EBYS”\n \n“ÇE\nŞİ\nTL\nİ\tİ\nlanlar”\n\t\n1 \nBoğaziçi Üniversitesi Rektörlüğünden: \nARAŞTIRMA GÖREVLİSİ ALIM İLANI \nÜniversitemize 2547 sayılı Yükseköğretim Kanunu, 657 sayılı Dev\nlet Memurları Kanunu’nun 48. madde\nsinde belirtilen genel şartla\nr, 10/07/2018 \ntarih ve 30474 sayılı Resmi Gazete’de yayımlanan Genel Kadro ve\n Usulü Hakkında 2 Sayılı Cumhur\nbaşkanlığı Kararnamesi, 09/11/20\n18 tarih ve 30590 \nsayılı Resmi Gazete’de yayımlanan “Öğretim Üyesi Dışındaki Öğre\ntim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkez\ni Sınav ile Giriş \nSınavlarına İlişkin Usul ve Esas\nlar Hakkında Yönetmelik”in ilgi\nli maddeleri uyarınca “Araştırma Görevlisi” alınacaktır.  \nSINAV TAKVİMİ  Duyuru Başlama Tarihi  \n: 25.12.2026 \nSon Başvuru Tarihi  \n: 08.01.2027 \nÖn Değerlendirme Tarihi  \n: 13.01.2027 \nSınav Giriş Tari\nhi  \n: 15.01.2027 \nSonuç Açıklama Tari\nhi  \n: 21.01.2027 \nBaşvuru Tipi  \n: Şahsen / Posta \nSonuçların Açıklanacağı Web A\ndresi   : www.bogazici.edu.tr \n* Atamalar 2547 sayılı Yükseköğ\nretim Kanunu'nun 50/d maddesi uy\narınca yapılacaktır. \nBAŞVURULAR; Fakültenin ilgili Bölüm Başkanl\nığı ile ilgili Enstitü Müdürlüğü\nne yapılacaktır. \nBaşvuru için Gerekli Belgeler: 1. İlana başvuru dilekçesi, 2. Kimlik kartı fotokopisi, 3. Eksiksiz doldurulmuş fotoğraf\nlı ''Akademik Görev için Müraca\nat Formu'' (Başvuru birimlerinden alınabilir.), \n4. Lisans / Lisansüstü\n diploması fotokopisi, \n\n25.12.2026\n\t\n“CUMA”\n\t\nYALÇIN\n \n13253\n\t\n“EBYS”\n \n“ÇE\nŞİ\nTL\nİ\tİ\nlanlar”\n\t\n2 \n5. Resmi transkript (Lisans), 6. Tezli yüksek\n lisans veya doktor\na öğrenci belgesi, \n7. ALES sonuç belgesi fotokopisi (\nSonuçların açık\nlanma tarihind\nen itibaren 5 yıl geçerlidir.), \n8. Yabancı dil sınav\nı sonuç belgesi fotokopi\nsi (YDS veya eşdeğe\nrliliği kabul edilen bir sınavdan alınan muadili puanı gösteren\n belge), \n9. Erkek adaylar için askerlikle ilgili terhis, tecilli veya mu\naf olduğunu belirten belge. \nBaşvuru için ''Akademik Görev için Müracaat Formu'' https://bog\nazici.edu.tr/tr/pages/formlar/343 adresinden indirilip eksiksiz\n olarak doldurulmalı \nve ilgili birimlere şahsen veya posta ile yapılmalıdır. Süresi \niçinde yapılmayan ve eksik belgel\ni başvurular dikkate alınmayac\nak olup, posta ile yapılan \nbaşvuruların son başvuru tarihine\n kadar ilgili birimlere ulaşmı\nş olması gerekmektedir. Postalardaki gecikmeler dikkate alınmay\nacaktır. \nBİRİM \nBÖLÜM \nABD \nKADRO \nÜNVANI \nKADRO \nSAYISI \nKADRO \nDERECESİ \nALES \nYDS / \nEŞDEĞERİ \nÖZEL ŞARTLAR \nKandilli \nRasathanesi ve \nDeprem \nAraştırma \nEnstitüsü \n- \nDeprem \nMühendisliği \nAraştırma \nGörevlisi \n1 \n4     70 - SAY\n80 \nDeprem  Mühendisliği  Ana  Bilim Dalında  tezli  yüksek  lisans  veya doktora yapıyor olmak. \nİktisadi ve İdari \nBilimler \nFakültesi \nYönetim \nBilişim \nSistemleri \nYönetim \nBilişim \nSistemleri \nAraştırma \nGörevlisi \n2 \n4 \n80 - EA \n85 \nYönetim  Bilişim  Sistemleri,  Veri Bilimi  /  Yapay  Zeka,  Hesaplamalı Bilimler  alanlarından  birinde  tezli yüksek  lisans  veya  doktora  yapıyor olmak. \n  \n13253/1-1 ",
+      "kurumAdi": "Boğaziçi Üniversitesi Rektörlüğü",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlanda yer alan Araştırma Görevlisi kadroları için Deprem Mühendisliği veya Yönetim Bilişim Sistemleri/Veri Bilimi/Yapay Zeka alanlarında tezli yüksek lisans veya doktora yapıyor olma şartı aranmaktadır. Elektrik-Elektronik Mühendisliği lisans mezuniyetine doğrudan yönelik bir kadro veya 4001 (Tüm Lisans) genel kadrosu bulunmamaktadır.",
+        "kurumAdi": "Boğaziçi Üniversitesi Rektörlüğü",
+        "pozisyonAdi": "Araştırma Görevlisi",
+        "kontenjan": "3",
+        "kpssSarti": "Aranmıyor (ALES ve YDS puanı istenmektedir)",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "YDS/Eşdeğer sınavından en az 80 veya 85 puan",
+        "tecrubeVeSertifika": "Deprem Mühendisliği veya Yönetim Bilişim Sistemleri / Veri Bilimi / Yapay Zeka / Hesaplamalı Bilimler alanlarında tezli yüksek lisans veya doktora yapıyor olmak",
+        "basvuruTarihleri": "25.12.2026 - 08.01.2027",
+        "basvuruYeri": "Fakültenin ilgili Bölüm Başkanlığı ile ilgili Enstitü Müdürlüğüne şahsen veya posta ile",
+        "onemliNotlar": "Atamalar 2547 sayılı Kanun'un 50/d maddesi uyarınca yapılacaktır."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "52be81aba3",
+      "createdAt": "2026-12-25T06:22:00.858Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261225_20261225_4_24_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Düzce Üniversitesi Rektörlüğünden: (25.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-24.pdf",
+      "date": "25.12.2026",
+      "content": "RESMÎ GAZETE PERSONEL ALIM İLANI\nKurum: Düzce Üniversitesi Rektörlüğünden:\nTarih: 25.12.2026\nLink: https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-24.pdf\n\nİLAN METNİ:\n\n\n25.12.2026\n\t\n“CUMA”\n\t\nYALÇIN\n \n13295\n\t\n“EBYS\n‐\nPDF’DEN\n\t\nÇEV\nİ\nRME”\n \n“ÇE\nŞİ\nTL\nİ\tİ\nlanlar”\n\t\n1 \nDüzce Üniversitesi Rektörlüğünden: \nÖĞRETİM ELEMANI ALIM İLANI \nÜniversitemiz  birimlerine;  2547  sayılı  Kanunun,  657  sayılı  Kanu\nnun  ve  Öğretim  Üyesi  Dışındaki  Öğretim  Elemanı  Kadrolarına  Yapı\nlacak \nAtamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İliş\nkin Usul ve Esaslar Hakkında Yönetmelik'in ilgili maddelerine g\nöre öğretim elemanı \nalınacaktır.  \nBAŞVURU 1- Başvuru Tarihleri: 25.12.202\n6 - 08.01.2027 tarihleri arasınd\nadır. \n2- Başvurular sadece http://abas.duzce.edu.tr adresinde yer ala\nn Düzce Üniversitesi Akademik İlan Başvuru Sistemi üzerinden el\nektronik ortamda \nyapılacaktır. \n3- Ön Değerlendirme Sonuçları 13.01.2027 tarihinde https://pers\nonel.duzce.edu.tr/duyurular int\nernet sitesinden duyurulacaktır.\n  \n4- Giriş Sınavları 18.01.2027 tarihinde saat 14:00'da başvurula\nn birimlerde yapılacaktır. Sonuç\nlar 20.01.2027 tarihinde yukarı\nda bahsi geçen internet \nsitesinden duyurulacaktır.  \n5- AKADEMİK İLAN BAŞVURU SİSTEMİNE YÜKLENECEK BAŞVURU EVRAKLARI\n: \n- Lisans mezuniyet belgesinin e-D\nevlet çıktısı ve Lisans transk\nriptinin e-Devlet çıktısı ya da fotokopisi. \n- İlan şartlarında var ise yüks\nek lisans/doktora mezuniyet/öğre\nncilik belgesinin e devlet çıktısı. \nÖNEMLİ (!) : Diploma/Mezun Belges\ni/öğrencilik belgesinde ilan ş\nartında belirtilen alan adı açıkça yazmıyorsa adayların mezun o\nlduğu veya \nöğrenim gördüğü birimin öğrenci i\nşlerinden ilan şartında isteni\nlen alanın belirtildiği ıslak veya elektronik imzalı belgeyi de\n ibraz etmeleri gerekmektedir.  \n- İlan şartlarında var ise deneyim belgesi, usta öğreticilik be\nlgesi/sertifika vb. evraklar. \n- ALES ve Yabancı Dil Sonuç B\nelgesi (Bilgisayar çıktısı) \n- Özgeçmiş NOT: Yabancı ülkelerdeki yükse\nköğretim kuruluşlarından mezun ol\nan adayların denklik belgeleri\nni de sunması gerekmektedir. \n6- Adaylar, tek kadro için\n başvuruda bulunabilirler. \nSIRA \nNO \nİ\nLANA ÇIKILAN B\nİ\nR\nİ\nM\n \nBÖLÜM \nANAB\nİ\nL\nİ\nM DALI \nÜNVAN \nDERECE\n \nADET\n \nALES PUAN \nBARAJI \nY. D\nİ\nL PUAN \nBARAJI \nİ\nLAN \nŞ\nARTI \n1 \nMühendislik Fakültesi   Endüstri Mühendisli\nğ\ni\n \nYöneylem \nAra\nş\nt\nı\nrmas\nı\n \nAra\nş\nt\nı\nrma \nGörevlisi \n4 \n1 \n70 \n50 \nEndüstri  Mühendisli\nğ\ni  lisans  mezunu,  ayn\nı\n  alanda  tezli\n \nyüksek lisans yap\nı\nyor olmak. \n2        Mühendislik        Fakültesi        \nBilgisayar \nMühendisli\nğ\ni \nBilgisayar Yaz\nı\nl\nı\nm\nı\n \nAra\nş\nt\nı\nrma \nGörevlisi \n4 \n1 \n70 \n50 \nBilgisayar  Mühendisli\nğ\ni  lisans  mezunu,  ayn\nı\n  alanda  tezli\n \nyüksek lisans yap\nı\nyor olmak. \n\n25.12.2026\n\t\n“CUMA”\n\t\nYALÇIN\n \n13295\n\t\n“EBYS\n‐\nPDF’DEN\n\t\nÇEV\nİ\nRME”\n \n“ÇE\nŞİ\nTL\nİ\tİ\nlanlar”\n\t\n2 \n3 \nMühendislik Fakültesi    Makine Mühendisli\nğ\ni\n \nMakine Teorisi ve \nDinami\nğ\ni \nAra\nş\nt\nı\nrma \nGörevlisi \n4 \n1 \n70 \n50 \nMakine  Mühendisli\nğ\ni  lisans  mezunu,  ayn\nı\n  alanda  tezli\n \nyüksek lisans yap\nı\nyor olmak. \n4        Mühendislik        Fakültesi        \nElektrik-Elektronik \nMühendisli\nğ\ni \nElektrik Tesisleri \nAra\nş\nt\nı\nrma \nGörevlisi \n4            1            \n70 \n50 \nElektrik-Elektronik        Mühendisli\nğ\ni        veya        Elektrik\n \nMühendisli\nğ\ni  Bölümü  lisans  mezunu,  ayn\nı\n   alanlardan\n \nbirinde tezli yüksek lisans yap\nı\nyor olmak. \n5        Mühendislik        Fakültesi        \nElektrik-Elektronik \nMühendisli\nğ\ni \nTelekomünikasyon\n \nAra\nş\nt\nı\nrma \nGörevlisi \n4            1            \n70 \n50 \nElektrik-Elektronik    Mühendisli\nğ\ni    veya    Elektronik    ve\n \nHaberle\nş\nme  Mühendisli\nğ\ni  Bölümü  lisans  mezunu,  ayn\nı\n \nalanlardan birinde tezli yüksek lisans yap\nı\nyor olmak. \n6 \nRektörlük \nBilgi \nİş\nlem Daire \nBa\nş\nkanl\nı\nğ\nı\n \n \nÖ\nğ\nretim \nGörevlisi \n(Uygulamal\nı\n \nBirim) \n1            1            \n70 \n50 \nBilgisayar  Mühendisli\nğ\ni  veya  Yaz\nı\nl\nı\nm  Mühendisli\nğ\ni  lisans\n \nmezunu,   ayn\nı\n   alanlardan   birinde   \ntezli   yüksek   lisans\n \nyapm\nı\nş\n olmak. \n  \n13295/1/1-1 \n—— • ——\n \nDüzce Üniversitesi Rektörlüğünden: \nÖĞRETİM ÜYESİ ALIMI İLANI \nÜniversitemiz birimlerine; 2547 sayılı Kanunun, Öğretim Üyeliği\nne Yükseltilme ve Atanma Yönetmeliğinin ve Üniversitemiz Öğreti\nm Üyeliğine \nYükseltilme ve Atanma Ölçütleri Yönergesinin ilgili maddelerine\n göre öğretim üyesi alınacaktır. Müracaat edecek adayların devl\net hizmetine girmede \naranılan genel şartlara sahip olmaları gerekmektedir.  \nGerekli bilgi ve belgeler https://personel.duzce.edu.tr/duyurul\nar adresinden te\nmin edilebilir.  \nBaşvurular http://abas.duzce.edu.tr adresinde yer alan Düzce Ün\niversitesi Akademik İlan Başvuru Sistemi üzerinden elektronik o\nrtamda yapılacaktır \n.Başvuru Tarihleri: 25.12.2026 -\n 08.01.2027 tarihleri arasındad\nır. \nAKADEMİK İLAN BAŞVURU SİSTEMİNE YÜKLENECEK BAŞVURU EVRAKLARI: 1) Islak İmzalı Aday etkinlik puan listesi. 2) Diplomaların (mezun belgelerinin) e-Devlet çıktıları veya di\nplomanın taratılmış örneği (*)  \n\n25.12.2026\n\t\n“CUMA”\n\t\nYALÇIN\n \n13295\n\t\n“EBYS\n‐\nPDF’DEN\n\t\nÇEV\nİ\nRME”\n \n“ÇE\nŞİ\nTL\nİ\tİ\nlanlar”\n\t\n3 \nNOT:  Yabancı  ülkelerden  alınan  diplomaların  Üniversitelerarası \nKurul  tarafından  verilen  denklik  belgelerinin  taratılmış  örneği\nnin  de  sisteme \neklenmesi gerekmektedir. (*) \n3) Yabancı dil sınavı \nsonuç belgesinin tara\ntılmış örneği. (*) \n4) Nüfus Cüzdanı Fot\nokopisi ve e-Devletten \nalınan adli sicil ka\nydı ile askerlik durum belgesi.  \n5) Özgeçmiş. 6) Bilimsel Çalışmalar. 7) Not: İlan Şartında var ise ser\ntifika, deneyim \nbelgesi vs. bi\nlimsel çalışmalar kısmına yüklenmelidir. \n(*) Atanmaya hak kazanıp Düzce Üniversitesi Akademik İlan Başvu\nru Sistemine barkotla doğrulanabilir belge (e-devletten alınabi\nlen belgeler vs.) \ndışında bir belge yükleyen adaylar atanmaya esas teşkil etmek ü\nzere ilgili evrakların noter onayl\nı örneklerini Üniversitemiz P\nersonel Daire Başkanlığına \nteslim edeceklerdir. (Üniversite\nmiz personeli asl\nı gibidir işle\nmini noter yerine görev yaptıkları birimlerin Birim Sekreterler\nine yaptırabileceklerdir.) \nNOT: Adaylar sadece bir kadroya başvurabilir. \nSIRA \nNO \nİ\nLANA ÇIKILAN B\nİ\nR\nİ\nM \nBÖLÜM \nANAB\nİ\nL\nİ\nM DALI \nÜNVAN \nDERECE\n \nADET \nİ\nLAN \nŞ\nARTI \n1 \nAkçakoca Meslek \nYüksekokulu \nG\nı\nda \nİş\nleme \nG\nı\nda Teknolojisi \nDoktor Ö\nğ\nretim \nÜyesi \n1 \n1 \nG\nı\nda  Mühendisli\nğ\ni  alan\nı\nnda  doktora  yapm\nı\nş\n,  G\nı\nda  at\nı\nklar\nı\n  alan\nı\nnda  çal\nı\nş\nm\nı\nş\n \nolmak. \n2 \nAkçakoca Meslek \nYüksekokulu \nHukuk \nMahkeme Büro \nHizmetleri \nDoktor Ö\nğ\nretim \nÜyesi \n1 \n1 \nMaliye  alan\nı\nnda  doktora  yapm\nı\nş\n,  Mali  Hukuk  ve  Vergi  Politikalar\nı\n  alanlar\nı\nnda\n \nçal\nı\nş\nm\nı\nş\n olmak. \n3 \nDr. Engin Pak Cumayeri \nMeslek Yüksekokulu \nMakine Ve Metal \nTeknolojileri \nEndüstriyel \nKal\nı\npç\nı\nl\nı\nk \nProfesör \n1 \n1 \nKriyojenik \nİş\nlem Teknolojileri alan\nı\nnda çal\nı\nş\nm\nı\nş\n olmak. \n4 \nDüzce Meslek \nYüksekokulu \nBitkisel Ve \nHayvansal Üretim \nAr\nı\nc\nı\nl\nı\nk \nDoktor Ö\nğ\nretim \nÜyesi \n1 \n1 \nDo\nğ\nal,  Bitkisel  ve  Ko\nzmetik  ürünler  alan\nı\nnda  doktora  yapm\nı\nş\n,  Ar\nı\n  Ürünleri  ve  Ar\nı\n \nBiyoçe\nş\nitlili\nğ\ni alan\nı\nnda çal\nı\nş\nm\nı\nş\n olmak. \n5 \nE\nğ\nitim Fakültesi \nE\nğ\nitim Bilimleri \nE\nğ\nitim Yönetimi \nProfesör \n1 \n1 \nDoçentli\nğ\nini E\nğ\nitim Yönetimi ve Denetimi alan\nı\nnda alm\nı\nş\n, Cumhuriyet Döneminde\n \nYabanc\nı\n Okullar\nı\nn Denetimi alan\nı\nnda çal\nı\nş\nm\nı\nş\n olmak. \n6 \nE\nğ\nitim Fakültesi \nE\nğ\nitim Bilimleri \nRehberlik Ve \nPsikolojik \nDan\nı\nş\nmanl\nı\nk \nDoçent \n1 \n1 \nDoçentli\nğ\nini    Rehberlik    ve    Psikolojik    Dan\nı\nş\nmanl\nı\nk    alan\nı\nnda    alm\nı\nş\n,    Aile\n \nDan\nı\nş\nmanl\nı\nğ\nı\n ve Manevi Rehberlik alan\nı\nnda çal\nı\nş\nm\nı\nş\n olmak. \n\n25.12.2026\n\t\n“CUMA”\n\t\nYALÇIN\n \n13295\n\t\n“EBYS\n‐\nPDF’DEN\n\t\nÇEV\nİ\nRME”\n \n“ÇE\nŞİ\nTL\nİ\tİ\nlanlar”\n\t\n4 \n7 \nE\nğ\nitim Fakültesi \nMatematik Ve Fen \nBilimleri E\nğ\nitimi \nMatematik E\nğ\nitimi\n \nDoktor Ö\nğ\nretim \nÜyesi \n1 \n1 \nDoktoras\nı\nn\nı\n \nİ\nlkö\nğ\nretim    Matematik    E\nğ\nitimi    alan\nı\nnda    yapm\nı\nş\n,    Geni\nş\nletilmi\nş\n \nGerçeklik   (XR)   Teknolojilerinin   Matematik   E\nğ\nitimine   Entegrasyonu   alan\nı\nnda\n \nçal\nı\nş\nm\nı\nş\n olmak. \n8 \nE\nğ\nitim Fakültesi \nTürkçe ve Sosyal \nBilimler E\nğ\nitimi \nTürkçe E\nğ\nitimi \nDoktor Ö\nğ\nretim \nÜyesi \n1 \n1 \nDoktoras\nı\nn\nı\n Türk Dili ve Edebiyat\nı\n alan\nı\nnda yapm\nı\nş\n, Yapay Zekâ Destekli Kelime\n \nÖ\nğ\nretimi ve Dilbilgisi alan\nı\nnda çal\nı\nş\nm\nı\nş\n olmak. \n9 \nFen Edebiyat Fakültesi \nFelsefe \nBilim Tarihi \nProfesör \n1 \n1 \nDoçentli\nğ\nini Felsefe alan\nı\nnda alm\nı\nş\n, Metafelsefe alan\nı\nnda çal\nı\nş\nm\nı\nş\n olmak. \n10 \nFen Edebiyat Fakültesi \nFizik \nAtom ve Molekül \nFizi\nğ\ni \nProfesör \n1 \n1 \nDoçentli\nğ\nini  Fizik  alan\nı\nnda  alm\nı\nş\n,  Polimer  Kompozit  Malzemelerin  Elektriksel\n \nÖzellikleri alan\nı\nnda çal\nı\nş\nm\nı\nş\n olmak. \n11 \nFen Edebiyat Fakültesi \nTarih \nYak\nı\nnça\nğ\n Tarihi \nDoçent \n1 \n1 \nDoçentli\nğ\nini  Yak\nı\nnça\nğ\n  Tarihi  alan\nı\nnda  alm\nı\nş\n,  Son  Dönem  Osmanl\nı\n  Ortado\nğ\nusu\n \nalan\nı\nnda çal\nı\nş\nm\nı\nş\n olmak. \n12 \nGölyaka Meslek \nYüksekokulu \nBilgisayar \nTeknolojileri \nBilgisayar \nProgramc\nı\nl\nı\nğ\nı\n \nProfesör \n1 \n1 \nDoçentli\nğ\nini  Matematik  alan\nı\nnda  alm\nı\nş\n,  Özel  Fonksiyonlar  alan\nı\nnda  çal\nı\nş\nm\nı\nş\n \nolmak. \n13 \nGümü\nş\nova Meslek \nYüksekokulu \nMakine Ve Metal \nTeknolojileri \nMetalurji \nDoktor Ö\nğ\nretim \nÜyesi \n1 \n1 \nDoktoras\nı\nn\nı\n  Malzeme  Mühendisli\nğ\ni  alan\nı\nnda  yapm\nı\nş\n.  Alev  Geciktirici  Kompozit\n \nMalzemeler alan\nı\nnda çal\nı\nş\nm\nı\nş\n olmak. \n14 \nGümü\nş\nova Meslek \nYüksekokulu \nMülkiyet Koruma \nVe Güvenlik \nİş\n Sa\nğ\nl\nı\nğ\nı\n ve \nGüvenli\nğ\ni \nDoktor Ö\nğ\nretim \nÜyesi \n1 \n1 \nDoktoras\nı\nn\nı\n \nİş\nletme  alan\nı\nnda  yapm\nı\nş\n, \nİş\n  Sa\nğ\nl\nı\nğ\nı\n  ve  Güvenli\nğ\ninde  Dijitalle\nş\nme\n \nalan\nı\nnda  çal\nı\nş\nm\nı\nş\n  ve  en  az  (C)  s\nı\nn\nı\nf\nı\n \nİş\n  Güvenli\nğ\ni  Uzmanl\nı\nğ\nı\n  Belgesine  sahip\n \nolmak. \n15 \nİ\nlahiyat Fakültesi \nTemel \nİ\nslam \nBilimleri \nHadis \nDoçent \n1 \n1 \nDoçentli\nğ\nini  Hadis  alan\nı\nnda  alm\nı\nş\n,  Zahid  el-Kevserî’nin  Hadis  Anlay\nı\nş\nı\n  alan\nı\nnda\n \nçal\nı\nş\nm\nı\nş\n olmak. \n16 \nİ\nlahiyat Fakültesi \nTemel \nİ\nslam \nBilimleri \nKelam \nDoçent \n1 \n1 \nDoçentli\nğ\nini \nİ\nslam  Mezhepleri  Tarihi  alan\nı\nnda  alm\nı\nş\n,  Hicre  III-IV.  As\nı\nrlarda \nİ\nslam\n \nMezheplerinin Siyasi ve Toplumsal Yap\nı\ns\nı\n alan\nı\nnda çal\nı\nş\nm\nı\nş\n olmak. \n17 \nİş\nletme Fakültesi \nİş\nletme \nYönetim ve \nOrganizasyon \nProfesör \n1 \n1 \nDoçentli\nğ\nini  Yönetim  ve  Strateji  alan\nı\nnda  alm\nı\nş\n,  Stratejik  Dü\nş\nünme  Felsefesi\n \nalan\nı\nnda çal\nı\nş\nm\nı\nş\n olmak. \n18 \nMühendislik Fakültesi \nBilgisayar \nMühendisli\nğ\ni \nBilgisayar Bilimleri\n \nDoktor Ö\nğ\nretim \nÜyesi \n1 \n1 \nDoktoras\nı\nn\nı\n  Bilgisayar  Mühendisli\nğ\ni  Anabilim  Dal\nı\nnda  yapm\nı\nş\n,  Anesteziyolojide\n \nYapay Zekâ ve Karar Destek Sistemleri alan\nı\nnda çal\nı\nş\nm\nı\nş\n olmak. \n\n25.12.2026\n\t\n“CUMA”\n\t\nYALÇIN\n \n13295\n\t\n“EBYS\n‐\nPDF’DEN\n\t\nÇEV\nİ\nRME”\n \n“ÇE\nŞİ\nTL\nİ\tİ\nlanlar”\n\t\n5 \n19 \nMühendislik Fakültesi \nElektrik-Elektronik \nMühendisli\nğ\ni \nTelekomünikasyon\n \nProfesör \n1 \n1 \nKuantum Malzemeleri ve Teknolojileri alan\nı\nnda çal\nı\nş\nm\nı\nş\n olmak. \n20 \nMühendislik Fakültesi \nEndüstri \nMühendisli\nğ\ni \nYöneylem \nAra\nş\nt\nı\nrmas\nı\n \nDoktor Ö\nğ\nretim \nÜyesi \n1 \n1 \nDoktoras\nı\nn\nı\n  Endüstri  Mühendisli\nğ\ni  Anabilim  alan\nı\nnda  yapm\nı\nş\n,  Sürdürülebilirlik  ve\n \nKarar Destek Sistemleri alan\nı\nnda çal\nı\nş\nm\nı\nş\n olmak. \n21 \nOrman Fakültesi \nA\nğ\naç \nİş\nleri Endüstri \nMühendisli\nğ\ni \nA\nğ\naç \nİş\nleri \nEndüstri \nMühendisli\nğ\ni \nDoçent \n1 \n1 \nDoçentli\nğ\nini  A\nğ\naç \nİş\nleri  Endüstri  Mühendisli\nğ\ni  alan\nı\nnda  alm\nı\nş\n,  Ah\nş\nap  Malzeme\n \nKoruyucular\nı\nn\nı\nn Temizlemesi alan\nı\nnda çal\nı\nş\nm\nı\nş\n olmak. \n22 \nOrman Fakültesi \nOrman \nMühendisli\nğ\ni \nSilvi kültür \nProfesör \n1 \n1 \nDoçentli\nğ\nini  Orman  Mühendisli\nğ\ni  alan\nı\nnda  alm\nı\nş\n,  Orman  Bak\nı\nm\nı\n  ve  Ekofizyoloji\n \nalan\nı\nnda çal\nı\nş\nm\nı\nş\n olmak. \n23 \nSa\nğ\nl\nı\nk Bilimleri Fakültesi\n \nHem\nş\nirelik \nHem\nş\nirelik \nEsaslar\nı\n \nDoçent \n1 \n1 \nDoçentli\nğ\nini   Hem\nş\nirelik   Esaslar\nı\n   alan\nı\nnda   alm\nı\nş\n,   Hem\nş\nirelik   Simülasyonlar\nı\n \nalan\nı\nnda çal\nı\nş\nm\nı\nş\n olmak. \n24 \nSanat, Tasar\nı\nm ve \nMimarl\nı\nk Fakültesi \nResim \nResim \nDoktor Ö\nğ\nretim \nÜyesi \n1 \n1 \nSanatta   Yeterlik   e\nğ\nitimini   Resim   Anasanat   alan\nı\nnda   yapm\nı\nş\n,   Bask\nı\n   Resim\n \nalan\nı\nnda çal\nı\nş\nm\nı\nş\n olmak. \n25 \nSanat, Tasar\nı\nm ve \nMimarl\nı\nk Fakültesi \nResim \nResim \nDoktor Ö\nğ\nretim \nÜyesi \n1 \n1 \nSanatta  Yeterlik  e\nğ\nitimini  Resim  Anasanat  alan\nı\nnda  yapm\nı\nş\n,  Ça\nğ\nda\nş\n  Sanat\n \nalan\nı\nnda çal\nı\nş\n olmak \n26 \nT\nı\np Fakültesi \nCerrahi T\nı\np \nBilimleri \nGenel Cerrahi \nProfesör (**) \n1 \n1 \nDoçentli\nğ\nini   Genel   Cerrahi   alan\nı\nnda   alm\nı\nş\n,   Laparaskopik   Inguinal   Herni\n \nOperasyonu alan\nı\nnda çal\nı\nş\nm\nı\nş\n olmak. \n27 \nT\nı\np Fakültesi \nCerrahi T\nı\np \nBilimleri \nKulak, Burun, \nBo\nğ\naz Hastal\nı\nklar\nı\n \nDoçent (**) \n1 \n1 \nDoçentli\nğ\nini  Kulak,  Burun,  Bo\nğ\naz  Hastal\nı\nklar\nı\n  alan\nı\nnda  alm\nı\nş\n,  Vestibüler  Sistem\n \nalan\nı\nnda çal\nı\nş\nm\nı\nş\n olmak. \n28 \nT\nı\np Fakültesi \nCerrahi T\nı\np \nBilimleri \nPatoloji \nProfesör (**) \n1 \n1       Doçentli\nğ\nini T\nı\nbbi Patoloji alan\nı\nnda alm\nı\nş\n, Dijital Patoloji alan\nı\nnda çal\nı\nş\nm\nı\nş\n olmak. \n29 \nT\nı\np Fakültesi \nCerrahi T\nı\np \nBilimleri \nÜroloji \nDoçent (**) \n1 \n1 \nDoçentli\nğ\nini Üroloji alan\nı\nnda alm\nı\nş\n, Ürolojik Malignitele\nrde Hücre Kültürü alan\nı\nnda\n \nçal\nı\nş\nm\nı\nş\n olmak. \n30 \nT\nı\np Fakültesi \nDahili T\nı\np Bilimleri\n \nAcil T\nı\np \nProfesör (**) \n1 \n1 \nDoçentli\nğ\nini   Acil   T\nı\np   alan\nı\nnda   alm\nı\nş\n,   Kritik   Hastalarda   Laktat   Kineti\nğ\ninin\n \nMortaliteyi Öngörücü De\nğ\neri alan\nı\nnda çal\nı\nş\nm\nı\nş\n olmak. \n31 \nT\nı\np Fakültesi \nDahili T\nı\np Bilimleri\n \nAile Hekimli\nğ\ni \nDoçent (**) \n1 \n1       Doçentli\nğ\nini Aile Hekimli\nğ\ni alan\nı\nnda alm\nı\nş\n, Obezite alan\nı\nnda çal\nı\nş\nm\nı\nş\n olmak. \n\n25.12.2026\n\t\n“CUMA”\n\t\nYALÇIN\n \n13295\n\t\n“EBYS\n‐\nPDF’DEN\n\t\nÇEV\nİ\nRME”\n \n“ÇE\nŞİ\nTL\nİ\tİ\nlanlar”\n\t\n6 \n32 \nT\nı\np Fakültesi \nDahili T\nı\np Bilimleri\n \nÇocuk Sa\nğ\nl\nı\nğ\nı\n ve \nHastal\nı\nklar\nı\n \nDoçent (**) \n1 \n1 \nDoçentli\nğ\nini   Çocuk   Sa\nğ\nl\nı\nğ\nı\n   ve   Hastal\nı\nklar\nı\n   alan\nı\nnda   alm\nı\nş\n,   Tip   1   Diyabet\n \nMellitusun Neden Oldu\nğ\nu Preaterosklerotik De\nğ\ni\nş\niklikler alan\nı\nnda çal\nı\nş\nm\nı\nş\n olmak \n33 \nT\nı\np Fakültesi \nDahili T\nı\np Bilimleri\n \nÇocuk Sa\nğ\nl\nı\nğ\nı\n ve \nHastal\nı\nklar\nı\n \nDoçent (**) \n1 \n1 \nDoçentli\nğ\nini  Çocuk  Sa\nğ\nl\nı\nğ\nı\n  ve  Hastal\nı\nklar\nı\n  alan\nı\nnda  alm\nı\nş\n,  Çocuklarda  \nİ\ng  A\n \nVasküliti alan\nı\nnda çal\nı\nş\nm\nı\nş\n olmak. \n34 \nT\nı\np Fakültesi \nDahili T\nı\np Bilimleri\n \nÇocuk Sa\nğ\nl\nı\nğ\nı\n ve \nHastal\nı\nklar\nı\n \nDoçent (**) \n1 \n1 \nDoçentli\nğ\nini  Çocuk  Sa\nğ\nl\nı\nğ\nı\n  ve  Hastal\nı\nklar\nı\n  alan\nı\nnda  alm\nı\nş\n,  Ailesel  Akdeniz  \nA\nte\nş\ni\n \nalan\nı\nnda çal\nı\nş\nm\nı\nş\n olmak. \n35 \nT\nı\np Fakültesi \nDahili T\nı\np Bilimleri\n \nÇocuk Sa\nğ\nl\nı\nğ\nı\n ve \nHastal\nı\nklar\nı\n \n(Çocuk Nörolojisi)\n \nProfesör (**) \n1 \n1 \nDoçentli\nğ\nini   Çocuk   Nöroloji   alan\nı\nnda   alm\nı\nş\n,   Çocukluk   Ça\nğ\nı\n   Epilepsisinde\n \nBa\nğ\nı\nrsak Mikrobiotas\nı\n alan\nı\nnda çal\nı\nş\nm\nı\nş\n olmak. \n36 \nT\nı\np Fakültesi \nDahili T\nı\np Bilimleri\n \nDermatoloji \nDoçent (**) \n1 \n1 \nDoçentli\nğ\nini  Deri  ve  Zuhrevi  Hastal\nı\nklar\nı\n  alan\nı\nnda  alm\nı\nş\n,  Psoriasis  Vulgariste\n \nBiyobelirteçlerin Rolü alan\nı\nnda çal\nı\nş\nm\nı\nş\n olmak. \n37 \nT\nı\np Fakültesi \nDahili T\nı\np Bilimleri\n \nEnfeksiyon \nHastal\nı\nklar\nı\n \nProfesör (**) \n1 \n1 \nDoçentli\nğ\nini Enfeksiyon Hastal\nı\nklar\nı\n ve Klinik Mikrobiyoloji alan\nı\nnda alm\nı\nş\n, Kronik\n \nViral Enfeksiyonlarda Tedavinin\n Metabolik Etkileri alan\nı\nnda çal\nı\nş\nm\nı\nş\n olmak. \n38 \nT\nı\np Fakültesi \nDahili T\nı\np Bilimleri\n \nİ\nç Hastal\nı\nklar\nı\n \n(Nefroloji) \nDoçent (**) \n1 \n1 \nDoçentli\nğ\nini   Nefroloji   alan\nı\nnda   alm\nı\nş\n,   Kronik   Böbrek   Yetmezli\nğ\ninde   Anemi\n \nalan\nı\nnda çal\nı\nş\nm\nı\nş\n olmak. \n39 \nT\nı\np Fakültesi \nDahili T\nı\np Bilimleri\n \nKardiyoloji \nDoçent (**) \n1 \n1 \nDoçentli\nğ\nini  Kardiyoloji  alan\nı\nnda  alm\nı\nş\n,  Kalp  Yetmezli\nğ\ni  Tan\nı\ns\nı\nnda  Yapay  Zeka\n \nDestekli Elektrokardiyografik Yöntemler alan\nı\nnda çal\nı\nş\nm\nı\nş\n olmak. \n40 \nT\nı\np Fakültesi \nDahili T\nı\np Bilimleri\n \nNöroloji \nProfesör (**) \n1 \n1       Doçentli\nğ\nini Nöroloji alan\nı\nnda alm\nı\nş\n, Multiple Skleroz alan\nı\nnda çal\nı\nş\nm\nı\nş\n olmak. \n41 \nT\nı\np Fakültesi \nTemel T\nı\np Bilimleri\n \nT\nı\nbbi Biyoloji \nDoçent (**) \n1 \n1 \nDoçentli\nğ\nini  T\nı\nbbi  Biyoloji  alan\nı\nnda  alm\nı\nş\n,  Antibiyofilm  ve  Antikanser  alan\nı\nnda\n \nçal\nı\nş\nm\nı\nş\n olmak. \n42 \nTurizm Fakültesi \nTurizm \nİş\nletmecili\nğ\ni\n \nTurizm \nİş\nletmecili\nğ\ni \nProfesör \n1 \n1 \nDoçentli\nğ\nini   Pazarlama   alan\nı\nnda   alm\nı\nş\n,   Turizm   \nİş\nletmelerinde   Pazarlama\n \nalan\nı\nnda çal\nı\nş\nm\nı\nş\n olmak. \n(**)  Üniversitemiz  Ö\nğ\nretim  Üyeli\nğ\nine  Yükseltilme  ve  Atama  Ölçütleri  Yöner\ngesinde  yer  alan  Geçici  Madde  1,  Rektörlü\nğ\nümüz  taraf\nı\nndan  gerekli  görüldü\nğ\nü  takdirde  bu  kadrolar  için\n \nuygulanabilecektir. \n  \n13295/2/1-1 ",
+      "kurumAdi": "Düzce Üniversitesi Rektörlüğü",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlanda Mühendislik Fakültesi Elektrik-Elektronik Mühendisliği bölümü mezunu ve aynı alanda tezli yüksek lisans yapıyor olma şartını taşıyan Araştırma Görevlisi pozisyonları bulunmaktadır.",
+        "kurumAdi": "Düzce Üniversitesi Rektörlüğü",
+        "pozisyonAdi": "Araştırma Görevlisi (Elektrik-Elektronik Mühendisliği)",
+        "kontenjan": "2",
+        "kpssSarti": "ALES En az 70 puan",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "En az 50 puan",
+        "tecrubeVeSertifika": "Elektrik-Elektronik Mühendisliği veya Elektrik Mühendisliği / Elektronik ve Haberleşme Mühendisliği lisans mezunu olmak, ilgili alanlarda tezli yüksek lisans yapıyor olmak.",
+        "basvuruTarihleri": "25.12.2026 - 08.01.2027",
+        "basvuruYeri": "http://abas.duzce.edu.tr",
+        "onemliNotlar": "Akademik kadro alımı olup, adaylar sadece bir kadroya başvurabilir."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "0691d30f83",
+      "createdAt": "2026-12-25T06:22:02.992Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "kadroTuru": "EEM",
+      "notifiedAt": "2026-12-25T06:22:03.659Z"
+    },
+    {
+      "id": "ilangov_2338455",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "BOĞAZİÇİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Boğaziçi Üniversitesi Araştırma Görevlisi Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2338455/kamu-akademik-personel-akademik-personel-alimlari-bogazici-universitesi-arastirma-gorevlisi-alim-ilani",
+      "date": "25.12.2026",
+      "content": "KURUM: BOĞAZİÇİ ÜNİVERSİTESİ REKTÖRLÜĞÜ\nBAŞLIK: Boğaziçi Üniversitesi Araştırma Görevlisi Alım İlanı\nŞEHİR: İSTANBUL\nTARİH: 25.12.2026\nLİNK: https://www.ilan.gov.tr/ilan/2338455/kamu-akademik-personel-akademik-personel-alimlari-bogazici-universitesi-arastirma-gorevlisi-alim-ilani\nİÇERİK:\nBoğaziçi Üniversitesi Rektörlüğünden ARAŞTIRMA GÖREVLİSİ ALIM İLANI Üniversitemize 2547 sayılı Yükseköğretim Kanunu, 657 sayılı Devlet Memurları Kanunu’nun 48. maddesinde belirtilen genel şartlar, 10/07/2018 tarih ve 30474 sayılı Resmi Gazete’de yayımlanan Genel Kadro ve Usulü Hakkında 2 Sayılı Cumhurbaşkanlığı Kararnamesi, 09/11/2018 tarih ve 30590 sayılı Resmi Gazete’de yayımlanan “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik”in ilgili maddeleri uyarınca “Araştırma Görevlisi” alınacaktır. SINAV TAKVİMİ Duyuru Başlama Tarihi : 25.12.2026 Son Başvuru Tarihi : 08.01.2027 Ön Değerlendirme Tarihi : 13.01.2027 Sınav Giriş Tarihi : 15.01.2027 Sonuç Açıklama Tarihi : 21.01.2027 Başvuru Tipi : Şahsen / Posta Sonuçların Açıklanacağı Web Adresi : www.bogazici.edu.tr * Atamalar 2547 sayılı Yükseköğretim Kanunu'nun 50/d maddesi uyarınca yapılacaktır. BAŞVURULAR; Fakültenin ilgili Bölüm Başkanlığı ile ilgili Enstitü Müdürlüğüne yapılacaktır. Başvuru için Gerekli Belgeler: 1. İlana başvuru dilekçesi, 2. Kimlik kartı fotokopisi, 3. Eksiksiz doldurulmuş fotoğraflı ''Akademik Görev için Müracaat Formu'' (Başvuru birimlerinden alınabilir.), 4. Lisans / Lisansüstü diploması fotokopisi, 5. Resmi transkript (Lisans), 6. Tezli yüksek lisans veya doktora öğrenci belgesi, 7. ALES sonuç belgesi fotokopisi (Sonuçların açıklanma tarihinden itibaren 5 yıl geçerlidir.), 8. Yabancı dil sınavı sonuç belgesi fotokopisi (YDS veya eşdeğerliliği kabul edilen bir sınavdan alınan muadili puanı gösteren belge), 9. Erkek adaylar için askerlikle ilgili terhis, tecilli veya muaf olduğunu belirten belge. Başvuru için ''Akademik Görev için Müracaat Formu'' https://bogazici.edu.tr/tr/pages/formlar/343 adresinden indirilip eksiksiz olarak doldurulmalı ve ilgili birimlere şahsen veya posta ile yapılmalıdır. Süresi içinde yapılmayan ve eksik belgeli başvurular dikkate alınmayacak olup, posta ile yapılan başvuruların son başvuru tarihine kadar ilgili birimlere ulaşmış olması gerekmektedir. Postalardaki gecikmeler dikkate alınmayacaktır. <!--td {border: 1px solid #cccccc;overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;}br {mso-data-placement:same-cell;}--> BİRİM BÖLÜM ABD KADRO ÜNVANI KADRO SAYISI KADRO DERECESİ ALES YDS / EŞDEĞERİ ÖZEL ŞARTLAR Kandilli Rasathanesi ve Deprem Araştırma Enstitüsü - Deprem Mühendisliği Araştırma Görevlisi 1 4 70 - SAY 80 Deprem Mühendisliği Ana Bilim Dalında tezli yüksek lisans veya doktora yapıyor olmak. İktisadi ve İdari Bilimler Fakültesi Yönetim Bilişim Sistemleri Yönetim Bilişim Sistemleri Araştırma Görevlisi 2 4 80 - EA 85 Yönetim Bilişim Sistemleri, Veri Bilimi / Yapay Zeka, Hesaplamalı Bilimler alanlarından birinde tezli yüksek lisans veya doktora yapıyor 13253/1-1",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlanda yer alan Araştırma Görevlisi kadroları 'Deprem Mühendisliği' ve 'Yönetim Bilişim Sistemleri' alanlarında tezli yüksek lisans veya doktora yapma şartı aramakta olup, Elektrik-Elektronik Mühendisliği lisans mezunlarına doğrudan uygun bir kadro içermemektedir.",
+        "kurumAdi": "BOĞAZİÇİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+        "pozisyonAdi": "Araştırma Görevlisi",
+        "kontenjan": "3",
+        "kpssSarti": "ALES En az 70 ve 80 puan",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "YDS veya eşdeğerliliği kabul edilen sınavdan en az 80 puan",
+        "tecrubeVeSertifika": "Deprem Mühendisliği veya Yönetim Bilişim Sistemleri / Veri Bilimi / Yapay Zeka / Hesaplamalı Bilimler alanlarında tezli yüksek lisans veya doktora yapıyor olmak.",
+        "basvuruTarihleri": "25.12.2026 - 08.01.2027",
+        "basvuruYeri": "Fakültenin ilgili Bölüm Başkanlığı ile ilgili Enstitü Müdürlüğüne şahsen veya posta ile",
+        "onemliNotlar": "Atamalar 2547 sayılı Kanun'un 50/d maddesi uyarınca yapılacaktır."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "19e5a25c6b",
+      "createdAt": "2026-12-25T06:22:37.195Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2338452",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "T.C. İÇİŞLERİ BAKANLIĞI",
+      "title": "İçişleri Bakanlığından Dernekler Denetçi Yardımcısı Giriş Sınav İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2338452/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-icisleri bakanligindan-dernekler-denetci-yardimcisi-giris-sinav-ilani",
+      "date": "25.12.2026",
+      "content": "KURUM: T.C. İÇİŞLERİ BAKANLIĞI\nBAŞLIK: İçişleri Bakanlığından Dernekler Denetçi Yardımcısı Giriş Sınav İlanı\nŞEHİR: ANKARA\nTARİH: 25.12.2026\nLİNK: https://www.ilan.gov.tr/ilan/2338452/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-icisleri bakanligindan-dernekler-denetci-yardimcisi-giris-sinav-ilani\nİÇERİK:\nİçişleri Bakanlığından İÇİŞLERİ BAKANLIĞI DERNEKLER DENETÇİ YARDIMCISI GİRİŞ (SÖZLÜ) SINAV İLANI İçişleri Bakanlığı merkez teşkilatında Genel İdare Hizmetleri Sınıfında boş bulunan 15 adet İçişleri Bakanlığı Dernekler Denetçi Yardımcısı kadrosuna personel istihdam edilmek üzere 03-04 Mayıs 2027 tarihleri arasında Ankara’da giriş(sözlü) sınavı yapılacaktır. A) GİRİŞ(SÖZLÜ) SINAVINA BAŞVURU ŞARTLARI 1- 657 sayılı Devlet Memurları Kanunu’nun 48 inci maddesinin (A) fıkrasında sayılan şartları taşımak, 2- En az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerinden veya bunlara denkliği yetkili makamlarca kabul edilen yurt içi ve yurt dışındaki öğrenim kurumlarından birisini bitirmiş olmak, 3- Giriş (sözlü) sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (01.01.1992 tarihinden sonra doğanlar), 4- Görev yapılmasına engel bir halin olmadığına dair yazılı beyanda bulunmuş olmak, 5- Sınavın yapılacağı dönemde son başvuru tarihi itibariyle geçerlilik süresi dolmamış “Kamu Personel Seçme Sınavı KPSSP(23)” puan türünden en az 70 ve üzerinde KPSS puanı almış olmak kaydıyla ilan edilen kadro sayısının en fazla dört katı aday arasına girmek (sıralamaya giren son aday ile aynı puana sahip diğer adaylar da giriş (sözlü) sınavına alınır). B) GİRİŞ (SÖZLÜ) SINAV BAŞVURU ŞEKLİ, YERİ VE TARİHİ 1- Başvurular; e-Devlet şifresi ile yapılacaktır. Bu nedenle adayların www.turkiye.gov.tr hesabının bulunması zorunludur. Söz konusu hesabın kullanılabilmesi için, adayların e-Devlet şifresi almaları gerekmektedir. Adaylar, e-Devlet şifresini içeren zarfı, PTT Merkez Müdürlüklerinden, şahsen başvuru ile üzerinde T.C. Kimlik numarasının bulunduğu kimliğini ibraz ederek temin edebileceklerdir. 2- Başvurular; 29 Mart – 02 Nisan 2027 tarihleri arasında Bakanlığımızın www.icisleri.gov.tr adresli internet sitesindeki “Duyurular” bölümünde yayımlanacak olan “İçişleri Bakanlığı Aday Profil Bilgileri Düzenleme ve Sınav Başvuru” linki aracılığıyla e-Devlet üzerinden elektronik ortamda alınacaktır. 3- Başvurular elektronik ortamda alınacağından posta yolu ile ya da bizzat başvurular kabul edilmeyecektir. 4- e-Devlet üzerinden “İçişleri Bakanlığı Aday Profil Bilgileri Düzenleme ve Sınav Başvuru” linkine erişim sağlandığında, kimlik, öğrenim, askerlik ve YDS bilgileri otomatik olarak gelmektedir. Profil bilgileri eksik veya hatalı olan adaylar ilgili kurumlarla iletişime geçerek, gerekli düzeltmeleri yaptırmak zorundadırlar. 5- Yükseköğrenim mezuniyet bilgileri ile başvuruda bulunacak adayların; öğrenim bilgileri e-Devlet üzerinden Yükseköğretim Kurumundan otomatik olarak gelmektedir. Bilgilerinde, hata/eksiklik olan veya Yükseköğretim Kurumundan mezuniyet bilgileri gelmeyen adaylar ekleme/düzeltme yapmak için mezun oldukları üniversitenin ilgili birimleri ile görüşerek YÖKSİS üzerinden bilgilerini güncellettirmeleri zorunludur. Aksi takdirde bu durumda olan adaylar, sınava başvuruda bulunamayacaklardır. 6- Yurt içindeki veya yurt dışındaki öğretim kurumlarından mezun olup bu ilanda aranılan öğrenim durumuna ilişkin denkliği olan adayların, diploma veya mezuniyet belgesi yerine denklik gösterir belgelerini pdf ya da jpeg formatında sınav modülüne yüklemeleri gerekmektedir. 7- Erkek adayların askerlik bilgileri Milli Savunma Bakanlığından otomatik olarak gelmekte olup bilgilerinde hata olan adayların ilgili kutucuğu işaretleyip güncel bilgilerini manuel olarak girmeleri, askerlik durum belgelerini pdf ya da jpeg formatında sınav modülüne yüklemeleri zorunludur. 8- E–Devlet üzerinden “İçişleri Bakanlığı Aday Profil Bilgileri Düzenleme ve Sınav Başvuru” linki aracılığı ile açılan uygulamada yer alan “Kişisel Bilgiler” sayfasında fotoğrafı otomatik gelmeyen adayların, Bakanlığımız Personel Genel Müdürlüğünün https://www.icisleri.gov.tr/personel internet adresinin “Personel Kimlik Kartı” sekmesinin “Personel Kimlik Kartında Kullanılacak Fotoğraf Standartları” bölümü",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "TUM_LISANS_4001",
+        "uygunlukNedeni": "İlan sadece hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerinden mezun olan adayları kapsadığından ve Elektrik-Elektronik Mühendisliği ya da 4001 genel lisans şartı bulunmadığından uygun değildir.",
+        "kurumAdi": "T.C. İÇİŞLERİ BAKANLIĞI",
+        "pozisyonAdi": "Dernekler Denetçi Yardımcısı",
+        "kontenjan": "15",
+        "kpssSarti": "KPSSP23 en az 70 puan",
+        "yasSiniri": "Giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "Hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerinden mezun olmak",
+        "basvuruTarihleri": "29 Mart – 02 Nisan 2027",
+        "basvuruYeri": "e-Devlet üzerinden (www.turkiye.gov.tr)",
+        "onemliNotlar": "Sözlü sınav yapılacaktır."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "160e095e2a",
+      "createdAt": "2026-12-25T06:22:38.707Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2338450",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "T.C. İÇİŞLERİ BAKANLIĞI",
+      "title": "İçişleri Bakanlığından Stajyer Kontrolör Giriş Sınav İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2338450/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-icisleri bakanligindan-stajyer-kontrolor-giris-sinav-ilani",
+      "date": "25.12.2026",
+      "content": "KURUM: T.C. İÇİŞLERİ BAKANLIĞI\nBAŞLIK: İçişleri Bakanlığından Stajyer Kontrolör Giriş Sınav İlanı\nŞEHİR: ANKARA\nTARİH: 25.12.2026\nLİNK: https://www.ilan.gov.tr/ilan/2338450/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-icisleri bakanligindan-stajyer-kontrolor-giris-sinav-ilani\nİÇERİK:\nİçişleri Bakanlığından STAJYER KONTROLÖR GİRİŞ (SÖZLÜ) SINAV İLANI İçişleri Bakanlığı merkez teşkilatında Genel İdare Hizmetleri Sınıfında boş bulunan 10 Stajyer Kontrolör kadrosunda personel istihdam edilmek üzere 05 Mayıs 2027 tarihinde Ankara’da giriş (sözlü) sınavı yapılacaktır. A) GİRİŞ (SÖZLÜ) SINAVINA KATILMA ŞARTLARI 1- 657 sayılı Devlet Memurları Kanunu’nun 48 inci maddesinin (A) fıkrasında sayılan şartları taşımak, 2- En az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerinden veya bunlara denkliği yetkili makamlarca kabul edilen yurt içi ve yurt dışındaki öğrenim kurumlarından birisini bitirmiş olmak, 3- Giriş (sözlü) sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (01.01.1992 tarihinden sonra doğanlar), 4- 2025-2026 yıllarına ait Kamu Personel Seçme Sınavı KPSSP(9) puan türünden en az 70 ve üzerinde KPSS puanı almış olmak kaydıyla ilan edilen kadro sayısının en fazla dört katı aday arasına girmek. (Sıralamaya giren son aday ile aynı puana sahip diğer adaylar da giriş (sözlü) sınavına alınır.) B) GİRİŞ (SÖZLÜ) SINAV BAŞVURU ŞEKLİ, YERİ VE TARİHİ 1- Başvurular e-Devlet şifresi ile yapılacaktır. Bu nedenle adayların www.turkiye.gov.tr hesabının bulunması zorunludur. Söz konusu hesabın kullanılabilmesi için adayların e-Devlet şifresi almaları gerekmektedir. Adaylar e-Devlet şifresini içeren zarfı PTT Merkez Müdürlüklerinden şahsen başvuru ile üzerinde T.C. Kimlik numarasının bulunduğu kimliğini ibraz ederek temin edebileceklerdir. 2- Başvurular 22-26 Mart 2027 tarihleri arasında e-Devlet üzerinden İçişleri Bakanlığı Kariyer Kapısı-Kamu İşe Alım ve/veya Kariyer Kapısı (https://kariyerkapisi.gov.tr/) aracılığıyla elektronik ortamda alınacaktır. 3- Başvurular elektronik ortamda alınacağından posta yolu ile ya da bizzat başvurular kabul edilmeyecektir. 4- e-Devlet üzerinden “İçişleri Bakanlığı Kariyer Kapısı-Kamu İşe Alım” linkine erişim sağlandığında kimlik, öğrenim, askerlik ve YDS bilgileri otomatik olarak gelmektedir. Bilgileri eksik veya hatalı olan adaylar ilgili kurumlarla iletişime geçerek gerekli düzeltmeleri yaptırmak zorundadırlar. 5- Yükseköğrenim mezuniyet bilgileri ile başvuruda bulunacak adayların, öğrenim bilgileri e-Devlet üzerinden Yükseköğretim Kurumundan otomatik olarak gelmektedir. Bilgilerinde hata/eksiklik olan veya Yükseköğretim Kurumundan mezuniyet bilgileri gelmeyen adaylar ekleme/düzeltme yapmak için mezun oldukları üniversitenin ilgili birimleri ile görüşerek YÖKSİS üzerinden bilgilerini güncelleştirmeleri zorunludur. Aksi takdirde bu durumda olan adaylar sınava başvuruda bulunamayacaklardır. Ayrıca, adaylar güncel bilgilerini manuel olarak girip onaylı diploma örneği veya mezuniyet belgelerini pdf formatında sisteme yükleyebileceklerdir. 6- Yurt içindeki veya yurt dışındaki öğretim kurumlarından mezun olup bu ilanda aranılan öğrenim durumuna ilişkin denkliği olan adayların diploma veya mezuniyet belgesi yerine denklik gösterir belgelerini jpeg formatında e-Devlet üzerinden yüklemeleri gerekmektedir. 7- Erkek adayların askerlik bilgileri Milli Savunma Bakanlığından otomatik olarak gelmektedir. Bilgilerinde eksiklik/yanlışlık olduğunu düşünen adaylar ilgili kurumla görüşerek bilgilerini güncelleştirebilirler. 8- e-Devlet üzerinden “İçişleri Bakanlığı Kariyer Kapısı-Kamu İşe Alım” linki aracılığı ile açılan uygulamada yer alan “Kişisel Bilgiler” sayfasında fotoğrafı otomatik gelmeyen adayların Bakanlığımız Personel Genel Müdürlüğünün https://www.icisleri.gov.tr/personel internet adresinin “Personel Kimlik Kartı” sekmesinin “Personel Kimlik Kartında Kullanılacak Fotoğraf Standartları” bölümünde yer alan özelliklere uygun olarak çektirilmiş fotoğrafını (600x800 boyutlarında 300 dpi çözünürlükte) pdf ya da jpeg formatında sisteme yüklemeleri zorunludur. 9- Başvurusunu tamamlayan ve bilgilerinin doğruluğundan emin olan adayların “Başvur” butonuna basmaları zorunludur. Aksi takdirde bu işlem",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan metninde belirtilen Stajyer Kontrolör kadrosu için aranan lisans mezuniyeti şartları 'hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakülteleri' ile sınırlıdır. Elektrik-Elektronik Mühendisliği veya 4001 (Tüm Lisans) şartı bulunmadığı için aday uygun değildir.",
+        "kurumAdi": "T.C. İÇİŞLERİ BAKANLIĞI",
+        "pozisyonAdi": "Stajyer Kontrolör",
+        "kontenjan": "10",
+        "kpssSarti": "KPSSP(9) puan türünden en az 70 puan",
+        "yasSiniri": "01.01.1992 tarihinden sonra doğanlar (35 yaşını doldurmamış olmak)",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "Belirtilmemiş",
+        "basvuruTarihleri": "22-26 Mart 2027",
+        "basvuruYeri": "e-Devlet üzerinden İçişleri Bakanlığı Kariyer Kapısı",
+        "onemliNotlar": "Giriş sınavı sözlü olarak yapılacaktır."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "45a1d8966f",
+      "createdAt": "2026-12-25T06:22:40.207Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2338448",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "T.C. İÇİŞLERİ BAKANLIĞI",
+      "title": "İçişleri Bakanlığından İl Planlama Uzman Yardımcısı Giriş Sınav Duyurusu",
+      "link": "https://www.ilan.gov.tr/ilan/2338448/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-icisleri bakanligindan-il-planlama-uzman-yardimcisi-giris-sinav-duyurusu",
+      "date": "25.12.2026",
+      "content": "KURUM: T.C. İÇİŞLERİ BAKANLIĞI\nBAŞLIK: İçişleri Bakanlığından İl Planlama Uzman Yardımcısı Giriş Sınav Duyurusu\nŞEHİR: ANKARA\nTARİH: 25.12.2026\nLİNK: https://www.ilan.gov.tr/ilan/2338448/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-icisleri bakanligindan-il-planlama-uzman-yardimcisi-giris-sinav-duyurusu\nİÇERİK:\nİçişleri Bakanlığından İL PLANLAMA UZMAN YARDIMCISI GİRİŞ (SÖZLÜ) SINAV DUYURUSU İçişleri Bakanlığı taşra teşkilatında Genel İdare Hizmetleri Sınıfında boş bulunan 20 İl Planlama Uzman Yardımcısı kadrosuna Ek-1 sayılı tabloya uygun olarak personel istihdam edilmek üzere 06-07 Mayıs 2027 tarihleri arasında Ankara’da giriş (sözlü) sınavı yapılacaktır. İl Planlama Uzman Yardımcısı/ boş kadro sayıları/ il/fakülte-bölüm bazlı dağılım tablosu (Ek-1) <!--td {border: 1px solid #cccccc;overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;}br {mso-data-placement:same-cell;}--> S.N. İL ADI SİYASAL BİLGİLER, İKTİSAT, İŞLETME, İKTİSADİ VE İDARİ BİLİMLER FAKÜLTELERİ HUKUK FAKÜLTESİ KPSS PUAN TÜRÜ KPSSP33 KPSSP4 1 ADANA 1 - 2 AYDIN 1 - 3 BALIKESİR 1 - 4 BURSA 1 - 5 DENİZLİ 1 - 6 DİYARBAKIR 1 - 7 ERZURUM 1 - 8 ESKİŞEHİR 1 - 9 GAZİANTEP 1 - 10 HATAY - 1 11 İSTANBUL 1 1 12 İZMİR 1 - 13 KAHRAMANMARAŞ - 1 14 KAYSERİ 1 - 15 KOCAELİ 1 - 16 KONYA 1 - 17 MALATYA - 1 18 MANİSA 1 - 19 ŞANLIURFA - 1 TOPLAM 15 5 GENEL TOPLAM 20 A) BAŞVURU ŞARTLARI 1- 657 sayılı Devlet Memurları Kanunu’nun 48 inci maddesinin (A) fıkrasında sayılan şartları taşımak, 2- Bakanlığımızca talep edilen bölümlerden veya bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen yurt içi ve yurt dışındaki öğrenim kurumlarından birisini bitirmiş olmak, 3- Giriş (sözlü) sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (01.01.1992 tarihinden sonra doğanlar), 4- 2025 – 2026 yıllarına ait Kamu Personel Seçme Sınavından istenilen puan türünden en az 70 ve üzerinde KPSS puanı almış olmak, 5- KPSS puanı en yüksek puanlı adaydan başlamak üzere tercih edilen il/fakülte-bölüm ve puan türü esas alınmak suretiyle ilan edilen kadro sayısının en fazla dört katı aday arasına girmek, (Sıralamaya giren son aday ile aynı puana sahip diğer adaylar da giriş (sözlü) sınavına alınır.) 6- Adaylar KPSS puan türleri ve öğrenim bölümlerine göre bu ilanda belirtilen şartları taşımaları kaydıyla il/fakülte-bölüm için en fazla 3 tercihte bulunabilirler. B) BAŞVURU VE BAŞVURU ŞEKLİ 1- Başvurular e-Devlet şifresi ile yapılacaktır. Bu nedenle adayların www.turkiye.gov.tr hesabının bulunması zorunludur. Söz konusu hesabın kullanılabilmesi için adayların e-Devlet şifresi almaları gerekmektedir. Adaylar e-Devlet şifresini içeren zarfı PTT Merkez Müdürlüklerinden şahsen başvuru ile üzerinde T.C. Kimlik numarasının bulunduğu kimliğini ibraz ederek temin edebileceklerdir. 2- Başvurular 29 Mart – 02 Nisan 2027 tarihleri arasında Bakanlığımızın www.icisleri.gov.tr adresli internet sitesindeki “Duyurular” bölümünde yayımlanacak olan “İçişleri Bakanlığı Aday Profil Bilgileri Düzenleme ve Sınav Başvuru” linki aracılığıyla e-Devlet üzerinden elektronik ortamda alınacaktır. 3- Başvurular elektronik ortamda alınacağından posta yolu ile ya da bizzat yapılan başvurular kabul edilmeyecektir. 4- e-Devlet üzerinden “İçişleri Bakanlığı Aday Profil Bilgileri Düzenleme ve Sınav Başvuru” linkine erişim sağlandığında kimlik, öğrenim, askerlik ve YDS bilgileri otomatik olarak gelmektedir. Profil bilgileri eksik veya hatalı olan adaylar ilgili kurumlarla iletişime geçerek gerekli düzeltmeleri yaptırmak zorundadırlar. 5- Yükseköğrenim mezuniyet bilgileri ile başvuruda bulunacak adayların öğrenim bilgileri e-Devlet üzerinden Yükseköğretim Kurumundan otomatik olarak gelmektedir. Bilgilerinde hata ya da eksiklik olan veya Yükseköğretim Kurumundan mezuniyet bilgileri gelmeyen adaylar ekleme veya düzeltme yapmak için mezun oldukları üniversitenin ilgili birimleri ile görüşerek YÖKSİS üzerinden bilgilerini güncelleştirmeleri zorunludur. Aksi takdirde bu durumda olan adaylar sınava başvuruda bulunamayacaklardır. 6- Yurt içindeki veya yurt dışındaki öğretim kurumlarından mezun olup bu ilanda aranılan öğrenim durumuna ilişkin denkliği olan adayların diploma veya mezuniyet belgesi yerine denklik gösterir belgelerini pdf ya da jpeg formatında sisteme yüklemeleri gerekmektedir. 7- Erkek ada",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan sadece Siyasal Bilgiler, İktisat, İşletme, İktisadi ve İdari Bilimler Fakülteleri ile Hukuk Fakültesi mezunlarına yönelik İl Planlama Uzman Yardımcısı alımı içermekte olup, Elektrik-Elektronik Mühendisliği veya 4001 genel lisans kadrosu bulunmamaktadır.",
+        "kurumAdi": "T.C. İÇİŞLERİ BAKANLIĞI",
+        "pozisyonAdi": "İl Planlama Uzman Yardımcısı",
+        "kontenjan": "20",
+        "kpssSarti": "KPSSP33 ve KPSSP4 puan türlerinden en az 70 puan",
+        "yasSiniri": "01.01.1992 tarihinden sonra doğanlar (35 yaşını doldurmamış olmak)",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "Belirtilen fakülte mezunu olmak",
+        "basvuruTarihleri": "29 Mart – 02 Nisan 2027",
+        "basvuruYeri": "e-Devlet üzerinden (www.icisleri.gov.tr)",
+        "onemliNotlar": "Sözlü sınav yapılacaktır."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "a08ca109ba",
+      "createdAt": "2026-12-25T06:22:41.909Z",
+      "notifiedChatIds": []
     }
   ],
   "reminders": [
@@ -22654,7 +23433,13 @@
     "rg_20261224_20261224_4_14_pdf",
     "d23e4b1fca",
     "ilangov_2336877",
-    "a972023e9b"
+    "a972023e9b",
+    "rg_20261225_20261225_4_16_pdf",
+    "fd82bfcb5c",
+    "rg_20261225_20261225_4_18_pdf",
+    "29eead82e2",
+    "rg_20261225_20261225_4_24_pdf",
+    "0691d30f83"
   ],
   "notifiedJobs": [
     {
@@ -23144,6 +23929,30 @@
       "id": "ilangov_2336877",
       "shortId": "a972023e9b",
       "sentAt": "2026-12-24T09:15:12.422Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "rg_20261225_20261225_4_16_pdf",
+      "shortId": "fd82bfcb5c",
+      "sentAt": "2026-12-25T06:21:57.551Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "rg_20261225_20261225_4_18_pdf",
+      "shortId": "29eead82e2",
+      "sentAt": "2026-12-25T06:21:59.415Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "rg_20261225_20261225_4_24_pdf",
+      "shortId": "0691d30f83",
+      "sentAt": "2026-12-25T06:22:03.658Z",
       "recipients": [
         "5204394626"
       ]
