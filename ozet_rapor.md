@@ -1,14 +1,16 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 25.12.2026 06:22:42  
-> **Taranan Toplam Aday İlan:** 14  
-> **Başvurulabilecek Uygun İlan:** 24  
+> **Son Güncelleme:** 25.12.2026 14:15:30  
+> **Taranan Toplam Aday İlan:** 15  
+> **Başvurulabilecek Uygun İlan:** 28  
 
 ## 📋 Hızlı Bakış Tablosu
 
 | Kurum | Pozisyon | Kontenjan | KPSS Şartı | Son Başvuru | Bağlantı |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **SİBER GÜVENLİK BAŞKANLIĞI** | Mühendis (Elektrik) | 1 | 2026 yılı KPSS P3 puanı türünden en az 70 puan | 14.12.2026 - 25.12.2026 | [İlana Git](https://kariyerkapisi.gov.tr/IlanDetay?i=54ca1398-d1f3-4153-b224-432afdb2fbfc) |
+| **ŞIRNAK ÜNİVERSİTESİ REKTÖRLÜĞÜ** | Mühendis (Elektrik / Elektrik-Elektronik Mühendisi) | 1 | 2026 KPSS P3 puan türünden en az 70 puan | 25.12.2026 | [İlana Git](https://www.ilan.gov.tr/ilan/2338756/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sirnak-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani) |
+| **DEVLET HAVA MEYDANLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ (DHMİ)** | Asistan Hava Trafik Kontrolörü ve Stajyer Hava Trafik Kontrolörü | 30 | KPSSP3 puan türünden en az 70 puan | Belirtilmemiş (Son başvuru tarihi detaylarda geçmemektedir) | [İlana Git](https://www.ilan.gov.tr/ilan/2338471/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-devlet-hava-meydanlari-isletmesi-trafik-kontroloru-alim-ilani) |
 | **Kırklareli Üniversitesi** | Öğretim Görevlisi (Elektrik Enerjisi Üretim, İletim ve Dağıtımı) | 1 | ALES En az 70 puan (SAY) | 12.12.2026 – 26.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4-8.pdf) |
 | **Doğa ve Milli Parklar Genel Müdürlüğü** | Sözleşmeli Bilişim Personeli | Belirtilmemiş | KPSSP3 puanı | Son başvuru: 27.12.2026 | [İlana Git](https://www.iskur.gov.tr/medya/mjhdlau5/doğa-ve-milli-parklar-genel-mueduerlueğue-soezleşmeli-bilişim-personeli-alım-ilanı-27122026.pdf) |
 | **Adalet Bakanlığı** | Sözleşmeli Mühendis ve Sözleşmeli Bilişim Personeli | 40 | KPSSP3 puanı (Bilişim personeli için KPSS şartı aranmamaktadır veya 375 sayılı KHK ek 6. madde usulüne tabidir, mühendislik alımı için KPSSP3 60 puan) | 15.12.2026 – 29.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-2.pdf) |
@@ -25,6 +27,8 @@
 | **Giresun Üniversitesi** | Profesör (Bilgisayar Donanımı Anabilim Dalı) | 1 | Aranmıyor (Akademik Kadro) | 24.12.2026 - 08.01.2027 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261224-4-14.pdf) |
 | **İstanbul Kültür Üniversitesi** | Doktor Öğretim Üyesi | 1 | Aranmıyor (Akademik Kadro) | 25.12.2026 - 08.01.2027 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-18.pdf) |
 | **Düzce Üniversitesi Rektörlüğü** | Araştırma Görevlisi (Elektrik-Elektronik Mühendisliği) | 2 | ALES En az 70 puan | 25.12.2026 - 08.01.2027 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-24.pdf) |
+| **DÜZCE ÜNİVERSİTESİ REKTÖRLÜĞÜ** | Araştırma Görevlisi (Elektrik-Elektronik Mühendisliği) | 2 | ALES 70 puan | 25.12.2026 - 08.01.2027 | [İlana Git](https://www.ilan.gov.tr/ilan/2338456/kamu-akademik-personel-akademik-personel-alimlari-duzce-universitesi-ogretim-elemani-alim-ilani) |
+| **GEBZE TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ** | Araştırma Görevlisi (Savunma Teknolojileri Anabilim Dalı) | 1 | ALES en az 70 puan | Resmi Gazete'de yayımlandığı tarih - 11.01.2027 | [İlana Git](https://www.ilan.gov.tr/ilan/2338482/kamu-akademik-personel-akademik-personel-alimlari-gebze-teknik-universitesi-rektorlugu-ogretim-elemani-alim-ilani) |
 | **Konya Büyükşehir Belediye Başkanlığı** | Mühendis (Elektrik-Elektronik, Elektrik, Elektronik ve Haberleşme) | 6 | KPSSP3 en az 70 puan | 09/02/2027 - 11/02/2027 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-12.pdf) |
 | **Hazine ve Maliye Bakanlığı** | Vergi Müfettiş Yardımcısı | 20 (Mühendislik Mezunları İçin, Toplam: 100) | 2025 veya 2026 KPSSP1, KPSSP2 veya KPSSP3 puan türünden en az 80 puan | 1 Mart 2027 - 12 Mart 2027 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-3.pdf) |
 | **İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.** | Mühendis / Bilişim Personeli | Belirtilmemiş | Aranmıyor (Kurum dışı kamu işçi alımı) | 30.05.2027 tarihine kadar | [İlana Git](https://www.iskur.gov.tr/medya/i43lfreq/isbak1.pdf) |
@@ -55,7 +59,43 @@
 
 ---
 
-### 2. Kırklareli Üniversitesi
+### 2. ŞIRNAK ÜNİVERSİTESİ REKTÖRLÜĞÜ
+
+- **Pozisyon:** Mühendis (Elektrik / Elektrik-Elektronik Mühendisi)
+- **Kaynak:** İlan.gov.tr Kamu
+- **Kontenjan:** 1
+- **KPSS Şartı:** 2026 KPSS P3 puan türünden en az 70 puan
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** Aranmıyor
+- **Özel Şartlar / Tecrübe:** Fakültelerin Elektrik Mühendisliği, Elektrik ve Elektronik Mühendisliği veya Elektrik-Elektronik Mühendisliği lisans bölümlerinin birinden mezun olmak.
+- **Başvuru Tarihleri:** 25.12.2026
+- **Başvuru Yeri / Şekli:** Şırnak Üniversitesi Rektörlüğü
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanda M-2 kodlu Mühendis pozisyonu için Elektrik Mühendisliği, Elektrik ve Elektronik Mühendisliği veya Elektrik-Elektronik Mühendisliği lisans bölümlerinden mezun olma şartı aranmaktadır.
+- **Önemli Notlar:** Yazılı ve/veya sözlü sınav yapılmaksızın 2026 KPSS (B) grubu puan sıralaması esas alınacaktır.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.ilan.gov.tr/ilan/2338756/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sirnak-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani)**
+
+---
+
+### 3. DEVLET HAVA MEYDANLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ (DHMİ)
+
+- **Pozisyon:** Asistan Hava Trafik Kontrolörü ve Stajyer Hava Trafik Kontrolörü
+- **Kaynak:** İlan.gov.tr Kamu
+- **Kontenjan:** 30
+- **KPSS Şartı:** KPSSP3 puan türünden en az 70 puan
+- **Yaş Sınırı:** Stajyer hava trafik kontrolör adayları için 27 yaşından gün almamış olmak (03/05/2001 ve sonrasında doğmuş olmak)
+- **Yabancı Dil:** Son beş yıl içerisinde İngilizce Yabancı Dil Sınavından en az ‘C’ düzeyinde puan
+- **Özel Şartlar / Tecrübe:** Sınıf 3 Sağlık Sertifikası, asistan adaylar için geçerli hava trafik kontrolör lisansı
+- **Başvuru Tarihleri:** Belirtilmemiş (Son başvuru tarihi detaylarda geçmemektedir)
+- **Başvuru Yeri / Şekli:** http://www.dhmi.gov.tr
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlan, fakülte veya 4 yıllık yüksekokul mezunu olma şartı aradığı için Tüm Lisans Mezunları (4001/Genel Lisans) kategorisine uygundur.
+- **Önemli Notlar:** Bilgisayar destekli seçme sınavı veya yazılı sınav uygulanacaktır.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.ilan.gov.tr/ilan/2338471/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-devlet-hava-meydanlari-isletmesi-trafik-kontroloru-alim-ilani)**
+
+---
+
+### 4. Kırklareli Üniversitesi
 
 - **Pozisyon:** Öğretim Görevlisi (Elektrik Enerjisi Üretim, İletim ve Dağıtımı)
 - **Kaynak:** T.C. Resmî Gazete
@@ -73,7 +113,7 @@
 
 ---
 
-### 3. Doğa ve Milli Parklar Genel Müdürlüğü
+### 5. Doğa ve Milli Parklar Genel Müdürlüğü
 
 - **Pozisyon:** Sözleşmeli Bilişim Personeli
 - **Kaynak:** İŞKUR Kamu
@@ -91,7 +131,7 @@
 
 ---
 
-### 4. Adalet Bakanlığı
+### 6. Adalet Bakanlığı
 
 - **Pozisyon:** Sözleşmeli Mühendis ve Sözleşmeli Bilişim Personeli
 - **Kaynak:** T.C. Resmî Gazete
@@ -109,7 +149,7 @@
 
 ---
 
-### 5. İstanbul Topkapı Üniversitesi
+### 7. İstanbul Topkapı Üniversitesi
 
 - **Pozisyon:** Doktor Öğretim Üyesi (Elektrik ve Elektronik Mühendisliği)
 - **Kaynak:** T.C. Resmî Gazete
@@ -127,7 +167,7 @@
 
 ---
 
-### 6. Orta Doğu Teknik Üniversitesi
+### 8. Orta Doğu Teknik Üniversitesi
 
 - **Pozisyon:** Araştırma Görevlisi (Bilgisayar Mühendisliği Bölümü / Elektrik-Elektronik Mühendisliği Lisans Mezunu)
 - **Kaynak:** T.C. Resmî Gazete
@@ -145,7 +185,7 @@
 
 ---
 
-### 7. Boğaziçi Üniversitesi Rektörlüğü
+### 9. Boğaziçi Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Öğretim Görevlisi (Uygulamalı Birim)
 - **Kaynak:** T.C. Resmî Gazete
@@ -163,7 +203,7 @@
 
 ---
 
-### 8. Bolu Abant İzzet Baysal Üniversitesi
+### 10. Bolu Abant İzzet Baysal Üniversitesi
 
 - **Pozisyon:** Doçent (Elektrik-Elektronik Mühendisliği)
 - **Kaynak:** T.C. Resmî Gazete
@@ -181,7 +221,7 @@
 
 ---
 
-### 9. Hacettepe Üniversitesi
+### 11. Hacettepe Üniversitesi
 
 - **Pozisyon:** Sözleşmeli Bilişim Personeli (Kıdemli Yazılım Geliştirme Uzmanı, Frontend Yazılım Geliştirme Uzmanı, Sistem Uzmanı)
 - **Kaynak:** T.C. Resmî Gazete
@@ -199,7 +239,7 @@
 
 ---
 
-### 10. İstanbul Gelişim Üniversitesi
+### 12. İstanbul Gelişim Üniversitesi
 
 - **Pozisyon:** Doktor Öğretim Üyesi / Öğretim Görevlisi
 - **Kaynak:** T.C. Resmî Gazete
@@ -217,7 +257,7 @@
 
 ---
 
-### 11. Atılım Üniversitesi
+### 13. Atılım Üniversitesi
 
 - **Pozisyon:** Dr. Öğretim Üyesi (Elektrik-Elektronik Mühendisliği Bölümü)
 - **Kaynak:** T.C. Resmî Gazete
@@ -235,7 +275,7 @@
 
 ---
 
-### 12. Sağlık Bakanlığı
+### 14. Sağlık Bakanlığı
 
 - **Pozisyon:** Sözleşmeli Bilişim Personeli (Kıdemli Yazılım Uzmanı, Yapay Zekâ Uzmanı, Sızma Testi Uzmanı, Windows Sistem Uzmanı, Linux Sistem Uzmanı)
 - **Kaynak:** T.C. Resmî Gazete
@@ -253,7 +293,7 @@
 
 ---
 
-### 13. İzmir Demokrasi Üniversitesi
+### 15. İzmir Demokrasi Üniversitesi
 
 - **Pozisyon:** Öğretim Görevlisi (UB)
 - **Kaynak:** T.C. Resmî Gazete
@@ -271,7 +311,7 @@
 
 ---
 
-### 14. Ağrı İbrahim Çeçen Üniversitesi Rektörlüğü
+### 16. Ağrı İbrahim Çeçen Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Öğretim Görevlisi
 - **Kaynak:** T.C. Resmî Gazete
@@ -289,7 +329,7 @@
 
 ---
 
-### 15. Giresun Üniversitesi
+### 17. Giresun Üniversitesi
 
 - **Pozisyon:** Profesör (Bilgisayar Donanımı Anabilim Dalı)
 - **Kaynak:** T.C. Resmî Gazete
@@ -307,7 +347,7 @@
 
 ---
 
-### 16. İstanbul Kültür Üniversitesi
+### 18. İstanbul Kültür Üniversitesi
 
 - **Pozisyon:** Doktor Öğretim Üyesi
 - **Kaynak:** T.C. Resmî Gazete
@@ -325,7 +365,7 @@
 
 ---
 
-### 17. Düzce Üniversitesi Rektörlüğü
+### 19. Düzce Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Araştırma Görevlisi (Elektrik-Elektronik Mühendisliği)
 - **Kaynak:** T.C. Resmî Gazete
@@ -343,7 +383,43 @@
 
 ---
 
-### 18. Konya Büyükşehir Belediye Başkanlığı
+### 20. DÜZCE ÜNİVERSİTESİ REKTÖRLÜĞÜ
+
+- **Pozisyon:** Araştırma Görevlisi (Elektrik-Elektronik Mühendisliği)
+- **Kaynak:** İlan.gov.tr Kamu
+- **Kontenjan:** 2
+- **KPSS Şartı:** ALES 70 puan
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** En az 50 puan
+- **Özel Şartlar / Tecrübe:** Elektrik-Elektronik Mühendisliği veya Elektrik Mühendisliği/Elektronik ve Haberleşme Mühendisliği lisans mezunu, aynı alanlardan birinde tezli yüksek lisans yapıyor olmak
+- **Başvuru Tarihleri:** 25.12.2026 - 08.01.2027
+- **Başvuru Yeri / Şekli:** http://abas.duzce.edu.tr
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanda Mühendislik Fakültesi Elektrik-Elektronik Mühendisliği bölümü mezunlarının başvurabileceği Araştırma Görevlisi kadroları yer almaktadır.
+- **Önemli Notlar:** Ön değerlendirme ve giriş sınavı tarihleri ilanda belirtilmiştir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.ilan.gov.tr/ilan/2338456/kamu-akademik-personel-akademik-personel-alimlari-duzce-universitesi-ogretim-elemani-alim-ilani)**
+
+---
+
+### 21. GEBZE TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ
+
+- **Pozisyon:** Araştırma Görevlisi (Savunma Teknolojileri Anabilim Dalı)
+- **Kaynak:** İlan.gov.tr Kamu
+- **Kontenjan:** 1
+- **KPSS Şartı:** ALES en az 70 puan
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** YÖK tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan
+- **Özel Şartlar / Tecrübe:** Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği veya Elektronik ve Haberleşme Mühendisliği bölümlerinin birinden lisans mezunu olmak ve bu alanlardan birinde veya Savunma Teknolojileri Anabilim Dalında tezli yüksek lisans öğrencisi olmak
+- **Başvuru Tarihleri:** Resmi Gazete'de yayımlandığı tarih - 11.01.2027
+- **Başvuru Yeri / Şekli:** Şahsen veya Posta ile ilgili birimlere yapılacaktır.
+- **Yapay Zeka Uygunluk Değerlendirmesi:** Gebze Teknik Üniversitesi Rektörlüğü Savunma Teknolojileri Enstitüsü bünyesinde ilan edilen Araştırma Görevlisi kadrosu için Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği veya Elektronik ve Haberleşme Mühendisliği bölümlerinden lisans mezunu olma şartı aranmaktadır.
+- **Önemli Notlar:** 2547 sayılı Kanun'un 50/d maddesi kapsamında araştırma görevlisi alımıdır.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.ilan.gov.tr/ilan/2338482/kamu-akademik-personel-akademik-personel-alimlari-gebze-teknik-universitesi-rektorlugu-ogretim-elemani-alim-ilani)**
+
+---
+
+### 22. Konya Büyükşehir Belediye Başkanlığı
 
 - **Pozisyon:** Mühendis (Elektrik-Elektronik, Elektrik, Elektronik ve Haberleşme)
 - **Kaynak:** T.C. Resmî Gazete
@@ -361,7 +437,7 @@
 
 ---
 
-### 19. Hazine ve Maliye Bakanlığı
+### 23. Hazine ve Maliye Bakanlığı
 
 - **Pozisyon:** Vergi Müfettiş Yardımcısı
 - **Kaynak:** T.C. Resmî Gazete
@@ -379,7 +455,7 @@
 
 ---
 
-### 20. İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
+### 24. İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
 
 - **Pozisyon:** Mühendis / Bilişim Personeli
 - **Kaynak:** İŞKUR Kurum Dışı / Kamu İşçi
@@ -397,7 +473,7 @@
 
 ---
 
-### 21. Sağlık Bakanlığı
+### 25. Sağlık Bakanlığı
 
 - **Pozisyon:** Sözleşmeli Bilişim Personeli
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
@@ -415,7 +491,7 @@
 
 ---
 
-### 22. Yükseköğretim Kalite Kurulu Başkanlığı
+### 26. Yükseköğretim Kalite Kurulu Başkanlığı
 
 - **Pozisyon:** Uzman Yardımcısı
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
@@ -433,7 +509,7 @@
 
 ---
 
-### 23. Doğu Karadeniz Kalkınma Ajansı
+### 27. Doğu Karadeniz Kalkınma Ajansı
 
 - **Pozisyon:** Uzman Personel
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
@@ -451,7 +527,7 @@
 
 ---
 
-### 24. Merkezi Finans ve İhale Birimi
+### 28. Merkezi Finans ve İhale Birimi
 
 - **Pozisyon:** Uzman Yardımcısı / Uzman
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
