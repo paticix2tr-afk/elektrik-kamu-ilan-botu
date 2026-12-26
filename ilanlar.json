@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-25T20:06:48.635Z",
+  "lastRun": "2026-12-26T00:16:55.633Z",
   "subscribers": [
     "5204394626"
   ],
@@ -3526,7 +3526,8 @@
       "isSuitable": false,
       "notifiedTelegram": false,
       "shortId": "f34e1704ac",
-      "createdAt": "2026-12-04T12:57:24.549Z"
+      "createdAt": "2026-12-04T12:57:24.549Z",
+      "isExpired": true
     },
     {
       "id": "memurlar_gelir-idaresi-baskanligi-40-devlet-gelir-uzman-yardimcisi-alacak",
@@ -4167,7 +4168,8 @@
       "shortId": "31c31b3f0f",
       "createdAt": "2026-12-04T20:34:54.450Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_7e97a4d0b697",
@@ -4185,7 +4187,8 @@
       "shortId": "ac2cf192a2",
       "createdAt": "2026-12-04T20:34:54.457Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_c5db44fe871a",
@@ -4239,7 +4242,8 @@
       "shortId": "3ca0706ee2",
       "createdAt": "2026-12-04T20:34:55.215Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_6f7628eb4d17",
@@ -4275,7 +4279,8 @@
       "shortId": "3827d440d3",
       "createdAt": "2026-12-04T20:34:55.764Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_f217ec843b06",
@@ -10608,7 +10613,8 @@
       "shortId": "bb3fe623d6",
       "createdAt": "2026-12-11T12:43:27.751Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "yerel_478744",
@@ -10637,7 +10643,8 @@
       "shortId": "38add112b1",
       "createdAt": "2026-12-11T12:43:31.145Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "kk_2835566c-81a9-4ce7-9e92-6a16438e075e",
@@ -10716,7 +10723,7 @@
         "basvuruYeri": "Kariyer Kapısı (cbiko.gov.tr)",
         "onemliNotlar": "Adaylar, ilan edilen pozisyonlardan yalnızca biri için başvuruda bulunabilecektir."
       },
-      "isSuitable": true,
+      "isSuitable": false,
       "notifiedTelegram": true,
       "shortId": "52a3d09bed",
       "createdAt": "2026-12-13T21:24:22.681Z",
@@ -10724,7 +10731,8 @@
         "5204394626"
       ],
       "notifiedAt": "2026-12-13T21:29:30.029Z",
-      "kadroTuru": "EEM"
+      "kadroTuru": "EEM",
+      "isExpired": true
     },
     {
       "id": "iskur_6ab9dfd3a071",
@@ -10761,7 +10769,8 @@
       "shortId": "aea6dce433",
       "createdAt": "2026-12-15T19:49:43.425Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_ee30a7c31500",
@@ -11293,7 +11302,8 @@
       "shortId": "4919b33d6e",
       "createdAt": "2026-12-15T20:05:37.959Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_a0ce27b8768b",
@@ -11971,7 +11981,8 @@
       "shortId": "19d6cdc712",
       "createdAt": "2026-12-15T20:06:45.432Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_150a9bf2f8ef",
@@ -13681,7 +13692,8 @@
       "shortId": "b93ecc3cb7",
       "createdAt": "2026-12-19T23:36:10.109Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_e238cb00271b",
@@ -13699,7 +13711,8 @@
       "shortId": "103d0a90df",
       "createdAt": "2026-12-19T23:36:10.159Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_65b763589837",
@@ -13754,7 +13767,8 @@
       "shortId": "ab15e5469e",
       "createdAt": "2026-12-19T23:36:13.443Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_ca97150af1b5",
@@ -13810,7 +13824,8 @@
       "shortId": "4b0b1ce398",
       "createdAt": "2026-12-19T23:36:14.327Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_185c32bbc576",
@@ -13940,7 +13955,8 @@
       "shortId": "f1924774cf",
       "createdAt": "2026-12-19T23:36:19.137Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_cdaf10c6c0f7",
@@ -13958,7 +13974,8 @@
       "shortId": "7490ed31bf",
       "createdAt": "2026-12-19T23:36:19.169Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_d8dbaa6ce6ce",
@@ -14128,7 +14145,8 @@
       "shortId": "dd823194da",
       "createdAt": "2026-12-19T23:36:28.315Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_a12fb5c67ed8",
@@ -14488,7 +14506,8 @@
       "shortId": "f1c7d63db1",
       "createdAt": "2026-12-19T23:36:46.949Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_a00354930db1",
@@ -14525,7 +14544,8 @@
       "shortId": "1a0f253692",
       "createdAt": "2026-12-19T23:36:47.056Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_bb429f8a3082",
@@ -17249,7 +17269,8 @@
       "notifiedTelegram": false,
       "shortId": "b828cf355b",
       "createdAt": "2026-12-20T01:27:39.336Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261211_20261211_4_14_pdf",
@@ -18469,7 +18490,8 @@
       "notifiedTelegram": false,
       "shortId": "799f7c9fea",
       "createdAt": "2026-12-21T01:58:29.759Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261223_20261223_4_1_pdf",
@@ -18844,7 +18866,8 @@
       "shortId": "af7270edd1",
       "createdAt": "2026-12-23T15:49:35.699Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_ad875df392b3",
@@ -19009,7 +19032,8 @@
       "shortId": "b963c50299",
       "createdAt": "2026-12-23T15:49:56.826Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_120bb18f066f",
@@ -19027,7 +19051,8 @@
       "shortId": "69ec6e610f",
       "createdAt": "2026-12-23T15:49:56.855Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_6ef333ef47f6",
@@ -19045,7 +19070,8 @@
       "shortId": "0822c14ac6",
       "createdAt": "2026-12-23T15:50:00.276Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_bb845f6880ae",
@@ -19063,7 +19089,8 @@
       "shortId": "d994b6f98c",
       "createdAt": "2026-12-23T15:50:04.298Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_57ed4d13a9c8",
@@ -19081,7 +19108,8 @@
       "shortId": "d39313c061",
       "createdAt": "2026-12-23T15:50:04.368Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_6cc760bb7d25",
@@ -19154,7 +19182,8 @@
       "shortId": "ddc3d0059b",
       "createdAt": "2026-12-23T15:50:18.726Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_3e99f43ed3fb",
@@ -19247,7 +19276,8 @@
       "shortId": "a86908b175",
       "createdAt": "2026-12-23T15:50:28.444Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_66d816888add",
@@ -19375,7 +19405,8 @@
       "shortId": "3dac34f3b9",
       "createdAt": "2026-12-23T15:50:46.843Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_422e1e7100d4",
@@ -19393,7 +19424,8 @@
       "shortId": "7fff6260b3",
       "createdAt": "2026-12-23T15:50:50.865Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_249ab42c0719",
@@ -19411,7 +19443,8 @@
       "shortId": "388b33ce2c",
       "createdAt": "2026-12-23T15:50:54.886Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_b8146340da1d",
@@ -19519,7 +19552,8 @@
       "shortId": "4b5d87e161",
       "createdAt": "2026-12-23T15:51:14.003Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_9e5ee1d6de8a",
@@ -19575,7 +19609,8 @@
       "shortId": "b36b3e257f",
       "createdAt": "2026-12-23T15:51:18.293Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_a69691190572",
@@ -19593,7 +19628,8 @@
       "shortId": "0b9487e9e4",
       "createdAt": "2026-12-23T15:51:22.412Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_94c5c69cb54a",
@@ -19793,7 +19829,8 @@
       "shortId": "b95d0369aa",
       "createdAt": "2026-12-23T15:51:54.783Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_d24d98e0bc77",
@@ -19811,7 +19848,8 @@
       "shortId": "aa749423b4",
       "createdAt": "2026-12-23T15:51:56.370Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_0b1d1235cba4",
@@ -19865,7 +19903,8 @@
       "shortId": "fc524a782a",
       "createdAt": "2026-12-23T15:52:03.320Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_da0256aec526",
@@ -19883,7 +19922,8 @@
       "shortId": "29b9eff6df",
       "createdAt": "2026-12-23T15:52:03.372Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_61dced63e0cb",
@@ -19901,7 +19941,8 @@
       "shortId": "a83ad24b05",
       "createdAt": "2026-12-23T15:52:08.620Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_8b48b6a8ac55",
@@ -19956,7 +19997,8 @@
       "shortId": "1ed1f93692",
       "createdAt": "2026-12-23T15:52:12.728Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_93f2eb8e3320",
@@ -19974,7 +20016,8 @@
       "shortId": "93a3f10605",
       "createdAt": "2026-12-23T15:52:15.444Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_33e9456ac8bb",
@@ -20028,7 +20071,8 @@
       "shortId": "03f5b7eeba",
       "createdAt": "2026-12-23T15:52:18.299Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_0000b81b2b83",
@@ -20064,7 +20108,8 @@
       "shortId": "bfb9c4061a",
       "createdAt": "2026-12-23T15:52:27.309Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_4d70d4495c4c",
@@ -20082,7 +20127,8 @@
       "shortId": "90fcd24bed",
       "createdAt": "2026-12-23T15:52:27.364Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_612c6beca07d",
@@ -20100,7 +20146,8 @@
       "shortId": "bfcfd9292a",
       "createdAt": "2026-12-23T15:52:27.436Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_a60986b7f0d4",
@@ -20155,7 +20202,8 @@
       "shortId": "2e9416f852",
       "createdAt": "2026-12-23T15:52:30.740Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_88919ea48009",
@@ -20245,7 +20293,8 @@
       "shortId": "c4818e59ea",
       "createdAt": "2026-12-23T15:52:47.435Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_415d25d7a80b",
@@ -20263,7 +20312,8 @@
       "shortId": "80efcc9e75",
       "createdAt": "2026-12-23T15:52:47.455Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_23802f826633",
@@ -20281,7 +20331,8 @@
       "shortId": "ebe3842d29",
       "createdAt": "2026-12-23T15:52:51.510Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_b5114b587b4d",
@@ -20393,7 +20444,8 @@
       "shortId": "d2a6694ddf",
       "createdAt": "2026-12-23T15:53:04.312Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_be11d9ee8090",
@@ -20411,7 +20463,8 @@
       "shortId": "e2071310fb",
       "createdAt": "2026-12-23T15:53:07.590Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_1bc2d29b68e4",
@@ -20448,7 +20501,8 @@
       "shortId": "c5f418ed48",
       "createdAt": "2026-12-23T15:53:11.395Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_870190f32856",
@@ -20484,7 +20538,8 @@
       "shortId": "89173b8c42",
       "createdAt": "2026-12-23T15:53:17.237Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_af19e6ddd9b9",
@@ -20539,7 +20594,8 @@
       "shortId": "c91644d1c3",
       "createdAt": "2026-12-23T15:53:21.416Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_b6014eada3e4",
@@ -21674,7 +21730,8 @@
       "shortId": "747f3daab7",
       "createdAt": "2026-12-24T09:09:19.290Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_132b1d170bf1",
@@ -21692,7 +21749,8 @@
       "shortId": "e16e1d6d3f",
       "createdAt": "2026-12-24T09:09:22.726Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_0cd6f88c9b25",
@@ -21876,7 +21934,8 @@
       "shortId": "b75ea56a1e",
       "createdAt": "2026-12-24T09:10:28.482Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_489874acb79a",
@@ -21931,7 +21990,8 @@
       "shortId": "bda6fdc61f",
       "createdAt": "2026-12-24T09:10:49.336Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_84a8cfcd742a",
@@ -22247,7 +22307,8 @@
       "shortId": "f0792245f7",
       "createdAt": "2026-12-24T17:33:06.877Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_6dfb762a858f",
@@ -22319,7 +22380,8 @@
       "shortId": "9c01b2dfeb",
       "createdAt": "2026-12-24T17:33:23.790Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_2ef3a8e85fea",
@@ -22463,7 +22525,8 @@
       "shortId": "d2767091f6",
       "createdAt": "2026-12-24T17:34:29.651Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_115223d7b7fe",
@@ -22528,7 +22591,8 @@
       "shortId": "b96ed5adc0",
       "createdAt": "2026-12-25T06:15:34.629Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261225_20261225_4_2_pdf",
@@ -22544,7 +22608,8 @@
       "shortId": "b8e8b2986c",
       "createdAt": "2026-12-25T06:15:34.912Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261225_20261225_4_3_pdf",
@@ -22560,7 +22625,8 @@
       "shortId": "46e6824973",
       "createdAt": "2026-12-25T06:15:37.722Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261225_20261225_4_5_pdf",
@@ -22576,7 +22642,8 @@
       "shortId": "9ca1029e19",
       "createdAt": "2026-12-25T06:15:38.519Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261225_20261225_4_6_pdf",
@@ -22592,7 +22659,8 @@
       "shortId": "e1e2da1c90",
       "createdAt": "2026-12-25T06:15:38.775Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261225_20261225_4_10_pdf",
@@ -22608,7 +22676,8 @@
       "shortId": "8d4a0d9d02",
       "createdAt": "2026-12-25T06:15:40.348Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261225_20261225_4_11_pdf",
@@ -22624,7 +22693,8 @@
       "shortId": "538dfbb908",
       "createdAt": "2026-12-25T06:15:41.386Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261225_20261225_4_12_pdf",
@@ -22640,7 +22710,8 @@
       "shortId": "72fa07e0d8",
       "createdAt": "2026-12-25T06:15:42.335Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261225_20261225_4_13_pdf",
@@ -22656,7 +22727,8 @@
       "shortId": "1837e00668",
       "createdAt": "2026-12-25T06:15:42.868Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261225_20261225_4_14_pdf",
@@ -22672,7 +22744,8 @@
       "shortId": "e7976a8e9d",
       "createdAt": "2026-12-25T06:15:43.364Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261225_20261225_4_17_pdf",
@@ -22688,7 +22761,8 @@
       "shortId": "2d904320ee",
       "createdAt": "2026-12-25T06:15:44.162Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261225_20261225_4_19_pdf",
@@ -22704,7 +22778,8 @@
       "shortId": "e0a08cafca",
       "createdAt": "2026-12-25T06:15:44.671Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261225_20261225_4_20_pdf",
@@ -22720,7 +22795,8 @@
       "shortId": "593725690b",
       "createdAt": "2026-12-25T06:15:44.922Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261225_20261225_4_21_pdf",
@@ -22736,7 +22812,8 @@
       "shortId": "d23f94b822",
       "createdAt": "2026-12-25T06:15:45.187Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261225_20261225_4_22_pdf",
@@ -22752,7 +22829,8 @@
       "shortId": "dc94ed0567",
       "createdAt": "2026-12-25T06:15:45.441Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261225_20261225_4_25_pdf",
@@ -22768,7 +22846,8 @@
       "shortId": "85d7289fb7",
       "createdAt": "2026-12-25T06:15:50.706Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261225_20261225_4_26_pdf",
@@ -22784,7 +22863,8 @@
       "shortId": "6fdeed776a",
       "createdAt": "2026-12-25T06:15:52.271Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_2cbdf25ee5b5",
@@ -22820,7 +22900,8 @@
       "shortId": "f0e79e4689",
       "createdAt": "2026-12-25T06:16:54.488Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_325c7e912e30",
@@ -22976,7 +23057,8 @@
       "notifiedTelegram": false,
       "shortId": "393810776c",
       "createdAt": "2026-12-25T06:21:43.325Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261225_20261225_4_9_pdf",
@@ -23037,7 +23119,8 @@
       "notifiedTelegram": false,
       "shortId": "1ccc816326",
       "createdAt": "2026-12-25T06:21:52.588Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261225_20261225_4_16_pdf",
@@ -23073,7 +23156,8 @@
       "kadroTuru": "EEM",
       "isDuplicate": true,
       "duplicateOf": "rg_20261212_20261212_4_8_pdf",
-      "notifiedAt": "2026-12-25T06:21:57.553Z"
+      "notifiedAt": "2026-12-25T06:21:57.553Z",
+      "isExpired": true
     },
     {
       "id": "rg_20261225_20261225_4_18_pdf",
@@ -23777,7 +23861,8 @@
       "shortId": "242454d83e",
       "createdAt": "2026-12-25T14:05:38.690Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_85b99e2f6046",
@@ -23831,7 +23916,8 @@
       "shortId": "1f98be0d61",
       "createdAt": "2026-12-25T14:05:58.117Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2338511",
@@ -23849,7 +23935,8 @@
       "shortId": "ed2d335279",
       "createdAt": "2026-12-25T14:05:58.308Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2338481",
@@ -23867,7 +23954,8 @@
       "shortId": "91b1057faa",
       "createdAt": "2026-12-25T14:05:59.294Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2338477",
@@ -23885,7 +23973,8 @@
       "shortId": "a94ad1782c",
       "createdAt": "2026-12-25T14:05:59.740Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2338469",
@@ -23903,7 +23992,8 @@
       "shortId": "5a92c122d0",
       "createdAt": "2026-12-25T14:06:00.452Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_42fca949efc4",
@@ -23990,7 +24080,7 @@
         "basvuruYeri": "Şırnak Üniversitesi Rektörlüğü",
         "onemliNotlar": "Yazılı ve/veya sözlü sınav yapılmaksızın 2026 KPSS (B) grubu puan sıralaması esas alınacaktır."
       },
-      "isSuitable": true,
+      "isSuitable": false,
       "notifiedTelegram": true,
       "shortId": "3f57335631",
       "createdAt": "2026-12-25T14:08:33.358Z",
@@ -23998,7 +24088,8 @@
         "5204394626"
       ],
       "kadroTuru": "EEM",
-      "notifiedAt": "2026-12-25T14:08:34.384Z"
+      "notifiedAt": "2026-12-25T14:08:34.384Z",
+      "isExpired": true
     },
     {
       "id": "ilangov_2338494",
@@ -24064,7 +24155,8 @@
       "notifiedTelegram": false,
       "shortId": "ba5b48adbe",
       "createdAt": "2026-12-25T14:08:39.708Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2338482",
@@ -24154,7 +24246,7 @@
         "basvuruYeri": "http://www.dhmi.gov.tr",
         "onemliNotlar": "Bilgisayar destekli seçme sınavı veya yazılı sınav uygulanacaktır."
       },
-      "isSuitable": true,
+      "isSuitable": false,
       "notifiedTelegram": true,
       "shortId": "23008e0a11",
       "createdAt": "2026-12-25T14:08:51.582Z",
@@ -24162,7 +24254,8 @@
         "5204394626"
       ],
       "kadroTuru": "TUM_LISANS_4001",
-      "notifiedAt": "2026-12-25T14:08:52.445Z"
+      "notifiedAt": "2026-12-25T14:08:52.445Z",
+      "isExpired": true
     },
     {
       "id": "ilangov_2338470",
@@ -24274,6 +24367,321 @@
       "createdAt": "2026-12-25T20:03:47.973Z",
       "notifiedTelegram": false,
       "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261226_20261226_4_5_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Adalet Bakanlığından: (26.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-5.pdf",
+      "date": "26.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "3e5164f153",
+      "createdAt": "2026-12-26T00:12:43.694Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-26T00:12:59.351Z"
+    },
+    {
+      "id": "rg_20261226_20261226_4_2_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Milli Emlak Genel Müdürlüğünden: (26.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-2.pdf",
+      "date": "26.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "c8f137e295",
+      "createdAt": "2026-12-26T00:12:50.647Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261226_20261226_4_3_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Sağlık Bakanlığı Sağlık Yatırımları Genel Müdürlüğünden: (26.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-3.pdf",
+      "date": "26.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "a14a25ba07",
+      "createdAt": "2026-12-26T00:12:56.018Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261226_20261226_4_4_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Tarım ve Orman Bakanlığı Orman Genel Müdürlüğünden: (26.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-4.pdf",
+      "date": "26.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "7e6fbd65c6",
+      "createdAt": "2026-12-26T00:12:58.968Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261226_20261226_4_7_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Iğdır Üniversitesi Rektörlüğünden: (26.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-7.pdf",
+      "date": "26.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "848c7b4ea3",
+      "createdAt": "2026-12-26T00:12:59.936Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261226_20261226_4_8_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Milli Eğitim Bakanlığı Destek Hizmetleri Genel Müdürlüğünden: (26.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-8.pdf",
+      "date": "26.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "e77a207f54",
+      "createdAt": "2026-12-26T00:13:00.160Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261226_20261226_4_9_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Koç Üniversitesi Rektörlüğünden: (26.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-9.pdf",
+      "date": "26.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "b57aa779e2",
+      "createdAt": "2026-12-26T00:13:00.565Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261226_20261226_4_10_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "İhsan Doğramacı Bilkent Üniversitesi Rektörlüğünden: (26.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-10.pdf",
+      "date": "26.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "c3706b0e46",
+      "createdAt": "2026-12-26T00:13:00.786Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261226_20261226_4_14_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Avrasya Üniversitesi Rektörlüğünden: (26.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-14.pdf",
+      "date": "26.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "8945379e8c",
+      "createdAt": "2026-12-26T00:13:02.534Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261226_20261226_4_16_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Kültür ve Turizm Bakanlığından: (26.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-16.pdf",
+      "date": "26.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "e3872423b4",
+      "createdAt": "2026-12-26T00:13:05.102Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261226_20261226_4_6_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Yapı İşleri Genel Müdürlüğünden: (26.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-6.pdf",
+      "date": "26.12.2026",
+      "content": "RESMÎ GAZETE PERSONEL ALIM İLANI\nKurum: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Yapı İşleri Genel Müdürlüğünden:\nTarih: 26.12.2026\nLink: https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-6.pdf\n\nİLAN METNİ:\n\n\n \nÇevre, Şehircilik ve İklim Değişikliği Bakanlığı Yapı İşleri Genel Müdürlüğünden: \nAsal Ege Yapı Denetim Ltd. Şti.’nin denetim sorumluluğunda bulunan; \nMuğla ili, Köyceğiz İlçesi, 336 Ada 2686 parsel üzerindeki 2458487 YİBF nolu yapıyı \n4708 sayılı Yapı Denetimi Hakkında Kanunun 2’ nci maddesinin dördüncü fıkrasının (c),(d) ve \n(g) bentlerinde öngörülen esaslara göre denetlemediği anlaşılan; 3186 nolu Yapı Denetim İzin \nBelgesine sahip Asal Ege Yapı Denetim Ltd. Şti’ye , aynı Kanun’un 8 inci maddesi gereğince, 1 \n(bir) yıl süre ile yeni iş almaktan men cezası verilmesi, yeni iş almaktan men cezası süresinin \nResmî Gazete ilan tarihinden itibaren başlatılması, Asal Ege Yapı Denetim Ltd. Şti’ye yeni iş \nalmaktan  men  cezası  verilmesine  sebep  olan  sorumlu  denetim  elemanları  Mehmet  Levent \nTURANLI (İnşaat Mühendisi, Uygulama Denetçisi, Denetçi No: 40003, Oda Sicil No: 138048), \nNurbahar  ÖZKAN  (İnşaat  Mühendisi, Yardımcı  Kontrol  Elemanı,  Oda  Sicil  No:181829)  ’ın \nBakanlıkça kayıtlarının tutulması, Asal Ege Yapı Denetim Ltd. Şti.’nin kuruluş ortağı Mehmet \nLevent TURANLI (İnşaat Mühendisi, Uygulama Denetçisi, Denetçi No: 40003, Oda Sicil No: \n138048) 'nın yeni iş almaktan men cezası süresi içerisinde herhangi bir yapı denetim veya zemin \nve temel etüt veya laboratuvar kuruluşunda teknik bir görev almaması ve başka bir yapı denetim \nveya zemin ve temel etüt veya laboratuvar kuruluşunun ortağı da olmaması Bakanlık Makamının \n17.12.2026 tarihli ve 17574780 sayılı Olur’u ile uygun görülmüştür. \nİlgililere duyurulur. \n       13373/1-1 ",
+      "kurumAdi": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan, bir yapı denetim firmasına ve ilgili inşaat mühendislerine verilen 'yeni iş almaktan men' disiplin cezasına ilişkin resmi gazete duyurusudur. Herhangi bir personel alımı içermemektedir.",
+        "kurumAdi": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+        "pozisyonAdi": "Belirtilmemiş",
+        "kontenjan": "Belirtilmemiş",
+        "kpssSarti": "Aranmıyor",
+        "yasSiniri": "Aranmıyor",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "Belirtilmemiş",
+        "basvuruTarihleri": "Aranmıyor",
+        "basvuruYeri": "Aranmıyor",
+        "onemliNotlar": "Bu ilan personel alım ilanı olmayıp, yapı denetim kuruluşu ve denetim elemanları hakkında alınan idari yaptırım kararıdır."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "b1bfb92218",
+      "createdAt": "2026-12-26T00:16:41.078Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261226_20261226_4_11_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Erzurum İli Pazaryolu Belediye Başkanlığından: (26.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-11.pdf",
+      "date": "26.12.2026",
+      "content": "RESMÎ GAZETE PERSONEL ALIM İLANI\nKurum: Erzurum İli Pazaryolu Belediye Başkanlığından:\nTarih: 26.12.2026\nLink: https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-11.pdf\n\nİLAN METNİ:\n\n\n \nErzurum İli Pazaryolu Belediye Başkanlığından: \nİLK DEFA ATANMAK ÜZERE MEMUR ALIM İLANI \nErzurum  ili  Pazaryolu  Belediye  Başkanlığı  bünyesinde,  657  sayılı  Devlet  Memurları \nKanununa tabi olarak istihdam edilmek üzere; Mahalli İdarelere İlk Defa Atanacaklara Dair Sınav \nve Atama Yönetmeliği hükümlerine göre aşağıda unvanı, sınıfı, derecesi, adedi, nitelikleri, KPSS \npuan türü, KPSS taban puanı ve diğer şartları taşımak kaydıyla belirtilen boş kadrolara açıktan \natama yoluyla memur alımı yapılacaktır. \nSıra \nNo \nKadro \nÜnvanı \nHizmet \nSınıfı \nKadro \nDerecesi \nKadro \nAdedi \nNiteliği                                Cinsiyeti                                \nKPSS \nPuan \nTürü \nKPSS \nTaban \nPuanı \n1 \nŞehir \nPlancısı \nTH             8              1             \n-Lisans       düzeyinde       eğitim       veren\n \nfakültelerin şehir    ve    bölge    planlama \nprogramından mezun olmak. \n-İngilizce YDS’de en az (D) düzeyde puan\n \nalmış olmak \n-En  az  (B)  sınıfı  sürücü  belgesine  sahip\n \nolmak. \nKadın/Erkek\n P3             70             \nBAŞVURU GENEL VE ÖZEL ŞARTLARI \nBelediyemizin yukarıda belirtilen boş memur kadroları için yapılacak başvurularda aranan \ngenel ve özel şartlar aşağıda belirtilmiştir. \n1. BAŞVURU GENEL ŞARTLARI: \nİlan edilen boş memur kadrolarına atanmak için başvuracak adayların, 657 sayılı Devlet \nMemurları Kanununun 40 ıncı maddesi ile 48 inci maddesinin birinci fıkrasının (A) bendinde \nbelirtilen aşağıdaki genel şartlara sahip olmaları gerekmektedir; \na) Türk vatandaşı olmak, \nb) Kamu haklarından mahrum bulunmamak, \nc) Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile; kasten \nişlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına ya da affa uğramış olsa bile \ndevletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, \nirtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye \nfesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama \nveya kaçakçılık suçlarından mahkûm olmamak, \nd)  Erkek  adaylar  için  askerlik  durumu  itibariyle;  askerlikle  ilgisi  bulunmamak  veya \naskerlik çağına gelmemiş bulunmak ya da askerlik çağına gelmiş ise muvazzaf askerlik hizmetini \nyapmış yahut ertelenmiş veya yedek sınıfa geçirilmiş olmak, \ne) Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak, \nf) İlan edilen kadrolar için aranan diğer başvuru şartlarını taşımak. \n2. BAŞVURU ÖZEL ŞARTLARI: \na) İlan edilen kadrolar için, mezun olunan okul itibarıyla öğrenim şartını taşımak ve bu \nöğrenimle  ilgili  olarak  2026  yılı  Kamu  Personel  Seçme  Sınavından  (KPSS)  alım  yapılacak \nkadroların karşısındaki puan türünden, belirtilen asgari KPSS puanını almış olmak, \nb) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve \ntablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak, \n3. BAŞVURU ESNASINDA ADAYLARDAN İSTENİLEN BELGELER: \nBaşvuru sırasında; \nSınava   girmek   isteyen   adaylar,   Kurumumuzdan   veya   Belediyemizin \nwww.pazaryolu.bel.tr adresi üzerinden temin edecekleri başvuru formunu doldurup, imzalayarak \nbaşvuru formuna aşağıdaki belgeleri ekleyeceklerdir. \n\n \na) Nüfus cüzdanı veya kimlik kartının fotokopisi (Aslı ibraz edilmek kaydıyla suretleri \nBelediyemizce tasdik edilebilir), \nb)  Diploma  veya  mezuniyet  belgesinin  aslı  veya  noter  onaylı  örneği  ya  da  e-devlet \nüzerinden  alınmış  barkotlu  mezuniyet  belgesi  (Aslı  ibraz  edilmek  kaydıyla  suretleri \nBelediyemizce tasdik edilebilir), \nc) Yabancı okul mezunları için denklik belgesinin aslı veya noter onaylı örneği (Aslı ibraz \nedilmek kaydıyla suretleri Belediyemizce tasdik edilebilir), \nç) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici \nsürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir), \nd) KPSS sonuç belgesinin ÖSYM sitesinden alınan doğrulama kodlu bilgisayar çıktısı, \ne) Son altı ay içerisinde çekilmiş 2 adet biyometrik fotoğraf (1 adedi forma yapıştırılacak), \nBelirtilen  başvuru  tarihlerinde  elektronik  ortamda  veya  posta  yoluyla  yapılan \nbaşvurularda  fotokopisi  gönderilen  belgelerin  aslının  sınav  tarihine  kadar  Kurumumuza  ibraz \nedilmesi gerekmektedir. (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilecektir.) \n4. BAŞVURU YERİ, TARİHİ, ŞEKLİ VE SÜRESİ: \nAdaylar, sözlü sınava katılabilmek için; \na) Başvurular elektronik ortamda, 01/02/2027 - 03/02/2027 tarihleri arasında istenilen \nbelgeler eklenmek suretiyle Belediyemizin iletisim@pazaryolu.bel.tr mail adresine yapılacaktır. \nb) Şahsen veya iadeli taahhütlü posta yolu ile yapılacak başvurular, yukarıdaki başvuru \ntarihleri  arasında  mesai  bitimine  kadar  (mesai  günlerinde  saat 08.00-17.00  arasında)  başvuru \nformu  eksiksiz  ve  doğru  şekilde  doldurularak  ve  başvuru  esnasında  istenilen  diğer  belgeler \neklenmek  suretiyle  Pazaryolu  Belediyesi  21  Haziran  Mahallesi  Değirmendere  Sk.  No:7 \nPazaryolu/ERZURUM  adresindeki  Pazaryolu  Belediye  Başkanlığı  Yazı  İşleri  müdürlüğüne \nyapılabilecektir. \nTüm adayların, başvuru formunu eksiksiz ve doğru olarak doldurmaları gerekmektedir. \nEksik bilgi ve belgelerle ya da nitelikleri uygun olmadığı halde yapılan başvurular ile postadaki \ngecikmeler  ve  duyuruda  belirtilen  süre  içinde  yapılmayan  başvurular  Belediyemizce \ndeğerlendirmeye alınmayacaktır. \n5. BAŞVURULARIN DEĞERLENDİRİLMESİ - BAŞVURUSU KABUL EDİLENLERİN \nİLANI: \na) T.C. Kimlik numarası ile ÖSYM kayıtlarının uyumunu kontrol etmek suretiyle adaylar \nKPSS puanlarına göre sıralanarak, en yüksek puanlı adaydan başlamak üzere atama yapılacak her \nbir unvan için boş kadro sayısının beş katı oranında aday sözlü sınava çağrılacaktır. \nb) Sınava çağrılacak son sıradaki adayla aynı puana sahip olan diğer adaylar da sınava \nçağrılacaktır. \nc)  Sınava  girmeye  hak  kazanan  adaylar  KPSS  puanları  ile  sınav  yeri  ve  zamanı \nbaşvuruların  değerlendirilmesini  müteakip  16/02/2027  tarihinde Belediyemizin  web  sayfası \nwww.pazaryolu.bel.tr adresinde ilan edilecektir. \nd)  Sınava  katılma  hakkı  elde  edemeyen  adaylara  herhangi  bir  bildirimde \nbulunulmayacaktır. \ne)  Başvuruları  kabul  edilip  sınava  çağrılan  adaylar,  Belediyemizce  düzenlenen  ve \nadayların  kimlik  bilgileri  ile  sınav  yeri  ve  tarihinin  bulunduğu  \"Sınav  Giriş  Belgesi\"ni \nBelediyemizin  resmi  internet  sayfasından  temin  edeceklerdir.  Bu  belge  sınava  girişte  ibraz \nedilecektir. \n\n \n6. SINAVIN YERİ, ZAMANI VE KONULARI: \nMemur  kadroları  alımı  için  sözlü  sınav  23/02/2027  tarihinde  saat  10:00’da  başlamak \nüzere Pazaryolu Belediyesi 21 Haziran Mahallesi Değirmendere Sk. No:7 Pazaryolu/ERZURUM \nadresinde Belediye Meclis Salonunda yapılacaktır. \nSınava girmeye hak kazandığı halde ilan edilen sınav tarihinde sınava katılmayan ve/veya \nmazeretine binaen katılamayan adaylar sınav hakkını kaybetmiş sayılacaktır. \nSınav aynı gün içerisinde bitirilemez ise ertesi günlerde devam edilecektir. \nSınav Konuları: \nSözlü Sınav; \na) Türkiye Cumhuriyeti Anayasası, \nb) Atatürk İlkeleri ve İnkılâp Tarihi, \nc) 657 sayılı Devlet Memurları Kanunu, \nç) Mahalli İdareler ile ilgili temel mevzuat konuları ile kadro unvanına ilişkin mesleki ve \nuygulamalı bilgi ve yeteneğin ölçülmesini kapsar. \n7. SINAVIN DEĞERLENDİRİLMESİ VE SINAV SONUÇLARINA İTİRAZ: \nSınavda değerlendirme; \na) Sözlü sınav; Türkiye Cumhuriyeti Anayasası, Atatürk İlkeleri ve İnkılâp Tarihi, 657 \nsayılı Devlet Memurları Kanunu ve mahalli idarelerle ilgili temel mevzuat konularında 15’er \npuan, kadro unvanına ilişkin mesleki ve uygulamalı bilgi ve yeteneğin ölçülmesinde ise 40 puan \nolmak üzere toplam 100 tam puan üzerinden yapılır. Sınav kurulu üyelerince verilen puanlar ayrı \nayrı tutanağa geçirilir. Sınavda başarılı sayılmak için sınav kurulu üyelerince verilen puanların \naritmetik ortalamasının en az 60 olması şarttır. \nb) Adayların atamaya esas başarı puanı, belediye tarafından yapılan sözlü sınav puanı ile \nKPSS puanının aritmetik ortalaması alınmak suretiyle belirlenir ve Belediyenin internet adresinde \n(www.pazaryolu.bel.tr) ilan edilir. \nc) Adayların atanmaya esas başarı puanlarının aynı olması halinde KPSS puanı yüksek \nolana öncelik tanınır. En yüksek başarı puanından başlamak üzere atama yapılacak kadro sayısı \nkadar asil aday ve asil aday sayısı kadar da yedek aday belirlenecektir. Asil ve yedek aday listeleri \nBelediyemizin  internet  adresinde  (www.pazaryolu.bel.tr)  ilan  edilecek  ve  listede  yer  alanlara \nayrıca yazılı tebligat yapılacaktır. \nd)  Sınav  Kurulu;  sınav  sonunda  personel  alımı  için  ilana  çıktığı  kadrolardan,  başarı \npuanlarını düşük bulduğu veya yeterli bulmadığı takdirde sınav duyurusunda ilan edilenlerin bir \nkısmını ya da hiçbirini alıp almama hakkına sahiptir. \ne) Başvuru ve işlemler sırasında gerçeğe aykırı beyanda bulunduğu veya herhangi bir \nşekilde  gerçeği  sakladığı  tespit  edilenlerin  sınavları  geçersiz  sayılır  ve  bunların  atamaları \nyapılmaz. Bu gibi durumları tespit edilenlerin atamaları yapılmış olsa dahi atamaları iptal edilir. \nBu kişiler hiçbir hak talep edemezler ve haklarında Cumhuriyet Başsavcılığına suç duyurusunda \nbulunulacaktır. \nf)   Sınav   sonuçlarına,   başarı   listesinin   Belediyemizin   internet adresinde \n(www.pazaryolu.bel.tr) ilanından itibaren yedi gün içinde yazılı olarak itiraz edilebilir. İtirazlar, \nsınav kurulu tarafından yedi gün içerisinde sonuçlandırılır ve ilgiliye yazılı olarak bilgi verilir. \nİlan Olunur. \n       13352/1-1 ",
+      "kurumAdi": "Erzurum Pazaryolu Belediye Başkanlığı",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlanda sadece Şehir Plancısı kadrosu için Şehir ve Bölge Planlama bölümü mezuniyeti istenmektedir. Elektrik-Elektronik Mühendisliği veya 4001 genel lisans kadrosu bulunmamaktadır.",
+        "kurumAdi": "Erzurum Pazaryolu Belediye Başkanlığı",
+        "pozisyonAdi": "Şehir Plancısı",
+        "kontenjan": "1",
+        "kpssSarti": "KPSSP3 en az 70 puan",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "İngilizce YDS en az (D) düzeyi",
+        "tecrubeVeSertifika": "En az (B) sınıfı sürücü belgesine sahip olmak",
+        "basvuruTarihleri": "01/02/2027 - 03/02/2027",
+        "basvuruYeri": "Belediyenin iletisim@pazaryolu.bel.tr mail adresine elektronik ortamda veya şahsen/posta yoluyla Pazaryolu Belediye Başkanlığı Yazı İşleri Müdürlüğüne",
+        "onemliNotlar": "Sözlü sınav 23/02/2027 tarihinde yapılacaktır."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "0d25699563",
+      "createdAt": "2026-12-26T00:16:46.428Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261226_20261226_4_12_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "İzmir İli Dikili Belediye Başkanlığından: (26.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-12.pdf",
+      "date": "26.12.2026",
+      "content": "RESMÎ GAZETE PERSONEL ALIM İLANI\nKurum: İzmir İli Dikili Belediye Başkanlığından:\nTarih: 26.12.2026\nLink: https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-12.pdf\n\nİLAN METNİ:\n\n\n \nİzmir İli Dikili Belediye Başkanlığından: \nİLK DEFA ATANMAK ÜZERE MEMUR ALIM İLANI \nİzmir ili Dikili Belediye Başkanlığı bünyesinde, 657 sayılı Devlet Memurları Kanununa \ntabi olarak istihdam edilmek üzere; Mahalli İdarelere İlk Defa Atanacaklara Dair Sınav ve Atama \nYönetmeliği hükümlerine göre aşağıda unvanı, sınıfı, derecesi, adedi, nitelikleri, KPSS puan türü, \nKPSS  taban  puanı  ve  diğer  şartları  taşımak  kaydıyla  belirtilen boş kadrolara açıktan atama \nyoluyla memur alımı yapılacaktır. \nSıra \nNo \nKadro \nÜnvanı \nHizmet \nSınıfı \nKadro \nDerecesi \nKadro \nAdedi \nNiteliği                                    Cinsiyeti                                    \nKPSS \nPuan \nTürü \nKPSS \nTaban \nPuanı\n \n1    Mühendis        TH    8    2    \nLisans   düzeyinde   eğitim   veren   fakültelerin\n \nİnşaat    Mühendisliği    programından    mezun \nolmak.  \nEn az (B) sınıfı sürücü belgesine sahip olmak. \nKadın/Erkek\n P3        70        \n2    Mimar    TH    6    1    \nLisans   düzeyinde   eğitim   veren   fakültelerin\n \nMimarlık programından mezun olmak.  \nEn az (B) sınıfı sürücü belgesine sahip olmak. \nKadın/Erkek\n P3        70        \nBAŞVURU GENEL VE ÖZEL ŞARTLARI \nBelediyemizin yukarıda belirtilen boş memur kadroları için yapılacak başvurularda aranan \ngenel ve özel şartlar aşağıda belirtilmiştir. \n1. BAŞVURU GENEL ŞARTLARI: \nİlan edilen boş memur kadrolarına atanmak için başvuracak adayların, 657 sayılı Devlet \nMemurları Kanununun 40 ıncı maddesi ile 48 inci maddesinin birinci fıkrasının (A) bendinde \nbelirtilen aşağıdaki genel şartlara sahip olmaları gerekmektedir; \na) Türk vatandaşı olmak, \nb) Kamu haklarından mahrum bulunmamak, \nc) Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile; kasten \nişlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına ya da affa uğramış olsa bile \ndevletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, \nirtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye \nfesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama \nveya kaçakçılık suçlarından mahkûm olmamak, \nd)  Erkek  adaylar  için  askerlik  durumu  itibariyle;  askerlikle  ilgisi  bulunmamak  veya \naskerlik çağına gelmemiş bulunmak ya da askerlik çağına gelmiş ise muvazzaf askerlik hizmetini \nyapmış yahut ertelenmiş veya yedek sınıfa geçirilmiş olmak, \ne) Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak, \nf) İlan edilen kadrolar için aranan diğer başvuru şartlarını taşımak. \n2. BAŞVURU ÖZEL ŞARTLARI: \na) İlan edilen kadrolar için, mezun olunan okul itibarıyla öğrenim şartını taşımak ve bu \nöğrenimle  ilgili  olarak  2026  yılı  Kamu  Personel  Seçme  Sınavından  (KPSS)  alım  yapılacak \nkadroların karşısındaki puan türünden, belirtilen asgari KPSS puanını almış olmak, \nb) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve \ntablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak, \n3. BAŞVURU ESNASINDA ADAYLARDAN İSTENİLEN BELGELER: \nBaşvuru sırasında; \nSınava  girmek  isteyen  adaylar,  Kurumumuzdan  veya  Belediyemizin www.izmir-\ndikili.bel.tr adresi üzerinden temin edecekleri başvuru formunu doldurup, imzalayarak başvuru \nformuna aşağıdaki belgeleri ekleyeceklerdir. \n\n \na) Nüfus cüzdanı veya kimlik kartının fotokopisi (Aslı ibraz edilmek kaydıyla suretleri \nBelediyemizce tasdik edilebilir), \nb)  Diploma  veya  mezuniyet  belgesinin  aslı  veya  noter  onaylı  örneği  ya  da  e-devlet \nüzerinden  alınmış  barkotlu  mezuniyet  belgesi  (Aslı  ibraz  edilmek  kaydıyla  suretleri \nBelediyemizce tasdik edilebilir), \nc) Yabancı okul mezunları için denklik belgesinin aslı veya noter onaylı örneği (Aslı ibraz \nedilmek kaydıyla suretleri Belediyemizce tasdik edilebilir), \nç) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici \nsürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir), \nd) KPSS sonuç belgesinin ÖSYM sitesinden alınan doğrulama kodlu bilgisayar çıktısı, \ne) Son altı ay içerisinde çekilmiş 2 adet biyometrik fotoğraf (1 adedi forma yapıştırılacak), \nf) Hangi kadroya başvuracağına dair dilekçe (Adaylar şartlarını sağladığı yalnızca bir \nkadroya başvuru yapabileceklerdir). \nBelirtilen  başvuru  tarihlerinde  elektronik  ortamda  veya  posta  yoluyla  yapılan \nbaşvurularda  fotokopisi  gönderilen  belgelerin  aslının  sınav  tarihine  kadar  Kurumumuza  ibraz \nedilmesi gerekmektedir. (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilecektir.) \n4. BAŞVURU YERİ, TARİHİ, ŞEKLİ VE SÜRESİ: \nAdaylar, sözlü sınava katılabilmek için; \na)  Başvurular  elektronik  ortamda,  08/02/2027-10/02/2027  tarihleri  arasında  istenilen \nbelgeler  eklenmek  suretiyle  Belediyemizin  personel@izmir-dikili.bel.tr  mail  adresine \nyapılacaktır. \nb) Şahsen veya iadeli taahhütlü posta yolu ile yapılacak başvurular, yukarıdaki başvuru \ntarihleri  arasında  mesai  bitimine  kadar  (mesai  günlerinde  saat 09:00-17:00  arasında)  başvuru \nformu  eksiksiz  ve  doğru  şekilde  doldurularak  ve  başvuru  esnasında  istenilen  diğer  belgeler \neklenmek suretiyle Cumhuriyet Mahallesi 313 Sokak No: 22 Dikili/İZMİR adresindeki Dikili \nBelediye Başkanlığı İnsan Kaynakları ve Eğitim müdürlüğüne yapılabilecektir. \nTüm adayların, başvuru formunu eksiksiz ve doğru olarak doldurmaları gerekmektedir. \nEksik bilgi ve belgelerle ya da nitelikleri uygun olmadığı halde yapılan başvurular ile postadaki \ngecikmeler  ve  duyuruda  belirtilen  süre  içinde  yapılmayan  başvurular  Belediyemizce \ndeğerlendirmeye alınmayacaktır. \n5. BAŞVURULARIN DEĞERLENDİRİLMESİ- BAŞVURUSU KABUL EDİLENLERİN \nİLANI: \na) T.C. Kimlik numarası ile ÖSYM kayıtlarının uyumunu kontrol etmek suretiyle adaylar \nKPSS puanlarına göre sıralanarak, en yüksek puanlı adaydan başlamak üzere atama yapılacak her \nbir unvan için boş kadro sayısının beş katı oranında aday sözlü sınava çağrılacaktır. \nb) Sınava çağrılacak son sıradaki adayla aynı puana sahip olan diğer adaylar da sınava \nçağrılacaktır. \nc)  Sınava  girmeye  hak  kazanan  adaylar  KPSS  puanları  ile  sınav  yeri  ve  zamanı \nbaşvuruların  değerlendirilmesini  müteakip  15/02/2027  tarihinde Belediyemizin  web  sayfası \nwww.izmir-dikili.bel.tr adresinde ilan edilecektir. \nd)  Sınava  katılma  hakkı  elde  edemeyen  adaylara  herhangi  bir  bildirimde \nbulunulmayacaktır. \ne) Sınav giriş belgeleri sınava girmeye hak kazanan adaylara, adayların başvuru formunun \niletişim bilgileri bölümünde belirtilmiş olduğu adrese gönderilecektir. Bu belge sınava girişte \nibraz edilecektir. \n\n \nf) Başvuru formunda belirtilmiş olan adres tebligat adresi olarak kabul edilecek olup, \nhatalı adres bildirimleri başvuranın sorumluluğundadır. \ng)  Hatalı  adres  bildirimi  sebebiyle  postada  oluşabilecek  gecikmeler  veya  postanın \nulaşmamasından Belediyemiz sorumlu tutulamayacaktır. \n6. SINAVIN YERİ, ZAMANI VE KONULARI: \nMemur  kadroları  alımı  için  sözlü  sınav  25/02/2027  tarihinde  saat  09:30’da  başlamak \nüzere Cumhuriyet Mahallesi 313 Sokak No:22 Dikili/İZMİR adresinde bulunan Belediyemiz ana \nhizmet binasında yapılacaktır. \nSınava girmeye hak kazandığı halde ilan edilen sınav tarihinde sınava katılmayan ve/veya \nmazeretine binaen katılamayan adaylar sınav hakkını kaybetmiş sayılacaktır. \nSınav aynı gün içerisinde bitirilemez ise ertesi günlerde devam edilecektir. \nSınav Konuları: \nSözlü Sınav; \na) Türkiye Cumhuriyeti Anayasası, \nb) Atatürk İlkeleri ve İnkılâp Tarihi, \nc) 657 sayılı Devlet Memurları Kanunu, \nç) Mahalli İdareler ile ilgili temel mevzuat konuları ile kadro unvanına ilişkin mesleki ve \nuygulamalı bilgi ve yeteneğin ölçülmesini kapsar. \n7. SINAVIN DEĞERLENDİRİLMESİ VE SINAV SONUÇLARINA İTİRAZ: \nSınavda değerlendirme; \na) Sözlü sınav; Türkiye Cumhuriyeti Anayasası, Atatürk İlkeleri ve İnkılâp Tarihi, 657 \nsayılı Devlet Memurları Kanunu ve mahalli idarelerle ilgili temel mevzuat konularında 15’er \npuan, kadro unvanına ilişkin mesleki ve uygulamalı bilgi ve yeteneğin ölçülmesinde ise 40 puan \nolmak üzere toplam 100 tam puan üzerinden yapılır. Sınav kurulu üyelerince verilen puanlar ayrı \nayrı tutanağa geçirilir. Sınavda başarılı sayılmak için sınav kurulu üyelerince verilen puanların \naritmetik ortalamasının en az 60 olması şarttır. \nb) Adayların atamaya esas başarı puanı, belediye tarafından yapılan sözlü sınav puanı ile \nKPSS puanının aritmetik ortalaması alınmak suretiyle belirlenir ve Belediyenin internet adresinde \n(www.izmir-dikili.bel.tr) ilan edilir. \nc) Adayların atanmaya esas başarı puanlarının aynı olması halinde KPSS puanı yüksek \nolana öncelik tanınır. En yüksek başarı puanından başlamak üzere atama yapılacak kadro sayısı \nkadar asil aday ve asil aday sayısı kadar da yedek aday belirlenecektir. Asil ve yedek aday listeleri \nBelediyemizin internet adresinde (www.izmir-dikili.bel.tr) ilan edilecek ve listede yer alanlara \nayrıca yazılı tebligat yapılacaktır. \nd)  Sınav  Kurulu;  sınav  sonunda  personel  alımı  için  ilana  çıktığı  kadrolardan,  başarı \npuanlarını düşük bulduğu veya yeterli bulmadığı takdirde sınav duyurusunda ilan edilenlerin bir \nkısmını ya da hiçbirini alıp almama hakkına sahiptir. \ne) Başvuru ve işlemler sırasında gerçeğe aykırı beyanda bulunduğu veya herhangi bir \nşekilde  gerçeği  sakladığı  tespit  edilenlerin  sınavları  geçersiz  sayılır  ve  bunların  atamaları \nyapılmaz. Bu gibi durumları tespit edilenlerin atamaları yapılmış olsa dahi atamaları iptal edilir. \nBu kişiler hiçbir hak talep edemezler ve haklarında Cumhuriyet Başsavcılığına suç duyurusunda \nbulunulacaktır. \nf)  Sınav  sonuçlarına,  başarı  listesinin  Belediyemizin  internet adresinde  (www.izmir-\ndikili.bel.tr) ilanından itibaren yedi gün içinde yazılı olarak itiraz edilebilir. İtirazlar, sınav kurulu \ntarafından yedi gün içerisinde sonuçlandırılır ve ilgiliye yazılı olarak bilgi verilir. \nİlan Olunur. \n       13350/1-1 ",
+      "kurumAdi": "İzmir İli Dikili Belediye Başkanlığı",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlanda sadece İnşaat Mühendisliği ve Mimarlık kadroları aranmaktadır. Elektrik-Elektronik Mühendisliği veya 4001 (Tüm Lisans) kadrosu bulunmamaktadır.",
+        "kurumAdi": "İzmir İli Dikili Belediye Başkanlığı",
+        "pozisyonAdi": "İnşaat Mühendisi / Mimar",
+        "kontenjan": "3",
+        "kpssSarti": "KPSSP3 en az 70 puan",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "En az (B) sınıfı sürücü belgesine sahip olmak",
+        "basvuruTarihleri": "08/02/2027 - 10/02/2027",
+        "basvuruYeri": "Cumhuriyet Mahallesi 313 Sokak No:22 Dikili/İZMİR adresindeki Dikili Belediye Başkanlığı İnsan Kaynakları ve Eğitim Müdürlüğü veya personel@izmir-dikili.bel.tr mail adresi",
+        "onemliNotlar": "Sözlü sınav 25/02/2027 tarihinde yapılacaktır."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "7a88be2aea",
+      "createdAt": "2026-12-26T00:16:52.219Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261226_20261226_4_13_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Tekirdağ Büyükşehir Belediye Başkanlığından: (26.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-13.pdf",
+      "date": "26.12.2026",
+      "content": "RESMÎ GAZETE PERSONEL ALIM İLANI\nKurum: Tekirdağ Büyükşehir Belediye Başkanlığından:\nTarih: 26.12.2026\nLink: https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-13.pdf\n\nİLAN METNİ:\n\n\n \nTekirdağ Büyükşehir Belediye Başkanlığından: \nİLK DEFA ATANMAK ÜZERE MEMUR ALIM İLANI \nTekirdağ  Büyükşehir  Belediye  Başkanlığı  bünyesinde,  657  sayılı Devlet  Memurları \nKanunu’na tabi olarak istihdam edilmek üzere; Mahalli İdarelere İlk Defa Atanacaklara Dair \nSınav ve Atama Yönetmeliği hükümlerine göre aşağıda unvanı, sınıfı, derecesi, adedi, nitelikleri, \nKPSS puan türü, KPSS taban puanı ve diğer şartları taşımak kaydıyla belirtilen boş kadrolara \naçıktan atama yoluyla memur alınacaktır. \nSıra \nNo \nKadro \nÜnvanı \nHizmet \nSınıfı \nKadro \nDerecesi \nKadro \nAdedi \nNiteliği                      Cinsiyeti                      \nKPSS \nPuan \nTürü \nKPSS \nTaban \nPuanı \n1  Mühendis  TH 6 4 \n-Lisans düzeyinde eğitim \nveren fakültelerin elektrik \nmühendisliği programından \nmezun olmak. \n-En az (B) sınıfı sürücü \nbelgesine sahip olmak. \nKadın/ \nErkek \nP3              70              \n2          Mühendis     TH     7     4     \n-Lisans düzeyinde eğitim \nveren fakültelerin makine \nmühendisliği programından \nmezun olmak. \n-En az (B) sınıfı sürücü \nbelgesine sahip olmak. \nKadın/ \nErkek \nP3              70              \n3        Mühendis        \nTH \n8               4               \n-Lisans düzeyinde eğitim \nveren fakültelerin inşaat \nmühendisliği programından \nmezun olmak. \n-En az (B) sınıfı sürücü \nbelgesine sahip olmak. \nKadın/ \nErkek \nP3              70              \nBAŞVURU GENEL VE ÖZEL ŞARTLARI: \nBelediyemizin yukarıda belirtilen boş memur kadroları için yapılacak başvurularda aranan \ngenel ve özel şartlar aşağıda belirtilmiştir. \n1. BAŞVURU GENEL ŞARTLARI:  \nİlan  edilen  memur  kadrolarına  atanmak  için  başvuracak  adayların  657  sayılı  Devlet \nMemurları Kanunu’nun 48’inci maddesinin (A) fıkrasında belirtilen aşağıdaki genel şartlara sahip \nolmaları gerekmektedir.  \na) Türk vatandaşı olmak, \nb) Kamu haklarından mahrum bulunmamak,  \nc) Türk Ceza Kanunu’nun 53’üncü maddesinde belirtilen süreler geçmiş olsa bile; kasten \nişlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına ya da affa uğramış olsa bile \ndevletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, \nirtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye \nfesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama \nveya kaçakçılık suçlarından mahkûm olmamak,  \n\n \nd) Erkek  adaylar  için  askerlik  durumu  itibariyle;  askerlikle  ilgisi  bulunmamak  veya \naskerlik çağına gelmemiş bulunmak ya da askerlik çağına gelmiş ise muvazzaf askerlik hizmetini \nyapmış yahut ertelenmiş veya yedek sınıfa geçirilmiş olmak,  \ne) Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak,  \nf) İlan edilen kadrolar için aranan diğer başvuru şartlarını taşımak. \n2. BAŞVURU ÖZEL ŞARTLARI:  \na) İlan  edilen  memur  kadroları  için  mezun  olunan  okul  itibarıyla  öğrenim  şartlarını \ntaşımak ve bu öğrenimle ilgili olarak 2026 yılı Kamu Personeli Seçme Sınavından (KPSS (B) \ngrubu) alım yapılacak kadroların karşısındaki puan türünden, belirtilen asgari KPSS puanını almış \nolmak, \nb) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve \ntabloların nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak. \n3. BAŞVURU ESNASINDA ADAYLARDAN İSTENİLEN BELGELER \nBaşvuru sırasında; sınava girmek isteyen adaylar, Kariyer Kapısı Platformu üzerinden \ntemin edecekleri başvuru formunu doldurup imzalayarak Kariyer Kapısı’na ekleyeceklerdir. \na) Son  altı  ay  içerisinde  çekilmiş  1  (bir)  adet  vesikalık  fotoğraf  (Başvuru  formuna \nyapıştırılacak.) \nb) Mezuniyet Bilgisi (Başvuru sırasında e-Devlet Kapısı’ndan otomatik kaydedilecektir.) \n(Mezuniyet bilgileri otomatik olarak gelmeyen adaylar başvuru esnasında onaylı diploma örneği \nveya mezuniyet belgelerini PDF formatında sisteme yükleyeceklerdir.) \nc) KPSS  Sınav  Sonuç  Bilgisi  (Başvuru  sırasında  e-Devlet  Kapısı’ndan  otomatik \nkaydedilecektir.) \nd) Kimlik Bilgileri (Başvuru sırasında e-Devlet Kapısı’ndan otomatik kaydedilecektir.) \ne) Sürücü Belgesi (Başvuru sırasında e-Devlet Kapısı’ndan otomatik kaydedilecektir.) \nf) Yurt içindeki veya dışındaki öğrenim kurumlarından mezun olup bu ilanda aranılan \nöğrenim durumuna ilişkin denkliği olan adayların, denklik gösterir belgelerini başvuru esnasında \n“Diğer  Belgeleriniz”  sekmesi  altında  bulunan  “Denklik  Belgesi” alanına  yüklemeleri \ngerekmektedir. \nElektronik ortamda başvurusunu tamamlayan adaylardan istenilen bilgi ve belgeler kurum \ntarafından e-Devlet Kapısı üzerinden temin edileceğinden fiziki olarak herhangi bir evrak teslim \nedilmeyecektir.  \n4. BAŞVURU YERİ, TARİHİ VE ŞEKLİ: \na) Başvurular,  01/02/2027  –  05/02/2027  tarihleri  arasında  e-Devlet  Kapısı  Tekirdağ \nBüyükşehir Belediyesi – Kariyer Kapısı Kamu İşe Alım hizmeti veya Kariyer Kapısı Platformu \n(https://kariyerkapisi.gov.tr) üzerinden sadece elektronik ortamda yapılacaktır. Şahsen, kargo ya \nda posta yoluyla yapılan başvurular kabul edilmeyecektir.  \nb) Her  aday  eğitim  durumuna  göre  ilan  edilen  yalnızca  bir  kadroya  başvuru \nyapabilecektir.  Birden  fazla  kadroya  başvuru  yapan  adayların  başvuruları  geçersiz  sayılarak \ndeğerlendirmeye alınmayacaktır. \nc) Adayların başvuru sırasında tamamlaması gereken belgeler, e-Devlet başvuru hizmeti \nüzerinde ilgili kurumların hizmetinden otomatik olarak çekilecektir.  \nd) Adayların,  başvuru  formunu  eksiksiz  ve  doğru  olarak  doldurmaları  gerekmektedir. \nEksik bilgi ve belgelerle ya da nitelikleri uygun olmadığı halde yapılan başvurular Belediyemizce \ndeğerlendirmeye alınmayacaktır. \ne) Adayların mezuniyet bilgilerinde hata/eksiklik varsa veya mezuniyet bilgileri sistemden \ngelmediyse başvuru formunda ilgili kutucuğu işaretleyip güncel bilgilerini kendilerinin girmeleri, \ndiploma  veya  mezuniyet  belgelerini  (.pdf)  ya  da  (.jpeg)  formatında  sisteme  yüklemeleri \ngerekmektedir. \n\n \nf) Yurt dışındaki veya yurt içindeki öğretim kurumlarından mezun olup bu ilanda aranılan \nöğrenim durumuna ilişkin denkliği olan adayların, denklik gösterir belgelerini başvuru sırasında \n(.pdf) ya da (.jpeg) formatında “Diğer Belgeleriniz” sekmesi altında bulunan “Denklik Belgesi” \nalanına yüklemeleri gerekmektedir.  \ng) Fotoğrafı e-Devlet Kapısı ilgili hizmetinden gelmeyen adayların, vesikalık fotoğrafının \ntaratılmış halini, başvuru sırasında sisteme yüklemeleri gerekmektedir. Başvuru sırasında sisteme \nyüklenecek vesikalık fotoğrafın; son 6 ay içinde, yüz tamamen görünür şekilde ön cepheden \nçekilmiş ve adayın kolaylıkla tanınmasına imkân verecek nitelikte olması gerekmektedir.  \nh) Erkek adayların askerlik bilgileri başvuru sırasında e-Devlet üzerinden Millî Savunma \nBakanlığından  otomatik  olarak  gelmektedir.  Gelen  bilgilerde  hata  veya  eksiklik  olduğu \ndurumlarda adaylar tarafından askerlik şubesinden terhis veya askerlik durum belgesi alınarak \nbelgenin başvuru esnasında Kariyer Kapısı üzerinden ilgili alana yüklenmesi gerekmektedir. Aksi \ntakdirde sınav başvuru tarihleri içerisinde askerlikle ilişiği olmadığını belgeleyemeyen adayların \nbaşvuruları kabul edilmeyecektir.  \ni) “İşleminiz Başarıyla Gerçekleşmiştir.” ibaresi görülmeyen başvurular değerlendirmeye \nalınmayacaktır. Bu nedenle adaylar,  başvuru işleminin  tamamlanıp tamamlanmadığını kontrol \netmelidir.  \nj) Başvuru  işleminin  hatasız,  eksiksiz  ve  ilanda  yer  alan  hususlara  uygun  olarak \nyapılmasından,  istenilen  belgelerin  başvuru  aşamasında  sisteme yüklenmesinden  aday \nsorumludur. Bu hususlara riayet etmeyen aday, herhangi bir hak talep edemez.  \nk) İlanda belirtilen şartlara uygun olmayan başvurular, süresi içerisinde yapılmayan ve \nposta ile veya diğer şekillerde yapılan başvurular dikkate alınmaz.  \nl) Gerçeğe aykırı beyanda bulunduğu veya belge verdiği tespit edilenlerin sınav sonuçları \ngeçersiz sayılır ve atamaları yapılmaz. Atamaları yapılmış olsa dahi iptal edilir ve haklarında \n5237 sayılı Türk Ceza Kanunu’nun ilgili hükümleri uygulanmak üzere Cumhuriyet Başsavcılığına \nsuç duyurusunda bulunulur. \n5. BAŞVURULARIN DEĞERLENDİRİLMESİ VE BAŞVURUSU KABUL EDİLENLERİN \nİLANI: \na) T.C. Kimlik numarası ile ÖSYM kayıtlarının uyumunu kontrol etmek suretiyle adaylar \nKPSS puanlarına göre sıralanarak, en yüksek puanlı adaydan başlamak üzere atama yapılacak \nunvan  için  boş  kadro  sayısının  beş  katı  oranında  aday  sözlü  sınava  çağrılacaktır.  Sınava \nçağrılacak  son  sıradaki  adayla  aynı  KPSS  puanına  sahip  diğer  adaylar  da  sözlü  sınava \nçağrılacaktır. \nb) Sözlü  sınava  katılmaya  hak  kazanan  adayların  isim  listesi  ve  KPSS  puanları, \nbaşvuruların  değerlendirmesine  müteakip  Tekirdağ  Büyükşehir  Belediyesi  resmi  internet \nsayfasında (www.tekirdag.bel.tr) resmi internet sayfasında ve/veya Kariyer Kapısı Kamu İşe Alım \nPlatformunda ilan edilecektir.  \nc) Sınava  katılma  hakkını  elde  edemeyen  başvuru  sahiplerine  herhangi  bir  bildirimde \nbulunulmayacaktır.  \nd) Adaylar, Belediyemizce düzenlenen adayların kimlik bilgileri ile sınav yeri ve tarihinin \nbulunduğu  “Sınav  Giriş  Belgesi”ni,  Belediyemizin  resmi  internet  sayfası  üzerinden  temin \nedeceklerdir.  \n\n \ne) Adayların sözlü sınava gelirken sınava giriş belgesi ile birlikte T.C. kimlik numarasını \niçeren nüfus cüzdanı, ehliyet, pasaport ve benzeri resmi makamlarca verilmiş geçerli bir kimlik \nkartını  yanında  bulundurmaları  gerekmektedir.  Geçerli  kimlik  kartı  olmayanlar  sınava \ngiremeyeceklerdir. \n6. SINAVIN YERİ, ZAMANI VE KONULARI:  \na) 01/03/2027  -  03/03/2027  tarihleri  arasında  saat  09.00’da  başlamak  üzere  Atatürk \nMahallesi  57.  Alay  Caddesi  No:6 Süleymanpaşa/TEKİRDAĞ  adresinde  bulunan  Tekirdağ \nBelediyesi hizmet binasında sözlü sınav yapılacaktır. Sözlü sınav aynı gün içerisinde bitirilemez \nise ertesi günlerde devam edilecektir.  \nb) Sınava  girmeye  hak  kazandığı halde,  ilan  edilen  sınav  tarihinde  sınava  katılmayan \nve/veya mazeretine binaen katılamayan adaylar, sınav hakkını kaybetmiş sayılacaktır. \nSınav Konuları: \nSözlü sınav; \n1. Türkiye Cumhuriyeti Anayasası, \n2. Atatürk İlkeleri ve İnkılâp Tarihi, \n3. 657 sayılı Devlet Memurları Kanunu, \n4. Mahalli İdareler ile ilgili temel mevzuat konuları ile kadro unvanına ilişkin mesleki ve \nuygulamalı bilgi ve yeteneğin ölçülmesini kapsar. \n7. SINAVIN DEĞERLENDİRİLMESİ VE SINAV SONUÇLARINA İTİRAZ:  \na) Sınavda Değerlendirme; Türkiye Cumhuriyeti Anayasası, Atatürk İlke ve İnkılapları \nTarihi, 657 sayılı Devlet Memurları Kanunu, mahalli idareler ile ilgili temel mevzuat konularında \n15’er puan, kadro unvanına ilişkin mesleki ve uygulamalı bilgi ve yeteneğin ölçülmesinde ise 40 \npuan olmak üzere toplamda 100 tam puan üzerinden yapılır. Sınavda başarılı sayılmak için sınav \nkurulu üyelerince verilen puanların aritmetik ortalamasının en az 60 olması şarttır.  \nb) Adayların atamaya esas başvuru puanı; Belediyemiz tarafından yapılan sözlü puanı ile \nKPSS  puanının  aritmetik  ortalaması  alınmak  suretiyle  belirlenecek  ve  Belediyemiz  internet \nsitesinden (https://www.tekirdag.bel.tr) ve/veya Kariyer Kapısı Kamu İşe Alım Platformundan \nilan edilecektir. \nc) Adayların atanmaya esas başarı puanlarının aynı olması halinde KPSS puanı yüksek \nolana öncelik tanınır. En yüksek başarı puanından başlamak üzere atama yapılacak kadro sayısı \nkadar asıl aday ve asıl aday sayısını geçmemek şartıyla idarece yeterli görülecek sayıda yedek \naday belirlenecektir. Asıl ve yedek aday listeleri Belediyemizin internet adresinde ilan edilecek ve \nlistede yer alanlara ayrıca yazılı tebligat yapılacaktır. \nd) Sınav  Kurulu;  sınav  sonunda  personel  alımı  için  ilana  çıktığı  kadrolardan,  başarı \npuanlarını düşük bulduğu veya yeterli bulmadığı takdirde sınav duyurusunda ilan edilenlerin bir \nkısmını ya da hiçbirini alıp almama hakkına sahiptir. \ne) Başvuru  ve  işlemler  sırasında  gerçeğe  aykırı  beyanda  bulunduğu  veya  herhangi  bir \nşekilde  gerçeği  sakladığı  tespit  edilenlerin  sınavları  geçersiz  sayılır  ve  bunların  atamaları \nyapılmaz. Bu gibi durumları tespit edilenlerin atamaları yapılmış olsa dahi atamaları iptal edilir. \nBu kişiler hiçbir hak talep edemezler ve haklarında Cumhuriyet Başsavcılığına suç duyurusunda \nbulunulacaktır. \nf) Sınav sonuçlarına, başarı listesinin Belediyemizin internet adresinde ilanından itibaren \nyedi gün içinde yazılı olarak itiraz edilebilir. İtirazlar, sınav kurulu tarafından yedi gün içerisinde \nsonuçlandırılır ve ilgiliye yazılı olarak bilgi verilir. \nİlan Olunur. \n       13351/1-1 ",
+      "kurumAdi": "Tekirdağ Büyükşehir Belediye Başkanlığı",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlanda Elektrik-Elektronik Mühendisliği mezunlarına uygun kadro bulunmamaktadır. Sadece elektrik mühendisliği, makine mühendisliği ve inşaat mühendisliği branşlarından alım yapılmaktadır.",
+        "kurumAdi": "Tekirdağ Büyükşehir Belediye Başkanlığı",
+        "pozisyonAdi": "Mühendis (Elektrik Mühendisliği)",
+        "kontenjan": "4",
+        "kpssSarti": "KPSSP3 en az 70 puan",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "En az (B) sınıfı sürücü belgesine sahip olmak",
+        "basvuruTarihleri": "01/02/2027 – 05/02/2027",
+        "basvuruYeri": "e-Devlet Kapısı Tekirdağ Büyükşehir Belediyesi – Kariyer Kapısı Kamu İşe Alım hizmeti veya Kariyer Kapısı Platformu",
+        "onemliNotlar": "Sözlü sınav yapılacaktır."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "bf7992298f",
+      "createdAt": "2026-12-26T00:16:53.833Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261226_20261226_4_15_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Konya Teknik Üniversitesi Rektörlüğünden: (26.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-15.pdf",
+      "date": "26.12.2026",
+      "content": "RESMÎ GAZETE PERSONEL ALIM İLANI\nKurum: Konya Teknik Üniversitesi Rektörlüğünden:\nTarih: 26.12.2026\nLink: https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-15.pdf\n\nİLAN METNİ:\n\n\n26.12.2026\n\t\n“CUMARTES\nİ\n”\n\t\nYALÇIN\n \n13303\n\t\n“EBYS\n‐\nPDF’DEN\n\t\nÇEV\nİ\nRME”\n \n“ÇE\nŞİ\nTL\nİ\tİ\nlanlar”\n\t\n1 \nKonya Teknik Üniversitesi Rektörlüğünden: \nÖĞRETİM ÜYESİ ALIM İLANI \nÜniversitemizin  aşağıda  belirtile\nn  birimlerinde  boş  bulunan  kad\nrolarına,  2547  sayılı  Yükseköğre\ntim  Kanunu,  Öğretim  Üyeliğine  Y\nükseltilme  ve \nAtanma  Yönetmeliği  hükümleri  ile  Yükseköğretim  Kurulu  Başkanlığ\nı  tarafından  onaylanan  yürürlükteki  Konya  Teknik  Üniversitesi  A\nkademik  Atama  - \nYükseltme Ölçütleri ve Uygulama Esaslarına göre öğretim üyesi a\nlınacaktır. \nBaşvuru süresi bu ilanın Resmi Gazete’de yayım tarihinden itiba\nren 15 gün olup, süresi içinde yapılmayan başvurular kabul edil\nmeyecektir. İdarenin \nuygun görmesi halinde ilanın her aşaması iptal edilebilir veya \ndüzeltme metni yayımlanabilir. \nAyrıntılı ilan metni ile Başvuru Formları, Üniversitemizin (htt\np://www.ktun.edu.tr/) web sayfası\nnın duyurular bölümünde mevcut\ntur.  \nİ\nLAN NO\n \n B\nİ\nR\nİ\nM\nİ\n                                                            BÖLÜM                              \nANAB\nİ\nL\nİ\nM DALI /\n \nPROGRAM \n KADRO \n DERECE \n ADET \n ÖZEL \nŞ\nART \n 2026-23 \n Mimarl\nı\nk ve Tasar\nı\nm \nFakültesi \n Mimarl\nı\nk \n Bina Bilgisi \n Profesör \n 1 \n 1 \nLisans  ve  Lisansüstü  e\nğ\nitimleri  ile  Doçentlik  ünvan\nı\nn\nı\n  Mimarl\nı\nk\n \nalan\nı\nnda alm\nı\nş\n olmak. Bölgeselcilik ve mekânsal kimlik\n \nkonular\nı\nnda\n \nçal\nı\nş\nmalar yapm\nı\nş\n olmak. \n 2026-24 \n Mimarl\nı\nk ve Tasar\nı\nm \nFakültesi \n Mimarl\nı\nk                                                  Yap\nı\n Bilgisi \n Profesör \n 1 \n 1 \nLisans  ve  Lisansüstü  e\nğ\nitimleri  ile  Doçentlik  ünvan\nı\nn\nı\n  Mimarl\nı\nk\n \nalan\nı\nnda  alm\nı\nş\n  olmak.  Bina  enerji  performans\nı\n  ve  enerji  etkin\n \nbina\n \nkonular\nı\nnda çal\nı\nş\nmalar yapm\nı\nş\n olmak. \n 2026-25 \n Mimarl\nı\nk ve Tasar\nı\nm \nFakültesi \n \nŞ\nehir ve Bölge Planlama \n \nŞ\nehircilik \n Profesör \n 1 \n 1 \nDoçentlik  ünvan\nı\nn\nı\n \nŞ\nehir  ve  Bölge  Planlama  bilim  alan\nı\nnda  alm\nı\nş\n \nolmak.   Kentsel   dönü\nş\nüm,   kentsel   yay\nı\nlma   ve   sürdürülebilirlik\n \nkonular\nı\nnda  bilimsel  yay\nı\nnlar  yapm\nı\nş\n  olmak  ve  kentsel  dönü\nş\nüm\n \nalan\nı\nnda lisans ve lisansüstü düzeyde dersler vermi\nş\n olmak. \n 2026-26 \n Mühendislik ve Do\nğ\na \nBilimleri Fakültesi \n  Endüstri  Mühendisli\nğ\ni \n  Endüstri  Mühendisli\nğ\ni \n Profesör \n 1 \n 1 \nLisans  ve  Lisansüstü  e\nğ\nitimlerini  Endüstri  Mühendisli\nğ\ni  alan\nı\nnda\n \nyapm\nı\nş\n olmak. Veri zarflama analizi yöntemi ile performans\n \nölçümü\n \nve   yaz\nı\nl\nı\nm   proje   yönetiminde   kaynak   atamalar\nı\n \nkonular\nı\nnda\n \nçal\nı\nş\nmalar yapm\nı\nş\n olmak. \n\n26.12.2026\n\t\n“CUMARTES\nİ\n”\n\t\nYALÇIN\n \n13303\n\t\n“EBYS\n‐\nPDF’DEN\n\t\nÇEV\nİ\nRME”\n \n“ÇE\nŞİ\nTL\nİ\tİ\nlanlar”\n\t\n2 \n 2026-27 \n Mühendislik ve Do\nğ\na \nBilimleri Fakültesi \n Endüstri Mühendisli\nğ\ni              Endüstri       Mühendisli\nğ\ni \n Profesör \n 1 \n 1 \nLisans  ve  Lisansüstü  e\nğ\nitimleri  ile  Doçentlik  ünvan\nı\nn\nı\n  Endüstri\n \nMühendisli\nğ\ni  alan\nı\nnda  alm\nı\nş\n  olmak.  Geni\nş\nletilmi\nş\n  bulan\nı\nk  küme\n \nyakla\nş\nı\nmlar\nı\n (nötrosofik Z say\nı\nlar\nı\n, q-rung görüntü bulan\nı\nk\n \nkümeleri)\n \nve gezgin sat\nı\nc\nı\n problemi konular\nı\nnda çal\nı\nş\nmalar\n \nyapm\nı\nş\n olmak. \n 2026-28 \n Mühendislik ve Do\nğ\na \nBilimleri Fakültesi \n Harita Mühendisli\nğ\ni \n Fotogrametri \n Profesör \n 1 \n 1 \nLisans   ve   Lisansüstü   e\nğ\nitimlerini   Harita   Mühendisli\nğ\ni   alan\nı\nnda\n \nyapm\nı\nş\n olmak.  Web Tabanl\nı\n CBS, yenilenebilir enerji kaynaklar\nı\n \nve\n \ndo\nğ\nal afet risk analizleri alanlar\nı\nnda çal\nı\nş\nmalar yapm\nı\nş\n olmak. \n 2026-29 \n Mühendislik ve Do\nğ\na \nBilimleri Fakültesi \n Jeoloji Mühendisli\nğ\ni                      Uygulamal\nı\n Jeoloji \n Profesör \n 1 \n 1 \nLisans   ve   Lisansüstü   e\nğ\nitimleri   ile   Doçentlik   ünvan\nı\nn\nı\n   Jeoloji\n \nMühendisli\nğ\ni  alan\nı\nnda  alm\nı\nş\n  olmak.  Tahribats\nı\nz  test  yöntemleri\n \nve\n \nyapay  zekâ  tabanl\nı\n  modelleme  tekniklerinin  jeolojik  ve\n \nkültürel\n \nmiras\nı\nn  karakterizasyonu  ile  korunmas\nı\nna  yönelik\n \nuygulamalar\nı\n \nüzerine çal\nı\nş\nmalar olmak. \n 2026-30 \n Mühendislik ve Do\nğ\na \nBilimleri Fakültesi \n Kimya Mühendisli\nğ\ni \n Proses ve Reaktör \nTasar\nı\nm\nı\n \n Profesör \n 1 \n 1 \nLisans   ve   Lisansüstü   e\nğ\nitimleri   ile   Doçentlik   ünvan\nı\nn\nı\n   Kimya\n \nMühendisli\nğ\ni  alan\nı\nnda  alm\nı\nş\n  olmak.  Kaliksaren  kimyas\nı\n  ile  QCM\n \nsensör  uygulamalar\nı\n  ve  metal-organik  kafes  (MOF)  alanlar\nı\nnda\n \nbilimsel çal\nı\nş\nmalar yapm\nı\nş\n olmak. \n 2026-31 \n Mühendislik ve Do\nğ\na \nBilimleri Fakültesi \n Kimya Mühendisli\nğ\ni \n Temel \nİş\nlemler ve\n \nTermodinamik \n Profesör \n 1 \n 1 \nLisans   ve   Lisansüstü   e\nğ\nitimleri   ile   Doçentlik   ünvan\nı\nn\nı\n   Kimya\n \nMühendisli\nğ\ni   alan\nı\nnda   alm\nı\nş\n   olmak.   Adsorpsiyon   prosesleri   ile\n \nperovskit ve organik güne\nş\n hücreleri alanlar\nı\nnda\n \nulusal/uluslararas\nı\n \nçal\nı\nş\nmalar yapm\nı\nş\n olmak. \n 2026-32 \n Teknik Bilimler\n \nMeslek \nYüksekokulu \n Elektronik ve\n \nOtomasyon\n \n Kontrol ve\n \nOtomasyon\n \nTeknolojisi \n Dr.Ö\nğ\nr. \nÜyesi \n 4 \n 1 \nLisans  ve  Lisansüstü  e\nğ\nitimlerini  Elektrik-Elektronik\n \nMühendisli\nğ\ni\n \nalan\nı\nnda yapm\nı\nş\n olmak. Derin ö\nğ\nrenme tabanl\nı\n \ngörüntü ön i\nş\nleme,\n \ns\nı\nn\nı\nfland\nı\nrma,     segmentasyon     ve     matematiksel\n \nmodelleme\n \nkonular\nı\nnda bilimsel çal\nı\nş\nmalar yapm\nı\nş\n olmak. \nİlan olunur. \n13303/1-1 ",
+      "kurumAdi": "Konya Teknik Üniversitesi",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "Konya Teknik Üniversitesi Rektörlüğü tarafından yayımlanan Dr. Öğr. Üyesi kadrosu için 'Lisans ve Lisansüstü eğitimlerini Elektrik-Elektronik Mühendisliği alanında yapmış olmak' şartı aranmaktadır.",
+        "kurumAdi": "Konya Teknik Üniversitesi",
+        "pozisyonAdi": "Dr. Öğr. Üyesi (Elektrik-Elektronik Mühendisliği)",
+        "kontenjan": "1",
+        "kpssSarti": "Aranmıyor (Akademik Kadro)",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Üniversitenin akademik atama ve yükseltme ölçütlerine göre belirlenmektedir",
+        "tecrubeVeSertifika": "Lisans ve Lisansüstü eğitimlerini Elektrik-Elektronik Mühendisliği alanında yapmış olmak. Derin öğrenme tabanlı görüntü ön işleme, sınıflandırma, segmentasyon ve matematiksel modelleme konularında bilimsel çalışmalar yapmış olmak.",
+        "basvuruTarihleri": "Resmi Gazete'de yayımlandığı tarihten itibaren 15 gün",
+        "basvuruYeri": "Konya Teknik Üniversitesi web sayfası (http://www.ktun.edu.tr/)",
+        "onemliNotlar": "Akademik kadro alımıdır. Süresi içinde yapılmayan başvurular kabul edilmeyecektir."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "ca8bad6bba",
+      "createdAt": "2026-12-26T00:16:55.604Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "kadroTuru": "EEM",
+      "notifiedAt": "2026-12-26T00:16:56.508Z"
     }
   ],
   "reminders": [
@@ -24431,7 +24839,9 @@
     "ilangov_2338471",
     "23008e0a11",
     "ilangov_2338456",
-    "4455df5258"
+    "4455df5258",
+    "rg_20261226_20261226_4_15_pdf",
+    "ca8bad6bba"
   ],
   "notifiedJobs": [
     {
@@ -24985,6 +25395,14 @@
       "id": "ilangov_2338456",
       "shortId": "4455df5258",
       "sentAt": "2026-12-25T14:15:30.228Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "rg_20261226_20261226_4_15_pdf",
+      "shortId": "ca8bad6bba",
+      "sentAt": "2026-12-26T00:16:56.503Z",
       "recipients": [
         "5204394626"
       ]
