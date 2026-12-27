@@ -1,8 +1,8 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 26.12.2026 23:56:12  
-> **Taranan Toplam Aday İlan:** 2  
-> **Başvurulabilecek Uygun İlan:** 24  
+> **Son Güncelleme:** 27.12.2026 06:04:35  
+> **Taranan Toplam Aday İlan:** 6  
+> **Başvurulabilecek Uygun İlan:** 25  
 
 ## 📋 Hızlı Bakış Tablosu
 
@@ -26,6 +26,7 @@
 | **DÜZCE ÜNİVERSİTESİ REKTÖRLÜĞÜ** | Araştırma Görevlisi (Elektrik-Elektronik Mühendisliği) | 2 | ALES 70 puan | 25.12.2026 - 08.01.2027 | [İlana Git](https://www.ilan.gov.tr/ilan/2338456/kamu-akademik-personel-akademik-personel-alimlari-duzce-universitesi-ogretim-elemani-alim-ilani) |
 | **GEBZE TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ** | Araştırma Görevlisi (Savunma Teknolojileri Anabilim Dalı) | 1 | ALES en az 70 puan | Resmi Gazete'de yayımlandığı tarih - 11.01.2027 | [İlana Git](https://www.ilan.gov.tr/ilan/2338482/kamu-akademik-personel-akademik-personel-alimlari-gebze-teknik-universitesi-rektorlugu-ogretim-elemani-alim-ilani) |
 | **Konya Büyükşehir Belediye Başkanlığı** | Mühendis (Elektrik-Elektronik, Elektrik, Elektronik ve Haberleşme) | 6 | KPSSP3 en az 70 puan | 09/02/2027 - 11/02/2027 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-12.pdf) |
+| **Bilecik İl Özel İdaresi** | Elektrik-Elektronik Mühendisi | 1 | KPSSP3 en az 60 puan | 08/02/2027 – 12/02/2027 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261227-4-6.pdf) |
 | **Hazine ve Maliye Bakanlığı** | Vergi Müfettiş Yardımcısı | 20 (Mühendislik Mezunları İçin, Toplam: 100) | 2025 veya 2026 KPSSP1, KPSSP2 veya KPSSP3 puan türünden en az 80 puan | 1 Mart 2027 - 12 Mart 2027 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-3.pdf) |
 | **İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.** | Mühendis / Bilişim Personeli | Belirtilmemiş | Aranmıyor (Kurum dışı kamu işçi alımı) | 30.05.2027 tarihine kadar | [İlana Git](https://www.iskur.gov.tr/medya/i43lfreq/isbak1.pdf) |
 | **Sağlık Bakanlığı** | Sözleşmeli Bilişim Personeli | 9 | KPSSP3 puanı ve KPSS dışındaki kadrolar için ilgili mevzuattaki şartlar | İlan detaylarında belirtilen tarihler arasındadır | [İlana Git](https://ilan.memurlar.net/ilan/87272/saglik-bakanligi-9-sozlesmeli-bilisim-personeli-alacak.html) |
@@ -361,7 +362,25 @@
 
 ---
 
-### 19. Hazine ve Maliye Bakanlığı
+### 19. Bilecik İl Özel İdaresi
+
+- **Pozisyon:** Elektrik-Elektronik Mühendisi
+- **Kaynak:** T.C. Resmî Gazete
+- **Kontenjan:** 1
+- **KPSS Şartı:** KPSSP3 en az 60 puan
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** Aranmıyor
+- **Özel Şartlar / Tecrübe:** Arazide çalışmaya engel durumu olmadığını beyan etmek
+- **Başvuru Tarihleri:** 08/02/2027 – 12/02/2027
+- **Başvuru Yeri / Şekli:** Bilecik İl Özel İdaresine ait bilecik@bilecikozelidare.gov.tr mail adresine elektronik ortamda veya şahsen/posta yoluyla Bilecik İl Özel İdaresi İnsan Kaynakları Eğitim Müdürlüğüne
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanda Elektrik-Elektronik Mühendisliği lisans programı mezunlarının başvurabileceği Elektrik-Elektronik Mühendisi kadrosu yer almaktadır.
+- **Önemli Notlar:** Sözlü sınav 05/03/2027 tarihinde yapılacaktır.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261227-4-6.pdf)**
+
+---
+
+### 20. Hazine ve Maliye Bakanlığı
 
 - **Pozisyon:** Vergi Müfettiş Yardımcısı
 - **Kaynak:** T.C. Resmî Gazete
@@ -379,7 +398,7 @@
 
 ---
 
-### 20. İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
+### 21. İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
 
 - **Pozisyon:** Mühendis / Bilişim Personeli
 - **Kaynak:** İŞKUR Kurum Dışı / Kamu İşçi
@@ -397,7 +416,7 @@
 
 ---
 
-### 21. Sağlık Bakanlığı
+### 22. Sağlık Bakanlığı
 
 - **Pozisyon:** Sözleşmeli Bilişim Personeli
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
@@ -415,7 +434,7 @@
 
 ---
 
-### 22. Yükseköğretim Kalite Kurulu Başkanlığı
+### 23. Yükseköğretim Kalite Kurulu Başkanlığı
 
 - **Pozisyon:** Uzman Yardımcısı
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
@@ -433,7 +452,7 @@
 
 ---
 
-### 23. Doğu Karadeniz Kalkınma Ajansı
+### 24. Doğu Karadeniz Kalkınma Ajansı
 
 - **Pozisyon:** Uzman Personel
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
@@ -451,7 +470,7 @@
 
 ---
 
-### 24. Merkezi Finans ve İhale Birimi
+### 25. Merkezi Finans ve İhale Birimi
 
 - **Pozisyon:** Uzman Yardımcısı / Uzman
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
