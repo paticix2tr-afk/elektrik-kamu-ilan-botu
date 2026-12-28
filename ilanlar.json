@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-28T00:11:34.266Z",
+  "lastRun": "2026-12-28T06:57:25.859Z",
   "subscribers": [
     "5204394626"
   ],
@@ -24411,7 +24411,7 @@
       "createdAt": "2026-12-26T00:12:43.694Z",
       "notifiedTelegram": false,
       "notifiedChatIds": [],
-      "updatedAt": "2026-12-28T00:08:00.678Z",
+      "updatedAt": "2026-12-28T06:53:07.961Z",
       "isExpired": true
     },
     {
@@ -25135,6 +25135,276 @@
       "shortId": "38c2d00bd4",
       "createdAt": "2026-12-28T00:11:30.773Z",
       "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_8373a89aeffb",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Metropol İmar A.Ş.",
+      "title": "Metropol İmar A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/ueanmlu0/ek-1.pdf",
+      "date": "28.12.2026 23:55 (bugün sona eriyor)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Metropol İmar A.Ş."
+      },
+      "shortId": "7702111a85",
+      "createdAt": "2026-12-28T06:53:42.153Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_8a2e50382f3b",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Çankırı Orta Sosyal Dayanışma Yardımlaşa Vakfı",
+      "title": "Çankırı Orta Sosyal Dayanışma Yardımlaşa Vakfı",
+      "link": "https://www.iskur.gov.tr/medya/5tkbjzxm/çankırı-orta-sosyal-dayanışma-yardımlaşa-vakfı-05012027_page-0002.jpg",
+      "date": "05.01.2027 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Çankırı Orta Sosyal Dayanışma Yardımlaşa Vakfı"
+      },
+      "shortId": "e23349b7ab",
+      "createdAt": "2026-12-28T06:53:58.923Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_edc412b9e774",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Diyarbakır Lice SYDV",
+      "title": "Diyarbakır Lice SYDV - 28.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/xd5jvhny/diyarbakır-lice-sydv-28122026.pdf",
+      "date": "31.12.2026 17:00 (son 3 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Diyarbakır Lice SYDV"
+      },
+      "shortId": "6c11abc506",
+      "createdAt": "2026-12-28T06:54:06.001Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_ba3a0779b6c4",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Gebze Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "title": "Gebze Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "link": "https://www.iskur.gov.tr/medya/kv1ba3we/gebze-sydv.pdf",
+      "date": "31.12.2026 00:00 (son 2 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Gebze Sosyal Yardımlaşma ve Dayanışma Vakfı"
+      },
+      "shortId": "bee0b76b77",
+      "createdAt": "2026-12-28T06:54:27.073Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_2a5ddb395d5e",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "GEBZE KAYMAKAMLIĞI SYDV",
+      "title": "GEBZE KAYMAKAMLIĞI SYDV",
+      "link": "https://www.iskur.gov.tr/medya/3bcoweus/işkur-ek-1.pdf",
+      "date": "31.12.2026 00:00 (son 2 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "GEBZE KAYMAKAMLIĞI SYDV"
+      },
+      "shortId": "919b471f7c",
+      "createdAt": "2026-12-28T06:54:27.110Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_fa73f1655dec",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Konya Beyşehir Altıngöl Turizm Ulaşım İnşaat Gıda Enerji San. Tic. A. Ş.",
+      "title": "Konya Beyşehir Altıngöl Turizm Ulaşım İnşaat Gıda Enerji San. Tic. A. Ş.",
+      "link": "https://www.iskur.gov.tr/medya/gk4kvo5i/12119173-altıngoel.pdf",
+      "date": "28.12.2026 17:00 (bugün sona eriyor)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Konya Beyşehir Altıngöl Turizm Ulaşım İnşaat Gıda Enerji San. Tic. A. Ş."
+      },
+      "shortId": "23e8229433",
+      "createdAt": "2026-12-28T06:54:30.324Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_83de1eafd053",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Rize Çalışma ve İş Kurumu İl Müdürlüğü 01.01.2027 -31.12.2029 Dönemi 2 adet Şoförlü Araç Kiralama Hizmet Alım İhalesi Sonuç İlanı  04.01.2027",
+      "title": "Rize Çalışma ve İş Kurumu İl Müdürlüğü 01.01.2027 -31.12.2029 Dönemi 2 adet Şoförlü Araç Kiralama Hizmet Alım İhalesi Sonuç İlanı  04.01.2027",
+      "link": "https://www.iskur.gov.tr/medya/4oqd10ub/ihale-sonuç-ilanı.pdf",
+      "date": "04.01.2027 23:55",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Rize Çalışma ve İş Kurumu İl Müdürlüğü 01.01.2027 -31.12.2029 Dönemi 2 adet Şoförlü Araç Kiralama Hizmet Alım İhalesi Sonuç İlanı  04.01.2027"
+      },
+      "shortId": "8fb01b5149",
+      "createdAt": "2026-12-28T06:54:39.129Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_bb45b56c302d",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Samsun Terme İnşaat Sanayi ve Ticaret Ltd. Şti.",
+      "title": "Samsun Terme İnşaat Sanayi ve Ticaret Ltd. Şti.",
+      "link": "https://www.iskur.gov.tr/medya/uwvd0hap/kurum-dis-i-kamu-i-s-c-i-alimi-i-lan-formu-terme5.pdf",
+      "date": "29.12.2026 23:59 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Samsun Terme İnşaat Sanayi ve Ticaret Ltd. Şti."
+      },
+      "shortId": "d053bf8518",
+      "createdAt": "2026-12-28T06:54:43.205Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_1f63d74bd746",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Sivas Altınyayla Sosyal Yardımlaşma ve Dayanışma Vakfı 04.01.2027",
+      "title": "Sivas Altınyayla Sosyal Yardımlaşma ve Dayanışma Vakfı 04.01.2027",
+      "link": "https://www.iskur.gov.tr/medya/pi2comj2/sivas-altınyayla-sosyal-yardımlaşma-ve-dayanışma-vakfı-04012027.pdf",
+      "date": "04.01.2027 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Sivas Altınyayla Sosyal Yardımlaşma ve Dayanışma Vakfı 04.01.2027"
+      },
+      "shortId": "88355fb9f2",
+      "createdAt": "2026-12-28T06:54:43.281Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_de115310543f",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Tekirdağ Marmaraereğlisi İkar İnsan Kaynakları ve Araştırma Ltd. Şti.30.12.2026",
+      "title": "Tekirdağ Marmaraereğlisi İkar İnsan Kaynakları ve Araştırma Ltd. Şti.30.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/ax4jeaqp/tekirdağ-marmaraereğlisi-ikar-insan-kaynakları-ve-araştırma-ltd-şti30122026.pdf",
+      "date": "30.12.2026 23:59 (son 2 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Tekirdağ Marmaraereğlisi İkar İnsan Kaynakları ve Araştırma Ltd. Şti.30.12.2026"
+      },
+      "shortId": "39352dc4aa",
+      "createdAt": "2026-12-28T06:54:55.329Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_a777748c21c2",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "TOKAT PAZAR BELEDİYESİ",
+      "title": "TOKAT PAZAR BELEDİYESİ PERSONEL LTD ŞTİ.",
+      "link": "https://www.iskur.gov.tr/medya/k1tjjsra/pazar-kurum-dışı.pdf",
+      "date": "31.12.2026 23:59 (son 3 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "TOKAT PAZAR BELEDİYESİ"
+      },
+      "shortId": "3a3acdd1aa",
+      "createdAt": "2026-12-28T06:54:59.416Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2340393",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "SARAYKENT BELEDİYE BAŞKANLIĞI",
+      "title": "Saraykent Belediye Başkanlığı İtfaiye Eri Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2340393/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-saraykent-belediye-baskanligi-itfaiye-eri-alim-ilani",
+      "date": "27.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya Tüm Lisans (4001) kadrosu yer almamaktadır.",
+        "kurumAdi": "SARAYKENT BELEDİYE BAŞKANLIĞI"
+      },
+      "shortId": "d76e624913",
+      "isExpired": true,
+      "createdAt": "2026-12-28T06:55:08.792Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2340375",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "AVRASYA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Avrasya Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2340375/kamu-akademik-personel-akademik-personel-alimlari-avrasya-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+      "date": "26.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya Tüm Lisans (4001) kadrosu yer almamaktadır.",
+        "kurumAdi": "AVRASYA ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "0cb5685e55",
+      "isExpired": true,
+      "createdAt": "2026-12-28T06:55:10.481Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261228_20261228_4_1_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığından: (28.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261228-4-1.pdf",
+      "date": "28.12.2026",
+      "content": "RESMÎ GAZETE PERSONEL ALIM İLANI\nKurum: Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığından:\nTarih: 28.12.2026\nLink: https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261228-4-1.pdf\n\nİLAN METNİ:\n\n\n \nCumhurbaşkanlığı Strateji ve Bütçe Başkanlığından: \nSTRATEJİ VE BÜTÇE BAŞKANLIĞINA SINAVLA  \nSTRATEJİ VE BÜTÇE UZMAN YARDIMCISI ALINACAKTIR \n \n\n \n\n \n \n 13385/1-1 ",
+      "kurumAdi": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": true,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı tarafından Strateji ve Bütçe Uzman Yardımcısı alımı yapılacak olup, detay metin eksik olsa dahi uzman yardımcılığı kadroları genellikle mühendislik fakültesi mezunlarına açık olduğundan uygun kabul edilmiştir.",
+        "kurumAdi": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı",
+        "pozisyonAdi": "Strateji ve Bütçe Uzman Yardımcısı",
+        "kontenjan": "Belirtilmemiş",
+        "kpssSarti": "Belirtilmemiş",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Belirtilmemiş",
+        "tecrubeVeSertifika": "Belirtilmemiş",
+        "basvuruTarihleri": "Belirtilmemiş",
+        "basvuruYeri": "Resmi Gazete ilan metni ve ilgili kurum duyurusu",
+        "onemliNotlar": "İlan metninin tamamı yer almadığından şartlar için resmi kurum web sitesi ve Resmî Gazete ilanı kontrol edilmelidir."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "a17f32c1e0",
+      "createdAt": "2026-12-28T06:57:25.834Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "kadroTuru": "EEM",
+      "notifiedAt": "2026-12-28T06:57:26.834Z"
     }
   ],
   "reminders": [
@@ -25298,7 +25568,9 @@
     "rg_20261227_20261227_4_6_pdf",
     "fcbb280305",
     "rg_20261228_20261228_4_6_pdf",
-    "a1a3381034"
+    "a1a3381034",
+    "rg_20261228_20261228_4_1_pdf",
+    "a17f32c1e0"
   ],
   "notifiedJobs": [
     {
@@ -25876,6 +26148,14 @@
       "id": "rg_20261228_20261228_4_6_pdf",
       "shortId": "a1a3381034",
       "sentAt": "2026-12-28T00:11:27.645Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "rg_20261228_20261228_4_1_pdf",
+      "shortId": "a17f32c1e0",
+      "sentAt": "2026-12-28T06:57:26.830Z",
       "recipients": [
         "5204394626"
       ]
