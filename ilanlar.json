@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-27T19:08:00.144Z",
+  "lastRun": "2026-12-28T00:11:26.783Z",
   "subscribers": [
     "5204394626"
   ],
@@ -17358,7 +17358,7 @@
         "basvuruYeri": "İŞKUR Kamu / Kurum resmi internet sitesi",
         "onemliNotlar": "Sözleşmeli bilişim personeli alım yönetmeliğine göre yapılacaktır."
       },
-      "isSuitable": true,
+      "isSuitable": false,
       "notifiedTelegram": true,
       "shortId": "4a2be91ad8",
       "createdAt": "2026-12-20T01:27:44.464Z",
@@ -17366,7 +17366,8 @@
         "5204394626"
       ],
       "kadroTuru": "EEM",
-      "notifiedAt": "2026-12-20T01:27:45.430Z"
+      "notifiedAt": "2026-12-20T01:27:45.430Z",
+      "isExpired": true
     },
     {
       "id": "iskur_b6b191fb31ee",
@@ -19130,7 +19131,8 @@
       "shortId": "6ae809024c",
       "createdAt": "2026-12-23T15:50:04.394Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_22fbf5913ed6",
@@ -19204,7 +19206,8 @@
       "shortId": "79ef0882c6",
       "createdAt": "2026-12-23T15:50:22.760Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_30df40e51bf7",
@@ -19335,7 +19338,8 @@
       "shortId": "8df910b3be",
       "createdAt": "2026-12-23T15:50:35.276Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_82c1e5badad2",
@@ -19690,7 +19694,8 @@
       "shortId": "6c81da2c4f",
       "createdAt": "2026-12-23T15:51:29.707Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_2803ed538a08",
@@ -21780,7 +21785,8 @@
       "shortId": "0840e40a3a",
       "createdAt": "2026-12-24T09:09:22.758Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_54fd24f9bf48",
@@ -21965,7 +21971,8 @@
       "shortId": "c1106a9ef4",
       "createdAt": "2026-12-24T09:10:32.570Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_fc7718cfaff6",
@@ -24404,7 +24411,7 @@
       "createdAt": "2026-12-26T00:12:43.694Z",
       "notifiedTelegram": false,
       "notifiedChatIds": [],
-      "updatedAt": "2026-12-27T19:04:24.871Z",
+      "updatedAt": "2026-12-28T00:08:00.678Z",
       "isExpired": true
     },
     {
@@ -24761,7 +24768,8 @@
       "shortId": "b8505e5ac0",
       "createdAt": "2026-12-27T06:00:28.394Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261227_20261227_4_3_pdf",
@@ -24777,7 +24785,8 @@
       "shortId": "b98c19b0d6",
       "createdAt": "2026-12-27T06:00:31.189Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261227_20261227_4_4_pdf",
@@ -24793,7 +24802,8 @@
       "shortId": "05e0a53bef",
       "createdAt": "2026-12-27T06:00:32.225Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261227_20261227_4_8_pdf",
@@ -24809,7 +24819,8 @@
       "shortId": "d4101ead23",
       "createdAt": "2026-12-27T06:00:33.147Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261227_20261227_4_9_pdf",
@@ -24825,7 +24836,8 @@
       "shortId": "6c50f9211c",
       "createdAt": "2026-12-27T06:00:36.868Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261227_20261227_4_2_pdf",
@@ -24855,7 +24867,8 @@
       "notifiedTelegram": false,
       "shortId": "c52f5c9ab5",
       "createdAt": "2026-12-27T06:04:20.896Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261227_20261227_4_5_pdf",
@@ -24950,6 +24963,118 @@
       "shortId": "2468e14062",
       "createdAt": "2026-12-27T06:04:27.784Z",
       "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261228_20261228_4_3_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Uşak Üniversitesi Rektörlüğünden: (28.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261228-4-3.pdf",
+      "date": "28.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "40b7ff922a",
+      "createdAt": "2026-12-28T00:07:56.796Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261228_20261228_4_4_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Hakkari Üniversitesi Rektörlüğünden: (28.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261228-4-4.pdf",
+      "date": "28.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "93329dddfa",
+      "createdAt": "2026-12-28T00:07:57.016Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261228_20261228_4_5_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Türk-Alman Üniversitesi Rektörlüğünden: (28.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261228-4-5.pdf",
+      "date": "28.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "aa2e5ea626",
+      "createdAt": "2026-12-28T00:07:57.219Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261228_20261228_4_2_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Sabancı Üniversitesi Rektörlüğünden: (28.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261228-4-2.pdf",
+      "date": "28.12.2026",
+      "content": "RESMÎ GAZETE PERSONEL ALIM İLANI\nKurum: Sabancı Üniversitesi Rektörlüğünden:\nTarih: 28.12.2026\nLink: https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261228-4-2.pdf\n\nİLAN METNİ:\n\n\n \nSabancı Üniversitesi Rektörlüğünden: \nÖĞRETİM ÜYESİ ALIM İLANI \n2547  sayılı  Yükseköğretim  Kanunu  ve  Öğretim  Üyeliğine  Yükseltilme  ve  Atanma \nYönetmeliği  doğrultusunda,  Üniversitemize  tam  zamanlı  öğretim  üyeleri  alınacaktır.  Öğretim \nÜyeleri kadrolarına başvuracakların; bölümü belirtir dilekçe, nüfus cüzdanı fotokopisi, 2 fotoğraf, \nözgeçmiş, öğrenim durumunu gösteren belgeler (onaylı suret ve yurt dışından alınan diplomalar \niçin denklik belgesi) YDS ve dengi Yabancı Dil Belgeleri ile bilimsel yayın ve çalışmalarını \nkapsayan  dosyasını  iletmesi  gerekmektedir.  İlana  başvurular  https://www.sabanciuniv.edu/tr/ \nakademik-pozisyon-ilanlari web sayfasından alınacaktır. İstenen evraklar linkteki ilgili alanlara \nyüklenmelidir. \nÖğretim Üyesi İlan Tarihleri \nİlan Tarihi : 28 Aralık 2026 \nİlana Son Başvuru Tarihi    : 11 Ocak 2027 \nFAKÜLTE \nUZMANLIK \nALANI \nÜNVANI   ADET ARANAN NİTELİKLER \nMühendislik ve \nDoğa Bilimleri \nFakültesi \nBilgisayar \nBilimi ve \nMühendisliği \nProfesör   1 \nParalel ve Dağıtık Algoritmalar, Yüksek Başarımlı\n Hesaplama, GPU ile \nHesaplama, Seyrek Matris ve\n Tensör Hesaplamaları, Çizge \nAlgoritmaları ve\n Kriptografi konularında üst düzey ve uluslararası \ndergilerde yayın yapmış olmak. \nMühendislik ve \nDoğa Bilimleri \nFakültesi \nMekatronik \nMühendisliği \nProfesör   1 \nHesaplamalı Mekanik, Kompozit Malzemeler ve\n Yapılar, Yapısal \nSağlık İzleme, Dijital İkizler ve\n Veri Odaklı Simülasyonlar, \nMühendislik Tasarımı\n ve Optimizasyonu konularında üst düzey ve \nuluslararası dergilerde yayın yapmış olmak. \nİlanla  ilgili  ayrıntılı  bilgiye Üniversitemizin https://www.sabanciuniv.edu/tr/akademik-\npozisyon-ilanlari web sayfasında bulunan Akademik Pozisyonlar kısmından ulaşılabilir. \n         13394/1/1-1 \n—— • —— \nSabancı Üniversitesi Rektörlüğünden: \nÖĞRETİM GÖREVLİSİ ALIM İLANI \n2547 sayılı Kanun ve Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak \nAtamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında \nYönetmeliğin ilgili maddelerine göre aşağıda belirtilen akademik birime karşılarında belirtilen \nunvanlarda Öğretim Elemanı alınacaktır. Müracaat süresi ilanın yayım tarihinden itibaren 15 gün \nolup, başvurular kadro alımı yapacak olan ilgili birime istenen belgeler ile birlikte posta yoluyla \nyapılacaktır.  (Not:  Süresi  içerisinde  yapılmayan  ve  eksik  belgesi  olan  başvurular  kabul \nedilmeyecektir.) \nÖğretim Görevlisi (SL-FDY-2026-2) : \nİlan Yayın tarihi : 28 Aralık 2026 \nİlan son gün : 11 Ocak 2027 \nÖn Değerlendirme Duyuru : 13 Ocak 2027 \nMülakat tarihi : 19 Ocak 2027  \nSonuç Değerlendirme Duyuru : 21 Ocak 2027  \nİlan Başvuru Kodu : SL-FDY-2026-2 \nSonuçların Açıklanacağı İnternet Adresi  : https://sl.sabanciuniv.edu/  \n        (Ayrıca duyuru yapılmayacaktır.) \nBaşvuru Şekli : PTT ve kargo yolu ile kabul edilecektir.  \n        (Elden ve mail yolu ile başvuru kabul \nedilmeyecektir.) \nBaşvuru Adresi ve İletişim Bilgileri    :  Diller  Okulu,  Orta  Mah. Üniversite  Cad. \nNo:27  34956  Orhanlı  -  Tuzla  /  İSTANBUL \nEvrakların gönderileceği kişi: Sn. Ebru Özgür. \nSorularınız için:  \n        e-posta: ebru.ozgur@sabanciuniv.edu  \n        Telefon Numarası : 0216 483 91 31 \n\n \nİlana Çıkılan Birim, Kadro Ünvanı ve Özel Şartlara Ait Bilgiler: \nFakülte  Programı \nKadro \nÜnvanı \nKadro \nSayısı \nALES \nPuan \nŞartı \nYDS / \nEşdeğeri \nPuan Şartı \nÖzel Şartlar \nRektörlük \nOrtak\n \nDersler \nBölümü \nÖğr. \nGör. \n2    70    85 \nİngiliz Dili Edebiyatı, İngiliz Edebiyatı, Amerikan Kültürü\n ve \nEdebiyatı, İngilizce Mütercim‐Tercümanlık, İngiliz Dil\n Bilimi, \nİngiliz Dili Eğitimi, İngilizce Öğretmenliği\n bölümlerinden \nbirinden lisans mezunu olmak. İngilizce\n Mütercim‐\nTercümanlık, İngiliz Dil Bilimi, İngiliz Dili\n Eğitimi, İngilizce \nÖğretmenliği bölümlerinden birinden\n tezli yüksek lisans \nyapmış olmak. Üniversitelerin İngilizce\n hazırlık \nprogramlarında en az beş sene İngilizce dil\n öğretimi \nüzerine deneyim sahibi olmak. En az dört sene\n \nkurumlarının sınav komitelerinde aktif görev almış olmak. \nGenel Şartlar: \n1. 657 sayılı Kanunun 48’inci maddesinde belirtilen şartları taşımak gerekmektedir. \n2. Öğretim üyesi dışındaki öğretim elemanı kadrolarına naklen veya açıktan yapılan her \ntürlü atamada ALES en az 70 puan almış olmak gerekmektedir. \n3. Yabancı dil sınavından (YDS ve muadilleri) en az 85 (veya muadili) puan almış olmak. \nİstenilen Belgeler: \n1. Başvuru  Dilekçesi (Başvuruda  bulunulan  ilgili  Üniversite/Fakülteyi,  İlan  Başvuru \nKodu, Kadro Unvanını ve iletişim bilgilerini belirten imzalı başvuru dilekçesi.) \n2. Nüfus Cüzdanı Fotokopisi \n3. Detaylı Özgeçmiş ya da YÖK Formatlı Özgeçmiş: En az üç referansa ait e-posta ve \niletişim  bilgileri  belirtilmelidir.  Eğitim  (diploma  ve  sertifikalar  dahil  olmak  üzere)  ve  iş \ntecrübelerinin  (görev  tanımları  ve  süreleri  açık  olacak  şekilde)  kronolojik  sıra  ile  belirtilmiş \nolması gerekmektedir. \n4. Öğrenim Belgeleri: Tercihen e-devletten alınmış, eğer e-devletten alınamıyorsa noter \nonaylı  olarak:  Lisans  Mezuniyet  Belgesi/Lisans  Diploması,  Lisans  Transkript  Belgesi,  Tezli \nYüksek  Lisans  Mezuniyet  Belgesi  /Tezli  Yüksek  Lisans  diploması ve  Doktora  Mezuniyet \nBelgesi/Doktora  Diploması).  Yabancı  ülkelerden  alınan  diplomaların  denkliğinin  onaylanmış \nolması  ve  denklik  belgesinin  ibrazı  gerekmektedir.  Nihai  değerlendirme  aşamasında  Lisans \nEğitimi ile ilgili GPA notu için esas alınır. Teslim edilen belgeler geri iade edilmeyecektir. \n5. ALES belgesinin sistem barkodlu kopyası (ALES muafiyeti var ise daha önce çalıştığı \nkurumdan  alınmış,  \"2547  sayılı  Yükseköğretim  Kurulu  Mevzuatına göre  Öğretim  Görevlisi \nolarak çalışmıştır.\" kaşeli, onaylı yazısı.) \n6. YDS ve dengi Yabancı Dil Belgeleri fotokopileri (Belgenin kontrol kodlu ve barkodlu \nolması gerekmektedir.) \n7. Adli Sicil Kaydı Belgesi (e-Devletten alınan belgeler geçerlidir.) \n8. Erkek adaylar için askerlikle ilgili terhis, tecil veya muaf olduğunu belirten belge. \n(Bakaya durumda olmamak). \nResmi  onaylı  ve  kare  kodlu  doğrulanabilir  tüm  dijital  belgelerle  başvuru  yapılabilir. \nBaşvuru süresi içinde yapılmayan ve eksik belgeli başvurular dikkate alınmayacak olup, posta \nyolu  ile  gönderilen  belgelerin  son  başvuru  tarihine  kadar  Sabancı  Üniversitesi  Diller  Okulu \nOfisine ulaşmış olması gerekmektedir. Kargodaki gecikmeler dikkate alınmayacaktır. Sonuçlar \nDiller  Okulu  https://sl.sabanciuniv.edu  web  adresinde  yayınlanacaktır.  Ayrıca  duyuru \nyapılmayacaktır. \nDiğer Konular: \n1. ALES ile YDS ve muadil sınavlarının geçerlilik süresi, sınav sonucunun açıklanma \ntarihinden itibaren 5 sene kabul edilmektedir. Daha eski tarihli sınavlar geçerli sayılmayacaktır. \n2. Başvuru evrakları, kişilere geri verilmeyecektir. \n3. Üniversitemiz gerekli durumlarda ilanda iptal ve/veya ilanda değişiklik yapma hakkına \nsahiptir. \n 13394/2/1-1 ",
+      "kurumAdi": "Sabancı Üniversitesi Rektörlüğü",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan, Sabancı Üniversitesi bünyesinde Bilgisayar Bilimi ve Mühendisliği, Mekatronik Mühendisliği alanlarında Profesör alımı ile Diller Okulu için İngiliz Dili/Edebiyatı/Öğretmenliği alanlarında Öğretim Görevlisi alımı içermektedir. Elektrik-Elektronik Mühendisliği lisans mezunlarına yönelik genel bir kadro veya 4001 genel lisans pozisyonu bulunmamaktadır.",
+        "kurumAdi": "Sabancı Üniversitesi Rektörlüğü",
+        "pozisyonAdi": "Öğretim Üyesi / Öğretim Görevlisi",
+        "kontenjan": "4",
+        "kpssSarti": "Aranmıyor (Akademik Kadro)",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Öğretim Görevlisi kadrosu için YDS en az 85 puan",
+        "tecrubeVeSertifika": "Akademik yayın şartları ve İngilizce öğretimi deneyimi",
+        "basvuruTarihleri": "28 Aralık 2026 - 11 Ocak 2027",
+        "basvuruYeri": "https://www.sabanciuniv.edu/tr/akademik-pozisyon-ilanlari",
+        "onemliNotlar": "Akademik kadro alım ilanlarıdır."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "96a33c8369",
+      "createdAt": "2026-12-28T00:11:24.815Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261228_20261228_4_6_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Gebze Teknik Üniversitesi Rektörlüğünden: (28.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261228-4-6.pdf",
+      "date": "28.12.2026",
+      "content": "RESMÎ GAZETE PERSONEL ALIM İLANI\nKurum: Gebze Teknik Üniversitesi Rektörlüğünden:\nTarih: 28.12.2026\nLink: https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261228-4-6.pdf\n\nİLAN METNİ:\n\n\n \nGebze Teknik Üniversitesi Rektörlüğünden: \nÖĞRETİM ÜYESİ ALIM İLANI \nÜniversitemizin aşağıda belirtilen birimlerinde açık bulunan kadrolarda istihdam edilmek \nüzere,  2547  sayılı  Yükseköğretim  Kanunu  uyarınca,  Öğretim  Üyesi  alımı  yapılacaktır.  İlgili \nkanunun 23., ve 24. maddelerinde belirtilen şartlar için web sayfamızda yer alan “Gebze Teknik \nÜniversitesi  Akademik  Yükseltme  ve  Atama  Koşulları  Yönergesi”ne  haiz  adaylar  başvuru \nyapabilir. \nİLAN EDİLEN KADROLARA AİT BİLGİLER \nMÜHENDİSLİK FAKÜLTESİ \nİlan No Bölüm Anabilim Dalı               Ünvan               Adet               Özel               Şartlar \n20261225 \nBilgisayar \nMühendisliği \nBilgisayar \nDonanımı \nDoktor Öğretim \nÜyesi \n1 \n-Bilgisayar     Mühendisliği     veya     Elektrik-\n \nElektronik Mühendisliği bölümlerinin birinden \nlisans mezunu olmak \nİlgili mühendislik alanlarının birinden doktora\n \nmezunu olmak \n-Doktora  derecesini,  derecenin  alındığı yıla\n \nait Times  Higher  Education  (THE)  World \nUniversity     Rankings     veya     QS     World \nUniversity Rankings genel sıralamalarında ilk \n100  içinde yer  alan  bir  üniversiteden  almış \nolmak ya da bu nitelikteki bir üniversitede en \naz   bir   (1)   yıl süreyle   doktora   sonrası \naraştırmacı olarak görev yapmış olmak \n-Bilgisayar   mimarisi,   bilgisayar   donanımı,\n \ngömülü  sistemler,  elektronik  devre  tasarımı \nveya nöral   uyarım   sistemleri   konularında \nçalışmaları bulunmak  (*)  \n \nMİMARLIK FAKÜLTESİ \nİlan No Bölüm Anabilim Dalı               Ünvan               Adet               Özel               Şartlar \n20261226        Mimarlık              Yapı Bilgisi \nDoktor Öğretim \nÜyesi \n1 \n-Mimarlık alanında lisans mezunu olmak \n-Mimarlık alanında (yapı bilgisi) yüksek lisans\n \nve doktora mezunu olmak \n-Mimarlık  eğitimi  ve/veya  yapı  bilgisi  eğitimi\n \n(yapılarda   bozulma,   hasar   ve   müdahale \nyaklaşımları)    üzerine    bilimsel    çalışmalar \nyapmış olmak \n-Yükseköğretim kurumlarında en az beş yıl \nakademik deneyime sahip olmak \n \n\n \nTEMEL BİLİMLER FAKÜLTESİ \nİlan No Bölüm Anabilim Dalı               Ünvan               Adet               Özel               Şartlar \n20261227 \nMoleküler\n \nBiyoloji ve \nGenetik \nMoleküler\n Biyoloji           Doçent               1           \n-Biyoloji alanında doktora mezunu olmak \n-Moleküler   Biyoloji   ve   Genetik   alanında\n \ndocent ünvanına sahip olmak \n-Rekombinant   enzim   üretimi   ve   akrilamid\n \ngiderimi alanlarında araştırma yapıyor olmak \n20261228 \nMoleküler\n \nBiyoloji ve \nGenetik \nGenel\n Biyoloji              Doçent               1              \n-Biyoloji alanında doktora mezunu olmak \n-Biyoloji   alanında   doçent   ünvanına   sahip\n \nolmak \n-Bitki-bakteri  etkileşimleri  ve  antimikrobiyal\n \nbiyolojik/kimyasal            ajanların            etki \nmekanizmalarının   belirlenmesi   alanlarında \naraştırma yapıyor olmak \n20261229 \nMoleküler\n \nBiyoloji ve \nGenetik \nMoleküler\n Biyoloji \nDoktor Öğretim \nÜyesi \n1 \n-Kimya alanında doktora mezunu olmak \n-Protein kristillografisi ve moleküler dinamik \nalanlarında araştırma yapıyor olmak   (*) \n*23.03.2016  tarih  ve  29662  sayılı  Resmi  Gazete’de  yayımlanan  “Yükseköğretim \nKurumlarında Yabancı Dil Öğretimi ve Yabancı Dilde Öğretim Yapılmasında Uyulacak Esaslara \nİlişkin Yönetmelik” in 8. maddesinin 7. fıkrası uyarınca İngilizce ders verebiliyor olmak. \nÖNEMLİ  BİLGİ:  Temmuz  2024  itibariyle,  Üniversitemiz  Öğretim  Üyesi  Kadro \nBaşvuruları, GTÜ Personel Atama ve Yükseltme Sistemi’nden (PAYS) kabul edilmekte olup tüm \nbaşvuru süreçleri (AYDEK, seminer, bilim jürisi vb.) PAYS üzerinden yürütülecektir. \nKadro Başvurusu için PAYS uzantısı: https://pays.gtu.edu.tr \n*Adaylar  kadro  başvurularını,  PAYS  üzerinden  “e-Devlet”  kullanıcı  adı  ve  şifresini \nkullanarak yapabileceklerdir. \nBAŞVURUDA DİKKAT EDİLMESİ GEREKEN ÖNEMLİ HUSUSLAR \n1- Başvuru  sırasında  istenilen  belgeler,  Personel  Atama  ve  Yükseltme  Sistemi’nde \n(PAYS) yer almakta olup söz konusu belgeler PAYS üzerinden yüklenecektir. \n2- Akademik  Yükseltme  ve  Değerlendirme  Kurulu  (AYDEK)  başvuruları,  kadro \nbaşvurusu ile eş zamanlı olarak PAYS üzerinden yapılacaktır. “AYDEK Başvuru Dilekçesi”, \nbaşvuru süresi içerisinde, ıslak imzalı olmak koşulu ile Rektör Yardımcılığı’na şahsen ya da posta \nyoluyla ulaştırılacaktır. Dilekçe ekindeki diğer evraklar ise PAYS üzerinden yüklenecektir. \n3- Kadro ilanına yapılan başvurunun geçerli olabilmesi için GTÜ Akademik Yükseltme \nve Değerlendirme Kurulu (AYDEK) Çalışma Usul ve Esasları uyarınca, adayın ilgili kadronun \nasgari koşullarını sağladığına dair Akademik Yükseltme ve Değerlendirme Kurulu’nun (AYDEK) \nolumlu  görüşü  gerekmektedir.  AYDEK  değerlendirmeleri,  sadece  güncel  kadro  ilanı  için \ngeçerlidir. \n\n \n4- Başvuru süresi, Resmî Gazete’de yayımlandığı tarihten itibaren 15 (onbeş) gün olup \nmesai bitimine (17:00) kadardır. Son başvuru tarihinin resmî tatile denk gelmesi halinde adaylar, \nbir sonraki iş gününün mesai saati bitimine kadar PAYS üzerinden başvuru yapabilecektir. \n5- Personel Atama ve Yükseltme Sistemi’ne (PAYS) yüklenen belgeler arasında yer alan \n“Başvuru Dilekçesi”, başvuru süresi içerisinde, ıslak imzalı olmak koşulu ile ilgili birime şahsen \nya da posta yoluyla ulaştırılacaktır. Doçent ve Profesör adayları dilekçelerini, Personel Dairesi \nBaşkanlığı’na; Doktor Öğretim Üyesi adayları ise dilekçelerini ilgili Fakülte Dekanlığı ya da \nEnstitü Müdürlükleri’ne teslim edecektir. Dilekçe ekindeki diğer evraklar ise PAYS üzerinden \nyüklenecektir. \n6- Profesör adayları, “Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği”nin 14. \nmaddesi gereğince dilekçelerinde “başlıca araştırma eserlerini” belirteceklerdir. \n7- Doçent ve Profesör adaylarının başvuru süreci Personel Dairesi Başkanlığınca; Doktor \nÖğretim  Üyesi  adaylarının  başvuru  süreci  ise  ilgili  Fakülte  Dekanlığı  ya  da  Enstitü \nMüdürlüklerince PAYS üzerinden takip edilecektir. \n8- Adaylar,  başvurularıyla  ilgili  süreci  PAYS  “Başvurularım”  modülünden  takip \nedebilecektir. İhtiyaç duyulması halinde, Doçent ve Profesör adayları Personel Dairesi Başkanlığı \nile  Doktor  Öğretim  Üyesi  adayları  ise  ilgili  Fakülte  Dekanlığı ya  da  Enstitü  Müdürlüğü  ile \niletişime geçebilecektir. İletişim bilgileri üniversitemiz web sayfasında yer almaktadır. \n9- İhtiyaç  duyulması  halinde,  AYDEK  sürecine  ilişkin  tüm  bilgilendirmeler  için \nÜniversitemiz Rektör Yardımcılığı ile iletişime geçilmelidir. İrtibat numarası: (0262) 605 15 35-\n(0262) 605 29 97 \nDİĞER AÇIKLAMALAR VE ÖNEMLİ BİLGİLER \n1-Adaylar son başvuru tarihi olarak belirtilen günün mesai saati bitimine kadar, PAYS’a \nbelgelerini  yüklemekle  ve  başvuru  dilekçesini  ilgili  birime  ulaştırmakla  mükelleftir.  Yaşanan \ngecikmelerden  Üniversitemiz  sorumlu  değildir.  İlanda  belirtilen koşulları taşımayan, PAYS’a \nyüklenmeyen  veya  süresi  içinde  yapılmayan  ya  da  eksik  belgeyle yapılan  başvurular  işleme \nalınmayacaktır. \n2-İhtiyaç duyulması halinde; adayları ilgilendiren başvuru ve atama süreci ile ilgili tüm \nbilgilendirmeler Üniversitemizin web sayfasından (https://www.gtu.edu.tr) yapılacak olup ayrıca \nyazılı bildirim yapılmayacaktır. \nADRES: Gebze Teknik Üniversitesi Rektörlüğü Cumhuriyet mah. 2254. Sk. P.K. 41400 \nGebze/KOCAELİ \n       13466/1-1 \n\n \nGebze Teknik Üniversitesi Rektörlüğünden: \nÖĞRETİM ELEMANI ALIM İLANI \n \n\n \n\n \n\n \n \n 13467/1-1 \n\n28.12.2026\n\t\n“PAZARTES\nİ\n”\n\t\nAY\nŞ\nEGÜL\n \n13446\n\t\n“F\nİ\nLM”\n \n“ÇE\nŞİ\nTL\nİ\tİ\nLANLAR”\n\t\n1 \nGebze Teknik Üniversitesi Rektörlüğünden: \nSÖZLEŞMELİ PERSONEL ALIM İLANI \n \n\n28.12.2026\n\t\n“PAZARTES\nİ\n”\n\t\nAY\nŞ\nEGÜL\n \n13446\n\t\n“F\nİ\nLM”\n \n“ÇE\nŞİ\nTL\nİ\tİ\nLANLAR”\n\t\n2 \n\n28.12.2026\n\t\n“PAZARTES\nİ\n”\n\t\nAY\nŞ\nEGÜL\n \n13446\n\t\n“F\nİ\nLM”\n \n“ÇE\nŞİ\nTL\nİ\tİ\nLANLAR”\n\t\n3 ",
+      "kurumAdi": "Gebze Teknik Üniversitesi Rektörlüğü",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlanda Mühendislik Fakültesi Bilgisayar Mühendisliği veya Elektrik-Elektronik Mühendisliği bölümlerinin birinden lisans mezunu olmak şartıyla Doktor Öğretim Üyesi kadrosu bulunmaktadır.",
+        "kurumAdi": "Gebze Teknik Üniversitesi Rektörlüğü",
+        "pozisyonAdi": "Doktor Öğretim Üyesi (Bilgisayar Mühendisliği / Elektrik-Elektronik Mühendisliği)",
+        "kontenjan": "1",
+        "kpssSarti": "Aranmıyor (Akademik Kadro)",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "İngilizce ders verebiliyor olmak",
+        "tecrubeVeSertifika": "İlgili mühendislik alanlarının birinden doktora mezunu olmak, doktora derecesini THE veya QS sıralamalarında ilk 100'de yer alan bir üniversiteden almış olmak veya bu nitelikte bir üniversitede en az 1 yıl doktora sonrası araştırmacı olarak görev yapmış olmak, bilgisayar mimarisi, donanımı, gömülü sistemler, elektronik devre tasarımı veya nöral uyarım sistemleri konularında çalışmaları bulunmak",
+        "basvuruTarihleri": "Resmî Gazete’de yayımlandığı tarihten itibaren 15 gün (Mesai bitimi saat 17:00'ye kadar)",
+        "basvuruYeri": "GTÜ Personel Atama ve Yükseltme Sistemi (PAYS) - https://pays.gtu.edu.tr",
+        "onemliNotlar": "Başvuru için PAYS üzerinden başvuru yapılması ve ayrıca başvuru dilekçesinin ilgili birime şahsen veya posta yoluyla ulaştırılması gerekmektedir. Adayların ayrıca AYDEK olumlu görüşü alması zorunludur."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "a1a3381034",
+      "createdAt": "2026-12-28T00:11:26.765Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "kadroTuru": "EEM",
+      "notifiedAt": "2026-12-28T00:11:27.647Z"
     }
   ],
   "reminders": [
@@ -25111,7 +25236,9 @@
     "rg_20261226_20261226_4_15_pdf",
     "ca8bad6bba",
     "rg_20261227_20261227_4_6_pdf",
-    "fcbb280305"
+    "fcbb280305",
+    "rg_20261228_20261228_4_6_pdf",
+    "a1a3381034"
   ],
   "notifiedJobs": [
     {
@@ -25681,6 +25808,14 @@
       "id": "rg_20261227_20261227_4_6_pdf",
       "shortId": "fcbb280305",
       "sentAt": "2026-12-27T06:04:26.123Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "rg_20261228_20261228_4_6_pdf",
+      "shortId": "a1a3381034",
+      "sentAt": "2026-12-28T00:11:27.645Z",
       "recipients": [
         "5204394626"
       ]
