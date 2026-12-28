@@ -1,14 +1,16 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 28.12.2026 00:11:34  
-> **Taranan Toplam Aday İlan:** 7  
-> **Başvurulabilecek Uygun İlan:** 25  
+> **Son Güncelleme:** 28.12.2026 06:58:02  
+> **Taranan Toplam Aday İlan:** 10  
+> **Başvurulabilecek Uygun İlan:** 28  
 
 ## 📋 Hızlı Bakış Tablosu
 
 | Kurum | Pozisyon | Kontenjan | KPSS Şartı | Son Başvuru | Bağlantı |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Gebze Teknik Üniversitesi Rektörlüğü** | Doktor Öğretim Üyesi (Bilgisayar Mühendisliği / Elektrik-Elektronik Mühendisliği) | 1 | Aranmıyor (Akademik Kadro) | Resmî Gazete’de yayımlandığı tarihten itibaren 15 gün (Mesai bitimi saat 17:00'ye kadar) | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261228-4-6.pdf) |
+| **Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı** | Strateji ve Bütçe Uzman Yardımcısı | Belirtilmemiş | Belirtilmemiş | Belirtilmemiş | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261228-4-1.pdf) |
+| **UŞAK ÜNİVERSİTESİ REKTÖRLÜĞÜ** | Büro Personeli (Lisans) | 3 | 2026 KPSS P3 en az 70 puan | Belirtilmemiş | [İlana Git](https://www.ilan.gov.tr/ilan/2340395/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-usak-universitesi-rektorlugunden-sozlesmeli-personel-alim-ilani) |
 | **Adalet Bakanlığı** | Sözleşmeli Mühendis ve Sözleşmeli Bilişim Personeli | 40 | KPSSP3 puanı (Bilişim personeli için KPSS şartı aranmamaktadır veya 375 sayılı KHK ek 6. madde usulüne tabidir, mühendislik alımı için KPSSP3 60 puan) | 15.12.2026 – 29.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-2.pdf) |
 | **İstanbul Topkapı Üniversitesi** | Doktor Öğretim Üyesi (Elektrik ve Elektronik Mühendisliği) | 1 | Aranmıyor (Akademik Kadro) | 15.12.2026 - 29.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-12.pdf) |
 | **Orta Doğu Teknik Üniversitesi** | Araştırma Görevlisi (Bilgisayar Mühendisliği Bölümü / Elektrik-Elektronik Mühendisliği Lisans Mezunu) | 5 | Aranmıyor (ALES ve YDS puanı ile alım yapılmaktadır) | 15.12.2026 - 29.12.2026 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-16.pdf) |
@@ -25,6 +27,7 @@
 | **Düzce Üniversitesi Rektörlüğü** | Araştırma Görevlisi (Elektrik-Elektronik Mühendisliği) | 2 | ALES En az 70 puan | 25.12.2026 - 08.01.2027 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-24.pdf) |
 | **DÜZCE ÜNİVERSİTESİ REKTÖRLÜĞÜ** | Araştırma Görevlisi (Elektrik-Elektronik Mühendisliği) | 2 | ALES 70 puan | 25.12.2026 - 08.01.2027 | [İlana Git](https://www.ilan.gov.tr/ilan/2338456/kamu-akademik-personel-akademik-personel-alimlari-duzce-universitesi-ogretim-elemani-alim-ilani) |
 | **GEBZE TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ** | Araştırma Görevlisi (Savunma Teknolojileri Anabilim Dalı) | 1 | ALES en az 70 puan | Resmi Gazete'de yayımlandığı tarih - 11.01.2027 | [İlana Git](https://www.ilan.gov.tr/ilan/2338482/kamu-akademik-personel-akademik-personel-alimlari-gebze-teknik-universitesi-rektorlugu-ogretim-elemani-alim-ilani) |
+| **AVRASYA ÜNİVERSİTESİ REKTÖRLÜĞÜ** | Öğretim Görevlisi | 4 | ALES en az 70 puan (SAY) | 26.12.2026 - 12.01.2027 | [İlana Git](https://www.ilan.gov.tr/ilan/2340379/kamu-akademik-personel-akademik-personel-alimlari-avrasya-universitesi-rektorlugu-ogretim-elemani-alim-ilani) |
 | **Konya Büyükşehir Belediye Başkanlığı** | Mühendis (Elektrik-Elektronik, Elektrik, Elektronik ve Haberleşme) | 6 | KPSSP3 en az 70 puan | 09/02/2027 - 11/02/2027 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-12.pdf) |
 | **Bilecik İl Özel İdaresi** | Elektrik-Elektronik Mühendisi | 1 | KPSSP3 en az 60 puan | 08/02/2027 – 12/02/2027 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261227-4-6.pdf) |
 | **Hazine ve Maliye Bakanlığı** | Vergi Müfettiş Yardımcısı | 20 (Mühendislik Mezunları İçin, Toplam: 100) | 2025 veya 2026 KPSSP1, KPSSP2 veya KPSSP3 puan türünden en az 80 puan | 1 Mart 2027 - 12 Mart 2027 | [İlana Git](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-3.pdf) |
@@ -56,7 +59,43 @@
 
 ---
 
-### 2. Adalet Bakanlığı
+### 2. Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı
+
+- **Pozisyon:** Strateji ve Bütçe Uzman Yardımcısı
+- **Kaynak:** T.C. Resmî Gazete
+- **Kontenjan:** Belirtilmemiş
+- **KPSS Şartı:** Belirtilmemiş
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** Belirtilmemiş
+- **Özel Şartlar / Tecrübe:** Belirtilmemiş
+- **Başvuru Tarihleri:** Belirtilmemiş
+- **Başvuru Yeri / Şekli:** Resmi Gazete ilan metni ve ilgili kurum duyurusu
+- **Yapay Zeka Uygunluk Değerlendirmesi:** Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı tarafından Strateji ve Bütçe Uzman Yardımcısı alımı yapılacak olup, detay metin eksik olsa dahi uzman yardımcılığı kadroları genellikle mühendislik fakültesi mezunlarına açık olduğundan uygun kabul edilmiştir.
+- **Önemli Notlar:** İlan metninin tamamı yer almadığından şartlar için resmi kurum web sitesi ve Resmî Gazete ilanı kontrol edilmelidir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261228-4-1.pdf)**
+
+---
+
+### 3. UŞAK ÜNİVERSİTESİ REKTÖRLÜĞÜ
+
+- **Pozisyon:** Büro Personeli (Lisans)
+- **Kaynak:** İlan.gov.tr Kamu
+- **Kontenjan:** 3
+- **KPSS Şartı:** 2026 KPSS P3 en az 70 puan
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** Aranmıyor
+- **Özel Şartlar / Tecrübe:** Herhangi bir lisans programından mezun olmak
+- **Başvuru Tarihleri:** Belirtilmemiş
+- **Başvuru Yeri / Şekli:** https://www.ilan.gov.tr/ilan/2340395/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-usak-universitesi-rektorlugunden-sozlesmeli-personel-alim-ilani
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanda SP2026-5 kodlu Büro Personeli pozisyonu için 'Yükseköğretim kurumlarının herhangi bir lisans programından mezun olmak' şartı yer almaktadır. Bu durum 4001 nitelik koduna denk geldiğinden adaylarımız bu kadroya başvurabilir.
+- **Önemli Notlar:** Yazılı ve/veya sözlü sınav yapılmaksızın KPSS (B) grubu puan sıralaması esas alınacaktır.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.ilan.gov.tr/ilan/2340395/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-usak-universitesi-rektorlugunden-sozlesmeli-personel-alim-ilani)**
+
+---
+
+### 4. Adalet Bakanlığı
 
 - **Pozisyon:** Sözleşmeli Mühendis ve Sözleşmeli Bilişim Personeli
 - **Kaynak:** T.C. Resmî Gazete
@@ -74,7 +113,7 @@
 
 ---
 
-### 3. İstanbul Topkapı Üniversitesi
+### 5. İstanbul Topkapı Üniversitesi
 
 - **Pozisyon:** Doktor Öğretim Üyesi (Elektrik ve Elektronik Mühendisliği)
 - **Kaynak:** T.C. Resmî Gazete
@@ -92,7 +131,7 @@
 
 ---
 
-### 4. Orta Doğu Teknik Üniversitesi
+### 6. Orta Doğu Teknik Üniversitesi
 
 - **Pozisyon:** Araştırma Görevlisi (Bilgisayar Mühendisliği Bölümü / Elektrik-Elektronik Mühendisliği Lisans Mezunu)
 - **Kaynak:** T.C. Resmî Gazete
@@ -110,7 +149,7 @@
 
 ---
 
-### 5. Boğaziçi Üniversitesi Rektörlüğü
+### 7. Boğaziçi Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Öğretim Görevlisi (Uygulamalı Birim)
 - **Kaynak:** T.C. Resmî Gazete
@@ -128,7 +167,7 @@
 
 ---
 
-### 6. Bolu Abant İzzet Baysal Üniversitesi
+### 8. Bolu Abant İzzet Baysal Üniversitesi
 
 - **Pozisyon:** Doçent (Elektrik-Elektronik Mühendisliği)
 - **Kaynak:** T.C. Resmî Gazete
@@ -146,7 +185,7 @@
 
 ---
 
-### 7. Hacettepe Üniversitesi
+### 9. Hacettepe Üniversitesi
 
 - **Pozisyon:** Sözleşmeli Bilişim Personeli (Kıdemli Yazılım Geliştirme Uzmanı, Frontend Yazılım Geliştirme Uzmanı, Sistem Uzmanı)
 - **Kaynak:** T.C. Resmî Gazete
@@ -164,7 +203,7 @@
 
 ---
 
-### 8. İstanbul Gelişim Üniversitesi
+### 10. İstanbul Gelişim Üniversitesi
 
 - **Pozisyon:** Doktor Öğretim Üyesi / Öğretim Görevlisi
 - **Kaynak:** T.C. Resmî Gazete
@@ -182,7 +221,7 @@
 
 ---
 
-### 9. Atılım Üniversitesi
+### 11. Atılım Üniversitesi
 
 - **Pozisyon:** Dr. Öğretim Üyesi (Elektrik-Elektronik Mühendisliği Bölümü)
 - **Kaynak:** T.C. Resmî Gazete
@@ -200,7 +239,7 @@
 
 ---
 
-### 10. Sağlık Bakanlığı
+### 12. Sağlık Bakanlığı
 
 - **Pozisyon:** Sözleşmeli Bilişim Personeli (Kıdemli Yazılım Uzmanı, Yapay Zekâ Uzmanı, Sızma Testi Uzmanı, Windows Sistem Uzmanı, Linux Sistem Uzmanı)
 - **Kaynak:** T.C. Resmî Gazete
@@ -218,7 +257,7 @@
 
 ---
 
-### 11. İzmir Demokrasi Üniversitesi
+### 13. İzmir Demokrasi Üniversitesi
 
 - **Pozisyon:** Öğretim Görevlisi (UB)
 - **Kaynak:** T.C. Resmî Gazete
@@ -236,7 +275,7 @@
 
 ---
 
-### 12. Ağrı İbrahim Çeçen Üniversitesi Rektörlüğü
+### 14. Ağrı İbrahim Çeçen Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Öğretim Görevlisi
 - **Kaynak:** T.C. Resmî Gazete
@@ -254,7 +293,7 @@
 
 ---
 
-### 13. Giresun Üniversitesi
+### 15. Giresun Üniversitesi
 
 - **Pozisyon:** Profesör (Bilgisayar Donanımı Anabilim Dalı)
 - **Kaynak:** T.C. Resmî Gazete
@@ -272,7 +311,7 @@
 
 ---
 
-### 14. İstanbul Kültür Üniversitesi
+### 16. İstanbul Kültür Üniversitesi
 
 - **Pozisyon:** Doktor Öğretim Üyesi
 - **Kaynak:** T.C. Resmî Gazete
@@ -290,7 +329,7 @@
 
 ---
 
-### 15. Düzce Üniversitesi Rektörlüğü
+### 17. Düzce Üniversitesi Rektörlüğü
 
 - **Pozisyon:** Araştırma Görevlisi (Elektrik-Elektronik Mühendisliği)
 - **Kaynak:** T.C. Resmî Gazete
@@ -308,7 +347,7 @@
 
 ---
 
-### 16. DÜZCE ÜNİVERSİTESİ REKTÖRLÜĞÜ
+### 18. DÜZCE ÜNİVERSİTESİ REKTÖRLÜĞÜ
 
 - **Pozisyon:** Araştırma Görevlisi (Elektrik-Elektronik Mühendisliği)
 - **Kaynak:** İlan.gov.tr Kamu
@@ -326,7 +365,7 @@
 
 ---
 
-### 17. GEBZE TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ
+### 19. GEBZE TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ
 
 - **Pozisyon:** Araştırma Görevlisi (Savunma Teknolojileri Anabilim Dalı)
 - **Kaynak:** İlan.gov.tr Kamu
@@ -344,7 +383,25 @@
 
 ---
 
-### 18. Konya Büyükşehir Belediye Başkanlığı
+### 20. AVRASYA ÜNİVERSİTESİ REKTÖRLÜĞÜ
+
+- **Pozisyon:** Öğretim Görevlisi
+- **Kaynak:** İlan.gov.tr Kamu
+- **Kontenjan:** 4
+- **KPSS Şartı:** ALES en az 70 puan (SAY)
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** Muaf
+- **Özel Şartlar / Tecrübe:** İlgili alanlardan birinde tezli yüksek lisans yapmış olmak
+- **Başvuru Tarihleri:** 26.12.2026 - 12.01.2027
+- **Başvuru Yeri / Şekli:** Avrasya Üniversitesi Personel Daire Başkanlığı Pelitli Mahallesi Olimpiyat Bulvarı No:35/A (Pelitli Yerleşkesi) Ortahisar/TRABZON (Şahsen veya Posta İle)
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlanda Avrasya Üniversitesi Meslek Yüksekokulu Bilişim Güvenliği, Bilgisayar Programcılığı ve Elektrik programları için Elektrik-Elektronik Mühendisliği lisans mezunu öğretim görevlisi alımı yapılacağı belirtilmiştir.
+- **Önemli Notlar:** Öğretim elemanı alım ilanına başvurularda ALES ve tezli yüksek lisans şartı aranmaktadır.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://www.ilan.gov.tr/ilan/2340379/kamu-akademik-personel-akademik-personel-alimlari-avrasya-universitesi-rektorlugu-ogretim-elemani-alim-ilani)**
+
+---
+
+### 21. Konya Büyükşehir Belediye Başkanlığı
 
 - **Pozisyon:** Mühendis (Elektrik-Elektronik, Elektrik, Elektronik ve Haberleşme)
 - **Kaynak:** T.C. Resmî Gazete
@@ -362,7 +419,7 @@
 
 ---
 
-### 19. Bilecik İl Özel İdaresi
+### 22. Bilecik İl Özel İdaresi
 
 - **Pozisyon:** Elektrik-Elektronik Mühendisi
 - **Kaynak:** T.C. Resmî Gazete
@@ -380,7 +437,7 @@
 
 ---
 
-### 20. Hazine ve Maliye Bakanlığı
+### 23. Hazine ve Maliye Bakanlığı
 
 - **Pozisyon:** Vergi Müfettiş Yardımcısı
 - **Kaynak:** T.C. Resmî Gazete
@@ -398,7 +455,7 @@
 
 ---
 
-### 21. İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
+### 24. İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.
 
 - **Pozisyon:** Mühendis / Bilişim Personeli
 - **Kaynak:** İŞKUR Kurum Dışı / Kamu İşçi
@@ -416,7 +473,7 @@
 
 ---
 
-### 22. Sağlık Bakanlığı
+### 25. Sağlık Bakanlığı
 
 - **Pozisyon:** Sözleşmeli Bilişim Personeli
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
@@ -434,7 +491,7 @@
 
 ---
 
-### 23. Yükseköğretim Kalite Kurulu Başkanlığı
+### 26. Yükseköğretim Kalite Kurulu Başkanlığı
 
 - **Pozisyon:** Uzman Yardımcısı
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
@@ -452,7 +509,7 @@
 
 ---
 
-### 24. Doğu Karadeniz Kalkınma Ajansı
+### 27. Doğu Karadeniz Kalkınma Ajansı
 
 - **Pozisyon:** Uzman Personel
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
@@ -470,7 +527,7 @@
 
 ---
 
-### 25. Merkezi Finans ve İhale Birimi
+### 28. Merkezi Finans ve İhale Birimi
 
 - **Pozisyon:** Uzman Yardımcısı / Uzman
 - **Kaynak:** Memurlar.Net (ilan.memurlar.net)
