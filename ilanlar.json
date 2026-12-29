@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-29T12:54:42.019Z",
+  "lastRun": "2026-12-29T12:54:45.070Z",
   "subscribers": [
     "5204394626"
   ],
@@ -28162,6 +28162,74 @@
       ],
       "kadroTuru": "TUM_LISANS_4001",
       "notifiedAt": "2026-12-29T12:54:43.027Z"
+    },
+    {
+      "id": "memurlar_cevre-sehircilik-ve-i-klim-degisikligi-bakanligi-30-uzman-yardimcisi-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı 30 Uzman Yardımcısı Alacak",
+      "link": "https://ilan.memurlar.net/ilan/87355/cevre-sehircilik-ve-i-klim-degisikligi-bakanligi-30-uzman-yardimcisi-alacak.html",
+      "date": "İlan detayında",
+      "content": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı 30 Uzman Yardımcısı Alacak",
+      "kurumAdi": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": true,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından 30 Uzman Yardımcısı alımı yapılacak olup, bakanlık uzman yardımcılığı kadrolarında genellikle mühendislik fakültesi mezunlarına (EEM dahil) yer verildiği için içerik detayları incelenmek üzere uygun kabul edilmiştir.",
+        "kurumAdi": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+        "pozisyonAdi": "Uzman Yardımcısı",
+        "kontenjan": "30",
+        "kpssSarti": "Belirtilmemiş",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Belirtilmemiş",
+        "tecrubeVeSertifika": "Detaylar ilan metninde henüz yer almamaktadır.",
+        "basvuruTarihleri": "Belirtilmemiş",
+        "basvuruYeri": "Belirtilmemiş",
+        "onemliNotlar": "İlan metninin tamamı yayımlandığında branş dağılımı ve özel şartlar kontrol edilmelidir."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "0ac40b10f5",
+      "createdAt": "2026-12-29T12:54:44.315Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "kadroTuru": "EEM",
+      "notifiedAt": "2026-12-29T12:54:44.989Z"
+    },
+    {
+      "id": "memurlar_tekirdag-buyuksehir-belediyesi-12-muhendis-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Tekirdağ Büyükşehir Belediyesi 12 mühendis alacak",
+      "link": "https://ilan.memurlar.net/ilan/87352/tekirdag-buyuksehir-belediyesi-12-muhendis-alacak.html",
+      "date": "İlan detayında",
+      "content": "Tekirdağ Büyükşehir Belediyesi 12 mühendis alacak",
+      "kurumAdi": "Tekirdağ Büyükşehir Belediyesi",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": true,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan detay metni henüz tam çekilemedi, detaylar resmî kaynaktan teyit edilmelidir.",
+        "kurumAdi": "Tekirdağ Büyükşehir Belediyesi",
+        "pozisyonAdi": "Elektrik-Elektronik Mühendisi",
+        "kontenjan": "Belirtilmemiş",
+        "kpssSarti": "İlgili KPSS Lisans Puanı",
+        "yasSiniri": "Mevzuata uygun yaş şartı",
+        "yabanciDil": "Resmi kılavuza bakınız",
+        "tecrubeVeSertifika": "Resmi kılavuza bakınız",
+        "basvuruTarihleri": "Resmi ilan takvimi",
+        "basvuruYeri": "Resmi Başvuru Kanalı",
+        "onemliNotlar": "İlan detayları resmi başvuru sayfasından kontrol edilmelidir."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "3cc9864bb8",
+      "createdAt": "2026-12-29T12:54:45.042Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "kadroTuru": "EEM",
+      "notifiedAt": "2026-12-29T12:54:45.761Z"
     }
   ],
   "reminders": [
@@ -28343,7 +28411,11 @@
     "memurlar_strateji-ve-butce-baskanligi-38-uzman-yardimcisi-alacak",
     "2e28b518e0",
     "memurlar_i-cisleri-bakanligi-20-i-l-planlama-uzman-yardimcisi-alacak",
-    "c5025b3fb0"
+    "c5025b3fb0",
+    "memurlar_cevre-sehircilik-ve-i-klim-degisikligi-bakanligi-30-uzman-yardimcisi-alacak",
+    "0ac40b10f5",
+    "memurlar_tekirdag-buyuksehir-belediyesi-12-muhendis-alacak",
+    "3cc9864bb8"
   ],
   "notifiedJobs": [
     {
@@ -28993,6 +29065,22 @@
       "id": "memurlar_i-cisleri-bakanligi-20-i-l-planlama-uzman-yardimcisi-alacak",
       "shortId": "c5025b3fb0",
       "sentAt": "2026-12-29T12:54:43.024Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "memurlar_cevre-sehircilik-ve-i-klim-degisikligi-bakanligi-30-uzman-yardimcisi-alacak",
+      "shortId": "0ac40b10f5",
+      "sentAt": "2026-12-29T12:54:44.988Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "memurlar_tekirdag-buyuksehir-belediyesi-12-muhendis-alacak",
+      "shortId": "3cc9864bb8",
+      "sentAt": "2026-12-29T12:54:45.760Z",
       "recipients": [
         "5204394626"
       ]
