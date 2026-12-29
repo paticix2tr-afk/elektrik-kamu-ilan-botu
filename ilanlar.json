@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-29T12:54:45.070Z",
+  "lastRun": "2026-12-29T12:55:18.043Z",
   "subscribers": [
     "5204394626"
   ],
@@ -28230,6 +28230,40 @@
       ],
       "kadroTuru": "EEM",
       "notifiedAt": "2026-12-29T12:54:45.761Z"
+    },
+    {
+      "id": "memurlar_sivas-buruciye-a-s-2-daimi-i-s-guvenligi-uzmani-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Sivas Buruciye A.Ş. 2 Daimi İş Güvenliği Uzmanı Alacak",
+      "link": "https://ilan.memurlar.net/ilan/87346/sivas-buruciye-a-s-2-daimi-i-s-guvenligi-uzmani-alacak.html",
+      "date": "İlan detayında",
+      "content": "Sivas Buruciye A.Ş. 2 Daimi İş Güvenliği Uzmanı Alacak",
+      "kurumAdi": "Sivas Buruciye A.Ş.",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": true,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İş Güvenliği Uzmanlığı kadrolarına mevzuat gereği Mühendislik Fakültesi (Elektrik-Elektronik Mühendisliği dâhil) mezunları başvurabilmektedir. İlan metni detay içermediği için içerik yetersiz işaretlenmiştir.",
+        "kurumAdi": "Sivas Buruciye A.Ş.",
+        "pozisyonAdi": "İş Güvenliği Uzmanı",
+        "kontenjan": "2",
+        "kpssSarti": "İlan metninde belirtilmemiş",
+        "yasSiniri": "İlan metninde belirtilmemiş",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "İş Güvenliği Uzmanlığı Belgesi",
+        "basvuruTarihleri": "İlan metninde belirtilmemiş",
+        "basvuruYeri": "İlan metninde belirtilmemiş",
+        "onemliNotlar": "İlan metni kısa başlık şeklinde olduğundan detaylı başvuru şartları için kurum duyurusunun incelenmesi gerekmektedir."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "0864d80912",
+      "createdAt": "2026-12-29T12:55:18.013Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "kadroTuru": "EEM",
+      "notifiedAt": "2026-12-29T12:55:19.029Z"
     }
   ],
   "reminders": [
@@ -28415,7 +28449,9 @@
     "memurlar_cevre-sehircilik-ve-i-klim-degisikligi-bakanligi-30-uzman-yardimcisi-alacak",
     "0ac40b10f5",
     "memurlar_tekirdag-buyuksehir-belediyesi-12-muhendis-alacak",
-    "3cc9864bb8"
+    "3cc9864bb8",
+    "memurlar_sivas-buruciye-a-s-2-daimi-i-s-guvenligi-uzmani-alacak",
+    "0864d80912"
   ],
   "notifiedJobs": [
     {
@@ -29081,6 +29117,14 @@
       "id": "memurlar_tekirdag-buyuksehir-belediyesi-12-muhendis-alacak",
       "shortId": "3cc9864bb8",
       "sentAt": "2026-12-29T12:54:45.760Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "memurlar_sivas-buruciye-a-s-2-daimi-i-s-guvenligi-uzmani-alacak",
+      "shortId": "0864d80912",
+      "sentAt": "2026-12-29T12:55:19.027Z",
       "recipients": [
         "5204394626"
       ]
