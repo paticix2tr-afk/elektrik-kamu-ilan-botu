@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-29T12:54:19.329Z",
+  "lastRun": "2026-12-29T12:54:24.703Z",
   "subscribers": [
     "5204394626"
   ],
@@ -28034,6 +28034,40 @@
       ],
       "kadroTuru": "TUM_LISANS_4001",
       "notifiedAt": "2026-12-29T12:54:20.324Z"
+    },
+    {
+      "id": "memurlar_strateji-ve-butce-baskanligi-38-uzman-yardimcisi-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Strateji ve Bütçe Başkanlığı 38 Uzman Yardımcısı Alacak",
+      "link": "https://ilan.memurlar.net/ilan/87388/strateji-ve-butce-baskanligi-38-uzman-yardimcisi-alacak.html",
+      "date": "İlan detayında",
+      "content": "Strateji ve Bütçe Başkanlığı 38 Uzman Yardımcısı Alacak",
+      "kurumAdi": "Strateji ve Bütçe Başkanlığı",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": true,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "Strateji ve Bütçe Başkanlığı tarafından yayımlanan uzman yardımcısı alım ilanında mühendislik fakültesi mezunu mühendislerin başvurabileceği kadrolar yer alma ihtimali yüksek olduğundan icerikYetersiz ile değerlendirilmiştir.",
+        "kurumAdi": "Strateji ve Bütçe Başkanlığı",
+        "pozisyonAdi": "Uzman Yardımcısı",
+        "kontenjan": "38",
+        "kpssSarti": "Belirtilmemiş",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Belirtilmemiş",
+        "tecrubeVeSertifika": "Belirtilmemiş",
+        "basvuruTarihleri": "Belirtilmemiş",
+        "basvuruYeri": "Belirtilmemiş",
+        "onemliNotlar": "İlan metninin tamamı henüz sistemde yer almadığından detaylar için resmi kurum duyurusu takip edilmelidir."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "2e28b518e0",
+      "createdAt": "2026-12-29T12:54:24.665Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "kadroTuru": "EEM",
+      "notifiedAt": "2026-12-29T12:54:25.687Z"
     }
   ],
   "reminders": [
@@ -28211,7 +28245,9 @@
     "rg_20261229_20261229_4_21_pdf",
     "f48e320b8e",
     "memurlar_milli-saraylar-idaresi-baskanligi-10-uzman-yardimcisi-alacak",
-    "fe9be9ea8f"
+    "fe9be9ea8f",
+    "memurlar_strateji-ve-butce-baskanligi-38-uzman-yardimcisi-alacak",
+    "2e28b518e0"
   ],
   "notifiedJobs": [
     {
@@ -28845,6 +28881,14 @@
       "id": "memurlar_milli-saraylar-idaresi-baskanligi-10-uzman-yardimcisi-alacak",
       "shortId": "fe9be9ea8f",
       "sentAt": "2026-12-29T12:54:20.322Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "memurlar_strateji-ve-butce-baskanligi-38-uzman-yardimcisi-alacak",
+      "shortId": "2e28b518e0",
+      "sentAt": "2026-12-29T12:54:25.686Z",
       "recipients": [
         "5204394626"
       ]
