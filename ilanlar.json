@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-29T12:54:24.703Z",
+  "lastRun": "2026-12-29T12:54:42.019Z",
   "subscribers": [
     "5204394626"
   ],
@@ -28068,6 +28068,100 @@
       ],
       "kadroTuru": "EEM",
       "notifiedAt": "2026-12-29T12:54:25.687Z"
+    },
+    {
+      "id": "memurlar_dhmi-30-hava-trafik-kontroloru-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "DHMİ 30 Hava Trafik Kontrolörü Alacak",
+      "link": "https://ilan.memurlar.net/ilan/87371/dhmi-30-hava-trafik-kontroloru-alacak.html",
+      "date": "İlan detayında",
+      "content": "DHMİ 30 Hava Trafik Kontrolörü Alacak",
+      "kurumAdi": "Devlet Hava Meydanları İşletmesi Genel Müdürlüğü",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "Hava Trafik Kontrolörü kadrosu için genellikle Sivil Havacılık ve ilgili spesifik bölümler veya Sivil Havacılık Yüksekokulu mezuniyeti aranmakta olup, ilan metninde EEM veya 4001 genel lisans şartı belirtilmemiştir.",
+        "kurumAdi": "Devlet Hava Meydanları İşletmesi Genel Müdürlüğü",
+        "pozisyonAdi": "Hava Trafik Kontrolörü",
+        "kontenjan": "30",
+        "kpssSarti": "Belirtilmemiş",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Belirtilmemiş",
+        "tecrubeVeSertifika": "Belirtilmemiş",
+        "basvuruTarihleri": "Belirtilmemiş",
+        "basvuruYeri": "Memurlar.Net",
+        "onemliNotlar": "İlan içeriği tam detayları içermemektedir."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "bd8ede1cc5",
+      "createdAt": "2026-12-29T12:54:28.745Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_dhmi-52-arff-memuru-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "DHMİ 52 ARFF Memuru Alacak",
+      "link": "https://ilan.memurlar.net/ilan/87370/dhmi-52-arff-memuru-alacak.html",
+      "date": "İlan detayında",
+      "content": "DHMİ 52 ARFF Memuru Alacak",
+      "kurumAdi": "Devlet Hava Meydanları İşletmesi (DHMİ)",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "TUM_LISANS_4001",
+        "uygunlukNedeni": "ARFF (Havalimanı Kurtarma ve Yangın Sönürme) memurluğu kadroları genellikle Sivil Hava Ulaştırma, İtfaiyecilik gibi özel önlisans/lisans programlarından veya aranan fiziki/özel şartlardan oluşur. İlanda EEM veya 4001 genel lisans mezuniyetine yönelik açık bir ibare yer almamaktadır.",
+        "kurumAdi": "Devlet Hava Meydanları İşletmesi (DHMİ)",
+        "pozisyonAdi": "ARFF Memuru",
+        "kontenjan": "52",
+        "kpssSarti": "Belirtilmemiş",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "ARFF memurluğu özel nitelik ve fiziki şartları gerektirir.",
+        "basvuruTarihleri": "Belirtilmemiş",
+        "basvuruYeri": "Memurlar.Net / İlgili kurum duyurusu",
+        "onemliNotlar": "İlan içeriği tam olarak verilmemiş olup ARFF memurluğu kadrosu adayımızın branşıyla eşleşmemektedir."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "69cbfdf0b7",
+      "createdAt": "2026-12-29T12:54:32.534Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_i-cisleri-bakanligi-20-i-l-planlama-uzman-yardimcisi-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "İçişleri Bakanlığı 20 İl Planlama Uzman Yardımcısı Alacak",
+      "link": "https://ilan.memurlar.net/ilan/87367/i-cisleri-bakanligi-20-i-l-planlama-uzman-yardimcisi-alacak.html",
+      "date": "İlan detayında",
+      "content": "İçişleri Bakanlığı 20 İl Planlama Uzman Yardımcısı Alacak",
+      "kurumAdi": "İçişleri Bakanlığı",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": false,
+        "kadroTuru": "TUM_LISANS_4001",
+        "uygunlukNedeni": "İçişleri Bakanlığı tarafından yapılacak İl Planlama Uzman Yardımcılığı alımı uzman yardımcılığı kadrosu olup, genellikle tüm lisans mezunlarının (veya belirli lisans fakültelerinin) başvurusuna açık kariyer meslek gruplarındandır. Belirli lisans fakültesi mezuniyet şartı taşıdığı veya genel lisans kariyer kadrosu olduğu için uygundur.",
+        "kurumAdi": "İçişleri Bakanlığı",
+        "pozisyonAdi": "İl Planlama Uzman Yardımcısı",
+        "kontenjan": "20",
+        "kpssSarti": "Belirtilmemiş (KPSS Lisans Puanı gereklidir)",
+        "yasSiniri": "Giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak",
+        "yabanciDil": "Belirtilmemiş",
+        "tecrubeVeSertifika": "İlgili fakülte veya bölümlerden mezun olmak",
+        "basvuruTarihleri": "Belirtilmemiş",
+        "basvuruYeri": "e-Devlet / İçişleri Bakanlığı Resmi Web Sitesi",
+        "onemliNotlar": "Kariyer meslek unvanı olup yazılı ve/veya sözlü sınav ile alım yapılmaktadır."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "c5025b3fb0",
+      "createdAt": "2026-12-29T12:54:41.980Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "kadroTuru": "TUM_LISANS_4001",
+      "notifiedAt": "2026-12-29T12:54:43.027Z"
     }
   ],
   "reminders": [
@@ -28247,7 +28341,9 @@
     "memurlar_milli-saraylar-idaresi-baskanligi-10-uzman-yardimcisi-alacak",
     "fe9be9ea8f",
     "memurlar_strateji-ve-butce-baskanligi-38-uzman-yardimcisi-alacak",
-    "2e28b518e0"
+    "2e28b518e0",
+    "memurlar_i-cisleri-bakanligi-20-i-l-planlama-uzman-yardimcisi-alacak",
+    "c5025b3fb0"
   ],
   "notifiedJobs": [
     {
@@ -28889,6 +28985,14 @@
       "id": "memurlar_strateji-ve-butce-baskanligi-38-uzman-yardimcisi-alacak",
       "shortId": "2e28b518e0",
       "sentAt": "2026-12-29T12:54:25.686Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "memurlar_i-cisleri-bakanligi-20-i-l-planlama-uzman-yardimcisi-alacak",
+      "shortId": "c5025b3fb0",
+      "sentAt": "2026-12-29T12:54:43.024Z",
       "recipients": [
         "5204394626"
       ]
