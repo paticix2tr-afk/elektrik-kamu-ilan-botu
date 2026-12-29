@@ -1,8 +1,8 @@
 # ⚡ Elektrik-Elektronik Mühendisliği Kamu İlanları Özeti
 
-> **Son Güncelleme:** 29.12.2026 03:14:35  
-> **Taranan Toplam Aday İlan:** 12  
-> **Başvurulabilecek Uygun İlan:** 27  
+> **Son Güncelleme:** 29.12.2026 12:56:56  
+> **Taranan Toplam Aday İlan:** 24  
+> **Başvurulabilecek Uygun İlan:** 33  
 
 ## 📋 Hızlı Bakış Tablosu
 
@@ -35,6 +35,12 @@
 | **Yükseköğretim Kalite Kurulu Başkanlığı** | Uzman Yardımcısı | 5 | Belirtilmemiş | Belirtilmemiş | [İlana Git](https://ilan.memurlar.net/ilan/86967/yuksekogretim-kalite-kurulu-baskanligi-5-uzman-yardimcisi-alacak.html) |
 | **Doğu Karadeniz Kalkınma Ajansı** | Uzman Personel | 1 | Belirtilmemiş (Genellikle YDS/KPSS şartı aranmaktadır) | Belirtilmemiş | [İlana Git](https://ilan.memurlar.net/ilan/86852/dogu-karadeniz-kalkinma-ajansi-1-uzman-personel-alacak.html) |
 | **Merkezi Finans ve İhale Birimi** | Uzman Yardımcısı / Uzman | Belirtilmemiş | KPSS şartı ilanın detaylarında yer almaktadır | Belirtilmemiş | [İlana Git](https://ilan.memurlar.net/ilan/85835/merkezi-finans-ve-ihale-birimi-uzman-alacak.html) |
+| **Milli Saraylar İdaresi Başkanlığı** | Milli Saraylar Uzman Yardımcısı | 10 | Belirtilmemiş | Belirtilmemiş | [İlana Git](https://ilan.memurlar.net/ilan/87399/milli-saraylar-idaresi-baskanligi-10-uzman-yardimcisi-alacak.html) |
+| **Strateji ve Bütçe Başkanlığı** | Uzman Yardımcısı | 38 | Belirtilmemiş | Belirtilmemiş | [İlana Git](https://ilan.memurlar.net/ilan/87388/strateji-ve-butce-baskanligi-38-uzman-yardimcisi-alacak.html) |
+| **İçişleri Bakanlığı** | İl Planlama Uzman Yardımcısı | 20 | Belirtilmemiş (KPSS Lisans Puanı gereklidir) | Belirtilmemiş | [İlana Git](https://ilan.memurlar.net/ilan/87367/i-cisleri-bakanligi-20-i-l-planlama-uzman-yardimcisi-alacak.html) |
+| **Çevre, Şehircilik ve İklim Değişikliği Bakanlığı** | Uzman Yardımcısı | 30 | Belirtilmemiş | Belirtilmemiş | [İlana Git](https://ilan.memurlar.net/ilan/87355/cevre-sehircilik-ve-i-klim-degisikligi-bakanligi-30-uzman-yardimcisi-alacak.html) |
+| **Tekirdağ Büyükşehir Belediyesi** | Elektrik-Elektronik Mühendisi | Belirtilmemiş | İlgili KPSS Lisans Puanı | Resmi ilan takvimi | [İlana Git](https://ilan.memurlar.net/ilan/87352/tekirdag-buyuksehir-belediyesi-12-muhendis-alacak.html) |
+| **Sivas Buruciye A.Ş.** | İş Güvenliği Uzmanı | 2 | İlan metninde belirtilmemiş | İlan metninde belirtilmemiş | [İlana Git](https://ilan.memurlar.net/ilan/87346/sivas-buruciye-a-s-2-daimi-i-s-guvenligi-uzmani-alacak.html) |
 
 ---
 
@@ -523,6 +529,114 @@
 - **Önemli Notlar:** İlan metni özet olduğundan başvuru şartları için kurumun resmi duyurusu incelenmelidir.
 
 👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://ilan.memurlar.net/ilan/85835/merkezi-finans-ve-ihale-birimi-uzman-alacak.html)**
+
+---
+
+### 28. Milli Saraylar İdaresi Başkanlığı
+
+- **Pozisyon:** Milli Saraylar Uzman Yardımcısı
+- **Kaynak:** Memurlar.Net (ilan.memurlar.net)
+- **Kontenjan:** 10
+- **KPSS Şartı:** Belirtilmemiş
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** Belirtilmemiş
+- **Özel Şartlar / Tecrübe:** Belirtilmemiş
+- **Başvuru Tarihleri:** Belirtilmemiş
+- **Başvuru Yeri / Şekli:** Belirtilmemiş
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlan metninde bölüm şartları ve detaylar yer almamaktadır. Genel personel/uzman yardımcısı alımı olduğu ve adayların mağdur olmaması için ilan doğrudan elenmemiş, içerik yetersiz olarak işaretlenmiştir.
+- **Önemli Notlar:** İlan metni eksik olduğundan, mezuniyet şartları ve KPSS puan türleri için kurumun resmi duyurusunun kontrol edilmesi gerekmektedir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://ilan.memurlar.net/ilan/87399/milli-saraylar-idaresi-baskanligi-10-uzman-yardimcisi-alacak.html)**
+
+---
+
+### 29. Strateji ve Bütçe Başkanlığı
+
+- **Pozisyon:** Uzman Yardımcısı
+- **Kaynak:** Memurlar.Net (ilan.memurlar.net)
+- **Kontenjan:** 38
+- **KPSS Şartı:** Belirtilmemiş
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** Belirtilmemiş
+- **Özel Şartlar / Tecrübe:** Belirtilmemiş
+- **Başvuru Tarihleri:** Belirtilmemiş
+- **Başvuru Yeri / Şekli:** Belirtilmemiş
+- **Yapay Zeka Uygunluk Değerlendirmesi:** Strateji ve Bütçe Başkanlığı tarafından yayımlanan uzman yardımcısı alım ilanında mühendislik fakültesi mezunu mühendislerin başvurabileceği kadrolar yer alma ihtimali yüksek olduğundan icerikYetersiz ile değerlendirilmiştir.
+- **Önemli Notlar:** İlan metninin tamamı henüz sistemde yer almadığından detaylar için resmi kurum duyurusu takip edilmelidir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://ilan.memurlar.net/ilan/87388/strateji-ve-butce-baskanligi-38-uzman-yardimcisi-alacak.html)**
+
+---
+
+### 30. İçişleri Bakanlığı
+
+- **Pozisyon:** İl Planlama Uzman Yardımcısı
+- **Kaynak:** Memurlar.Net (ilan.memurlar.net)
+- **Kontenjan:** 20
+- **KPSS Şartı:** Belirtilmemiş (KPSS Lisans Puanı gereklidir)
+- **Yaş Sınırı:** Giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak
+- **Yabancı Dil:** Belirtilmemiş
+- **Özel Şartlar / Tecrübe:** İlgili fakülte veya bölümlerden mezun olmak
+- **Başvuru Tarihleri:** Belirtilmemiş
+- **Başvuru Yeri / Şekli:** e-Devlet / İçişleri Bakanlığı Resmi Web Sitesi
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İçişleri Bakanlığı tarafından yapılacak İl Planlama Uzman Yardımcılığı alımı uzman yardımcılığı kadrosu olup, genellikle tüm lisans mezunlarının (veya belirli lisans fakültelerinin) başvurusuna açık kariyer meslek gruplarındandır. Belirli lisans fakültesi mezuniyet şartı taşıdığı veya genel lisans kariyer kadrosu olduğu için uygundur.
+- **Önemli Notlar:** Kariyer meslek unvanı olup yazılı ve/veya sözlü sınav ile alım yapılmaktadır.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://ilan.memurlar.net/ilan/87367/i-cisleri-bakanligi-20-i-l-planlama-uzman-yardimcisi-alacak.html)**
+
+---
+
+### 31. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı
+
+- **Pozisyon:** Uzman Yardımcısı
+- **Kaynak:** Memurlar.Net (ilan.memurlar.net)
+- **Kontenjan:** 30
+- **KPSS Şartı:** Belirtilmemiş
+- **Yaş Sınırı:** Belirtilmemiş
+- **Yabancı Dil:** Belirtilmemiş
+- **Özel Şartlar / Tecrübe:** Detaylar ilan metninde henüz yer almamaktadır.
+- **Başvuru Tarihleri:** Belirtilmemiş
+- **Başvuru Yeri / Şekli:** Belirtilmemiş
+- **Yapay Zeka Uygunluk Değerlendirmesi:** Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından 30 Uzman Yardımcısı alımı yapılacak olup, bakanlık uzman yardımcılığı kadrolarında genellikle mühendislik fakültesi mezunlarına (EEM dahil) yer verildiği için içerik detayları incelenmek üzere uygun kabul edilmiştir.
+- **Önemli Notlar:** İlan metninin tamamı yayımlandığında branş dağılımı ve özel şartlar kontrol edilmelidir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://ilan.memurlar.net/ilan/87355/cevre-sehircilik-ve-i-klim-degisikligi-bakanligi-30-uzman-yardimcisi-alacak.html)**
+
+---
+
+### 32. Tekirdağ Büyükşehir Belediyesi
+
+- **Pozisyon:** Elektrik-Elektronik Mühendisi
+- **Kaynak:** Memurlar.Net (ilan.memurlar.net)
+- **Kontenjan:** Belirtilmemiş
+- **KPSS Şartı:** İlgili KPSS Lisans Puanı
+- **Yaş Sınırı:** Mevzuata uygun yaş şartı
+- **Yabancı Dil:** Resmi kılavuza bakınız
+- **Özel Şartlar / Tecrübe:** Resmi kılavuza bakınız
+- **Başvuru Tarihleri:** Resmi ilan takvimi
+- **Başvuru Yeri / Şekli:** Resmi Başvuru Kanalı
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İlan detay metni henüz tam çekilemedi, detaylar resmî kaynaktan teyit edilmelidir.
+- **Önemli Notlar:** İlan detayları resmi başvuru sayfasından kontrol edilmelidir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://ilan.memurlar.net/ilan/87352/tekirdag-buyuksehir-belediyesi-12-muhendis-alacak.html)**
+
+---
+
+### 33. Sivas Buruciye A.Ş.
+
+- **Pozisyon:** İş Güvenliği Uzmanı
+- **Kaynak:** Memurlar.Net (ilan.memurlar.net)
+- **Kontenjan:** 2
+- **KPSS Şartı:** İlan metninde belirtilmemiş
+- **Yaş Sınırı:** İlan metninde belirtilmemiş
+- **Yabancı Dil:** Aranmıyor
+- **Özel Şartlar / Tecrübe:** İş Güvenliği Uzmanlığı Belgesi
+- **Başvuru Tarihleri:** İlan metninde belirtilmemiş
+- **Başvuru Yeri / Şekli:** İlan metninde belirtilmemiş
+- **Yapay Zeka Uygunluk Değerlendirmesi:** İş Güvenliği Uzmanlığı kadrolarına mevzuat gereği Mühendislik Fakültesi (Elektrik-Elektronik Mühendisliği dâhil) mezunları başvurabilmektedir. İlan metni detay içermediği için içerik yetersiz işaretlenmiştir.
+- **Önemli Notlar:** İlan metni kısa başlık şeklinde olduğundan detaylı başvuru şartları için kurum duyurusunun incelenmesi gerekmektedir.
+
+👉 **[Resmi İlan Kılavuzunu Görüntüle ve Başvur](https://ilan.memurlar.net/ilan/87346/sivas-buruciye-a-s-2-daimi-i-s-guvenligi-uzmani-alacak.html)**
 
 ---
 
