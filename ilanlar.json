@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-30T12:13:07.661Z",
+  "lastRun": "2026-12-30T23:37:34.841Z",
   "subscribers": [
     "5204394626"
   ],
@@ -7704,7 +7704,8 @@
       "notifiedTelegram": false,
       "shortId": "3be3ad8163",
       "createdAt": "2026-12-07T19:46:14.877Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261130_20261130_4_1_pdf",
@@ -8735,7 +8736,8 @@
       "notifiedTelegram": false,
       "shortId": "2696922e4b",
       "createdAt": "2026-12-07T23:01:31.642Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "memurlar_alanya-alaaddin-keykubat-universitesi-23-sozlesmeli-personel-alacak",
@@ -9503,7 +9505,8 @@
       "notifiedTelegram": false,
       "shortId": "607e632049",
       "createdAt": "2026-12-08T07:02:27.500Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2317763",
@@ -9683,7 +9686,8 @@
       "shortId": "19343f63e2",
       "createdAt": "2026-12-08T08:51:53.747Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_1cad1bec0c95",
@@ -16497,7 +16501,8 @@
       "notifiedTelegram": false,
       "shortId": "b555173199",
       "createdAt": "2026-12-20T01:21:32.649Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261216_20261216_4_15_pdf",
@@ -16523,7 +16528,7 @@
         "basvuruYeri": "Boğaziçi Üniversitesi Personel Daire Başkanlığı (Şahsen veya Posta ile)",
         "onemliNotlar": "Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik hükümlerine tabidir."
       },
-      "isSuitable": true,
+      "isSuitable": false,
       "notifiedTelegram": true,
       "shortId": "31205f733f",
       "createdAt": "2026-12-20T01:21:34.532Z",
@@ -16531,7 +16536,8 @@
         "5204394626"
       ],
       "kadroTuru": "EEM",
-      "notifiedAt": "2026-12-20T01:21:35.429Z"
+      "notifiedAt": "2026-12-20T01:21:35.429Z",
+      "isExpired": true
     },
     {
       "id": "rg_20261216_20261216_4_16_pdf",
@@ -16557,7 +16563,7 @@
         "basvuruYeri": "https://ubys.ibu.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris?sistemgiristip=1",
         "onemliNotlar": "Başvurular UBYS üzerinden elektronik ortamda yapılacak olup istenen fiziki belgelerin ve dijital kopyanın Personel Daire Başkanlığına teslim edilmesi gerekmektedir."
       },
-      "isSuitable": true,
+      "isSuitable": false,
       "notifiedTelegram": true,
       "shortId": "9a6ea8eeda",
       "createdAt": "2026-12-20T01:21:37.025Z",
@@ -16565,7 +16571,8 @@
         "5204394626"
       ],
       "kadroTuru": "EEM",
-      "notifiedAt": "2026-12-20T01:21:37.659Z"
+      "notifiedAt": "2026-12-20T01:21:37.659Z",
+      "isExpired": true
     },
     {
       "id": "rg_20261216_20261216_4_17_pdf",
@@ -16595,7 +16602,8 @@
       "notifiedTelegram": false,
       "shortId": "55510e6451",
       "createdAt": "2026-12-20T01:21:38.821Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261215_20261215_4_2_pdf",
@@ -16718,7 +16726,7 @@
         "basvuruYeri": "e-Devlet üzerinden Kariyer Kapısı (https://kariyerkapisi.gov.tr/isealim)",
         "onemliNotlar": "Yazılı ve sözlü sınav yapılacaktır."
       },
-      "isSuitable": true,
+      "isSuitable": false,
       "notifiedTelegram": true,
       "shortId": "188b209d4e",
       "createdAt": "2026-12-20T01:21:46.525Z",
@@ -16726,7 +16734,8 @@
         "5204394626"
       ],
       "kadroTuru": "EEM",
-      "notifiedAt": "2026-12-20T01:21:47.430Z"
+      "notifiedAt": "2026-12-20T01:21:47.430Z",
+      "isExpired": true
     },
     {
       "id": "rg_20261215_20261215_4_12_pdf",
@@ -16919,7 +16928,8 @@
       "notifiedTelegram": false,
       "shortId": "c3ed2d93bc",
       "createdAt": "2026-12-20T01:27:16.951Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261214_20261214_4_4_pdf",
@@ -17591,7 +17601,8 @@
       "notifiedTelegram": false,
       "shortId": "daebc32003",
       "createdAt": "2026-12-20T01:27:56.887Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_d701eadb30f1",
@@ -19559,7 +19570,8 @@
       "shortId": "bb24cb003d",
       "createdAt": "2026-12-23T15:51:09.045Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_dd60baefa25f",
@@ -21927,7 +21939,8 @@
       "shortId": "c9c1555cc1",
       "createdAt": "2026-12-24T09:10:06.945Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_e5fe7acf35f7",
@@ -22097,7 +22110,8 @@
       "shortId": "eb9811e67c",
       "createdAt": "2026-12-24T09:11:04.129Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_4807f9872c36",
@@ -22550,7 +22564,8 @@
       "shortId": "7d26d690ab",
       "createdAt": "2026-12-24T17:34:15.913Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_88ac07fe5e37",
@@ -23075,7 +23090,8 @@
       "shortId": "12a773f286",
       "createdAt": "2026-12-25T06:18:51.593Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_9acd27c7d1cb",
@@ -23515,7 +23531,8 @@
       "shortId": "8387d47964",
       "createdAt": "2026-12-25T14:04:00.419Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_0fb02b54c136",
@@ -23590,7 +23607,8 @@
       "shortId": "140b534e26",
       "createdAt": "2026-12-25T14:04:05.653Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_f13e4b6a8509",
@@ -23645,7 +23663,8 @@
       "shortId": "ed5e17eacb",
       "createdAt": "2026-12-25T14:04:23.490Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_b089d11e6a9d",
@@ -23831,7 +23850,8 @@
       "shortId": "c516df17b1",
       "createdAt": "2026-12-25T14:05:11.501Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_54e980b51dc2",
@@ -24484,7 +24504,7 @@
       "createdAt": "2026-12-26T00:12:43.694Z",
       "notifiedTelegram": false,
       "notifiedChatIds": [],
-      "updatedAt": "2026-12-30T12:06:52.086Z",
+      "updatedAt": "2026-12-30T23:33:32.278Z",
       "isExpired": true
     },
     {
@@ -25395,7 +25415,8 @@
       "shortId": "39352dc4aa",
       "createdAt": "2026-12-28T06:54:55.329Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_a777748c21c2",
@@ -25746,7 +25767,8 @@
       "shortId": "ed1cd61080",
       "createdAt": "2026-12-28T19:16:24.589Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_4e7068fcbe7e",
@@ -25856,7 +25878,8 @@
       "shortId": "bc6e9b0cf1",
       "createdAt": "2026-12-28T19:16:45.228Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_ad1e0aad47dd",
@@ -25928,7 +25951,8 @@
       "shortId": "287aaacbc9",
       "createdAt": "2026-12-28T19:17:03.268Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_0a353e59c251",
@@ -26056,7 +26080,8 @@
       "shortId": "e5cd43a190",
       "createdAt": "2026-12-28T19:17:33.826Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_9a8017921cb3",
@@ -27509,7 +27534,8 @@
       "shortId": "262902919f",
       "createdAt": "2026-12-29T12:48:06.597Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_86a4554f3f4a",
@@ -27527,7 +27553,8 @@
       "shortId": "830f7910e1",
       "createdAt": "2026-12-29T12:48:10.190Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_248cb0ae338f",
@@ -27563,7 +27590,8 @@
       "shortId": "ea784d84f5",
       "createdAt": "2026-12-29T12:48:17.442Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_56caf78d6824",
@@ -27617,7 +27645,8 @@
       "shortId": "a058afddb4",
       "createdAt": "2026-12-29T12:48:31.105Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_6d1f6156d835",
@@ -27764,7 +27793,8 @@
       "shortId": "52127df638",
       "createdAt": "2026-12-29T12:49:20.319Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_8823bad12567",
@@ -27782,7 +27812,8 @@
       "shortId": "61303a04c5",
       "createdAt": "2026-12-29T12:49:20.420Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_4ecb78c651ff",
@@ -27800,7 +27831,8 @@
       "shortId": "2b23ec0a13",
       "createdAt": "2026-12-29T12:49:20.450Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_6c047a78c676",
@@ -27818,7 +27850,8 @@
       "shortId": "13c9fe0b5f",
       "createdAt": "2026-12-29T12:49:20.482Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_0432d2d97393",
@@ -27855,7 +27888,8 @@
       "shortId": "7c04859ac9",
       "createdAt": "2026-12-29T12:49:30.643Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_3d24f56d48e4",
@@ -28834,7 +28868,8 @@
       "shortId": "fa984ad048",
       "createdAt": "2026-12-30T02:53:41.904Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_3_pdf",
@@ -28850,7 +28885,8 @@
       "shortId": "59c0e68a0f",
       "createdAt": "2026-12-30T02:53:44.399Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_5_pdf",
@@ -28866,7 +28902,8 @@
       "shortId": "f509f83fef",
       "createdAt": "2026-12-30T02:53:45.369Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_6_pdf",
@@ -28882,7 +28919,8 @@
       "shortId": "0fc8cd9390",
       "createdAt": "2026-12-30T02:53:45.631Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_7_pdf",
@@ -28898,7 +28936,8 @@
       "shortId": "cf331157f6",
       "createdAt": "2026-12-30T02:53:45.875Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_8_pdf",
@@ -28914,7 +28953,8 @@
       "shortId": "ad476a55f0",
       "createdAt": "2026-12-30T02:53:46.151Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_9_pdf",
@@ -28930,7 +28970,8 @@
       "shortId": "298015b2d8",
       "createdAt": "2026-12-30T02:53:46.402Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_11_pdf",
@@ -28946,7 +28987,8 @@
       "shortId": "543ce79dd3",
       "createdAt": "2026-12-30T02:53:47.536Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_12_pdf",
@@ -28962,7 +29004,8 @@
       "shortId": "7ef5b5f785",
       "createdAt": "2026-12-30T02:53:48.040Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_15_pdf",
@@ -28978,7 +29021,8 @@
       "shortId": "80aaa4d8c7",
       "createdAt": "2026-12-30T02:53:49.264Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_17_pdf",
@@ -28994,7 +29038,8 @@
       "shortId": "5fbf58a374",
       "createdAt": "2026-12-30T02:53:50.240Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_18_pdf",
@@ -29010,7 +29055,8 @@
       "shortId": "1863d6f812",
       "createdAt": "2026-12-30T02:53:50.765Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_19_pdf",
@@ -29026,7 +29072,8 @@
       "shortId": "41123e3145",
       "createdAt": "2026-12-30T02:53:52.168Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_20_pdf",
@@ -29042,7 +29089,8 @@
       "shortId": "d3e51bf596",
       "createdAt": "2026-12-30T02:53:52.869Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_21_pdf",
@@ -29058,7 +29106,8 @@
       "shortId": "bb5280a0fa",
       "createdAt": "2026-12-30T02:53:53.127Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_22_pdf",
@@ -29074,7 +29123,8 @@
       "shortId": "ec813952a8",
       "createdAt": "2026-12-30T02:53:53.643Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_23_pdf",
@@ -29090,7 +29140,8 @@
       "shortId": "b12cfad8c8",
       "createdAt": "2026-12-30T02:53:53.915Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_25_pdf",
@@ -29106,7 +29157,8 @@
       "shortId": "4e083d16c7",
       "createdAt": "2026-12-30T02:53:55.046Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_26_pdf",
@@ -29122,7 +29174,8 @@
       "shortId": "2e6eab489b",
       "createdAt": "2026-12-30T02:53:55.545Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_27_pdf",
@@ -29138,7 +29191,8 @@
       "shortId": "7c37f0dd93",
       "createdAt": "2026-12-30T02:53:56.742Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_28_pdf",
@@ -29154,7 +29208,8 @@
       "shortId": "33a6fa3401",
       "createdAt": "2026-12-30T02:53:57.245Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_30_pdf",
@@ -29170,7 +29225,8 @@
       "shortId": "7becf58b33",
       "createdAt": "2026-12-30T02:53:57.800Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_31_pdf",
@@ -29186,7 +29242,8 @@
       "shortId": "13b02ea2df",
       "createdAt": "2026-12-30T02:53:58.530Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_32_pdf",
@@ -29202,7 +29259,8 @@
       "shortId": "b46f952be7",
       "createdAt": "2026-12-30T02:53:59.671Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_34_pdf",
@@ -29218,7 +29276,8 @@
       "shortId": "109924e5bd",
       "createdAt": "2026-12-30T02:54:00.653Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_35_pdf",
@@ -29234,7 +29293,8 @@
       "shortId": "9ebcb1a5a5",
       "createdAt": "2026-12-30T02:54:01.135Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_36_pdf",
@@ -29250,7 +29310,8 @@
       "shortId": "e92c32cecc",
       "createdAt": "2026-12-30T02:54:01.888Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_38_pdf",
@@ -29266,7 +29327,8 @@
       "shortId": "cf63a6e03c",
       "createdAt": "2026-12-30T02:54:02.387Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_39_pdf",
@@ -29282,7 +29344,8 @@
       "shortId": "b44ad29190",
       "createdAt": "2026-12-30T02:54:02.651Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_40_pdf",
@@ -29298,7 +29361,8 @@
       "shortId": "47b95df811",
       "createdAt": "2026-12-30T02:54:03.125Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_41_pdf",
@@ -29314,7 +29378,8 @@
       "shortId": "1e376c35e1",
       "createdAt": "2026-12-30T02:54:03.371Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_43_pdf",
@@ -29330,7 +29395,8 @@
       "shortId": "1b011ad0d1",
       "createdAt": "2026-12-30T02:54:04.341Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_44_pdf",
@@ -29346,7 +29412,8 @@
       "shortId": "d37c2cafe2",
       "createdAt": "2026-12-30T02:54:04.610Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_46_pdf",
@@ -29362,7 +29429,8 @@
       "shortId": "c438e24fd6",
       "createdAt": "2026-12-30T02:54:05.858Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_47_pdf",
@@ -29378,7 +29446,8 @@
       "shortId": "b26963fead",
       "createdAt": "2026-12-30T02:54:06.810Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_48_pdf",
@@ -29394,7 +29463,8 @@
       "shortId": "52a3c3d516",
       "createdAt": "2026-12-30T02:54:08.047Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_49_pdf",
@@ -29410,7 +29480,8 @@
       "shortId": "fcdb0a8b1e",
       "createdAt": "2026-12-30T02:54:08.569Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_50_pdf",
@@ -29426,7 +29497,8 @@
       "shortId": "fdbf5ccd2e",
       "createdAt": "2026-12-30T02:54:09.313Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_51_pdf",
@@ -29442,7 +29514,8 @@
       "shortId": "c900b6342a",
       "createdAt": "2026-12-30T02:54:10.039Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_52_pdf",
@@ -29458,7 +29531,8 @@
       "shortId": "2493836087",
       "createdAt": "2026-12-30T02:54:10.338Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_55_pdf",
@@ -29474,7 +29548,8 @@
       "shortId": "c7698cfb4f",
       "createdAt": "2026-12-30T02:54:12.269Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_4e9999d0307b",
@@ -29546,7 +29621,8 @@
       "shortId": "aa6e98cdba",
       "createdAt": "2026-12-30T02:55:20.824Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_7de9dd0ad182",
@@ -29582,7 +29658,8 @@
       "shortId": "1e1a9291f2",
       "createdAt": "2026-12-30T02:55:43.629Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_b0acc738de47",
@@ -29600,7 +29677,8 @@
       "shortId": "5cdbe685e1",
       "createdAt": "2026-12-30T02:55:58.568Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "memurlar_turk-patent-ve-marka-kurumu-18-sinai-mulkiyet-uzman-yardimcisi-alacak",
@@ -29732,7 +29810,8 @@
       "notifiedTelegram": false,
       "shortId": "fe1022bba8",
       "createdAt": "2026-12-30T02:58:54.628Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_13_pdf",
@@ -29882,7 +29961,7 @@
         "basvuruYeri": "Fırat Üniversitesi Rektörlüğü Personel Dairesi Başkanlığı",
         "onemliNotlar": "Başvurular şahsen yapılacaktır."
       },
-      "isSuitable": true,
+      "isSuitable": false,
       "notifiedTelegram": true,
       "shortId": "fb3a18943d",
       "createdAt": "2026-12-30T02:59:11.482Z",
@@ -29890,7 +29969,8 @@
         "5204394626"
       ],
       "kadroTuru": "EEM",
-      "notifiedAt": "2026-12-30T02:59:12.457Z"
+      "notifiedAt": "2026-12-30T02:59:12.457Z",
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_33_pdf",
@@ -29954,7 +30034,8 @@
       "notifiedTelegram": false,
       "shortId": "830ebd052b",
       "createdAt": "2026-12-30T02:59:20.283Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_42_pdf",
@@ -29984,7 +30065,8 @@
       "notifiedTelegram": false,
       "shortId": "6e97a96212",
       "createdAt": "2026-12-30T02:59:23.624Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_45_pdf",
@@ -30078,7 +30160,8 @@
       "notifiedTelegram": false,
       "shortId": "ff93dadae4",
       "createdAt": "2026-12-30T02:59:36.754Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261230_20261230_4_56_pdf",
@@ -30130,7 +30213,8 @@
       "shortId": "a707ab3ee1",
       "createdAt": "2026-12-30T12:07:36.050Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_5acf540343d7",
@@ -30148,7 +30232,8 @@
       "shortId": "abcb99aa38",
       "createdAt": "2026-12-30T12:07:40.163Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_1a8a54b2f4a9",
@@ -30220,7 +30305,8 @@
       "shortId": "5d26fca5bc",
       "createdAt": "2026-12-30T12:08:19.289Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_022f8d49ab3c",
@@ -30328,7 +30414,8 @@
       "shortId": "be65a41c85",
       "createdAt": "2026-12-30T12:08:58.199Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_a11447444385",
@@ -30400,7 +30487,8 @@
       "shortId": "8e74fd0793",
       "createdAt": "2026-12-30T12:09:36.196Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_6e0872ea096b",
@@ -30454,7 +30542,8 @@
       "shortId": "0d1bc58c6d",
       "createdAt": "2026-12-30T12:09:59.385Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2344589",
@@ -30509,7 +30598,8 @@
       "shortId": "a909ff9a11",
       "createdAt": "2026-12-30T12:10:00.778Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2344472",
@@ -30527,7 +30617,8 @@
       "shortId": "ffc9d907a0",
       "createdAt": "2026-12-30T12:10:01.020Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2344429",
@@ -30545,7 +30636,8 @@
       "shortId": "f33cfc04b3",
       "createdAt": "2026-12-30T12:10:02.201Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2344383",
@@ -30563,7 +30655,8 @@
       "shortId": "739970e82e",
       "createdAt": "2026-12-30T12:10:03.065Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2344377",
@@ -30624,7 +30717,8 @@
       "notifiedTelegram": false,
       "shortId": "aff65d1224",
       "createdAt": "2026-12-30T12:12:27.264Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2344524",
@@ -30714,7 +30808,8 @@
       "notifiedTelegram": false,
       "shortId": "17876b7975",
       "createdAt": "2026-12-30T12:12:40.309Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2344440",
@@ -30744,7 +30839,8 @@
       "notifiedTelegram": false,
       "shortId": "7a0114f71b",
       "createdAt": "2026-12-30T12:12:42.251Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2344439",
@@ -30770,7 +30866,7 @@
         "basvuruYeri": "https://basvuru.karabuk.edu.tr/",
         "onemliNotlar": "Başvurular online olarak yapılacaktır."
       },
-      "isSuitable": true,
+      "isSuitable": false,
       "notifiedTelegram": true,
       "shortId": "5bfb93210c",
       "createdAt": "2026-12-30T12:12:45.601Z",
@@ -30778,7 +30874,8 @@
         "5204394626"
       ],
       "kadroTuru": "EEM",
-      "notifiedAt": "2026-12-30T12:12:46.597Z"
+      "notifiedAt": "2026-12-30T12:12:46.597Z",
+      "isExpired": true
     },
     {
       "id": "ilangov_2344428",
@@ -30838,7 +30935,8 @@
       "notifiedTelegram": false,
       "shortId": "8a72108528",
       "createdAt": "2026-12-30T12:12:53.391Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2344382",
@@ -30894,7 +30992,7 @@
         "basvuruYeri": "Personel Daire Başkanlığına şahsen",
         "onemliNotlar": "Akademik kadro alım ilanındadır."
       },
-      "isSuitable": true,
+      "isSuitable": false,
       "notifiedTelegram": true,
       "shortId": "63796ce1ae",
       "createdAt": "2026-12-30T12:13:06.604Z",
@@ -30902,7 +31000,483 @@
         "5204394626"
       ],
       "kadroTuru": "EEM",
-      "notifiedAt": "2026-12-30T12:13:07.604Z"
+      "notifiedAt": "2026-12-30T12:13:07.604Z",
+      "isExpired": true
+    },
+    {
+      "id": "memurlar_dicle-universitesi-ogretim-uyesi-ve-elemani-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Dicle Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87491/dicle-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "f27a1c06cb",
+      "createdAt": "2026-12-30T23:33:21.112Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-30T23:33:24.095Z"
+    },
+    {
+      "id": "memurlar_canakkale-onsekiz-mart-universitesi-ogretim-uyesi-ve-elemani-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Çanakkale Onsekiz Mart Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87500/canakkale-onsekiz-mart-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "f5aace5008",
+      "createdAt": "2026-12-30T23:33:21.597Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-30T23:33:24.186Z"
+    },
+    {
+      "id": "memurlar_cukurova-universitesi-ogretim-uyesi-ve-elemani-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Çukurova Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87490/cukurova-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "f40873cd90",
+      "createdAt": "2026-12-30T23:33:21.790Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-30T23:33:24.244Z"
+    },
+    {
+      "id": "memurlar_sivas-cumhuriyet-universitesi-ogretim-uyesi-ve-elemani-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Sivas Cumhuriyet Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87489/sivas-cumhuriyet-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "2d8e3fbaea",
+      "createdAt": "2026-12-30T23:33:21.956Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-30T23:33:24.310Z"
+    },
+    {
+      "id": "memurlar_isparta-uygulamali-bilimler-universitesi-ogretim-uyesi-ve-elemani-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Isparta Uygulamalı Bilimler Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87488/isparta-uygulamali-bilimler-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "02dc7f86b1",
+      "createdAt": "2026-12-30T23:33:22.127Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_akdeniz-universitesi-ogretim-uyesi-ve-elemani-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Akdeniz Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87486/akdeniz-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "1bd0546766",
+      "createdAt": "2026-12-30T23:33:22.507Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_trabzon-universitesi-ogretim-uyesi-ve-elemani-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Trabzon Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87485/trabzon-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "7ec14c8b72",
+      "createdAt": "2026-12-30T23:33:22.887Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_tarsus-universitesi-ogretim-elemani-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Tarsus Üniversitesi Öğretim Elemanı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87484/tarsus-universitesi-ogretim-elemani-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "aea91fe79b",
+      "createdAt": "2026-12-30T23:33:23.260Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_sivas-bilim-ve-teknoloji-universitesi-ogretim-uyesi-ve-elemani-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Sivas Bilim ve Teknoloji Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87483/sivas-bilim-ve-teknoloji-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "778ff77349",
+      "createdAt": "2026-12-30T23:33:23.638Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_gaziantep-islam-bilim-ve-teknoloji-universitesi-3-sozlesmeli-personel-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi 3 Sözleşmeli Personel Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87481/gaziantep-islam-bilim-ve-teknoloji-universitesi-3-sozlesmeli-personel-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "b7b548f725",
+      "createdAt": "2026-12-30T23:33:24.012Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-30T23:33:24.845Z"
+    },
+    {
+      "id": "memurlar_izmir-demokrasi-universitesi-8-sozlesmeli-personel-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "İzmir Demokrasi Üniversitesi 8 Sözleşmeli Personel Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87478/izmir-demokrasi-universitesi-8-sozlesmeli-personel-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "498217b4a3",
+      "createdAt": "2026-12-30T23:33:25.008Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_97a57cf85a74",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "SİNCAN ÖĞRETMENEVİ İKTİSADİ İŞLETMESİ",
+      "title": "SİNCAN ÖĞRETMENEVİ İKTİSADİ İŞLETMESİ",
+      "link": "https://www.iskur.gov.tr/medya/lmdf4g3b/oeğretmenevi-mutfak-elemanı.pdf",
+      "date": "31.12.2026 23:59 (bugün sona eriyor)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "SİNCAN ÖĞRETMENEVİ İKTİSADİ İŞLETMESİ"
+      },
+      "shortId": "e71ab2ef46",
+      "createdAt": "2026-12-30T23:33:55.265Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_f82f27db6121",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Aydın Didim Didper Per. Hiz. Turz. İnş. Tem. Gıda San.Ve Tic. A.Ş. 06.01.2027 (Engelli)",
+      "title": "Aydın Didim Didper Per. Hiz. Turz. İnş. Tem. Gıda San.Ve Tic. A.Ş. 06.01.2027 (Engelli)",
+      "link": "https://www.iskur.gov.tr/medya/xmxaaekc/aydın-didim-didper-per-hiz-turz-inş-tem-gıda-sanve-tic-aş-06012027.pdf",
+      "date": "06.01.2027 23:59",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Aydın Didim Didper Per. Hiz. Turz. İnş. Tem. Gıda San.Ve Tic. A.Ş. 06.01.2027 (Engelli)"
+      },
+      "shortId": "f100f6732f",
+      "createdAt": "2026-12-30T23:33:59.402Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_3c49e2fbe107",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Aydın Didim Didper Per. Hiz. Turz. İnş. Tem. Gıda San.Ve Tic. A.Ş. 'nın",
+      "title": "Aydın Didim Didper Per. Hiz. Turz. İnş. Tem. Gıda San.Ve Tic. A.Ş. 'nın   Personel Talep Hak.  07.01.2027",
+      "link": "https://www.iskur.gov.tr/medya/3jqa1oze/kurum-dışı-kamu-işçi-alımı-talep-formu.pdf",
+      "date": "07.01.2027 23:59",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Aydın Didim Didper Per. Hiz. Turz. İnş. Tem. Gıda San.Ve Tic. A.Ş. 'nın"
+      },
+      "shortId": "4c12a9f131",
+      "createdAt": "2026-12-30T23:34:03.008Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_fa2fb77e0e9c",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Aydın Didim Didper Per. Hiz. Turz. İnş. Tem. Gıda San.Ve Tic. A.Ş. 08.01.2027",
+      "title": "Aydın Didim Didper Per. Hiz. Turz. İnş. Tem. Gıda San.Ve Tic. A.Ş. 08.01.2027",
+      "link": "https://www.iskur.gov.tr/medya/pzqovsbn/aydın-didim-didper-per-hiz-turz-inş-tem-gıda-sanve-tic-aş-08012027.pdf",
+      "date": "08.01.2027 23:59",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Aydın Didim Didper Per. Hiz. Turz. İnş. Tem. Gıda San.Ve Tic. A.Ş. 08.01.2027"
+      },
+      "shortId": "e2df488b9f",
+      "createdAt": "2026-12-30T23:34:07.100Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_7f8642942993",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Çorum Alaca Belediyesi Hüseyinabad Gıda San. ve Tic. Ltd. Şti. 31.12.2026",
+      "title": "Çorum Alaca Belediyesi Hüseyinabad Gıda San. ve Tic. Ltd. Şti. 31.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/2sbio5x0/çorum-alaca-belediyesi-hueseyinabad-gıda-san-ve-tic-ltd-şti-31122026.pdf",
+      "date": "31.12.2026 23:59 (bugün sona eriyor)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Çorum Alaca Belediyesi Hüseyinabad Gıda San. ve Tic. Ltd. Şti. 31.12.2026"
+      },
+      "shortId": "91ceb2d99e",
+      "createdAt": "2026-12-30T23:34:21.887Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_661b6490bb02",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Espark Eskişehir Park Bahçe Peyzaj Temizlik A.Ş. 03.01.2027",
+      "title": "Espark Eskişehir Park Bahçe Peyzaj Temizlik A.Ş. 03.01.2027",
+      "link": "https://www.iskur.gov.tr/medya/fm0dbuta/espark-31-aralık-3-ocak.pdf",
+      "date": "04.01.2027 00:00 (son 3 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Espark Eskişehir Park Bahçe Peyzaj Temizlik A.Ş. 03.01.2027"
+      },
+      "shortId": "13e556aadb",
+      "createdAt": "2026-12-30T23:34:29.380Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_4fdf3260ae02",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Isparta Atabey Belediyesi Ertokuş Hazır Beton San Tic.Ltd.Şti 02.01.2027",
+      "title": "Isparta Atabey Belediyesi Ertokuş Hazır Beton San Tic.Ltd.Şti 02.01.2027",
+      "link": "https://www.iskur.gov.tr/medya/4rudz4mp/isparta-atabey-belediyesi-ertokuş-hazır-beton-san-ticltdşti-02012027.pdf",
+      "date": "02.01.2027 17:30 (son 2 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Isparta Atabey Belediyesi Ertokuş Hazır Beton San Tic.Ltd.Şti 02.01.2027"
+      },
+      "shortId": "ca56cf8766",
+      "createdAt": "2026-12-30T23:34:36.321Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_d66a007e57c1",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "ADALAR YÖNETİM VE DANIŞMANLIK A.Ş.",
+      "title": "ADALAR YÖNETİM VE DANIŞMANLIK A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/miqjfwkm/12145177.pdf",
+      "date": "31.12.2026 23:59 (bugün sona eriyor)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "ADALAR YÖNETİM VE DANIŞMANLIK A.Ş."
+      },
+      "shortId": "cc0d2c5e89",
+      "createdAt": "2026-12-30T23:34:40.165Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_2b1e0b279cdc",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Sivas Suşehri Belediyesi Bel-Su A.Ş. 04.01.2027",
+      "title": "Sivas Suşehri Belediyesi Bel-Su A.Ş. 04.01.2027",
+      "link": "https://www.iskur.gov.tr/medya/dfhbnk5k/sivas-suşehri-belediyesi-bel-su-aş-04012027.pdf",
+      "date": "04.01.2027 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Sivas Suşehri Belediyesi Bel-Su A.Ş. 04.01.2027"
+      },
+      "shortId": "50a894051f",
+      "createdAt": "2026-12-30T23:34:58.183Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2344864",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "MSB MİLLİ SAVUNMA ÜNİVERSİTESİ (MSÜ) REKTÖRLÜĞÜ",
+      "title": "Milli Savunma Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2344864/kamu-akademik-personel-akademik-personel-alimlari-milli-savunma-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
+      "date": "30.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya Tüm Lisans (4001) kadrosu yer almamaktadır.",
+        "kurumAdi": "MSB MİLLİ SAVUNMA ÜNİVERSİTESİ (MSÜ) REKTÖRLÜĞÜ"
+      },
+      "shortId": "0d87a5ba64",
+      "isExpired": true,
+      "createdAt": "2026-12-30T23:35:04.313Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2344683",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "KÜTAHYA SAĞLIK BİLİMLERİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Kütahya Sağlık Bilimleri Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2344683/kamu-akademik-personel-akademik-personel-alimlari-kutahya-saglik-bilimleri-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+      "date": "30.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya Tüm Lisans (4001) kadrosu yer almamaktadır.",
+        "kurumAdi": "KÜTAHYA SAĞLIK BİLİMLERİ ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "19a1e33309",
+      "isExpired": true,
+      "createdAt": "2026-12-30T23:35:04.981Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_tcdd-tasimacilik-as-51-eski-hukumlu-daimi-isci-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "TCDD Taşımacılık AŞ 51 Eski Hükümlü Daimi İşçi Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87469/tcdd-tasimacilik-as-51-eski-hukumlu-daimi-isci-alim-ilani.html",
+      "date": "İlan detayında",
+      "content": "TCDD Taşımacılık AŞ 51 Eski Hükümlü Daimi İşçi Alım İlanı",
+      "kurumAdi": "TCDD Taşımacılık AŞ",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan eski hükümlü daimi işçi alımıyla ilgili olup, lisans düzeyinde EEM veya 4001 genel lisans kadrosu içermemektedir.",
+        "kurumAdi": "TCDD Taşımacılık AŞ",
+        "pozisyonAdi": "Eski Hükümlü Daimi İşçi",
+        "kontenjan": "51",
+        "kpssSarti": "Aranmıyor",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "Eski hükümlü olmak",
+        "basvuruTarihleri": "Belirtilmemiş",
+        "basvuruYeri": "İŞKUR",
+        "onemliNotlar": "İşçi alım ilanadır, lisans mühendislik veya 4001 kapsamına girmemektedir."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "35e7a2f1bf",
+      "createdAt": "2026-12-30T23:37:21.683Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_tcdd-tasimacilik-as-171-makinist-isci-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "TCDD Taşımacılık AŞ 171 Makinist İşçi Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87468/tcdd-tasimacilik-as-171-makinist-isci-alim-ilani.html",
+      "date": "İlan detayında",
+      "content": "TCDD Taşımacılık AŞ 171 Makinist İşçi Alım İlanı",
+      "kurumAdi": "TCDD Taşımacılık AŞ",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan TCDD Taşımacılık AŞ'nin Makinist İşçi alımı ile ilgilidir. İşçi kadrosu olup lisans düzeyinde EEM veya 4001 nitelik kodu içermemektedir.",
+        "kurumAdi": "TCDD Taşımacılık AŞ",
+        "pozisyonAdi": "Makinist İşçi",
+        "kontenjan": "171",
+        "kpssSarti": "Belirtilmemiş",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "Makinistlik ile ilgili özel şartlar",
+        "basvuruTarihleri": "Belirtilmemiş",
+        "basvuruYeri": "İŞKUR / TCDD Taşımacılık AŞ",
+        "onemliNotlar": "İşçi alım ilanları genellikle lise veya önlisans meslek lisesi mezunlarına yöneliktir."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "4e130a6b02",
+      "createdAt": "2026-12-30T23:37:26.724Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_yuksekogretim-kurulu-baskanligi-11-uzman-yardimcisi-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Yükseköğretim Kurulu Başkanlığı 11 Uzman Yardımcısı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87471/yuksekogretim-kurulu-baskanligi-11-uzman-yardimcisi-alim-ilani.html",
+      "date": "İlan detayında",
+      "content": "Yükseköğretim Kurulu Başkanlığı 11 Uzman Yardımcısı Alım İlanı",
+      "kurumAdi": "Yükseköğretim Kurulu Başkanlığı",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": true,
+        "kadroTuru": "TUM_LISANS_4001",
+        "uygunlukNedeni": "Yükseköğretim Kurulu Başkanlığı tarafından yayımlanan Uzman Yardımcısı alım ilanlarında genellikle çeşitli lisans mezunları (4001 veya ilgili fakülteler) başvurabildiği ve detaylı metin verilmediği için içerik yetersiz olarak değerlendirilmiştir.",
+        "kurumAdi": "Yükseköğretim Kurulu Başkanlığı",
+        "pozisyonAdi": "Uzman Yardımcısı",
+        "kontenjan": "11",
+        "kpssSarti": "Belirtilmemiş",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Belirtilmemiş",
+        "tecrubeVeSertifika": "Belirtilmemiş",
+        "basvuruTarihleri": "Belirtilmemiş",
+        "basvuruYeri": "Memurlar.Net üzerinden ilgili kurumun duyuru sayfası",
+        "onemliNotlar": "İlan metni özet halinde olduğundan detaylı şartlar için resmi YÖK duyurusu incelenmelidir."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "75ac2d8823",
+      "createdAt": "2026-12-30T23:37:34.807Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "kadroTuru": "TUM_LISANS_4001",
+      "notifiedAt": "2026-12-30T23:37:35.690Z"
     }
   ],
   "reminders": [
@@ -31112,7 +31686,9 @@
     "ilangov_2344439",
     "5bfb93210c",
     "ilangov_2344376",
-    "63796ce1ae"
+    "63796ce1ae",
+    "memurlar_yuksekogretim-kurulu-baskanligi-11-uzman-yardimcisi-alim-ilani",
+    "75ac2d8823"
   ],
   "notifiedJobs": [
     {
@@ -31874,6 +32450,14 @@
       "id": "ilangov_2344376",
       "shortId": "63796ce1ae",
       "sentAt": "2026-12-30T12:13:07.603Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "memurlar_yuksekogretim-kurulu-baskanligi-11-uzman-yardimcisi-alim-ilani",
+      "shortId": "75ac2d8823",
+      "sentAt": "2026-12-30T23:37:35.688Z",
       "recipients": [
         "5204394626"
       ]
