@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-30T02:58:35.178Z",
+  "lastRun": "2026-12-30T02:58:41.372Z",
   "subscribers": [
     "5204394626"
   ],
@@ -29635,6 +29635,74 @@
       ],
       "kadroTuru": "TUM_LISANS_4001",
       "notifiedAt": "2026-12-30T02:58:36.160Z"
+    },
+    {
+      "id": "memurlar_guney-ege-kalkinma-ajansi-3-uzman-personel-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Güney Ege Kalkınma Ajansı 3 Uzman Personel Alacak",
+      "link": "https://ilan.memurlar.net/ilan/87421/guney-ege-kalkinma-ajansi-3-uzman-personel-alacak.html",
+      "date": "İlan detayında",
+      "content": "Güney Ege Kalkınma Ajansı 3 Uzman Personel Alacak",
+      "kurumAdi": "Güney Ege Kalkınma Ajansı",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": false,
+        "kadroTuru": "TUM_LISANS_4001",
+        "uygunlukNedeni": "Kalkınma ajanslarının uzman personel alım ilanlarında genellikle çeşitli lisans programlarından mezun adaylar (4001 benzeri genel lisans kapsamı veya ilgili fakülte mezuniyetleri) başvuru yapabilmektedir; kalkınma ajansı uzman yardımcılığı/uzmanlık ilanları genel lisans mezunlarının başvurusuna uygundur.",
+        "kurumAdi": "Güney Ege Kalkınma Ajansı",
+        "pozisyonAdi": "Uzman Personel",
+        "kontenjan": "3",
+        "kpssSarti": "Belirtilmemiş (Kalkınma ajansları genellikle KPSS ve YDS şartı arar)",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Belirtilmemiş",
+        "tecrubeVeSertifika": "Kalkınma ajansı uzmanlık şartları",
+        "basvuruTarihleri": "Belirtilmemiş",
+        "basvuruYeri": "Güney Ege Kalkınma Ajansı",
+        "onemliNotlar": "İlan metninin detayları için kurumun resmi web sitesi veya ilan detayları incelenmelidir."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "9dab7532a9",
+      "createdAt": "2026-12-30T02:58:37.878Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "kadroTuru": "TUM_LISANS_4001",
+      "notifiedAt": "2026-12-30T02:58:38.528Z"
+    },
+    {
+      "id": "memurlar_milli-savunma-bakanligi-uzman-yardimcisi-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Milli Savunma Bakanlığı 68 Uzman Yardımcısı Alacak",
+      "link": "https://ilan.memurlar.net/ilan/87425/milli-savunma-bakanligi-uzman-yardimcisi-alim-ilani.html",
+      "date": "İlan detayında",
+      "content": "Milli Savunma Bakanlığı 68 Uzman Yardımcısı Alacak",
+      "kurumAdi": "Milli Savunma Bakanlığı",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "Milli Savunma Bakanlığı tarafından yayımlanan Uzman Yardımcısı alım ilanlarında, genel idari veya müfettişlik/uzman yardımcılığı gibi kariyer kadrolarında genellikle farklı fakülte mezunları ile birlikte tüm lisans mezunlarının veya mühendislik fakültesi mezunlarının başvurabileceği kadrolar açılmaktadır. Uzman yardımcılığı alımları genel lisans mezunlarına (4001) açık olabildiği için uygundur.",
+        "kurumAdi": "Milli Savunma Bakanlığı",
+        "pozisyonAdi": "Uzman Yardımcısı",
+        "kontenjan": "68",
+        "kpssSarti": "KPSSP3 puan türü aranmaktadır (ilan detayına göre değişiklik gösterebilir)",
+        "yasSiniri": "35 yaşını doldurmamış olmak (Genel uzman yardımcılığı şartı)",
+        "yabanciDil": "İlan detayına göre YDS şartı aranabilir",
+        "tecrubeVeSertifika": "İlgili lisans mezuniyeti ve ÖSYM KPSS şartı",
+        "basvuruTarihleri": "Belirtilmemiş",
+        "basvuruYeri": "Personel Temin Dairesi Başkanlığı (pertem.msb.gov.tr)",
+        "onemliNotlar": "Uzman yardımcılığı kadroları için yazılı ve sözlü sınav aşamaları uygulanmaktadır."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "2206bed7f5",
+      "createdAt": "2026-12-30T02:58:41.341Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "kadroTuru": "EEM",
+      "notifiedAt": "2026-12-30T02:58:42.027Z"
     }
   ],
   "reminders": [
@@ -29824,7 +29892,11 @@
     "memurlar_sivas-buruciye-a-s-2-daimi-i-s-guvenligi-uzmani-alacak",
     "0864d80912",
     "memurlar_turk-patent-ve-marka-kurumu-18-sinai-mulkiyet-uzman-yardimcisi-alacak",
-    "40ef1c68be"
+    "40ef1c68be",
+    "memurlar_guney-ege-kalkinma-ajansi-3-uzman-personel-alacak",
+    "9dab7532a9",
+    "memurlar_milli-savunma-bakanligi-uzman-yardimcisi-alim-ilani",
+    "2206bed7f5"
   ],
   "notifiedJobs": [
     {
@@ -30506,6 +30578,22 @@
       "id": "memurlar_turk-patent-ve-marka-kurumu-18-sinai-mulkiyet-uzman-yardimcisi-alacak",
       "shortId": "40ef1c68be",
       "sentAt": "2026-12-30T02:58:36.159Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "memurlar_guney-ege-kalkinma-ajansi-3-uzman-personel-alacak",
+      "shortId": "9dab7532a9",
+      "sentAt": "2026-12-30T02:58:38.527Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "memurlar_milli-savunma-bakanligi-uzman-yardimcisi-alim-ilani",
+      "shortId": "2206bed7f5",
+      "sentAt": "2026-12-30T02:58:42.026Z",
       "recipients": [
         "5204394626"
       ]
