@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-30T23:37:34.841Z",
+  "lastRun": "2026-12-30T23:37:40.327Z",
   "subscribers": [
     "5204394626"
   ],
@@ -31477,6 +31477,40 @@
       ],
       "kadroTuru": "TUM_LISANS_4001",
       "notifiedAt": "2026-12-30T23:37:35.690Z"
+    },
+    {
+      "id": "memurlar_turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-5-uzman-yardimcisi-alim-ilan",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı 5 Uzman Yardımcısı Alım İlan",
+      "link": "https://ilan.memurlar.net/ilan/87470/turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-5-uzman-yardimcisi-alim-ilan.html",
+      "date": "İlan detayında",
+      "content": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı 5 Uzman Yardımcısı Alım İlan",
+      "kurumAdi": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": true,
+        "kadroTuru": "EEM_VE_4001",
+        "uygunlukNedeni": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı'nın Uzman Yardımcısı alım ilanında detaylar metinde tam olarak yer almamakla birlikte, bakanlık ve başkanlık uzman yardımcılığı kadroları genellikle Mühendislik fakülteleri dahil ilgili lisans mezunlarına açık olabildiğinden ve içerik detayları harici duyuruda olabileceğinden uygun olarak işaretlenmiştir.",
+        "kurumAdi": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı",
+        "pozisyonAdi": "Uzman Yardımcısı",
+        "kontenjan": "5",
+        "kpssSarti": "Belirtilmemiş",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Belirtilmemiş",
+        "tecrubeVeSertifika": "Belirtilmemiş",
+        "basvuruTarihleri": "Belirtilmemiş",
+        "basvuruYeri": "Belirtilmemiş",
+        "onemliNotlar": "İlan içeriği yetersiz olduğundan detaylı şartlar için TİKA'nın resmi duyurusu incelenmelidir."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "66bad4e4a4",
+      "createdAt": "2026-12-30T23:37:40.286Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "kadroTuru": "EEM_VE_4001",
+      "notifiedAt": "2026-12-30T23:37:41.113Z"
     }
   ],
   "reminders": [
@@ -31688,7 +31722,9 @@
     "ilangov_2344376",
     "63796ce1ae",
     "memurlar_yuksekogretim-kurulu-baskanligi-11-uzman-yardimcisi-alim-ilani",
-    "75ac2d8823"
+    "75ac2d8823",
+    "memurlar_turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-5-uzman-yardimcisi-alim-ilan",
+    "66bad4e4a4"
   ],
   "notifiedJobs": [
     {
@@ -32458,6 +32494,14 @@
       "id": "memurlar_yuksekogretim-kurulu-baskanligi-11-uzman-yardimcisi-alim-ilani",
       "shortId": "75ac2d8823",
       "sentAt": "2026-12-30T23:37:35.688Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "memurlar_turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-5-uzman-yardimcisi-alim-ilan",
+      "shortId": "66bad4e4a4",
+      "sentAt": "2026-12-30T23:37:41.111Z",
       "recipients": [
         "5204394626"
       ]
