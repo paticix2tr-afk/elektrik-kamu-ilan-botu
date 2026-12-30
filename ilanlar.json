@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-30T12:12:45.627Z",
+  "lastRun": "2026-12-30T12:13:07.661Z",
   "subscribers": [
     "5204394626"
   ],
@@ -30566,22 +30566,35 @@
       "notifiedChatIds": []
     },
     {
-      "id": "ilangov_2344372",
+      "id": "ilangov_2344377",
       "source": "İlan.gov.tr Kamu",
       "kurumAdi": "SAKARYA UYGULAMALI BİLİMLER ÜNİVERSİTESİ REKTÖRLÜĞÜ",
       "title": "Sakarya Uygulamalı Bilimler Üniversitesi Öğretim Üyesi Alım İlanı",
-      "link": "https://www.ilan.gov.tr/ilan/2344372/kamu-akademik-personel-akademik-personel-alimlari-sakarya-uygulamali-bilimler-universitesi-ogretim-uyesi-alim-ilani",
+      "link": "https://www.ilan.gov.tr/ilan/2344377/kamu-akademik-personel-akademik-personel-alimlari-sakarya-uygulamali-bilimler-universitesi-ogretim-uyesi-alim-ilani",
       "date": "30.12.2026",
       "isSuitable": false,
       "aiResult": {
         "uygunMu": false,
-        "uygunlukNedeni": "İlan içeriğinde EEM veya Tüm Lisans (4001) kadrosu yer almamaktadır.",
-        "kurumAdi": "SAKARYA UYGULAMALI BİLİMLER ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlanda belirtilen kadrolar Bilgisayar Mühendisliği ve Makine Mühendisliği bölümleri için araştırma görevlisi alımını kapsamaktadır. Elektrik-Elektronik Mühendisliği veya 4001 genel lisans kadrosu bulunmamaktadır.",
+        "kurumAdi": "SAKARYA UYGULAMALI BİLİMLER ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+        "pozisyonAdi": "Araştırma Görevlisi",
+        "kontenjan": "3",
+        "kpssSarti": "ALES en az 70 puan",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Yabancı dil sınavından en az 50 puan",
+        "tecrubeVeSertifika": "İlgili anabilim dalında tezli yüksek lisans yapıyor olmak",
+        "basvuruTarihleri": "30.12.2026 - 13.01.2027",
+        "basvuruYeri": "Teknoloji Fakültesi",
+        "onemliNotlar": "Akademik kadro alımıdır."
       },
-      "shortId": "126cc7b47f",
+      "shortId": "dcee548713",
       "createdAt": "2026-12-30T12:10:04.223Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "content": "KURUM: SAKARYA UYGULAMALI BİLİMLER ÜNİVERSİTESİ REKTÖRLÜĞÜ\nBAŞLIK: Sakarya Uygulamalı Bilimler Üniversitesi Öğretim Üyesi Alım İlanı\nŞEHİR: SAKARYA\nTARİH: 30.12.2026\nLİNK: https://www.ilan.gov.tr/ilan/2344377/kamu-akademik-personel-akademik-personel-alimlari-sakarya-uygulamali-bilimler-universitesi-ogretim-uyesi-alim-ilani\nİÇERİK:\nSakarya Uygulamalı Bilimler Üniversitesi Rektörlüğünden Üniversitemiz birimlerine, \"Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik\" hükümleri ve 2547 Sayılı Yükseköğretim Kanunu ile 657 Sayılı Devlet Memurları Kanununun 48. maddesi hükümleri uyarınca Öğretim Elemanı alınacaktır. A) GENEL ve ÖZEL ŞARTLAR 1- 657 Sayılı Kanunun 48. maddesinde belirtilen şartları taşımak. 2- ALES'ten en az 70, Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak gerekir. Merkezi sınav muafiyetinden yararlanmayı talep edenlerin ön değerlendirme ve nihai değerlendirme aşamalarında ALES puanı 70 olarak kabul edilir. 3- Ön değerlendirme ve nihai değerlendirme aşamalarında lisans mezuniyet notunun hesaplanmasında kullanılacak 4'lük ve 5 'lik not sistemlerinin 100'lük not sistemine eşdeğerliği Yükseköğretim Kurulu Kararıyla belirlenir. Diğer not sistemlerinin 100'lük not sistemine eşdeğerliğine Üniversitemiz senatosu karar verir. 4- Öğretim görevlisi kadrosuna başvuracak adaylarda en az tezli yüksek lisans derecesine sahip olmak veya lisans ve yüksek lisans derecesini birlikte veren programlardan mezun olmak şartı aranır. 5- Adaylarda, yabancı dille eğitim ve öğretim yapılan programlardaki öğretim görevlisi kadrolarına yapılacak atamalarda atama yapılacak programın eğitim dilinde; bilim alanı yabancı dille ilgili kadrolara yapılacak öğretim görevlisi atamaları ile 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 5 inci maddesinin birinci fıkrasının (ı) bendi uyarınca zorunlu yabancı dil dersini vermek üzere öğretim görevlisi kadrolarına yapılacak atamalarda ilgili dilde; yükseköğretim kurumlarının uluslararası ilişkiler ile yabancı dille ilgili uygulamalı birimlerinde istihdam edilecek öğretim görevlisi atamalarında, en az bir dilde Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az (Değişik ibare:RG-18/5/2021-31485) 85 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puana sahip olma şartı aranır. B) BAŞVURUDA İSTENİLEN BELGELER 1- Başvuru formu (https://personel.subu.edu.tr/tr/basvuru-formlari adresinden ulaşılabilir.) 2- Özgeçmiş (https://personel.subu.edu.tr/tr/basvuru-formlari adresinden ulaşılabilir.) 3- 2 Adet fotoğraf (son 6 ay içinde çekilmiş) 4- ALES ve Yabancı Dil Belgesi 5- Lisans ve Yüksek Lisans Transkripti 6- Mezuniyet Belgeleri 7- Erkek adaylar için askerlik durumunu gösteren belge 8- Nüfus Cüzdanı fotokopisi 9- Hitap Hizmet Belgesi (Daha önce kamuda hizmeti olanlar için) 10-Tecrübe şartı bulanan ilanlarda tecrübe belgesi 11-Lisansüstü eğitim yaptığına dair yeni tarihli öğrenci belgesi (Araştırma Görevlisi başvuruları için) 12-SGK Hizmet Dökümü **Yukarıda istenen belgelerin e-devletten alınan karekodlu belge olması veya resmi kurumlarca onaylanmış ıslak imzalı ve mühürlü belge olması ve Yurtdışından alınan diplomaların denkliğinin onaylanmış olması gerekmektedir. C) SINAV TAKVİM Duyuru Başlama Tarihi: 30.12.2026 Giriş Sınavı Tarihi: 21.01.2027 Son Başvuru Tarihi: 13.01.2027 Sonuç Açıklama Tarihi: 27.01.2027 Ön Değerlendirme Tarihi: 18.01.2027 Sonuçların İlan Edileceği İnternet Adresi: https://ilan.subu.edu.tr İlan No İlgili Birim Adet Der. Ünvan Dil Özel Şartlar Başvuru Adresi ÖE-2026.09 Teknoloji Fakültesi Bilgisayar Mühendisliği Bölümü Bilgisayar Mühendisliği Anabilim Dalı 2 5,5 Arş. Gör. 50 Bilgisayar Mühendisliği veya Yazılım Mühendisliği lisans mezunu olmak, Bilgisayar Mühendisliği veya Yazılım Mühendisliği Anabilim Dalında tezli yüksek lisans yapıyor olmak. Teknoloji Fakültesi 0 264 616 02 21 ÖE-2026.10 Teknoloji Fakültesi Makine Mühendisliği Bölümü Makine Mühendisliği Anabilim Dalı 1 5 Arş. Gör. 50 Makine Mühendisliği lisans mezunu olmak, Makine Mühendisliği Anabilim Dalında tezli yüksek lisans yapıyor olmak. Teknoloji Fakültesi 0 264 616 02 2",
+      "updatedAt": "2026-12-30T12:13:04.507Z"
     },
     {
       "id": "ilangov_2344608",
@@ -30766,6 +30779,130 @@
       ],
       "kadroTuru": "EEM",
       "notifiedAt": "2026-12-30T12:12:46.597Z"
+    },
+    {
+      "id": "ilangov_2344428",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "KARABÜK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Karabük Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2344428/kamu-akademik-personel-akademik-personel-alimlari-karabuk-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+      "date": "30.12.2026",
+      "content": "KURUM: KARABÜK ÜNİVERSİTESİ REKTÖRLÜĞÜ\nBAŞLIK: Karabük Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı\nŞEHİR: KARABÜK\nTARİH: 30.12.2026\nLİNK: https://www.ilan.gov.tr/ilan/2344428/kamu-akademik-personel-akademik-personel-alimlari-karabuk-universitesi-rektorlugu-ogretim-uyesi-alim-ilani\nİÇERİK:\nKarabük Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine, 2547 sayılı Yükseköğretim Kanunu'nun ve Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği'nin ilgili maddeleri, Yükseköğretim Kurulu Başkanlığının web sayfasında yayımlanarak yürürlüğe giren “T.C. Karabük Üniversitesi Öğretim Üyeliği Kadrolarına Yükseltilme ve Atanma Yönergesi” ile 657 sayılı Devlet Memurları Kanunu’nun 48. maddesinde belirtilen şartları sağlamış olmak koşulu ile öğretim üyesi alınacaktır. Gerekli görülmesi halinde Rektörlükçe ilanın her aşaması iptal edilebilir. Üniversitemizin açmış olduğu öğretim üyesi ilanına başvuru yapan ve süreci devam eden adayların müracaatları kabul edilmeyecektir. Son Başvuru Tarihi: 22.01.2027 Başvuru süresi içinde yapılmayan başvurular, şahsen veya posta yoluyla yapılan başvurular ve eksik ya da yanlış yapılan başvurular kabul edilmeyecektir. Tıp ve Diş Hekimliği Fakülteleri Doktor Öğretim Üyesi kadrolarına başvurularda, Karabük Üniversitesi Öğretim Üyeliği Kadrolarına Yükseltilme ve Atanma Yönergesi’nde belirtilen puan ve diğer şartları sağlayamayan adaylar da başvurabilecek olup puan ve diğer şartları sağlayan aday bulunmaması halinde bu adayların başvuruları değerlendirmeye alınacaktır. Üst ünvanda çalışan akademik personel alt ünvanlı kadroya başvuramaz. İlanda belirtilen kadrolardan birden fazla kadroya başvuran adayların başvuruları geçersiz sayılacaktır. Başvurular online olarak yapılacak olup ayrıntılı bilgi www.karabuk.edu.tr adresinde mevcuttur. İLAN NO BİRİM BÖLÜM ANABİLİM DALI PROGRAM KADRO DERECE KADRO ÜNVANI VE ADEDİ ADAYLARDA ARANAN ÖZEL ŞARTLAR PROFESÖR DOÇENT DOKTOR ÖĞRETİM ÜYESİ ÖÜ-2026-12-01-01 BİLGİSAYAR VE BİLİŞİM BİLİMLERİ FAKÜLTESİ BİLGİSAYAR MÜHENDİSLİĞİ BİLGİSAYAR DONANIMI 1 1 Doçentliğini Bilgisayar Bilimleri ve Mühendisliği alanında almış olmak. Siber Güvenlik, Yapay Zekâ ile Bilgisayar ve İletişim Ağları konularında bilimsel çalışmalar yapmış olmak. En az bir (1) ulusal veya uluslararası projede yürütücü olarak görev almış/alıyor olmak. ÖÜ-2026-12-01-02 BİLGİSAYAR YAZILIMI 1 1 Doktorasını Bilgisayar Mühendisliği alanında yapmış olmak. Görüntü İşleme, Makine Öğrenmesi ve Yapay Zekâ alanlarında bilimsel çalışmalar yapmış olmak. En az bir (1) ulusal veya uluslararası projede görev almış/alıyor olmak. ÖÜ-2026-12-01-03 BİLİŞİM TEKNOLOJİLERİ MESLEK YÜKSEKOKULU YAZILIM, UYGULAMA GELİŞTİRME VE ÇÖZÜMLEME ÖN-YÜZ YAZILIM GELİŞTİRME 4 1 Doktorasını Bilgisayar Mühendisliği alanında yapmış olmak. Makine Öğrenmesi, Coğrafi Bilgi Sistemleri ile Bilgisayar Yazılımı ve Yazılım Mühendisliği alanlarında bilimsel çalışmalar yapmış olmak. En az bir (1) ulusal veya uluslararası projede yürütücü olarak görev almış/alıyor olmak. ÖÜ-2026-12-01-04 DİŞ HEKİMLİĞİ FAKÜLTESİ KLİNİK BİLİMLER ENDODONTİ 1 1 Uzmanlığını Endodonti alanında yapmış olmak. Endodontik Cerrahi veya Endodontik Materyaller konularından en az birinde klinik çalışmalar yapmış olmak. ÖÜ-2026-12-01-05 PEDODONTİ 3 1 Doçentliğini Çocuk Diş Hekimliği alanında almış olmak. Diş Çürüğü, Ağız Mikrobiyolojisi ve Koruyucu Diş Hekimliği konularında bilimsel çalışmalar yapmış olmak. En az bir (1) ulusal veya uluslararası projede yürütücü olarak görev almış/alıyor olmak. ÖÜ-2026-12-01-06 HASAN DOĞAN SPOR BİLİMLERİ FAKÜLTESİ SPOR YÖNETİCİLİĞİ SPOR YÖNETİMİ BİLİMLERİ 4 1 Doktorasını Spor Yönetimi veya Beden Eğitimi ve Spor alanlarından birinde yapmış olmak. Engelli bireylerde egzersiz konusunda bilimsel çalışmalar yapmış olmak. En az 3. Kademe Atletizm Antrenörlük Belgesine sahip olmak. ÖÜ-2026-12-01-07 İKTİSADİ VE İDARİ BİLİMLER FAKÜLTESİ SİYASET BİLİMİ VE KAMU YÖNETİMİ HUKUK BİLİMLERİ 3 1 Doçentliğini Anayasa Hukuku alanında almış olmak. Anayasa Hukuku, İnsan Hakları Hukuku ve Genel Kamu Hukuku konularında bilimsel çalışmalar yapmış olmak. En az bir (1) ulusal veya uluslararası projede yürütücü olarak görev almış/alıyor olmak. ÖÜ-2026-12-01-08 SİYASET VE SOSYAL BİLİMLER 3 1 Doktorasını Siyaset Bilimi ve Kamu Yönetimi ",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan Karabük Üniversitesi Rektörlüğü tarafından yayımlanan Öğretim Üyesi alım ilanıdır. İlanda Bilgisayar Mühendisliği ve diğer spesifik alanlarda Doçent ve Doktor Öğretim Üyesi alımı yapılmakta olup, Elektrik-Elektronik Mühendisliği mezunlarının başvurabileceği bir kadro veya genel lisans (4001) pozisyonu bulunmamaktadır.",
+        "kurumAdi": "KARABÜK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+        "pozisyonAdi": "Öğretim Üyesi",
+        "kontenjan": "Belirtilmemiş",
+        "kpssSarti": "Aranmıyor (Akademik Kadro)",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "YÖK ve Üniversite kriterlerine göre değişmektedir",
+        "tecrubeVeSertifika": "Doktorasını veya doçentliğini ilgili alanlarda almış olmak",
+        "basvuruTarihleri": "Son başvuru tarihi: 22.01.2027",
+        "basvuruYeri": "Online başvuru (www.karabuk.edu.tr)",
+        "onemliNotlar": "Akademik kadro alımıdır, 2547 sayılı Kanun hükümlerine tabidir."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "1766e021ec",
+      "createdAt": "2026-12-30T12:12:49.687Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2344387",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "SELÇUK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Selçuk Üniversitesi Öğretim Elemanı Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2344387/kamu-akademik-personel-akademik-personel-alimlari-selcuk-universitesi-ogretim-elemani-alim-ilani",
+      "date": "30.12.2026",
+      "content": "KURUM: SELÇUK ÜNİVERSİTESİ REKTÖRLÜĞÜ\nBAŞLIK: Selçuk Üniversitesi Öğretim Elemanı Alım İlanı\nŞEHİR: KONYA\nTARİH: 30.12.2026\nLİNK: https://www.ilan.gov.tr/ilan/2344387/kamu-akademik-personel-akademik-personel-alimlari-selcuk-universitesi-ogretim-elemani-alim-ilani\nİÇERİK:\nSelçuk Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemiz birimlerinde açık bulunan ve aşağıda birim, ünvan ve koşulları belirtilen kadrolara 2547 sayılı Kanun’un ilgili maddeleri; 657 sayılı Devlet Memurları Kanunu’nun 48. maddesi, 10.07.2018 tarihli Resmî Gazete'de yayımlanan Genel Kadro ve Usulü Hakkında 2 Sayılı Cumhurbaşkanlığı Kararnamesi ve 09 Kasım 2018 tarih 30590 sayılı Resmî Gazete’de yayımlanan Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav İle Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’in ilgili hükümleri uyarınca Öğretim Elemanı alınacaktır. Başvuru süresi bu ilânın Resmî Gazete’de yayım tarihinden itibaren 15 gün olup, süresi içinde yapılmayan başvurular kabul edilmeyecektir. Ayrıntılı ilân metni, takvim ve açıklamalar Üniversitemiz web sayfası (www.selcuk.edu.tr) Genel Duyurular'da mevcuttur. İLAN NO BİRİM BÖLÜM ANABİLİM DALI/PROGRAM ÜNVAN ÖZEL ŞART MÜRACAAT ADRESİ TELEFON 261201 Teknoloji Fakültesi Mekatronik Mühendisliği Elektronik Araştırma Görevlisi Lisans eğitimini Mekatronik Mühendisliği alanında yapmış olmak. Yüksek lisans eğitimini Mekatronik Mühendisliği alanında yapıyor olmak. Alaeddin Keykubat Yerleşkesi Teknoloji Fakültesi Selçuklu / KONYA 03322233368 261202 Veteriner Fakültesi Klinik Bilimler Dölerme ve Suni Tohumlama Araştırma Görevlisi Veteriner Fakültesi mezunu olmak. Doktora eğitimini Dölerme ve Suni Tohumlama alanında yapıyor olmak. Akademi Mah. Yeni İstanbul Cad. No: 371 Selçuklu / KONYA 03322410059 261203 Beyşehir Ali Akkanat Meslek Yüksekokulu Otel, Lokanta ve İkram Hizmetleri Aşçılık Öğretim Görevlisi (Ders Verecek) Lisans ve yüksek lisans eğitimini Gıda Mühendisliği alanında yapmış olmak. Konya coğrafi işaretli gıdalar, citrus ürünleri kullanılarak üretilen tahin helvası ve biyoaktif bileşenlerin insan sağlığı üzerine etkileri konularında çalışmaları olmak. Beyşehir Ali Akkanat Yerleşkesi Bademli Mah. Bademli Cad. No: 97 Beyşehir / KONYA 03325121923 261204 Nezahat Keleşoğlu Diş Hekimliği Fakültesi Klinik Bilimler Pedodonti Öğretim Görevlisi (Uygulamalı Birim) Uzmanlık eğitimini Çocuk Diş Hekimliği (Pedodonti) alanında yapmış olmak. Dental kaygı ve ağrı yönetimi konularında çalışmaları olmak. Akademi Mah. Yeni İstanbul Cad. No 309 Selçuklu / KONYA 03322231253 / 03322410098 261205 Nezahat Keleşoğlu Diş Hekimliği Fakültesi Klinik Bilimler Periodontoloji Öğretim Görevlisi (Uygulamalı Birim) Uzmanlık eğitimini Periodontoloji alanında yapmış olmak. Sistemik hastalıkların oral floraya etkisi üzerine çalışması olmak. Akademi Mah. Yeni İstanbul Cad. No 309 Selçuklu / KONYA 03322231253 / 03322410098 261206 Tıp Fakültesi Cerrahi Tıp Bilimleri Anesteziyoloji ve Reanimasyon Öğretim Görevlisi (Uygulamalı Birim) Uzmanlık eğitimini Anesteziyoloji ve Reanimasyon alanında yapmış olmak. Abdominal laparoskopik cerrahide kompliyans indeks ve postoperatif ağrı üzerine çalışması olmak. Alaeddin Keykubat Yerleşkesi Tıp Fakültesi Selçuklu / KONYA 03322243829 / 03322243831 261207 Tıp Fakültesi Cerrahi Tıp Bilimleri Anesteziyoloji ve Reanimasyon Öğretim Görevlisi (Uygulamalı Birim) Uzmanlık eğitimini Anesteziyoloji ve Reanimasyon alanında yapmış olmak. Palyatif bakım ve postoperatif ajitasyon konularında çalışmaları olmak. Alaeddin Keykubat Yerleşkesi Tıp Fakültesi Selçuklu / KONYA 03322243829 / 03322243831 261208 Tıp Fakültesi Cerrahi Tıp Bilimleri Kadın Hastalıkları ve Doğum Öğretim Görevlisi (Uygulamalı Birim) Uzmanlık eğitimini Kadın Hastalıkları ve Doğum alanında yapmış olmak. Gebelerde steroid kullanımının fetal pulmoner arter üzerine etkisi konusunda çalışması olmak. Alaeddin Keykubat Yerleşkesi Tıp Fakültesi Selçuklu / KONYA 03322243829 / 03322243831 261209 Tıp Fakültesi Cerrahi Tıp Bilimleri Kulak, Burun ve Boğaz Öğretim Görevlisi (Uygulamalı Birim) Uzmanlık eğitimini Kulak Burun Boğaz Hastalıkları alanında yapmış olmak. Deneysel nazal septum perforasyonunu konusunda çalışmaları olmak. Alaeddin Keykubat Yerleşkesi Tıp ",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan, Mekatronik Mühendisliği, Veterinerlik, Gıda Mühendisliği, Diş Hekimliği ve Tıp alanlarında araştırma görevlisi ve öğretim görevlisi alımı içermektedir. Elektrik-Elektronik Mühendisliği mezunlarının başvurabileceği bir kadro bulunmamaktadır.",
+        "kurumAdi": "SELÇUK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+        "pozisyonAdi": "Öğretim Elemanı (Araştırma Görevlisi / Öğretim Görevlisi)",
+        "kontenjan": "Belirtilmemiş",
+        "kpssSarti": "ALES ve YDS/Eşdeğer puan şartı aranmaktadır",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "İlgili akademik kadro yönetmeliklerine tabidir",
+        "tecrubeVeSertifika": "İlgili alanlarda lisans/yüksek lisans/doktora yapıyor olmak veya uzmanlık eğitimini tamamlamış olmak",
+        "basvuruTarihleri": "Resmi Gazete yayım tarihinden itibaren 15 gün",
+        "basvuruYeri": "Üniversitenin ilgili birimleri",
+        "onemliNotlar": "Akademik personel alım ilanıdır."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "8a72108528",
+      "createdAt": "2026-12-30T12:12:53.391Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2344382",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "İSKENDERUN TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "İskenderun Teknik Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2344382/kamu-akademik-personel-akademik-personel-alimlari-iskenderun-teknik-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
+      "date": "30.12.2026",
+      "content": "KURUM: İSKENDERUN TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ\nBAŞLIK: İskenderun Teknik Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı\nŞEHİR: HATAY\nTARİH: 30.12.2026\nLİNK: https://www.ilan.gov.tr/ilan/2344382/kamu-akademik-personel-akademik-personel-alimlari-iskenderun-teknik-universitesi-rektorlugu-ogretim-elemani-alim-ilani\nİÇERİK:\nİskenderun Teknik Üniversitesi Rektörlüğünden: ÖĞRETİM ELEMANI ALIM İLANI (2026/6) Üniversitemizin aşağıda belirtilen birimlerine, 2547 Sayılı Yükseköğretim Kanunu, 657 sayılı Devlet Memurları Kanununun 48. Maddesi, 2914 sayılı Yükseköğretim Personel Kanunu ile Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’in ilgili hükümleri uyarınca öğretim elemanı alınacaktır. Başvuru süresi, ilanın yayın tarihinden itibaren 15 (on beş) gün olup, başvurular ilgili Yüksekokul Müdürlüğüne şahsen veya posta ile yapılacaktır. İlan, başvuru ve atama süreci ile ilgili tüm bilgilendirmelere Üniversitemizin www.iste.edu.tr adresinden ulaşılabilir. SINAV TAKVİMİ İlan Yayım Tarihi 30.12.2026 Başvuru Başlangıç Tarihi 30.12.2026 Son Başvuru Tarihi 13.01.2027 Ön Değerlendirme Sonuç İlan Tarihi 20.01.2027 Giriş Sınavı Tarihi 27.01.2027 Nihai Değerlendirme Sonuç İlan Tarihi 29.01.2027 Başvuru Tipi Şahsen veya Posta ile Sonuçların İlan Edileceği İnternet Sitesi https://www.iste.edu.tr/ İLAN EDİLEN KADROLARA AİT BİLGİLER İLAN NO BİRİM BÖLÜM ANABİLİM DALI / PROGRAM UNVANI KD ADET ALES PUAN TÜRÜ AÇIKLAMA 2026-45 REKTÖRLÜK DIŞ İLİŞKİLER GENEL KOORDİNATÖRLÜĞÜ ÖĞRETİM GÖREVLİSİ (UYGULAMALI BİRİM) 5 1 EA SÖZ İşletme, İktisat, Çalışma Ekonomisi ve Endüstri İlişkileri veya Uluslararası İlişkiler alanlarının birinde doktora mezunu olmak. Merkezî yabancı dil sınavından en az 85 puan veya ÖSYM tarafından eşdeğerliği kabul edilen bir sınavdan bu puana muadil bir puan almış olmak. Belgelendirmek kaydıyla yükseköğretim kurumlarında lisans mezuniyeti sonrası en az 1 (bir) yıl çalışmış olmak. 2026-46 REKTÖRLÜK TÖMER ÖĞRETİM GÖREVLİSİ (DERS VERECEK) 5 1 SÖZ Türk Dili ve Edebiyatı veya Türkçe Öğretmenliği lisans programlarının birinden mezun olup Türk Dili ve Edebiyatı alanında en az tezli yüksek lisans mezunu olmak. Merkezî yabancı dil sınavından en az 50 puan veya ÖSYM tarafından eşdeğerliği kabul edilen bir sınavdan bu puana muadil bir puan almış olmak. Yabancılara Türkçe öğretimi sertifikasına sahip olmak. Belgelendirmek kaydıyla kamu kurumlarında lisans mezuniyeti sonrası Yabancılara Türkçe Öğretimi alanında en az 10 (on) yıl ders verme deneyimine sahip olmak. 2026-47 İSKENDERUN MESLEK YÜKSEKOKULU MUHASEBE VE VERGİ MUHASEBE VE VERGİ UYGULAMALARI ÖĞRETİM GÖREVLİSİ (DERS VERECEK) 5 1 EA İşletme, İktisat, Ekonomi, Maliye, Finans, Bankacılık veya Muhasebe lisans programlarının birinden mezun olmak; Muhasebe, Finans, Muhasebe ve Finansman, Ekonomi ve Finans veya İşletme alanlarının birinden tezli yüksek lisans ve doktora yapmış olmak. Belgelendirmek kaydıyla lisans mezuniyeti sonrası, yükseköğretim kurumlarında ilan edilen alanda en az 5 (beş) yıl ders verme tecrübesine sahip olmak. 2026-48 YABANCI DİLLER YÜKSEKOKULU YABANCI DİLLER YABANCI DİLLER ÖĞRETİM GÖREVLİSİ (DERS VERECEK) 5 1 SÖZ Almanca Öğretmenliği, Alman Dili ve Edebiyatı veya Almanca Mütercim Tercümanlık Bölümlerinin birinden lisans mezunu olmak ve bu alanlardan birinde en az tezli yüksek lisans derecesine sahip olmak. 2026-49 REKTÖRLÜK BİLİMSEL ARAŞTIRMALAR VE PROJELERİ KOORDİNATÖRLÜĞÜ (BAP) ÖĞRETİM GÖREVLİSİ (UYGULAMALI BİRİM) 5 1 SAY Lisans, yüksek lisans ve doktora derecelerini Su Ürünleri alanında almış olmak. En az 1 (bir) TÜBİTAK projesinde görev almış olmak. Uluslararası sosyal projelerde uygulamalı deneyim sahibi olmak. Yapay zekâ ve makine öğrenmesi konularında eğitim almış olmak. ISO 17025 Laboratuvar Akreditasyonu konusunda eğitim almış olmak. Proje yönetimi eğitimi almış olmak. 13544/2/1-1",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan edilen akademik kadrolar (Öğretim Görevlisi) İşletme, Türk Dili ve Edebiyatı, Muhasebe, Almanca ve Su Ürünleri alanlarında lisansüstü ve doktora dereceleri istemektedir. İlanda Elektrik-Elektronik Mühendisliği mezunlarının başvurabileceği bir kadro veya 4001 (Tüm Lisans) şartı bulunmamaktadır.",
+        "kurumAdi": "İSKENDERUN TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+        "pozisyonAdi": "Öğretim Görevlisi",
+        "kontenjan": "5",
+        "kpssSarti": "Merkezi sınav (ALES) ve yabancı dil şartı aranmaktadır",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Kadrolara göre değişmektedir (En az 50 veya 85 puan)",
+        "tecrubeVeSertifika": "İlgili alanlarda tezli yüksek lisans, doktora ve ders verme/proje deneyimi",
+        "basvuruTarihleri": "30.12.2026 - 13.01.2027",
+        "basvuruYeri": "İlgili Yüksekokul Müdürlüğüne şahsen veya posta ile",
+        "onemliNotlar": "Akademik kadro alım ilanları genel 4001 veya EEM mühendislik kadrolarını içermemektedir."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "34fca48071",
+      "createdAt": "2026-12-30T12:12:57.649Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2344376",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "İSKENDERUN TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "İskenderun Teknik Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2344376/kamu-akademik-personel-akademik-personel-alimlari-iskenderun-teknik-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+      "date": "30.12.2026",
+      "content": "KURUM: İSKENDERUN TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ\nBAŞLIK: İskenderun Teknik Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı\nŞEHİR: HATAY\nTARİH: 30.12.2026\nLİNK: https://www.ilan.gov.tr/ilan/2344376/kamu-akademik-personel-akademik-personel-alimlari-iskenderun-teknik-universitesi-rektorlugu-ogretim-uyesi-alim-ilani\nİÇERİK:\nİskenderun Teknik Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI (2026/5) Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanunu, 657 sayılı Devlet Memurları Kanununun 48. Maddesi, 2914 sayılı Yükseköğretim Personel Kanunu, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ile İskenderun Teknik Üniversitesi (İSTE) Öğretim Üyeliğine Yükseltilme ve Atanma Ek Koşulları uyarınca öğretim üyesi alınacaktır. Başvuru süresi, ilanın yayın tarihinden itibaren 15 (on beş) gün olup, başvurular; profesör/doçent kadroları için Personel Daire Başkanlığına, doktor öğretim üyesi kadroları için ise ilgili Fakülte Dekanlığı veya Yüksekokul Müdürlüğüne şahsen yapılacaktır. İlan, başvuru ve atama süreci ile ilgili tüm bilgilendirmelere Üniversitemizin www.iste.edu.tr adresinden ulaşılabilir. İLAN NO BİRİM BÖLÜM ANABİLİM DALI / PROGRAM ÜNVAN KD ADET AÇIKLAMA 2026-28 BARBAROS HAYRETTİN GEMİ İNŞAATI VE DENİZCİLİK FAKÜLTESİ DENİZ ULAŞTIRMA İŞLETME MÜHENDİSLİĞİ DENİZ ULAŞTIRMA İŞLETME MÜHENDİSLİĞİ DOKTOR ÖĞRETİM ÜYESİ 3 1 “Deniz Ulaştırma İşletme Mühendisliği” lisans mezunu olmak. “Deniz Ulaştırma İşletme Mühendisliği”, “Deniz Ulaştırma ve İşletme Mühendisliği”, “Deniz Ulaştırma Mühendisliği”, “Denizcilik Mühendisliği ve İşletme Yönetimi”, “Denizcilik Çalışmaları” veya “Denizcilik İşletmeleri Yönetimi” alanlarından birinde tezli yüksek lisans ve doktora yapmış olmak. En az “Uzakyol Vardiya Zabiti” yeterliliğine sahip olmak ve arama-kurtarma desenlerinin modellenmesi konusunda bilimsel çalışma yapmış olmak. 2026-29 DENİZCİLİK TEKNOLOJİLERİ MESLEK YÜKSEKOKULU MOTORLU ARAÇLAR VE ULAŞTIRMA TEKN. SU ALTI TEKNOLOJİSİ PR. DOÇENT 1 1 Doçentlik ünvanını Su Ürünleri bilim alanında almış olmak. En az CMAS üç yıldız dalıcı belgesine sahip olmak. Sualtı izleme ve haritalandırma ile yabancı balık türlerinin DNA barkodlama yöntemiyle tanımlanması ve izlenmesi konularında bilimsel çalışmalar yapmış olmak. SCI/SCI-E kapsamındaki dergilerde en az 15 (on beş) bilimsel çalışması yayımlamış olmak. 2026-30 DÖRTYOL MESLEK YÜKSEKOKULU BÜRO HİZMETLERİ VE SEKRETERLİK BÜRO YÖNETİMİ VE YÖNETİCİ ASİSTANLIĞI PR. DOKTOR ÖĞRETİM ÜYESİ 3 1 Lisans, yüksek lisans ve doktora eğitimlerini İşletme alanında tamamlamış olmak. Adaptif piyasalar, döngüsel ekonomi, kurumsal hafıza, yeşil varlık oranı ve denetçilere uygulanan yaptırım kararları konularında bilimsel çalışmalar yapmış olmak. 2026-31 HAVACILIK VE UZAY BİLİMLERİ FAKÜLTESİ HAVACILIK ELEKTRİK VE ELEKTRONİĞİ HAVACILIK ELEKTRİK VE ELEKTRONİĞİ DOÇENT 1 1 Doçentlik ünvanını Elektrik-Elektronik ve Haberleşme Mühendisliği bilim alanında almış olmak. Mikrodalga sensör teknolojileri, metamalzemeler, soğurucular ve antenler konularında bilimsel çalışmalar yapmış olmak. Söz konusu alanlarda SCI/SCI-E kapsamındaki dergilerde en az 20 (yirmi) makalesi yayımlanmış olmak. 2026-32 HAVACILIK VE UZAY BİLİMLERİ FAKÜLTESİ HAVACILIK VE UZAY MÜHENDİSLİĞİ HAVACILIK VE UZAY MÜHENDİSLİĞİ DOÇENT 1 1 Doçentlik ünvanını Uçak-Havacılık ve Uzay Mühendisliği bilim alanında almış olmak. Aerodinamik, hesaplamalı akışkanlar dinamiği (CFD), aerodinamik şekil optimizasyonu, pasif akış kontrolü veya aeroakustik konularında bilimsel çalışmalar yapmış olmak. Söz konusu alanlarda SCI veya SCI-Expanded (SCI-E) kapsamındaki dergilerde en az 8 (sekiz) bilimsel yayın yapmış olmak. 2026-33 İSKENDERUN MESLEK YÜKSEKOKULU ÇEVRE KORUMA TEKNOLOJİLERİ ÇEVRE KORUMA VE KONTROL PR. DOÇENT 1 1 Doçentlik ünvanını Çevre Mühendisliği veya Maden Mühendisliği bilim alanında almış olmak. Bor cevher atıklarından lityum ve rubidyum kazanımı, dozimetre, ağır metal ve boya giderimi konularında, SCI/SCI-E kapsamındaki dergilerde yayımlanmış en az 10 (on) bilimsel makalesi bulunmak. 2026-34 İSKENDERUN MESLEK YÜKSEKOKULU MİMARLIK VE ŞEHİR PLANLAMA HARİTA VE KADASTRO PR. DOÇENT 1 1 Doçentlik ünvanını Harita Mühendisliği bilim alanında almış olmak. Fotogrametri, uzaktan algılama ve biyoklimatik konfor konularında bilimsel çalışmalar yapmış olmak. Söz konusu alanlarda S",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlanda Havacılık ve Uzay Bilimleri Fakültesi Havacılık Elektrik ve Elektroniği bölümü için Doçent kadrosu açılmış olup, Elektrik-Elektronik ve Haberleşme Mühendisliği bilim alanında doçentlik şartı arandığından EEM profiline uygundur.",
+        "kurumAdi": "İSKENDERUN TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+        "pozisyonAdi": "Doçent (Havacılık Elektrik ve Elektroniği)",
+        "kontenjan": "1",
+        "kpssSarti": "Akademik kadro (KPSS aranmıyor)",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Akademik kadro mevzuatına tabi",
+        "tecrubeVeSertifika": "Doçentlik ünvanını Elektrik-Elektronik ve Haberleşme Mühendisliği bilim alanında almış olmak, mikrodalga sensör teknolojileri, metamalzemeler, soğurucular ve antenler konularında bilimsel çalışmalar yapmış olmak, SCI/SCI-E dergilerde en az 20 makale yayımlamış olmak.",
+        "basvuruTarihleri": "İlanın yayın tarihinden itibaren 15 gün",
+        "basvuruYeri": "Personel Daire Başkanlığına şahsen",
+        "onemliNotlar": "Akademik kadro alım ilanındadır."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "63796ce1ae",
+      "createdAt": "2026-12-30T12:13:06.604Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "kadroTuru": "EEM",
+      "notifiedAt": "2026-12-30T12:13:07.604Z"
     }
   ],
   "reminders": [
@@ -30973,7 +31110,9 @@
     "ilangov_2344589",
     "ecedeafd1e",
     "ilangov_2344439",
-    "5bfb93210c"
+    "5bfb93210c",
+    "ilangov_2344376",
+    "63796ce1ae"
   ],
   "notifiedJobs": [
     {
@@ -31727,6 +31866,14 @@
       "id": "ilangov_2344439",
       "shortId": "5bfb93210c",
       "sentAt": "2026-12-30T12:12:46.596Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "ilangov_2344376",
+      "shortId": "63796ce1ae",
+      "sentAt": "2026-12-30T12:13:07.603Z",
       "recipients": [
         "5204394626"
       ]
