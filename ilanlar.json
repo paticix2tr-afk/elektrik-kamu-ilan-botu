@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-31T10:09:48.340Z",
+  "lastRun": "2026-12-31T18:16:17.987Z",
   "subscribers": [
     "5204394626"
   ],
@@ -24504,7 +24504,7 @@
       "createdAt": "2026-12-26T00:12:43.694Z",
       "notifiedTelegram": false,
       "notifiedChatIds": [],
-      "updatedAt": "2026-12-30T23:33:32.278Z",
+      "updatedAt": "2026-12-31T18:12:32.246Z",
       "isExpired": true
     },
     {
@@ -31786,20 +31786,21 @@
       "notifiedChatIds": []
     },
     {
-      "id": "rg_20261231_20261231_4_6_pdf",
+      "id": "rg_20261231_20261231_4_97_pdf",
       "source": "T.C. Resmî Gazete",
       "title": "Tekirdağ Namık Kemal Üniversitesi Rektörlüğünden: (31.12.2026)",
-      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-6.pdf",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-97.pdf",
       "date": "31.12.2026",
       "isSuitable": false,
       "aiResult": {
         "uygunMu": false,
-        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
       },
-      "shortId": "e195d5dc72",
+      "shortId": "2d81d8a1c4",
       "createdAt": "2026-12-31T01:18:40.057Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-31T18:12:24.428Z"
     },
     {
       "id": "rg_20261231_20261231_4_7_pdf",
@@ -33306,6 +33307,1463 @@
       "shortId": "51fab53cd7",
       "createdAt": "2026-12-31T10:09:47.892Z",
       "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_antalya-buyuksehir-belediyesi-100-itfaiye-eri-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Antalya Büyükşehir Belediyesi 100 itfaiye eri alacak",
+      "link": "https://ilan.memurlar.net/ilan/87575/antalya-buyuksehir-belediyesi-100-itfaiye-eri-alacak.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Belediye ilanında Elektrik-Elektronik Mühendisliği, Mühendislik Fakültesi veya metin üzerinden teyitli 4001 (tüm lisans) şartı bulunmamaktadır."
+      },
+      "shortId": "5d2f48d161",
+      "createdAt": "2026-12-31T18:11:45.155Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-31T18:11:49.686Z"
+    },
+    {
+      "id": "memurlar_danistay-baskanligi-6-kadrolu-personel-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Danıştay Başkanlığı 6 Kadrolu Personel Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87574/danistay-baskanligi-6-kadrolu-personel-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "e3a57672de",
+      "createdAt": "2026-12-31T18:11:45.557Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-31T18:11:49.469Z"
+    },
+    {
+      "id": "memurlar_anadolu-universitesi-ogretim-uyesi-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Anadolu Üniversitesi Öğretim Üyesi Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87573/anadolu-universitesi-ogretim-uyesi-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "47dcf6cfb5",
+      "createdAt": "2026-12-31T18:11:46.735Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-31T18:11:49.262Z"
+    },
+    {
+      "id": "memurlar_amasya-universitesi-ogretim-uyesi-ve-elemani-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Amasya Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87572/amasya-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "c5d06fb5c5",
+      "createdAt": "2026-12-31T18:11:47.110Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-31T18:11:49.313Z"
+    },
+    {
+      "id": "memurlar_ankara-universitesi-ogretim-uyesi-ve-elemani-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Ankara Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87571/ankara-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "cc7589b23e",
+      "createdAt": "2026-12-31T18:11:47.490Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-31T18:11:49.366Z"
+    },
+    {
+      "id": "memurlar_ankara-yildirim-beyazit-universitesi-ogretim-uyesi-ve-elemani-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Ankara Yıldırım Beyazıt Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87570/ankara-yildirim-beyazit-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "65d528359b",
+      "createdAt": "2026-12-31T18:11:47.869Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-31T18:11:49.419Z"
+    },
+    {
+      "id": "memurlar_ataturk-universitesi-ogretim-uyesi-ve-elemani-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Atatürk Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87569/ataturk-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "d1fbd271e2",
+      "createdAt": "2026-12-31T18:11:48.253Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_ardahan-universitesi-ogretim-uyesi-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Ardahan Üniversitesi Öğretim Üyesi Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87568/ardahan-universitesi-ogretim-uyesi-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "2aaf6408bc",
+      "createdAt": "2026-12-31T18:11:48.632Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_bingol-universitesi-ogretim-uyesi-ve-elemani-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Bingöl Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87567/bingol-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "380e53faf7",
+      "createdAt": "2026-12-31T18:11:48.807Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_bogazici-universitesi-ogretim-elemani-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Boğaziçi Üniversitesi Öğretim Elemanı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87566/bogazici-universitesi-ogretim-elemani-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "9a1b664ac5",
+      "createdAt": "2026-12-31T18:11:48.971Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_van-yuzuncu-yil-universitesi-ogretim-uyesi-ve-elemani-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Van Yüzüncü Yıl Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87498/van-yuzuncu-yil-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "d30a97d60f",
+      "createdAt": "2026-12-31T18:11:49.211Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_33_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Dicle Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-33.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "5b3ba0a0d9",
+      "createdAt": "2026-12-31T18:11:55.454Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_35_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Eskişehir Teknik Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-35.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "6fc5fb1063",
+      "createdAt": "2026-12-31T18:11:55.813Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_36_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Eskişehir Osmangazi Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-36.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "161e0315b0",
+      "createdAt": "2026-12-31T18:11:56.280Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_37_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Erciyes Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-37.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "3a732f4402",
+      "createdAt": "2026-12-31T18:11:56.773Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_38_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Gazi Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-38.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "234ac0fd7a",
+      "createdAt": "2026-12-31T18:11:58.006Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_39_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-39.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "4a9ad6b17a",
+      "createdAt": "2026-12-31T18:11:58.419Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_41_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Gümüşhane Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-41.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "2928ef3a47",
+      "createdAt": "2026-12-31T18:11:58.878Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_42_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Gaziantep Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-42.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "ddeb2d8fdf",
+      "createdAt": "2026-12-31T18:11:59.124Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_43_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Galatasaray Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-43.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "679ecdc89a",
+      "createdAt": "2026-12-31T18:11:59.361Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_45_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Harran Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-45.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "2386d8a57d",
+      "createdAt": "2026-12-31T18:11:59.780Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_46_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Hitit Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-46.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "287ccc5dc1",
+      "createdAt": "2026-12-31T18:12:00.197Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_47_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Isparta Uygulamalı Bilimler Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-47.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "a5de3d7c23",
+      "createdAt": "2026-12-31T18:12:00.625Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_48_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "İhsan Doğramacı Bilkent Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-48.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "0f15adc8ce",
+      "createdAt": "2026-12-31T18:12:00.819Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_50_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "İzmir Demokrasi Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-50.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "804f9d70c4",
+      "createdAt": "2026-12-31T18:12:01.948Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_52_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "İzmir Bakırçay Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-52.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "29b02b06bc",
+      "createdAt": "2026-12-31T18:12:03.063Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_54_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "İstanbul Üniversitesi-Cerrahpaşa Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-54.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "2a2b9347a0",
+      "createdAt": "2026-12-31T18:12:05.214Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_55_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "İstanbul Medeniyet Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-55.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "5d3328f162",
+      "createdAt": "2026-12-31T18:12:06.110Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_58_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Iğdır Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-58.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "146c17dacd",
+      "createdAt": "2026-12-31T18:12:07.203Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_60_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Kahramanmaraş Sütçü İmam Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-60.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "d0d38f9931",
+      "createdAt": "2026-12-31T18:12:07.591Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_61_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Kırklareli Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-61.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "650deb4f32",
+      "createdAt": "2026-12-31T18:12:07.994Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_62_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Kilis 7 Aralık Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-62.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "3b8b247dc3",
+      "createdAt": "2026-12-31T18:12:08.468Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_63_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Kafkas Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-63.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "6f99bba0a9",
+      "createdAt": "2026-12-31T18:12:09.049Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_64_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Kastamonu Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-64.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "7f4efcc899",
+      "createdAt": "2026-12-31T18:12:09.417Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_65_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Karamanoğlu Mehmetbey Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-65.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "0b213290f8",
+      "createdAt": "2026-12-31T18:12:09.651Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_66_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Karadeniz Teknik Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-66.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "636ad87b81",
+      "createdAt": "2026-12-31T18:12:09.996Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_67_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Kayseri Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-67.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "13697a15dc",
+      "createdAt": "2026-12-31T18:12:10.392Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_68_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Kütahya Dumlupınar Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-68.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "02df2b2f68",
+      "createdAt": "2026-12-31T18:12:11.193Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_69_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Kocaeli Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-69.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "cdfcf27396",
+      "createdAt": "2026-12-31T18:12:11.864Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_70_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Lokman Hekim Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-70.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "ff4a075743",
+      "createdAt": "2026-12-31T18:12:12.081Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_71_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Mardin Artuklu Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-71.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "d09a3d9d90",
+      "createdAt": "2026-12-31T18:12:12.736Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_73_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Mimar Sinan Güzel Sanatlar Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-73.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "f33e8a14f8",
+      "createdAt": "2026-12-31T18:12:13.397Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_74_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Malatya Turgut Özal Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-74.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "eee1a83a0e",
+      "createdAt": "2026-12-31T18:12:14.313Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_76_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Muğla Sıtkı Koçman Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-76.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "ea233ce189",
+      "createdAt": "2026-12-31T18:12:14.938Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_78_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Niğde Ömer Halisdemir Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-78.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "6654be95e5",
+      "createdAt": "2026-12-31T18:12:15.798Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_79_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Orta Doğu Teknik Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-79.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "e5ebbdd96c",
+      "createdAt": "2026-12-31T18:12:16.413Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_80_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Ordu Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-80.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "4b88f5f66a",
+      "createdAt": "2026-12-31T18:12:16.834Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_81_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "OSTİM Teknik Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-81.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "f9ca640c7b",
+      "createdAt": "2026-12-31T18:12:17.512Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_82_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Osmaniye Korkut Ata Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-82.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "b60836ebd4",
+      "createdAt": "2026-12-31T18:12:17.775Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_84_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Recep Tayyip Erdoğan Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-84.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "9593d57d81",
+      "createdAt": "2026-12-31T18:12:18.680Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_86_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Samsun Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-86.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "5c4102ef62",
+      "createdAt": "2026-12-31T18:12:19.109Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_87_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Sivas Cumhuriyet Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-87.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "754b3c7cf0",
+      "createdAt": "2026-12-31T18:12:19.819Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_88_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Sivas Bilim ve Teknoloji Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-88.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "04c6eefaff",
+      "createdAt": "2026-12-31T18:12:20.171Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_91_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Siirt Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-91.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "0e0808cb5a",
+      "createdAt": "2026-12-31T18:12:22.123Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_92_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Sağlık Bilimleri Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-92.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "88b4d5cfa6",
+      "createdAt": "2026-12-31T18:12:22.339Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_93_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Şırnak Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-93.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "eed6856e3c",
+      "createdAt": "2026-12-31T18:12:22.789Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_94_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Trakya Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-94.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "998f880899",
+      "createdAt": "2026-12-31T18:12:23.019Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_95_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Türk-Alman Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-95.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "6fc87fea81",
+      "createdAt": "2026-12-31T18:12:23.483Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_96_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Trabzon Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-96.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "e0e2d739c6",
+      "createdAt": "2026-12-31T18:12:23.970Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_98_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Tarsus Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-98.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "50036a95e5",
+      "createdAt": "2026-12-31T18:12:24.655Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_99_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Tokat Gaziosmanpaşa Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-99.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "cdb43b7894",
+      "createdAt": "2026-12-31T18:12:27.142Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_102_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Yalova Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-102.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "6efef61820",
+      "createdAt": "2026-12-31T18:12:28.118Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_105_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Adalet Bakanlığından: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-105.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "5403aef7b4",
+      "createdAt": "2026-12-31T18:12:28.801Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_883815029752",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "ADANA POZANTI YAŞAM RESTORAN LİMİTED ŞİRKETİ",
+      "title": "ADANA POZANTI YAŞAM RESTORAN LİMİTED ŞİRKETİ",
+      "link": "https://www.iskur.gov.tr/medya/1fdc1hjs/pozanti-yaşam-restoran-limited-şirketi.pdf",
+      "date": "02.01.2027 18:00 (son 1 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "ADANA POZANTI YAŞAM RESTORAN LİMİTED ŞİRKETİ"
+      },
+      "shortId": "395b84726a",
+      "createdAt": "2026-12-31T18:12:57.994Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_f4e505635b46",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Kahta Sosyal Yardımlaşma ve Danışma Vakfı",
+      "title": "Kahta Sosyal Yardımlaşma ve Danışma Vakfı",
+      "link": "https://www.iskur.gov.tr/medya/elhp3ote/kahta-sosyal-yardımlaşma-ilan.pdf",
+      "date": "07.01.2027 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Kahta Sosyal Yardımlaşma ve Danışma Vakfı"
+      },
+      "shortId": "4365a88acb",
+      "createdAt": "2026-12-31T18:12:58.132Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_d8c6db944805",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Amasya Göynücek Sosyal Yardımlaşma ve Dayanışma Vakfı 05.01.2027",
+      "title": "Amasya Göynücek Sosyal Yardımlaşma ve Dayanışma Vakfı 05.01.2027",
+      "link": "https://www.iskur.gov.tr/medya/aybhfq15/goeynuecek-sosyal-yardımlaşma-ve-yanışma-vakfı-05012027.pdf",
+      "date": "05.01.2027 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Amasya Göynücek Sosyal Yardımlaşma ve Dayanışma Vakfı 05.01.2027"
+      },
+      "shortId": "330ab64374",
+      "createdAt": "2026-12-31T18:12:58.336Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_e1b8adee121e",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Bolu Seben Sosyal Yardımlaşma ve Dayanışma Vakfı 08.01.2027",
+      "title": "Bolu Seben Sosyal Yardımlaşma ve Dayanışma Vakfı 08.01.2027",
+      "link": "https://www.iskur.gov.tr/medya/rfhdjmeo/bolu-seben-sosyal-yardımlaşma-ve-dayanışma-vakfı-08012027.pdf",
+      "date": "08.01.2027 17:30",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Bolu Seben Sosyal Yardımlaşma ve Dayanışma Vakfı 08.01.2027"
+      },
+      "shortId": "188645745b",
+      "createdAt": "2026-12-31T18:13:08.064Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_1d8b0489d1fe",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Burdur Bucak SYDV 08.01.2026",
+      "title": "Burdur Bucak SYDV 08.01.2026",
+      "link": "https://www.iskur.gov.tr/medya/gqiibibb/burdur-bucak-sydv-08012026.pdf",
+      "date": "08.01.2027 23:59",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Burdur Bucak SYDV 08.01.2026"
+      },
+      "shortId": "61ba2782f1",
+      "createdAt": "2026-12-31T18:13:08.138Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_2e886ebc96a8",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Denizli Bozkurt SYDV",
+      "title": "Denizli Bozkurt SYDV",
+      "link": "https://www.iskur.gov.tr/medya/uodgmz3d/denizli-bozkurt-sydv.pdf",
+      "date": "08.01.2027 00:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Denizli Bozkurt SYDV"
+      },
+      "shortId": "f75bce63c6",
+      "createdAt": "2026-12-31T18:13:13.001Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_74b35c1ab134",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "ŞEKABEL",
+      "title": "ŞEKABEL",
+      "link": "https://www.iskur.gov.tr/medya/slqp2xnd/1111111.pdf",
+      "date": "03.01.2027 17:00 (son 2 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "ŞEKABEL"
+      },
+      "shortId": "cefdcfc27b",
+      "createdAt": "2026-12-31T18:13:19.544Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_5261ee9ebe5e",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Isparta Aksu Sosyal Yardımlaşma ve Dayanışma Vakfı Başkanlığı 07.01.2027",
+      "title": "Isparta Aksu Sosyal Yardımlaşma ve Dayanışma Vakfı Başkanlığı 07.01.2027",
+      "link": "https://www.iskur.gov.tr/medya/rrankqgf/isparta-aksu-sosyal-yardımlaşma-ve-dayanışma-vakfı-başkanlığı-07012027.pdf",
+      "date": "07.01.2027 17:30",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Isparta Aksu Sosyal Yardımlaşma ve Dayanışma Vakfı Başkanlığı 07.01.2027"
+      },
+      "shortId": "6e32e27ec1",
+      "createdAt": "2026-12-31T18:13:19.713Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_3a2dcc058e99",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "BEYTAŞ BEYKOZ BELEDİYESİ HALK PAZ. İŞL. SAN. VE TİC. A.Ş.",
+      "title": "BEYTAŞ BEYKOZ BELEDİYESİ HALK PAZ. İŞL. SAN. VE TİC. A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/yowc0ngf/uemraniye-beytaş.pdf",
+      "date": "31.12.2026 23:59 (bugün sona eriyor)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "BEYTAŞ BEYKOZ BELEDİYESİ HALK PAZ. İŞL. SAN. VE TİC. A.Ş."
+      },
+      "shortId": "8c8eaecea0",
+      "createdAt": "2026-12-31T18:13:21.995Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_6472c4e586c2",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Kentyol Kent Hizmetleri A.Ş.",
+      "title": "Kentyol Kent Hizmetleri A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/323phl1q/kurum-dışı-kamu-işçi-alımı_ek_iş-ilani.pdf",
+      "date": "04.01.2027 23:59",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Kentyol Kent Hizmetleri A.Ş."
+      },
+      "shortId": "0f62b17d57",
+      "createdAt": "2026-12-31T18:13:23.235Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_8929269282ce",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Sarbel Organizasyon Temizlik Spor Hiz. İnş. Gıda San. ve Tic. A.Ş.",
+      "title": "Sarbel Organizasyon Temizlik Spor Hiz. İnş. Gıda San. ve Tic. A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/t30bzpaf/kurum-dışı-kamu-işçi-alımı_ek_kurum-dişi-kamu-işçi-alim-formu-matematik-oeğretmeni.pdf",
+      "date": "05.01.2027 23:59",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Sarbel Organizasyon Temizlik Spor Hiz. İnş. Gıda San. ve Tic. A.Ş."
+      },
+      "shortId": "1010a85b1d",
+      "createdAt": "2026-12-31T18:13:24.943Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_2dde92a23a58",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "MERSİN AKDENİZ BELEDİYESİ",
+      "title": "MERSİN AKDENİZ BELEDİYESİ PERSONEL ANONİM ŞİRKETİ",
+      "link": "https://www.iskur.gov.tr/medya/noldqukt/akdeniz-belediyesi-personel-anonim-şirketi-mueduerlueğue-istihdam-hk_ustyazi-2.pdf",
+      "date": "06.01.2027 23:59",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "MERSİN AKDENİZ BELEDİYESİ"
+      },
+      "shortId": "bc406ec368",
+      "createdAt": "2026-12-31T18:13:37.183Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_0326d0eb829f",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Mersin Gülnar Sosyal Yardımlaşma ve Dayanışma Vakfı 11.01.2027",
+      "title": "Mersin Gülnar Sosyal Yardımlaşma ve Dayanışma Vakfı 11.01.2027",
+      "link": "https://www.iskur.gov.tr/medya/ab4djrvg/guelnar-sydv-kurum-dişi-ilani.pdf",
+      "date": "11.01.2027 23:59",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Mersin Gülnar Sosyal Yardımlaşma ve Dayanışma Vakfı 11.01.2027"
+      },
+      "shortId": "f387d829b2",
+      "createdAt": "2026-12-31T18:13:37.229Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_a4c87f147de3",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Muğla Yatağan Belediye Başkanlığı Ahi-Bel Turizm San. ve Tic. Ltd.Şti.-05.01.2027",
+      "title": "Muğla Yatağan Belediye Başkanlığı Ahi-Bel Turizm San. ve Tic. Ltd.Şti.-05.01.2027",
+      "link": "https://www.iskur.gov.tr/medya/ijnbr2cz/muğla-ahi-bel-turizm-san-ve-tic-ltdşti-05012027.pdf",
+      "date": "05.01.2027 17:30",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Muğla Yatağan Belediye Başkanlığı Ahi-Bel Turizm San. ve Tic. Ltd.Şti.-05.01.2027"
+      },
+      "shortId": "58798f2c84",
+      "createdAt": "2026-12-31T18:13:41.155Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_a56dd04e2251",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Sivas Zara Belediyesi Zarabelsan A.Ş. 06.01.2027",
+      "title": "Sivas Zara Belediyesi Zarabelsan A.Ş. 06.01.2027",
+      "link": "https://www.iskur.gov.tr/medya/b2yiwjo4/sivas-zara-belediyesi-zarabelsan-aş-06012027.pdf",
+      "date": "06.01.2027 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Sivas Zara Belediyesi Zarabelsan A.Ş. 06.01.2027"
+      },
+      "shortId": "885a56e4fb",
+      "createdAt": "2026-12-31T18:13:51.193Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2346151",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "YALOVA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Yalova Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2346151/kamu-akademik-personel-akademik-personel-alimlari-yalova-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya Tüm Lisans (4001) kadrosu yer almamaktadır.",
+        "kurumAdi": "YALOVA ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "67ccb54a74",
+      "createdAt": "2026-12-31T18:13:59.366Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2346139",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "ZONGULDAK BÜLENT ECEVİT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Zonguldak Bülent Ecevit Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2346139/kamu-akademik-personel-akademik-personel-alimlari-zonguldak-bulent-ecevit-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya Tüm Lisans (4001) kadrosu yer almamaktadır.",
+        "kurumAdi": "ZONGULDAK BÜLENT ECEVİT ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "61684792bc",
+      "createdAt": "2026-12-31T18:13:59.548Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2346133",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "ZONGULDAK BÜLENT ECEVİT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Zonguldak Bülent Ecevit Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2346133/kamu-akademik-personel-akademik-personel-alimlari-zonguldak-bulent-ecevit-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya Tüm Lisans (4001) kadrosu yer almamaktadır.",
+        "kurumAdi": "ZONGULDAK BÜLENT ECEVİT ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "1e5c89b190",
+      "createdAt": "2026-12-31T18:13:59.724Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2346039",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "ADALET BAKANLIĞI",
+      "title": "Adalet Bakanlığı Muhtelif Kadrolara İlişkin Yazılı Yarışma Sınavı ve Mülakat Yapılacaktır",
+      "link": "https://www.ilan.gov.tr/ilan/2346039/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adalet-bakanligi-muhtelif-kadrolara-iliskin-yazili-yarisma-sinavi-ve-mulakat-yapilacaktir",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya Tüm Lisans (4001) kadrosu yer almamaktadır.",
+        "kurumAdi": "ADALET BAKANLIĞI"
+      },
+      "shortId": "1edae8c8cb",
+      "createdAt": "2026-12-31T18:14:00.011Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2346028",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "MUĞLA SITKI KOÇMAN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Muğla Sıtkı Koçman Üniversitesi Öğretim Görevlisi Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2346028/kamu-akademik-personel-akademik-personel-alimlari-mugla-sitki-kocman-universitesi-ogretim-gorevlisi-alim-ilani",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya Tüm Lisans (4001) kadrosu yer almamaktadır.",
+        "kurumAdi": "MUĞLA SITKI KOÇMAN ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "490584a846",
+      "createdAt": "2026-12-31T18:14:00.187Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2346018",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "VAN YÜZÜNCÜ YIL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Van Yüzüncü Yıl Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2346018/kamu-akademik-personel-akademik-personel-alimlari-van-yuzuncu-yil-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya Tüm Lisans (4001) kadrosu yer almamaktadır.",
+        "kurumAdi": "VAN YÜZÜNCÜ YIL ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "ac1f7d39d7",
+      "createdAt": "2026-12-31T18:14:00.364Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_karaman-ermenek-belediyesi-1-mimar-ve-1-muhendis-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Karaman Ermenek Belediyesi 1 mimar ve 1 mühendis alacak",
+      "link": "https://ilan.memurlar.net/ilan/87577/karaman-ermenek-belediyesi-1-mimar-ve-1-muhendis-alacak.html",
+      "date": "İlan detayında",
+      "content": "Karaman Ermenek Belediyesi 1 mimar ve 1 mühendis alacak",
+      "kurumAdi": "Karaman Ermenek Belediyesi 1 mimar ve",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": true,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan detay metni henüz tam çekilemedi, detaylar resmî kaynaktan teyit edilmelidir.",
+        "kurumAdi": "Karaman Ermenek Belediyesi 1 mimar ve",
+        "pozisyonAdi": "Elektrik-Elektronik Mühendisi",
+        "kontenjan": "Belirtilmemiş",
+        "kpssSarti": "İlgili KPSS Lisans Puanı",
+        "yasSiniri": "Mevzuata uygun yaş şartı",
+        "yabanciDil": "Resmi kılavuza bakınız",
+        "tecrubeVeSertifika": "Resmi kılavuza bakınız",
+        "basvuruTarihleri": "Resmi ilan takvimi",
+        "basvuruYeri": "Resmi Başvuru Kanalı",
+        "onemliNotlar": "İlan detayları resmi başvuru sayfasından kontrol edilmelidir."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "31fecdb261",
+      "createdAt": "2026-12-31T18:16:17.046Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "kadroTuru": "EEM",
+      "notifiedAt": "2026-12-31T18:16:17.890Z"
+    },
+    {
+      "id": "memurlar_manisa-turgutlu-belediyesi-muhendis-alacak",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Manisa Turgutlu Belediyesi mühendis alacak",
+      "link": "https://ilan.memurlar.net/ilan/87576/manisa-turgutlu-belediyesi-muhendis-alacak.html",
+      "date": "İlan detayında",
+      "content": "Manisa Turgutlu Belediyesi mühendis alacak",
+      "kurumAdi": "Manisa Turgutlu Belediyesi mühendis alacak",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": true,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan detay metni henüz tam çekilemedi, detaylar resmî kaynaktan teyit edilmelidir.",
+        "kurumAdi": "Manisa Turgutlu Belediyesi mühendis alacak",
+        "pozisyonAdi": "Elektrik-Elektronik Mühendisi",
+        "kontenjan": "Belirtilmemiş",
+        "kpssSarti": "İlgili KPSS Lisans Puanı",
+        "yasSiniri": "Mevzuata uygun yaş şartı",
+        "yabanciDil": "Resmi kılavuza bakınız",
+        "tecrubeVeSertifika": "Resmi kılavuza bakınız",
+        "basvuruTarihleri": "Resmi ilan takvimi",
+        "basvuruYeri": "Resmi Başvuru Kanalı",
+        "onemliNotlar": "İlan detayları resmi başvuru sayfasından kontrol edilmelidir."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": false,
+      "shortId": "6e4f9bd1e0",
+      "createdAt": "2026-12-31T18:16:17.954Z",
+      "notifiedChatIds": [],
+      "kadroTuru": "EEM"
     }
   ],
   "reminders": [
@@ -33529,7 +34987,9 @@
     "ilangov_2345563",
     "42fbace4bd",
     "ilangov_2345561",
-    "e0fc425d19"
+    "e0fc425d19",
+    "memurlar_karaman-ermenek-belediyesi-1-mimar-ve-1-muhendis-alacak",
+    "31fecdb261"
   ],
   "notifiedJobs": [
     {
@@ -34347,6 +35807,14 @@
       "id": "ilangov_2345561",
       "shortId": "e0fc425d19",
       "sentAt": "2026-12-31T10:09:44.495Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "memurlar_karaman-ermenek-belediyesi-1-mimar-ve-1-muhendis-alacak",
+      "shortId": "31fecdb261",
+      "sentAt": "2026-12-31T18:16:17.885Z",
       "recipients": [
         "5204394626"
       ]
