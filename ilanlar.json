@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-30T23:38:20.918Z",
+  "lastRun": "2026-12-31T01:40:48.462Z",
   "subscribers": [
     "5204394626"
   ],
@@ -31605,6 +31605,339 @@
       ],
       "kadroTuru": "EEM",
       "notifiedAt": "2026-12-30T23:38:20.834Z"
+    },
+    {
+      "id": "memurlar_agri-ibrahim-cecen-universitesi-ogretim-uyesi-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Ağrı İbrahim Çeçen Üniversitesi Öğretim Üyesi Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87511/agri-ibrahim-cecen-universitesi-ogretim-uyesi-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "9a403f6b83",
+      "createdAt": "2026-12-31T01:18:20.829Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-31T01:18:25.486Z"
+    },
+    {
+      "id": "memurlar_siirt-universitesi-ogretim-uyesi-ve-elemani-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Siirt Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87510/siirt-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "1a1cc31d2c",
+      "createdAt": "2026-12-31T01:18:21.439Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-31T01:18:25.557Z"
+    },
+    {
+      "id": "memurlar_kutahya-dumlupinar-universitesi-ogretim-uyesi-ve-elemani-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Kütahya Dumlupınar Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87509/kutahya-dumlupinar-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "7fb1ab2aa3",
+      "createdAt": "2026-12-31T01:18:21.998Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-31T01:18:25.619Z"
+    },
+    {
+      "id": "memurlar_sinop-universitesi-ogretim-uyesi-ve-elemani-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Sinop Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87508/sinop-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "9200491745",
+      "createdAt": "2026-12-31T01:18:22.561Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_balikesir-universitesi-ogretim-uyesi-ve-elemani-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Balıkesir Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87506/balikesir-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "7f6a8db5e2",
+      "createdAt": "2026-12-31T01:18:23.149Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_batman-universitesi-ogretim-uyesi-ve-elemani-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Batman Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87505/batman-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "9c0a46942c",
+      "createdAt": "2026-12-31T01:18:23.713Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_nigde-omer-halisdemir-universitesi-ogretim-uyesi-ve-elemani-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Niğde Ömer Halisdemir Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87504/nigde-omer-halisdemir-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "ef019fb84f",
+      "createdAt": "2026-12-31T01:18:24.286Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_aydin-adnan-menderes-universitesi-ogretim-uyesi-ve-elemani-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Aydın Adnan Menderes Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87502/aydin-adnan-menderes-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "aac1bcfdc2",
+      "createdAt": "2026-12-31T01:18:24.848Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_harran-universitesi-ogretim-uyesi-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Harran Üniversitesi Öğretim Üyesi Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87499/harran-universitesi-ogretim-uyesi-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "6e8dc5e298",
+      "createdAt": "2026-12-31T01:18:25.413Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_1_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Danıştay Başkanlığından: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-1.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "085546ad78",
+      "createdAt": "2026-12-31T01:18:27.653Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_3_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığından (TİKA): (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-3.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "08c8503329",
+      "createdAt": "2026-12-31T01:18:37.197Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_6_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Tekirdağ Namık Kemal Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-6.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "e195d5dc72",
+      "createdAt": "2026-12-31T01:18:40.057Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_7_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Anadolu Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-7.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "895369c5c5",
+      "createdAt": "2026-12-31T01:18:40.466Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_8_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Amasya Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-8.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "05a42f1fb4",
+      "createdAt": "2026-12-31T01:18:42.604Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_9_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-9.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "b89641a1c2",
+      "createdAt": "2026-12-31T01:18:52.486Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_2_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Yükseköğretim Kurulu Başkanlığından: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-2.pdf",
+      "date": "31.12.2026",
+      "content": "RESMÎ GAZETE PERSONEL ALIM İLANI\nKurum: Yükseköğretim Kurulu Başkanlığından:\nTarih: 31.12.2026\nLink: https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-2.pdf\n\nİLAN METNİ:\n\n\n \nYükseköğretim Kurulu Başkanlığından: \nYÜKSEKÖĞRETİM KURULU UZMAN YARDIMCISI ALIM İLANI \nYükseköğretim Kurulu Başkanlığında istihdam edilmek üzere 11 Yükseköğretim Kurulu \nUzman Yardımcısı alınacaktır.  \nSINAV KILAVUZU  \nGiriş sınavı sadece sözlü sınav şeklinde yapılacaktır. Sözlü sınava katılmaya hak kazanan \nadaylar ile sınavın yapılacağı adres ve tarih, Yükseköğretim Kurulu Başkanlığı internet sitesinde, \nsözlü sınavdan en az 10 gün önce ilan edilecektir.   \nALAN  \nKODU  \nKPSS  \nPUAN  \nTÜRÜ  \nEĞİTİMİ  \nKADRO  \nSAYISI  \nA-1  P4  \nEn az dört yıllık lisans eğitimi veren hukuk \nfakültelerinden veya buna denkliği/eşdeğerliği \nYükseköğretim Kurulu tarafından kabul edilen yurt \niçindeki veya yurt dışındaki yükseköğretim \nkurumlarından mezun olmak  \n4 \nA-2 \nP29, P30, \nP31, P32, \nP33 \nEn az dört yıllık lisans eğitimi veren kamu yönetimi \nveya siyaset bilimi ve kamu yönetimi programlarından \nveya bunlara denkliği/eşdeğerliği Yükseköğretim \nKurulu tarafından kabul edilen yurt içindeki veya yurt \ndışındaki yükseköğretim kurumlarından mezun olmak. \n4 \nA-3 \nP16, P17, \nP18, P21, \nP22, P23 \nEn az dört yıllık lisans eğitimi veren ekonomi, iktisat \nveya maliye programlarından veya bunlara \ndenkliği/eşdeğerliği Yükseköğretim Kurulu tarafından \nkabul edilen yurt içindeki veya yurt dışındaki \nyükseköğretim kurumlarından mezun olmak.  \n3 \nSINAVA BAŞVURU ŞARTLARI  \n1. 657  sayılı  Devlet  Memurları  Kanunu’nun  48’inci  maddesinin  birinci  fıkrasının  (A) \nbendinde yer alan genel şartları taşımak.  \n2. 2025  veya  2026  yılında  yapılan  Kamu  Personeli  Seçme  Sınavı  (KPSS)  A  Grubu \nsonucuna göre başvurulan alan için yukarıdaki tabloda yer alan puan türünde asgari 80 puana \nsahip olmak.  \n3. 01.01.2027 tarihi itibarıyla 35 yaşını doldurmamış olmak. (01.01.1992 tarihinde veya \nbu tarihten sonra doğmuş olmak.)  \n4. Devamlı olarak görev yapmasına engel olabilecek, daimî vücut ya da akıl hastalığı ile \nvücut sakatlığı ya da engeli bulunmamak.  \n5. Erkek adaylar için askerlikle ilişiği olmamak.   \n\n \nBAŞVURU İÇİN GEREKLİ BELGELER, ŞEKLİ VE YERİ  \nAdaylar başvurularını, 01.02.2027 ile 16.02.2027 tarihleri (bu tarihler dahil) arasında e-\nDevlet Kapısı aracılığıyla Yükseköğretim Kurulu Başkanlığı-Kariyer Kapısı Kamu İşe Alım veya \nKariyer Kapısı Platformu (https://kariyerkapisi.gov.tr/isealim) internet adresi üzerinden elektronik \nortamda yapacaklardır.  \nAdaylar  aşağıda  belirtilen  belgeleri  başvuru  sisteminde  belirtilen  alanlara  istenilen \nformatta yükleyecektir.  \na) Barkodlu KPSS sonuç belgesinin aslı veya fotokopisi ya da bilgisayar çıktısı.  \nb)  Yükseköğretim  diplomasının  veya  geçici  mezuniyet  belgesinin aslı  veya  belgenin \nverildiği  Kurumca  ya  da  Başkanlıkça  onaylanmış  örneği.  (e-Devlet  Kapısı  üzerinden  alınan \nmezuniyet belgeleri de başvurularda kabul edilecektir.)  \nc) Adayın resimli özgeçmişi.  \nAdayların  başvurularının  kabul  edilebilmesi  için  Kariyer  Kapısı  Platformu  üzerinden \nbaşvuru  tarihleri  arasında  yapacakları  başvuru  sonrasında,  Kariyer  Kapısı  Platformu \n\"Başvurularım\" sayfasında \"Bilgiler\" butonu üzerinden indirebilecekleri \"Aday Başvuru Bilgileri\" \ndokümanını en geç 24.02.2027 tarihi mesai sonuna kadar Başkanlığımıza posta yoluyla veya \nşahsen ulaştırmaları gerekmektedir. Aday başvuru bilgileri dokümanını Kurulumuza belirtilen \nsüre içerisinde posta yoluyla veya şahsen ulaştırmayan adayların başvuruları değerlendirmeye \nalınmayacaktır. Başvuru işleminin hatasız, eksiksiz ve duyuruda belirtilen hususlara uygun olarak \nyapılmasından adaylar sorumludur.  \nAdaylar, belirtilen alanlardan sadece bir tanesine başvurabilecektir.  \nBaşvuru tarihleri içerisinde yapılmayan başvurular kabul edilmeyecek olup süresi içinde \nyapılmayan  başvurulardan,  eksik  belgeli  müracaatlardan  ve  postada  meydana  gelen \ngecikmelerden Başkanlığımız sorumlu değildir. \nSÖZLÜ SINAV  \nMüracaat şartlarını taşıyan adaylar, yukarıdaki tabloda yer alan her bir alan kendi içinde \nolmak  üzere,  KPSS  puanına  göre  en  yüksek  puandan  başlanmak  üzere  sıralanır.  Yukarıdaki \ntabloda yer alan her bir alanda ilan edilen kadro sayısının 4 katı aday, sözlü sınava girmeye hak \nkazanır. Son sıradaki aday ile aynı puana sahip olanlar da sözlü sınava girerler.  \nSözlü sınavda adaylar,  \na)  Adayın  kendi  alanındaki  bilgi  düzeyi  ile  Anayasa  Hukuku,  İdare  Hukuku,  Kamu \nYönetimi,  Ekonomi,  İktisat,  Maliye,  Yükseköğretim  Kurulunun  görev  alanına  giren  mevzuat \n(T.C.  Anayasası’nın  ilgili  hükümleri,  2547,  2914  ve  2809  sayılı  Kanunlar  ile  yükseköğretim \nmevzuatına ilişkin yönetmelikler) konularına ilişkin bilgi düzeyi,  \nb)  Bir konuyu kavrayıp özetleme, ifade yeteneği ve muhakeme gücü,  \n\n \nc)  Liyakati, temsil kabiliyeti, davranış ve tepkilerinin mesleğe uygunluğu,  \nç) Özgüveni, ikna kabiliyeti ve inandırıcılığı,  \nd)  Genel yetenek ve genel kültürü,  \ne)  Bilimsel ve teknolojik gelişmelere açıklığı, yönlerinden değerlendirilir.   \nAdaylar, Sınav Komisyonu tarafından ayrı ayrı puan verilmek suretiyle (a) maddesi için \n50 puan, diğer maddelerde yazılı özelliklerin her biri için 10’ar puan üzerinden değerlendirilir. \nSözlü sınavda başarılı sayılabilmek için Sınav Komisyonu başkanı ve üyelerinin 100 (yüz) tam \npuan üzerinden verdikleri notların aritmetik ortalamasının en az 70 olması şarttır. Sözlü sınav ile \nilgili herhangi bir kayıt sistemi kullanılmaz.  \nSÖZLÜ SINAVIN DEĞERLENDİRİLMESİ, İLANI VE SONUÇLARA İTİRAZ  \nSözlü sınav sonuçlarına göre puanı en yüksek adaydan başlanarak atama yapılacak kadro \nsayısı kadar asıl, asıl aday sayısının yarısı kadar da yedek aday belirlenir. Yedek listede yer alan \nadayların  hakları,  ilân  tarihini  takip  eden  üç  ay  için  geçerlidir  ve  daha  sonraki  sınavlar  için \nmüktesep hak veya herhangi bir öncelik teşkil etmez.  \nSınav puanının eşitliği halinde KPSS puanı, bu puanın eşit olması durumunda diploma \nnotu yüksek olan aday sıralamada üstte yer alır.  \nSınav sonucunun ilanını takip eden 5 iş günü içinde Komisyona itiraz edilebilir. İtirazlar \nKomisyonca en geç 10 iş günü içinde karara bağlanır.  \nUZMAN YARDIMCISI KADROLARINA ATAMA  \nSınavda  başarılı  olan  adaylardan,  atama  işlemlerine  esas  teşkil  edecek  belgeler \nYükseköğretim  Kurulu  Başkanlığının  resmî  internet  sitesinde  yayımlanacaktır.  Adayların, \nyayımlanan duyuruda belirtilen belgeleri, sınav sonuçlarının ilanını takip eden 15 gün içerisinde \nPersonel Dairesi Başkanlığına teslim etmeleri gerekmektedir. Gerçeğe aykırı beyanda bulunduğu \ntespit edilenlerin sınavları geçersiz sayılarak atamaları yapılmaz. Atamaları yapılmış olsa dahi \niptal  edilir.  Bunlar  hiçbir  hak  talep  edemezler  ve  haklarında  Cumhuriyet  Başsavcılığına  suç \nduyurusunda bulunulur.  \nSınavı kazananların atama işlemleri 657 sayılı Devlet Memurları Kanunu uyarınca yapılır. \nSüresi içinde belgelerini teslim etmeyenlerin atamaları yapılmaz.  \nSınavda başarılı olanlardan yasal süresi içinde göreve başlamayanlar, ataması yapılıp da \nherhangi bir sebeple göreve başlamayanlar ile atama şartlarını taşımadığı anlaşılanların yerlerine \nilan edilmesi halinde yedek adayların atamaları puan üstünlüğü esas alınarak yapılır.  \n Not:Yükseköğretim Kurulu Uzman Yardımcılığı Giriş Sınavına ilişkin gerekli görülen \nbilgilendirmeler, Başkanlığımızın www.yok.gov.tr adresinden duyurulacaktır.  \nİLETİŞİM BİLGİLERİ: Telefon : (312) 298 70 00-4724-32-40-42  \nAdres: Üniversiteler Mah. 1600. Cad. No:10, 06800 Çankaya/ANKARA \nKamuoyuna duyurulur. \n 13639/1-1 ",
+      "kurumAdi": "Yükseköğretim Kurulu Başkanlığı",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan sadece hukuk, kamu yönetimi/siyaset bilimi ve ekonomi/iktisat/maliye fakülteleri mezunlarına yönelik uzman yardımcılığı alımı içermektedir. Elektrik-Elektronik Mühendisliği veya 4001 (tüm lisans) kadrosu bulunmamaktadır.",
+        "kurumAdi": "Yükseköğretim Kurulu Başkanlığı",
+        "pozisyonAdi": "Yükseköğretim Kurulu Uzman Yardımcısı",
+        "kontenjan": "11",
+        "kpssSarti": "2025 veya 2026 KPSS A Grubu ilgili puan türlerinden en az 80 puan",
+        "yasSiniri": "01.01.2027 tarihi itibarıyla 35 yaşını doldurmamış olmak",
+        "yabanciDil": "Aranmıyor",
+        "tecrubeVeSertifika": "Hukuk, Kamu Yönetimi, Siyaset Bilimi, Ekonomi, İktisat veya Maliye lisans mezunu olmak",
+        "basvuruTarihleri": "01.02.2027 - 16.02.2027",
+        "basvuruYeri": "e-Devlet Kapısı - Yükseköğretim Kurulu Başkanlığı Kariyer Kapısı Kamu İşe Alım",
+        "onemliNotlar": "Giriş sınavı sadece sözlü sınav şeklinde yapılacaktır. Aday başvuru bilgileri dokümanının en geç 24.02.2027 mesai sonuna kadar posta yoluyla veya şahsen ulaştırılması gerekmektedir."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "b3e6ff943d",
+      "createdAt": "2026-12-31T01:40:40.433Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_4_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Bandırma Onyedi Eylül Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-4.pdf",
+      "date": "31.12.2026",
+      "content": "RESMÎ GAZETE PERSONEL ALIM İLANI\nKurum: Bandırma Onyedi Eylül Üniversitesi Rektörlüğünden:\nTarih: 31.12.2026\nLink: https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-4.pdf\n\nİLAN METNİ:\n\n\n \nBandırma Onyedi Eylül Üniversitesi Rektörlüğünden: \nDÜZELTME İLANI \n30.12.2026 tarihli ve 33476 sayılı Resmî Gazete’de aslına uygun olarak yayımlanan \n2026.03 numaralı Öğretim Elemanı Alım İlanı kapsamında yer alan Öğretim Görevlisi (Ders \nVermekle Görevli) ve Araştırma Görevlisi kadrolarına ilişkin ilan metninde kadro sayıları revize \nedilmiştir. Her bir ilan sıra numarası için alınacak kadro sayısı 1 (bir) olarak belirlenmiştir. \n 13721/1-1 ",
+      "kurumAdi": "Bandırma Onyedi Eylül Üniversitesi",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan, Bandırma Onyedi Eylül Üniversitesi'nin daha önce yayımlanan akademik kadro (Öğretim Görevlisi ve Araştırma Görevlisi) alımına ilişkin düzeltme ilanıdır. Elektrik-Elektronik Mühendisliği lisans veya 4001 genel lisans memur kadrosu içermediği için uygun değildir.",
+        "kurumAdi": "Bandırma Onyedi Eylül Üniversitesi",
+        "pozisyonAdi": "Öğretim Görevlisi / Araştırma Görevlisi (Akademik Kadro Düzeltmesi)",
+        "kontenjan": "Her bir ilan sıra numarası için 1",
+        "kpssSarti": "Akademik kadro olduğu için ALES ve YDS şartları aranmaktadır",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "İlgili akademik kadro şartlarına tabidir",
+        "tecrubeVeSertifika": "Akademik kadro şartları",
+        "basvuruTarihleri": "Belirtilmemiş",
+        "basvuruYeri": "Bandırma Onyedi Eylül Üniversitesi Rektörlüğü",
+        "onemliNotlar": "Bu ilan 30.12.2026 tarihli akademik alım ilanının düzeltme metnidir."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "3c3e9a7969",
+      "createdAt": "2026-12-31T01:40:42.876Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_5_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Tarım ve Orman Bakanlığı Doğa Koruma ve Milli Parklar Genel Müdürlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-5.pdf",
+      "date": "31.12.2026",
+      "content": "RESMÎ GAZETE PERSONEL ALIM İLANI\nKurum: Tarım ve Orman Bakanlığı Doğa Koruma ve Milli Parklar Genel Müdürlüğünden:\nTarih: 31.12.2026\nLink: https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-5.pdf\n\nİLAN METNİ:\n\n\n \nTarım ve Orman Bakanlığı Doğa Koruma ve Milli Parklar Genel Müdürlüğünden: \nDOĞA KORUMA VE MİLLİ PARKLAR UZMAN YARDIMCILIĞI GİRİŞ  \nSINAVI İLANI \nDoğa Koruma ve Milli Parklar Genel Müdürlüğü bünyesinde istihdam edilmek üzerek, 9 \nadet “Doğa Koruma ve Milli Parklar Uzman Yardımcısı” alınacaktır. \nGiriş Sınavı, yazılı ve sözlü olmak üzere iki aşamalı olarak Ankara’da yapılacaktır. \nDoğa Koruma ve Milli Parklar Uzman Yardımcısı Alımı Kontenjan Tablosu \nGrup No   Öğrenim Grubu \nAtama \nYapılacak \nKadro Sayısı \nKPSS Puan \nTürü \nAsgari \nKPSS \nPuanı \nYazılı Sınava \nÇağrılacak Aday \nSayısı (20 Katı)\nSözlü Sınava \nÇağrılacak \nAday Sayısı    \n(4 Katı) \n1.Grup \nHukuk fakültesi \nmezunları \n2 KPSS P4     70 40 8 \n2.Grup \nSiyasal bilgiler, \niktisadi ve idari \nbilimler, işletme \nve iktisat \nfakülteleri \nmezunları \n6 \nKPSSP14, \nKPSSP19, \nKPSSP24, \nKPSSP29, \nKPSSP34, \nKPSSP39 \n70 120 24 \n3. Grup \nOrman \nMühendisliği \nbölümü mezunları \n1 KPSSP3     70 20 4 \nTOPLAM - 9 - - 180 36 \n1. GİRİŞ SINAVINA KATILMA ŞARTLARI \na. 657 sayılı Devlet Memurları Kanunu’nun 48 inci maddesinde belirtilen genel şartları \ntaşımak. \nb. Tabloda belirtilen lisans programlarından ya da bunlara denkliği Yükseköğretim Kurulu \ntarafından kabul edilen yurt içindeki veya yurt dışındaki yükseköğretim kurumlarından mezun \nolmak \nc. Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığı (ÖSYM) tarafından 2025 veya 2026 \nyıllarında yapılan Kamu Personel Seçme Sınavlarının (KPSS) Tablo’da belirtilen puan türlerinin \nbirinden 70 (yetmiş) ve üzeri puan almış olmak. \nd. Son başvuru tarihi itibarı ile son beş yıl içinde İngilizce Yabancı Dil Bilgisi Seviye \nTespit Sınavı (YDS) / Elektronik Yabancı Dil Bilgisi Seviye Tespit Sınavından (e-YDS) en az \n(D) düzeyinde puan almış olmak veya dil yeterliliği bakımından bunlara denkliği Ölçme, Seçme \nve Yerleştirme Merkezi (ÖSYM) tarafından mevzuatta kabul edilen ve Uluslararası geçerliliği \nbulunan belgeye sahip olmak. \ne. Ulusal Elektronik Tebligat Sistemine (UETS) kayıtlı olmak. \nf. Giriş  Sınavının  yapıldığı  yılın  Ocak  ayının  birinci  günü  itibarıyla  otuz  beş  yaşını \ndoldurmamış olmak. (01.01.1992 ve daha sonra doğanlar başvurabilecektir.) \ng. Erkek adaylar için askerlik hizmetini yapmış, muaf veya tecilli olmak. \n2. BAŞVURU YERİ, ŞEKLİ VE TARİHİ \na)  Adaylar  başvurularını  Adaylar  başvurularını  31/12/2026  tarihi  saat  10.00’dan \n13/01/2027 tarihi saat 23.59’a kadar e-Devlet üzerinde Tarım ve Orman Bakanlığı Doğa Koruma \nve  Milli  Parklar  Genel  Müdürlüğü  Kariyer  Kapısı  Kamu  İşe  Alım  veya  Kariyer  Kapısı \n(https://kariyerkapisi.gov.tr)  üzerinden  yapacaktır.  İlanda  belirtilen  şartlara  uygun  olmayan \nbaşvurular ile süresi içerisinde yapılmayan başvurular dikkate alınmayacaktır. Postayla ve diğer \nşekillerde yapılan müracaatlar kabul edilmeyecektir. \n\n \nb) Başvuru sırasında e-Devlet üzerinden mezuniyet bilgisi, KPSS puanı, YDS İngilizce \npuanı, adli sicil kaydı ve ikamet bilgileri alınacak olup, e-Devlet üzerinden erişilemeyen bilgiler \nbeyan edilerek yüklenecektir. \nc)  Giriş sınavına başvuracak adaylardan yurt içi ve yurt dışındaki öğretim kurumlarından \nmezun olup, bu ilanda aranılan öğrenim durumuna ilişkin denkliği olanların, e-Devlet başvurusu \nsırasında “Diğer Belgeleriniz” aşaması altında bulunan “Denklik Gösterir Belge” alanına ilgili \ndokümanı pdf formatında yüklemeleri gerekmektedir. \nd) Erkek  adayların  askerlik  bilgileri,  Milli  Savunma  Bakanlığının  e-Devlet  üzerindeki \nverilerinden  başvuru  sistemine  otomatik  olarak  işlenmektedir.  Askerlik  bilgilerinde  hata  olan \nadayların herhangi bir askerlik şubesinden askerlik bilgilerini güncelledikten sonra başvuruda \nbulunmaları gerekmektedir. \ne)  Adayların  mezuniyet  belgelerinde  yazan  öğrenim  bölümü/programı  adları  yukarıda \nbelirtilen öğrenim bölümü/programı adları ile eşdeğer olmakla birlikte yukarıda yer almıyor ise \nmezuniyet  bölümlerinin  eşdeğer olduğuna  dair  Yüksek  Öğretim  Kurulu  Başkanlığı  (YÖK) \ntarafından onaylı eşdeğerlik belgesini pdf formatında yüklemeleri gerekmektedir. \nf) Birden  fazla  bölüm  mezunu  olan  adaylar  sadece  bir  bölüm  için  müracaatta \nbulunabileceklerdir. \ng) Kadro ve ihtiyaç durumuna göre ilanın her aşamasında kontenjanlar arasındaki sayısal \nbelirleme,  iptal  ve/veya  değişiklik  yapma  yetkisi  Doğa  Koruma  ve  Millî  Parklar  Genel \nMüdürlüğüne aittir. \nh) Adayların  başvuru  işlemi  tamamlandıktan  sonra  Kariyer  Kapısı  portalında \n“Başvurularınız\"  ekranından  başvurularının  tamamlanıp  tamamlanmadığını  kontrol  etmeleri \ngerekmektedir. “Başvurularınız\" ekranında “Başvuru Alındı\" ibaresi görülmeyen hiçbir başvuru \ndeğerlendirilmeye alınmayacaktır. Bu hususta sorumluluk başvuru yapan adaya aittir. \ni) Başvuruların sona ermesinden sonra adayın başvuru bilgilerinde herhangi bir nedenle \ndeğişiklik yapılamayacaktır. \n3. BAŞVURULARIN DEĞERLENDİRİLMESİ VE SINAVA ÇAĞRI \na)  Başvurusunu  tamamlayan  ve  şartları  sağlayan  adaylar  arasından,  KPSS  puanı  en \nyüksek olan adaydan başlanarak her bir grup için atama yapılacak aday sayısının yirmi katı aday \nyazılı sınava girmeye hak kazanacaktır. Son sıradaki aday ile aynı puana sahip olan tüm adaylar \nda yazılı sınava girmeye hak kazanacaktır. \nb) Yazılı sınava katılmaya hak kazanan adaylar ile sınava ilişkin diğer hususlar en geç \n10.02.2027 tarihine kadar Doğa Koruma ve Milli Parklar Genel Müdürlüğü resmi internet adresi \nile  Kariyer  Kapısı-Kamu  İşe  Alım  Platformu  üzerinden  ilan  edilecek  olup  adaylara  ayrıca \nelektronik ya da posta yoluyla tebligat yapılmayacaktır. \n4. SINAV ŞEKLİ, YERİ VE TARİHİ \nA. Yazılı Sınav Yeri ve Tarihi \n1. Yazılı sınav tarihi ile adayların sınava girecekleri yer, saat, salon, sıra no bilgileri ve \nsınava ilişkin diğer hususlar en geç sınav tarihinden 15 gün önce Doğa Koruma ve Milli Parklar \nGenel  Müdürlüğü  resmî  internet  adresi,  Kariyer  Kapısı  Platformu web sitesinde \n(https://kariyerkapisi.gov.tr)  ve  sınavı  yapacak  olan  Kurumun  resmi  internet  adresinde \nyayımlanacaktır. Adaylar, sınava T.C. Kimlik numaralarını gösterir fotoğraflı bir kimlik belgesi \n(T.C.  Kimlik  Kartı,  Sürücü  Belgesi,  Pasaport)  ile  girebilecek  olup,  ayrıca  bir  sınav  giriş \nbelgesi/kartı düzenlenmeyecektir. \n\n \nB. Yazılı Sınavın Konuları ve Ağırlıkları \n1. Ortak Alan; genel kültür ve genel yetenek (%10) ile Genel Müdürlüğün yapısı, genel \ngörev alanı ve ilgili mevzuat ile ilgili sorular (%30) \n2. Hukuk  fakültesi  mezunları  için;  Medeni  Hukuk  (Genel  Hükümler,  Eşya  Hukuku), \nUluslararası  Hukuk,  Borçlar  Hukuku,  Ticaret  Hukuku  (Genel  Hükümler,  Şirketler  Hukuku, \nKıymetli Evrak Hukuku), Anayasa Hukuku, Ceza Hukuku (Genel Hükümler) ve İdare Hukuku \n(Genel Hükümler, İdari Yargı) ile ilgili sorular (%60) \n3. Siyasal bilgiler, iktisadi ve idari bilimler, işletme ve iktisat fakülteleri mezunları için; \nUluslararası İlişkiler Kuramları, Uluslararası Hukuk, Uluslararası Örgütler, Avrupa Bütünleşmesi, \nKamu  Yönetimi,  Anayasa  Hukuku,  İdare  Hukuku,  Mikro  İktisat,  Makro  İktisat,  Türkiye \nEkonomisi, Uluslararası İktisat, Kamu Maliyesi (Kamu Harcamaları, Kamu Gelirleri, Bütçe ve \nKamu Finansmanı), Maliye Politikası ile ilgili sorular (%60) \n4. Orman mühendisliği bölümü mezunları için; Orman Botaniği, Orman Mühendisliğine \nGiriş, Orman Ekolojisi, Orman Koruma, Orman Amenajmanı, Silvikültür, Ormancılıkta Uzaktan \nAlgılama, Erozyon ve Sel Kontrolü, Ormancılık Yönetim Bilgisi ile ilgili sorular (%60) \nC. Yazılı Sınavın Şekli, Değerlendirilmesi ve İtiraz \n1. Yazılı sınav test usulünde yapılacaktır. \n2. Yazılı sınava ilişkin itiraz usulü ve ödenmesi gereken itiraz ücretlerine ait bilgiler Doğa \nKoruma ve Milli Parklar Genel Müdürlüğü resmî internet adresi ile sınavı yapacak olan Kurumun \nresmi internet adresinden ilan edilecektir. \n3. Yazılı sınavda başarılı sayılmak ve sözlü sınava katılabilmek için her sınav grubundan \n100 tam puan üzerinden en az 60 puan alınması ve tüm sınav gruplarının ortalama notunun en az \n70 puan olması gerekir. \n4. Yazılı sınavda başarılı olan adaylar arasından en yüksek puan alan adaydan başlanarak, \natama yapılacak kadro sayısının dört katı kadar aday sözlü sınava çağrılacaktır. Son sıradaki \nadayla aynı puanı alan adaylar da sözlü sınava çağrılır. \nD.  Sözlü Sınavın Yeri ve Tarihi \n1. Sözlü sınav Doğa Koruma ve Milli Parklar Genel Müdürlüğü tarafından yapılacak olup, \nsözlü sınavın tarihi ve yapılacağı yer, sözlü sınavdan en az 15 gün önce, sınava girmeye hak \nkazanan  adaylar  Genel  Müdürlüğün  resmî  internet  adresi  ve  Kariyer  Kapısı  Platformu  web \nsitesinde (https://kariyerkapisi.gov.tr) ilan edilir. \n2. Sınav Kurulu tarafından her bir aday aşağıda belirtilen konu başlıklarına göre puanla \ndeğerlendirilir. \n3. Adayın sözlü sınavından başarılı sayılabilmesi için, Sınav Kurulunun yüz tam puan \nüzerinden verdikleri puanların aritmetik ortalamasının en az 70 (yetmiş) olması şarttır. \nE. Sözlü Sınav Konuları ve Puanlama \n1. Yazılı sınav konularına ilişkin bilgi düzeyi. (50 Puan) \n2. Bir konuyu kavrayıp özetleme, ifade yeteneği ve muhakeme gücü. (10 Puan) \n3. Liyakati, temsil kabiliyeti, davranış ve tepkilerinin mesleğe uygunluğu. (10 Puan) \n4. İnsan haklarına duyarlılığı, birikimi ve tecrübesi. (10 Puan) \n5. Özgüveni, ikna kabiliyeti ve inandırıcılığı. (10 Puan) \n6. Genel yetenek ve genel kültürü ile bilimsel ve teknolojik gelişmelere açıklığı. (10 Puan) \n\n \n5. SINAV SONUÇLARININ DEĞERLENDİRİLMESİ, İLANI VE İTİRAZ \na)  Giriş Sınavı puanı; yazılı ve sözlü sınavlarda alınan puanların aritmetik ortalaması esas \nalınmak suretiyle belirlenir. Adayların puanlarının eşitliği durumunda yazılı sınav puanı yüksek \nolan aday; her iki puanın da eşit olması halinde KPSS puanı yüksek olan aday sıralamada üstte \nyer alır. \nb) Adaylar; Giriş Sınavı puanı en yüksek olandan başlanmak suretiyle sıralamaya konulur \nve  atama yapılacak  kadro  sayısı  kadar aday  asıl;  Giriş  Sınavında  başarılı  olmak  şartıyla  söz \nkonusu kadronun yarısı kadar yedek aday belirlenir. \nc)  Başarı sıralamasına göre oluşturulan liste, Genel Müdürlük resmî internet sitesinde ve \nKariyer Kapısı Platformu web sitesinde (https://kariyerkapisi.gov.tr) ilan edilir. Adaylara ayrıca \nelektronik ya da posta yoluyla tebligat yapılmayacaktır. \nd) Giriş Sınavı puanı olarak 70 (yetmiş) ve/veya üzerinde puan almış olmak sıralamaya \ngiremeyen adaylar için kazanılmış hak teşkil etmez. \ne)  Sınav sonucunda, ilan edilen kontenjan sayısı kadar başarılı aday bulunmadığı takdirde \nyalnızca başarılı aday sayısı kadar alım yapılabilir. \nf) Giriş Sınavı sonucuna ilişkin olarak Personel Dairesi Başkanlığına, duyuru tarihinden \nitibaren on gün içinde yazılı olarak itiraz edilebilir. İtirazlar Sınav Kurulunca en geç on beş gün \niçinde değerlendirilerek, sonuç ilgiliye yazılı olarak bildirilir. \ng) Başarı  listesinde  asıl  olarak  yer  alan  adaylardan,  ataması  yapıldığı  halde,  Kurum \ntarafından verilen süre içerisinde göreve başlamayan veya başlamayacağını yazılı olarak beyan \nedenlerin yerine, yedek listede yer alan adaylardan başarı sırasına göre atama yapılabilir. \nh) Sınavda başarılı olup göreve başlamayanlardan veya ataması yapılıp da herhangi bir \nsebeple görevden ayrılanlardan boşalan kadrolara yeni bir sınav yapılıncaya kadar veya sınav \nsonuçlarının ilanından itibaren en geç bir yıl içinde başarı sırası dikkate alınarak yedek listeden \natama yapılabilir. \n6. DİĞER HUSUSLAR \nAdayların başvuruda belirttikleri bilgilerin sorumluluğu kendilerine aittir. Yazılı sınav, \nsözlü sınav, atama ve göreve başlama aşamalarının herhangi birinde; eksik evrakının bulunduğu, \ngerçeğe aykırı beyanda bulunduğu ve/veya ibraz ettiği belgelerin doğru olmadığı tespit edilenlerin \nsınavları  ve  gerçekleştirilmişse  atamaları  geçersiz  sayılır.  Bunlardan,  gerçeğe  aykırı  beyanda \nbulunan  ve/veya  ibraz  ettiği  belgelerin  doğru  olmadığı  tespit  edilenler  hakkında  derhal \nCumhuriyet  Başsavcılığına  suç  duyurusunda  bulunulur.  Bu  şekilde  Kurumu  yanıltanlar  kamu \ngörevlisiyse, durumları çalıştıkları kurumlara bildirilir. \n7. BİLGİ ALMA \nİlan ve süreçle ilgili her türlü bilgi aşağıdaki telefon numaralarından, Kurum internet \nsayfasından  veya  Doğa  Koruma  ve  Milli  Parklar  Genel  Müdürlüğü  Personel  Dairesi \nBaşkanlığı’ndan temin edilebilir. \nBilgi Alınacak Telefon Numarası: 0 312 207 6177 \nKamuoyuna ilanen duyurulur. \n      13504/1-1 ",
+      "kurumAdi": "Tarım ve Orman Bakanlığı Doğa Koruma ve Milli Parklar Genel Müdürlüğü",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan edilen Doğa Koruma ve Milli Parklar Uzman Yardımcılığı kadroları Hukuk, Siyasal Bilgiler/İİBF ve Orman Mühendisliği fakültesi mezunlarına yöneliktir. Elektrik-Elektronik Mühendisliği mezunları veya 4001 genel lisans kadrosu bulunmamaktadır.",
+        "kurumAdi": "Tarım ve Orman Bakanlığı Doğa Koruma ve Milli Parklar Genel Müdürlüğü",
+        "pozisyonAdi": "Doğa Koruma ve Milli Parklar Uzman Yardımcısı",
+        "kontenjan": "9",
+        "kpssSarti": "KPSS P4, KPSSP14, KPSSP19, KPSSP24, KPSSP29, KPSSP34, KPSSP39, KPSSP3 en az 70 puan",
+        "yasSiniri": "35 yaşını doldurmamış olmak (01.01.1992 ve daha sonra doğanlar)",
+        "yabanciDil": "İngilizce YDS/e-YDS en az (D) düzeyi",
+        "tecrubeVeSertifika": "Belirtilen lisans fakültelerinden mezun olmak",
+        "basvuruTarihleri": "31/12/2026 - 13/01/2027",
+        "basvuruYeri": "e-Devlet üzerinden Kariyer Kapısı",
+        "onemliNotlar": "Yazılı ve sözlü sınav iki aşamalı olarak Ankara'da yapılacaktır."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "2841f9cae2",
+      "createdAt": "2026-12-31T01:40:48.025Z",
+      "notifiedChatIds": []
     }
   ],
   "reminders": [
