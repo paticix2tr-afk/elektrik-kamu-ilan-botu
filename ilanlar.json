@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-31T01:40:48.462Z",
+  "lastRun": "2026-12-31T10:05:18.549Z",
   "subscribers": [
     "5204394626"
   ],
@@ -31880,34 +31880,23 @@
       "notifiedChatIds": []
     },
     {
-      "id": "rg_20261231_20261231_4_4_pdf",
+      "id": "rg_20261231_20261231_4_22_pdf",
       "source": "T.C. Resmî Gazete",
       "title": "Bandırma Onyedi Eylül Üniversitesi Rektörlüğünden: (31.12.2026)",
-      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-4.pdf",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-22.pdf",
       "date": "31.12.2026",
       "content": "RESMÎ GAZETE PERSONEL ALIM İLANI\nKurum: Bandırma Onyedi Eylül Üniversitesi Rektörlüğünden:\nTarih: 31.12.2026\nLink: https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-4.pdf\n\nİLAN METNİ:\n\n\n \nBandırma Onyedi Eylül Üniversitesi Rektörlüğünden: \nDÜZELTME İLANI \n30.12.2026 tarihli ve 33476 sayılı Resmî Gazete’de aslına uygun olarak yayımlanan \n2026.03 numaralı Öğretim Elemanı Alım İlanı kapsamında yer alan Öğretim Görevlisi (Ders \nVermekle Görevli) ve Araştırma Görevlisi kadrolarına ilişkin ilan metninde kadro sayıları revize \nedilmiştir. Her bir ilan sıra numarası için alınacak kadro sayısı 1 (bir) olarak belirlenmiştir. \n 13721/1-1 ",
       "kurumAdi": "Bandırma Onyedi Eylül Üniversitesi",
       "aiResult": {
         "uygunMu": false,
-        "icerikYetersiz": false,
-        "kadroTuru": "EEM",
-        "uygunlukNedeni": "İlan, Bandırma Onyedi Eylül Üniversitesi'nin daha önce yayımlanan akademik kadro (Öğretim Görevlisi ve Araştırma Görevlisi) alımına ilişkin düzeltme ilanıdır. Elektrik-Elektronik Mühendisliği lisans veya 4001 genel lisans memur kadrosu içermediği için uygun değildir.",
-        "kurumAdi": "Bandırma Onyedi Eylül Üniversitesi",
-        "pozisyonAdi": "Öğretim Görevlisi / Araştırma Görevlisi (Akademik Kadro Düzeltmesi)",
-        "kontenjan": "Her bir ilan sıra numarası için 1",
-        "kpssSarti": "Akademik kadro olduğu için ALES ve YDS şartları aranmaktadır",
-        "yasSiniri": "Belirtilmemiş",
-        "yabanciDil": "İlgili akademik kadro şartlarına tabidir",
-        "tecrubeVeSertifika": "Akademik kadro şartları",
-        "basvuruTarihleri": "Belirtilmemiş",
-        "basvuruYeri": "Bandırma Onyedi Eylül Üniversitesi Rektörlüğü",
-        "onemliNotlar": "Bu ilan 30.12.2026 tarihli akademik alım ilanının düzeltme metnidir."
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
       },
       "isSuitable": false,
       "notifiedTelegram": false,
-      "shortId": "3c3e9a7969",
+      "shortId": "336736ec33",
       "createdAt": "2026-12-31T01:40:42.876Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-31T09:45:40.436Z"
     },
     {
       "id": "rg_20261231_20261231_4_5_pdf",
@@ -31938,6 +31927,910 @@
       "shortId": "2841f9cae2",
       "createdAt": "2026-12-31T01:40:48.025Z",
       "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_emniyet-38-kadrolu-personel-alacak-avukat-psikolog-teknisyen",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Emniyet 38 kadrolu personel alacak: Avukat, psikolog, teknisyen",
+      "link": "https://ilan.memurlar.net/ilan/87559/emniyet-38-kadrolu-personel-alacak-avukat-psikolog-teknisyen.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "96a1eabf3e",
+      "createdAt": "2026-12-31T09:44:59.298Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-31T09:45:00.180Z"
+    },
+    {
+      "id": "memurlar_inonu-universitesi-5-sozlesmeli-personel-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "İnönü Üniversitesi 5 Sözleşmeli Personel Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87555/inonu-universitesi-5-sozlesmeli-personel-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "4a7c5a4f64",
+      "createdAt": "2026-12-31T09:44:59.889Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-31T09:45:06.270Z"
+    },
+    {
+      "id": "memurlar_adalet-bakanligi-1-000-hakim-ve-savci-yardimcisi-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Adalet Bakanlığı 1.000 Hâkim ve Savcı Yardımcısı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87533/adalet-bakanligi-1-000-hakim-ve-savci-yardimcisi-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "27a6c8f93e",
+      "createdAt": "2026-12-31T09:45:00.124Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-31T09:45:05.682Z"
+    },
+    {
+      "id": "memurlar_hakkari-universitesi-ogretim-uyesi-ve-elemani-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Hakkari Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87558/hakkari-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "871b1354c5",
+      "createdAt": "2026-12-31T09:45:00.760Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-31T09:45:05.514Z"
+    },
+    {
+      "id": "memurlar_hitit-universitesi-ogretim-uyesi-ve-elemani-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Hitit Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87557/hitit-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "0fabbe2930",
+      "createdAt": "2026-12-31T09:45:01.337Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-31T09:45:05.564Z"
+    },
+    {
+      "id": "memurlar_istanbul-medeniyet-universitesi-ogretim-uyesi-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "İstanbul Medeniyet Üniversitesi Öğretim Üyesi Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87554/istanbul-medeniyet-universitesi-ogretim-uyesi-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "4ffac1c394",
+      "createdAt": "2026-12-31T09:45:01.973Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-31T09:45:05.614Z"
+    },
+    {
+      "id": "memurlar_istiklal-bilim-ve-teknoloji-universitesi-ogretim-uyesi-ve-elemani-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "İstiklal Bilim ve Teknoloji Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87552/istiklal-bilim-ve-teknoloji-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "62088131c5",
+      "createdAt": "2026-12-31T09:45:03.102Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_igdir-universitesi-ogretim-uyesi-ve-elemani-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Iğdır Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87551/igdir-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "d9676f730d",
+      "createdAt": "2026-12-31T09:45:03.676Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_kirikkale-universitesi-ogretim-uyesi-ve-elemani-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Kırıkkale Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87550/kirikkale-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "84d922c772",
+      "createdAt": "2026-12-31T09:45:04.272Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_kahramanmaras-sutcu-imam-universitesi-ogretim-uyesi-ve-elemani-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Kahramanmaraş Sütçü İmam Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87549/kahramanmaras-sutcu-imam-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "a2748bdd49",
+      "createdAt": "2026-12-31T09:45:04.854Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_kafkas-universitesi-ogretim-uyesi-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Kafkas Üniversitesi Öğretim Üyesi Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87548/kafkas-universitesi-ogretim-uyesi-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan metninde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "9ec755b1b0",
+      "createdAt": "2026-12-31T09:45:05.405Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_10_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Afyon Kocatepe Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-10.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "31a96c1934",
+      "createdAt": "2026-12-31T09:45:10.329Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_11_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Adıyaman Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-11.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "3ccbfa63ef",
+      "createdAt": "2026-12-31T09:45:14.217Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_12_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Ankara Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-12.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "879514e49b",
+      "createdAt": "2026-12-31T09:45:18.826Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_13_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Ankara Yıldırım Beyazıt Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-13.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "da5fd85e08",
+      "createdAt": "2026-12-31T09:45:24.183Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_14_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Akdeniz Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-14.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "3d6d1348b4",
+      "createdAt": "2026-12-31T09:45:27.623Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_15_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Aksaray Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-15.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "cefbfdf741",
+      "createdAt": "2026-12-31T09:45:28.884Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_17_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Atatürk Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-17.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "bb440bbee3",
+      "createdAt": "2026-12-31T09:45:34.875Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_19_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Ardahan Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-19.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "dc248c2022",
+      "createdAt": "2026-12-31T09:45:35.551Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_20_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Balıkesir Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-20.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "48bd0d5b2d",
+      "createdAt": "2026-12-31T09:45:36.011Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_21_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Bingöl Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-21.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "d052764aaa",
+      "createdAt": "2026-12-31T09:45:38.691Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_25_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Boğaziçi Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-25.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "281aee42f6",
+      "createdAt": "2026-12-31T09:45:41.963Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_26_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Burdur Mehmet Akif Ersoy Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-26.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "d78dd59911",
+      "createdAt": "2026-12-31T09:45:43.624Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_28_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Ankara Sosyal Bilimler Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-28.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "3d6f3bea23",
+      "createdAt": "2026-12-31T09:45:52.280Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_29_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Bitlis Eren Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-29.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "766b5cb32f",
+      "createdAt": "2026-12-31T09:45:57.243Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_34_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Erzincan Binali Yıldırım Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-34.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
+      },
+      "shortId": "c2ff94422d",
+      "createdAt": "2026-12-31T09:46:34.191Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_40_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Giresun Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-40.pdf",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Personel alım ilanı değil (ihale, tebliğ vb.)."
+      },
+      "shortId": "a9bf498cf3",
+      "createdAt": "2026-12-31T09:47:30.322Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_d53590c44ce6",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Afyonkarahisar Çıkrık Temizlik Ve Taş. Pet. İnş.Mad. 07.01.2027",
+      "title": "Afyonkarahisar Çıkrık Temizlik Ve Taş. Pet. İnş.Mad. 07.01.2027",
+      "link": "https://www.iskur.gov.tr/medya/s50ho4si/afyonkarahisar-çıkrık-temizlik-ve-taş-pet-inşmad-07012027.pdf",
+      "date": "08.01.2027 00:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Afyonkarahisar Çıkrık Temizlik Ve Taş. Pet. İnş.Mad. 07.01.2027"
+      },
+      "shortId": "dda646630f",
+      "createdAt": "2026-12-31T10:00:57.343Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_90e7e9e899d5",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "HELVADERE BELEDİYESİ",
+      "title": "HELVADERE BELEDİYESİ PERSONEL LİMİTED ŞİRKETİ",
+      "link": "https://www.iskur.gov.tr/medya/vexjtvoh/helvadere-belediyesi-personel-limited-şirketi.pdf",
+      "date": "02.01.2027 23:59 (son 2 gün kaldı)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "HELVADERE BELEDİYESİ"
+      },
+      "shortId": "352219d491",
+      "createdAt": "2026-12-31T10:01:01.467Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_291d6dccca13",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Anket A.Ş.",
+      "title": "Anket A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/5xanqojg/anket-aş.pdf",
+      "date": "31.12.2026 23:59 (bugün sona eriyor)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Anket A.Ş."
+      },
+      "shortId": "c5ede42be2",
+      "createdAt": "2026-12-31T10:01:05.656Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_2e89f353114c",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Aydın Didim Didper Per.Tur.İnş.Tem.Gıda San.Tic.A.Ş. 08.01.2027",
+      "title": "Aydın Didim Didper Per.Tur.İnş.Tem.Gıda San.Tic.A.Ş. 08.01.2027",
+      "link": "https://www.iskur.gov.tr/medya/bnjlqeh4/aydın-didim-didper-perturinştemgıda-santicaş-08012027.pdf",
+      "date": "08.01.2027 23:59",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Aydın Didim Didper Per.Tur.İnş.Tem.Gıda San.Tic.A.Ş. 08.01.2027"
+      },
+      "shortId": "e97b50af20",
+      "createdAt": "2026-12-31T10:01:09.799Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_d1083ad35d7f",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Bolu Boluyu Seviyorum",
+      "title": "Bolu Boluyu Seviyorum Personel A.Ş. 04.01.2027",
+      "link": "https://www.iskur.gov.tr/medya/ewtkyrix/bolu-boluyu-seviyorum-personel-aş-04012027.pdf",
+      "date": "04.01.2027 17:30",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Bolu Boluyu Seviyorum"
+      },
+      "shortId": "7d67062b95",
+      "createdAt": "2026-12-31T10:01:19.956Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_3c6692933da3",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Erzincan Odak İliç Temizlik İnş. Tur. Elektr.Hiz. San. ve Tic. Ltd. Şti.-Çocuk Gelişimi",
+      "title": "Erzincan Odak İliç Temizlik İnş. Tur. Elektr.Hiz. San. ve Tic. Ltd. Şti.-Çocuk Gelişimi",
+      "link": "https://www.iskur.gov.tr/medya/ii0hsrrr/odak-iliç.pdf",
+      "date": "04.01.2027 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Erzincan Odak İliç Temizlik İnş. Tur. Elektr.Hiz. San. ve Tic. Ltd. Şti.-Çocuk Gelişimi"
+      },
+      "shortId": "9528b221ac",
+      "createdAt": "2026-12-31T10:01:33.946Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_914b04b5092e",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "ŞENKAYAM TARIM TURİZM İNŞAAT TAAHHÜT SANAYİ VE TİCARET LİMİTED  ŞİRKETİ (ŞENKAYAM TARIM) (TEMİZLİK GÖREVLİSİ)",
+      "title": "ŞENKAYAM TARIM TURİZM İNŞAAT TAAHHÜT SANAYİ VE TİCARET LİMİTED  ŞİRKETİ (ŞENKAYAM TARIM) (TEMİZLİK GÖREVLİSİ)",
+      "link": "https://www.iskur.gov.tr/medya/43hnken0/şenkayam.pdf",
+      "date": "05.01.2027 17:00",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "ŞENKAYAM TARIM TURİZM İNŞAAT TAAHHÜT SANAYİ VE TİCARET LİMİTED  ŞİRKETİ (ŞENKAYAM TARIM) (TEMİZLİK GÖREVLİSİ)"
+      },
+      "shortId": "efb4bb325c",
+      "createdAt": "2026-12-31T10:01:41.382Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_6ff195bb1558",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Giresun Espiye Enerji İnş. Nak. Taah. Hayv. Sos. Hiz. San. ve Tic. A.Ş.",
+      "title": "Giresun Espiye Enerji İnş. Nak. Taah. Hayv. Sos. Hiz. San. ve Tic. A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/nuebudux/img02466.pdf",
+      "date": "31.12.2026 18:00 (bugün sona eriyor)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Giresun Espiye Enerji İnş. Nak. Taah. Hayv. Sos. Hiz. San. ve Tic. A.Ş."
+      },
+      "shortId": "3d80c24f1d",
+      "createdAt": "2026-12-31T10:01:52.213Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_cb0f13d1d180",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Iğdır İli Hoşhaber Belediyesi",
+      "title": "Iğdır İli Hoşhaber Belediyesi Personel Limited Şirketi",
+      "link": "https://www.iskur.gov.tr/medya/4stfutnl/iğdır-ili-hoşhaber-belediyesi-personel-limited-şirketi.pdf",
+      "date": "31.12.2026 23:59 (bugün sona eriyor)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Iğdır İli Hoşhaber Belediyesi"
+      },
+      "shortId": "c14be91c93",
+      "createdAt": "2026-12-31T10:01:56.488Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_ed4537f86096",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Kahramanmaraş Akbel Top. Ürün.Tem. Hizm . Taş Mat. Bas. Yay Ajanş San ve Tic. A.Ş.",
+      "title": "Kahramanmaraş Akbel Top. Ürün.Tem. Hizm . Taş Mat. Bas. Yay Ajanş San ve Tic. A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/3yxbb2tb/akbel-işçi-ilanı.pdf",
+      "date": "31.12.2026 17:00 (bugün sona eriyor)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Kahramanmaraş Akbel Top. Ürün.Tem. Hizm . Taş Mat. Bas. Yay Ajanş San ve Tic. A.Ş."
+      },
+      "shortId": "cc9b3cb34d",
+      "createdAt": "2026-12-31T10:02:07.267Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_1fad60e69d8e",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Kütahya Simav Çitgöl Belediyesi",
+      "title": "Kütahya Simav Çitgöl Belediyesi Personel Ltd. Şti.31.12.2026",
+      "link": "https://www.iskur.gov.tr/medya/4eanrs10/tarama20261229_16592118_0032.pdf",
+      "date": "31.12.2026 23:59 (bugün sona eriyor)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Kütahya Simav Çitgöl Belediyesi"
+      },
+      "shortId": "8de5146d63",
+      "createdAt": "2026-12-31T10:02:22.147Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_fdb9d518f68d",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Niğde Ulukışla Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "title": "Niğde Ulukışla Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "link": "https://www.iskur.gov.tr/medya/g0gj5r5j/kep-iletisi-kurum-dışı-kamu-işçi-alım-ilan-formunun-yayımlanması_ek_1-tarama_202612302.pdf",
+      "date": "05.01.2027 17:30",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "SYDV / Sosyal yardım ve hizmet birimi (Mühendislik / Lisans EEM kadrosu dışı).",
+        "kurumAdi": "Niğde Ulukışla Sosyal Yardımlaşma ve Dayanışma Vakfı"
+      },
+      "shortId": "c68448aca1",
+      "createdAt": "2026-12-31T10:02:22.334Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "iskur_0dc49f26574b",
+      "source": "İŞKUR Kurum Dışı / Kamu İşçi",
+      "kurumAdi": "Samsun 19 Mayıs Belediyesi Ballıca İnşaat Taahhüt İmar Turizm Nak. İth. ihr. Paz. A.Ş.",
+      "title": "Samsun 19 Mayıs Belediyesi Ballıca İnşaat Taahhüt İmar Turizm Nak. İth. ihr. Paz. A.Ş.",
+      "link": "https://www.iskur.gov.tr/medya/bfppka3u/ballica-inşaat3.pdf",
+      "date": "31.12.2026 23:59 (bugün sona eriyor)",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan başlığında veya içeriğinde EEM veya doğrulanmış 4001 unvanı yer almamaktadır.",
+        "kurumAdi": "Samsun 19 Mayıs Belediyesi Ballıca İnşaat Taahhüt İmar Turizm Nak. İth. ihr. Paz. A.Ş."
+      },
+      "shortId": "fd0efbfad4",
+      "createdAt": "2026-12-31T10:02:31.298Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2345665",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "GAZİANTEP ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Gaziantep Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2345665/kamu-akademik-personel-akademik-personel-alimlari-gaziantep-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya Tüm Lisans (4001) kadrosu yer almamaktadır.",
+        "kurumAdi": "GAZİANTEP ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "83e9251ed3",
+      "createdAt": "2026-12-31T10:02:39.139Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2345620",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "BURDUR M.AKİF ERSOY ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Burdur Mehmet Akif Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2345620/kamu-akademik-personel-akademik-personel-alimlari-burdur-mehmet-akif-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya Tüm Lisans (4001) kadrosu yer almamaktadır.",
+        "kurumAdi": "BURDUR M.AKİF ERSOY ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "cfd4bfbfcf",
+      "createdAt": "2026-12-31T10:02:40.033Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2345592",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "BOĞAZİÇİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Boğaziçi Üniversitesi Rektörlüğü Öğretim Görevlisi Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2345592/kamu-akademik-personel-akademik-personel-alimlari-bogazici-universitesi-rektorlugu-ogretim-gorevlisi-alim-ilani",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya Tüm Lisans (4001) kadrosu yer almamaktadır.",
+        "kurumAdi": "BOĞAZİÇİ ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "5c80ec340e",
+      "createdAt": "2026-12-31T10:02:40.960Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2345591",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "ESKİŞEHİR OSMANGAZİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Eskişehir Osmangazi Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2345591/kamu-akademik-personel-akademik-personel-alimlari-eskisehir-osmangazi-universitesi-rektorlugunden-ogretim-elemani-alim-ilani",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya Tüm Lisans (4001) kadrosu yer almamaktadır.",
+        "kurumAdi": "ESKİŞEHİR OSMANGAZİ ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "d81710688c",
+      "createdAt": "2026-12-31T10:02:41.192Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2345584",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "ERCİYES ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Erciyes Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2345584/kamu-akademik-personel-akademik-personel-alimlari-erciyes-universitesi-rektorlugunden-ogretim-elemani-alim-ilani",
+      "date": "2026-12-30",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya Tüm Lisans (4001) kadrosu yer almamaktadır.",
+        "kurumAdi": "ERCİYES ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "2b9275407f",
+      "createdAt": "2026-12-31T10:02:41.702Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "ilangov_2345575",
+      "source": "İlan.gov.tr Kamu",
+      "kurumAdi": "BATMAN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "title": "Batman Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+      "link": "https://www.ilan.gov.tr/ilan/2345575/kamu-akademik-personel-akademik-personel-alimlari-batman-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
+      "date": "31.12.2026",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "İlan içeriğinde EEM veya Tüm Lisans (4001) kadrosu yer almamaktadır.",
+        "kurumAdi": "BATMAN ÜNİVERSİTESİ REKTÖRLÜĞÜ"
+      },
+      "shortId": "e660e5e94a",
+      "createdAt": "2026-12-31T10:02:42.735Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": []
+    },
+    {
+      "id": "memurlar_istanbul-teknik-universitesi-ogretim-uyesi-ve-elemani-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "İstanbul Teknik Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87553/istanbul-teknik-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+      "date": "İlan detayında",
+      "content": "İstanbul Teknik Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+      "kurumAdi": "İstanbul Teknik Üniversitesi",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan metninde detaylı kadro unvanları ve nitelik kodları yer almamakta olup, genel bir akademik personel (öğretim üyesi ve elemanı) alım duyurusudur. Lisans mezuniyet şartları ve kadro detayları belirsizdir.",
+        "kurumAdi": "İstanbul Teknik Üniversitesi",
+        "pozisyonAdi": "Öğretim Üyesi ve Elemanı",
+        "kontenjan": "Belirtilmemiş",
+        "kpssSarti": "Belirtilmemiş",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Belirtilmemiş",
+        "tecrubeVeSertifika": "Akademik kadro şartları aranmaktadır.",
+        "basvuruTarihleri": "Belirtilmemiş",
+        "basvuruYeri": "İstanbul Teknik Üniversitesi",
+        "onemliNotlar": "Akademik kadro alımı olduğu için ilan detaylarının ilgili üniversitenin web sitesinden incelenmesi gerekmektedir."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "741c8805ef",
+      "createdAt": "2026-12-31T10:05:09.965Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_16_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Aydın Adnan Menderes Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-16.pdf",
+      "date": "31.12.2026",
+      "content": "RESMÎ GAZETE PERSONEL ALIM İLANI\nKurum: Aydın Adnan Menderes Üniversitesi Rektörlüğünden:\nTarih: 31.12.2026\nLink: https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-16.pdf\n\nİLAN METNİ:\n\n\n31.12.2026\n\t\n“PER\nŞ\nEMBE”\n\t\nAY\nŞ\nEGÜL\n \n13575\n\t\n“F\nİ\nLM”\n \n“ÇE\nŞİ\nTL\nİ\tİ\nLANLAR”\n\t\n1 \nAydın Adnan Menderes Üniversitesi Rektörlüğünden:  \nÖĞRETİM ÜYESİ ALIM İLANI \n \n\n31.12.2026\n\t\n“PER\nŞ\nEMBE”\n\t\nAY\nŞ\nEGÜL\n \n13575\n\t\n“F\nİ\nLM”\n \n“ÇE\nŞİ\nTL\nİ\tİ\nLANLAR”\n\t\n2 \n\n31.12.2026\n\t\n“PER\nŞ\nEMBE”\n\t\nAY\nŞ\nEGÜL\n \n13575\n\t\n“F\nİ\nLM”\n \n“ÇE\nŞİ\nTL\nİ\tİ\nLANLAR”\n\t\n3 \n\n31.12.2026\n\t\n“PER\nŞ\nEMBE”\n\t\nAY\nŞ\nEGÜL\n \n13575\n\t\n“F\nİ\nLM”\n \n“ÇE\nŞİ\nTL\nİ\tİ\nLANLAR”\n\t\n4 \n\n31.12.2026\n\t\n“PER\nŞ\nEMBE”\n\t\nAY\nŞ\nEGÜL\n \n13575\n\t\n“F\nİ\nLM”\n \n“ÇE\nŞİ\nTL\nİ\tİ\nLANLAR”\n\t\n5 \n \n \n13575/1/1-1 \n  \n\n31.12.2026\n\t\n“PER\nŞ\nEMBE”\n\t\nAY\nŞ\nEGÜL\n \n13575\n\t\n“F\nİ\nLM”\n \n“ÇE\nŞİ\nTL\nİ\tİ\nLANLAR”\n\t\n6 \nAydın Adnan Menderes Üniversitesi Rektörlüğünden:\n \nÖĞRETİM GÖREVLİSİ VE ARAŞTIRMA GÖREVLİSİ ALIM İLANI \n \n\n31.12.2026\n\t\n“PER\nŞ\nEMBE”\n\t\nAY\nŞ\nEGÜL\n \n13575\n\t\n“F\nİ\nLM”\n \n“ÇE\nŞİ\nTL\nİ\tİ\nLANLAR”\n\t\n7 \n\n31.12.2026\n\t\n“PER\nŞ\nEMBE”\n\t\nAY\nŞ\nEGÜL\n \n13575\n\t\n“F\nİ\nLM”\n \n“ÇE\nŞİ\nTL\nİ\tİ\nLANLAR”\n\t\n8 \n\n31.12.2026\n\t\n“PER\nŞ\nEMBE”\n\t\nAY\nŞ\nEGÜL\n \n13575\n\t\n“F\nİ\nLM”\n \n“ÇE\nŞİ\nTL\nİ\tİ\nLANLAR”\n\t\n9 \n\n31.12.2026\n\t\n“PER\nŞ\nEMBE”\n\t\nAY\nŞ\nEGÜL\n \n13575\n\t\n“F\nİ\nLM”\n \n“ÇE\nŞİ\nTL\nİ\tİ\nLANLAR”\n\t\n10 \n \n \n13575/2/1-1 ",
+      "kurumAdi": "Aydın Adnan Menderes Üniversitesi",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan metninde sadece Öğretim Üyesi, Öğretim Görevlisi ve Araştırma Görevlisi akademik alım duyuruları yer almakta olup, Elektrik-Elektronik Mühendisliği lisans mezunlarının veya genel 4001 lisans mezunlarının başvurabileceği herhangi bir kadro bulunmamaktadır.",
+        "kurumAdi": "Aydın Adnan Menderes Üniversitesi",
+        "pozisyonAdi": "Akademik Personel (Öğretim Üyesi / Görevlisi / Araştırma Görevlisi)",
+        "kontenjan": "Belirtilmemiş",
+        "kpssSarti": "Akademik kadro alımı olduğu için merkezi KPSS şartı aranmamaktadır (ALES ve YDS/YÖKDİL geçerlidir).",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "İlgili kadrolara göre değişmektedir",
+        "tecrubeVeSertifika": "Akademik unvanlara özel şartlar aranmaktadır",
+        "basvuruTarihleri": "Resmi Gazete yayım tarihi: 31.12.2026",
+        "basvuruYeri": "Aydın Adnan Menderes Üniversitesi Rektörlüğü",
+        "onemliNotlar": "Bu ilan akademik personel alımı ile ilgilidir."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "94328f6eaf",
+      "createdAt": "2026-12-31T10:05:14.954Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_18_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Ağrı İbrahim Çeçen Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-18.pdf",
+      "date": "31.12.2026",
+      "content": "RESMÎ GAZETE PERSONEL ALIM İLANI\nKurum: Ağrı İbrahim Çeçen Üniversitesi Rektörlüğünden:\nTarih: 31.12.2026\nLink: https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-18.pdf\n\nİLAN METNİ:\n\n\n31/12/2026               PERŞEMBE \nÇEŞİTLİ İLAN \n13589      (DİSKET) \nSALİH \n1\n \nAğrı İbrahim Çeçen Ünivers\nitesi Rektörlüğünden: \nAKADEMİK PERSONEL ALIM İLANI \n(DOKTOR ÖĞRETİM ÜYESİ) \nÜniversitemize  bağlı  birimlerde  istihdam  edilmek  üzere,  2547  sa\nyılı  Yükseköğretim  Ka\nnunu,  Öğretim  Üyeliğine\n  Yükseltilme  ve  Ata\nnma \nYönetmeliği,  Üniversitemiz  web  sayfasında  yayınlanan  Öğretim  Üy\neliği  Kadrolarına  Başvuru  İçin  G\nerekli  Koşullar  ve  Uygulama  Esa\nslarının  ilgili \nmaddeleri ve 657 sayılı Devlet \nMemurları Kanunu’nun 48. maddesi\nnde belirtilen şartları sağlayanlardan Öğretim Üyesi alınacaktı\nr. İlan kadrolarına uygun \nolmadığı anlaşılan başvurular ge\nçersiz sayılacak olup, postadak\ni gecikmeler ve süresi içinde yapılmayan başvurular dikkate alı\nnmayacaktır. Başvuru süresi \nilanın Gazete’de yayımlandığı tarihten itibaren başlamaktadır. \nBaşvuru Tarihi: 31.12.2026 Son ba\nşvuru tarihi: 15.01.2027 Cuma \ngünü mesai bitimi. \nİlanla ilgili tüm bilgilere Üniv\nersitemizin https://www.agri.ed\nu.tr adresinden ulaşılabilir. \nBAŞVURUDA İSTENEN BELGELER Adayların “FR-408 Öğretim Üyeliğine Başvuru Formu”nu (Üniversit\nemiz Ana Sayfası Duyurular Kısmı\nnda İlan Metni İçerisinden ulaş\nılabilir.) \ndoldurarak ekinde; Özgeçmiş, Nüfus Cüzdan Fotokopisi, Fotoğraf \niki (2) Adet, Askerlik Durum Belgesi (aslı veya e-devletten alı\nnmış karekodlu), Adli Sicil \nKaydı Belgesi (aslı veya e-devle\ntten alınmış karekodlu), Hizmet\n Belgesi [(Bir kamu kurumunda ça\nlışmakta olanlar ile kamu görev\ninden ayrılmış olanlar için \nıslak imzalı ve mühürlü veya karekodlu e-Devlet HİTAP Hizmet Dö\nküm Belgesi.) (Üniversitemizde çalışanlardan istenilmemektedir.\n)], Öğrenim Belgeleri \n(Lisans, Yüksek Lisans, Doktora veya Uzmanlık Belgesi,) aslı ve\nya e-devletten alınmış karekodlu (Yabancı ülkelerden alınan dip\nlomaların denkliğinin \nonaylanmış olması şarttır.), Yabancı Dil Belgesi [(aslı veya e-\ndevletten alınmış karekodlu) (Dokt\nor Öğretim Üyesi Kadrolarına \nBaşvuran Adaylar İçin)], \nNüfus Kayıt Örneği (Kurum Dışı B\naşvurular İçin), Yayın Listesi.\n \nAİÇÜ Öğretim Üyeliği Kadrolarına\n Başvuru İçin Gerekli Koşullar \nve Uygulama Esasları Puanlama Ta\nblosu (Üniversitemiz Ana Sayfas\nı Duyurular \nKısmında İlan Metni İçerisinden ulaşılabilir, aday tarafından d\noldurulup imzalanacaktır.), \nYukarıda istenen belgeler ile b\nirlikte 2547 sayılı Yükseköğreti\nm Kanunu, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği, \nÜniversitemiz \nÖğretim Üyeliği Kadrolarına Başvuru İçin Gerekli Koşullar ve Uy\ngulama Esasları gereğince hazırlanan bilimsel çalışma ve yayınl\narını kapsayan 1 (bir) adet \nfiziki dosya ve beraberinde; \n1- Doktor Öğretim Üyesi kadrosu için 4 (dört) adet dijital dosy\na (Flashdisk) ile birlikte ilgili Fakülteye/Yüksekokula/Meslek \nYüksekokuluna şahsen \nveya posta ile m\nüracaat etmeleri gerekmektedir. \nAyrıca Üniversitemizce oluşturulacak olan ön değerlendirme komi\nsyonunun olumlu raporu ve Öğretim Üyeliği Kadrolarına Başvuru İ\nçin Gerekli \nKoşullar ve Uygulama Esaslarında \nbelirlenen puanı almış olmak. \nNOT: - İlanın Resmi Gazete de yayınlandığı tarihi itibari ile ilgili\n kadrolara başvuran adayların kadro şartlarını sağlaması gerekm\nektedir. \n- Yabancı ülkelerden alınan lisans ve yüksek lisans derecelerin\nden mezun olanların denklik işl\nemleri Yükseköğretim Kurulunca, \ndoktora diploması \nile unvanların Üniversiteleraras\nı Kurulca eşdeğerliliğinin onay\nlanmış olması gerekmektedir. \n- Adaylar aynı ilan dönemi içeris\ninde özel şartlarını taşıdığı \nsadece bir ilana başvurabilecektir. Birden fazla ilana başvurus\nu bulunduğu tespit edilen \nadayların başvuruları iptal edilecektir. \n\n31/12/2026               PERŞEMBE \nÇEŞİTLİ İLAN \n13589      (DİSKET) \nSALİH \n2\n \nİLAN EDİLEN KADROLARA AİT BİLGİLER \nB\nİ\nR\nİ\nM\nİ\n \nBÖLÜM / ANAB\nİ\nL\nİ\nM DALI/ \nPROGRAM \nUNVAN \nKADRO \nADET \nKADRO\n \nDRC \nBA\nŞ\nVURU KO\nŞ\nULU \nCelal Oruç Hayvansal \nÜretim Yüksekokulu \nHayvansal Üretim ve \nTeknolojileri Bölümü/ Tar\nı\nmsal \nİş\nletme A.B.D. \nDoktor \nÖ\nğ\nretim \nÜyesi \n1              3              \nTar\nı\nmsal \nİş\nletme veya Tar\nı\nm Ekonomisi anabilim dal\nı\nnda yüksek lisans ve \ndoktora derecesine sahip olmak. Tar\nı\nm i\nş\nletmelerinde sürdürülebilirlik ile ilgili \nbilimsel çal\nı\nş\nmalar\nı\n olmak. Yüksekö\nğ\nretim programlar\nı\nnda en az bir dönem \nders verme tecrübesine sahip olmak. \nE\nğ\nitim Fakültesi \nTemel E\nğ\nitim Bölümü/ Okul \nÖncesi E\nğ\nitimi A.B.D. \nDoktor \nÖ\nğ\nretim \nÜyesi \n1              3              \nLisans e\nğ\nitimini Okul Öncesi Ö\nğ\nretmenli\nğ\ni program\nı\nnda tamamlam\nı\nş\n olmak, \nYüksek lisans ve doktoras\nı\nn\nı\n Okul Öncesi E\nğ\nitimi bilim dal\nı\nnda yapm\nı\nş\n olmak.\n \nErken çocuklukta müzik e\nğ\nitimi ve erken müdahale üzerine çal\nı\nş\nmalar\nı\n olmak.\n \nİ\nslami \nİ\nlimler Fakültesi \nTemel \nİ\nslam Bilimleri Bölümü/ \nArap Dili ve Belagat\nı\n A.B.D. \nDoktor \nÖ\nğ\nretim \nÜyesi \n1              5              \nArap Dili ve Belagat\nı\n anabilim dal\nı\nnda yüksek lisans, Temel \nİ\nslam Bilimleri \nanabilim dal\nı\nnda doktora yapm\nı\nş\n olmak. Gramer usulünde görü\nş\nlerin terkibi ve\n \ngeç dönem Abbâsî \nş\niirinde belagat-anlam ili\nş\nkisi üzerine çal\nı\nş\nmalar\nı\n \nbulunmak. \nİ\nslami \nİ\nlimler Fakültesi \nTemel \nİ\nslam Bilimleri Bölümü/ \nF\nı\nk\nı\nh A.B.D. \nDoktor \nÖ\nğ\nretim \nÜyesi \n1              3              \nİ\nslam Hukuku anabilim dal\nı\nnda yüksek lisans ve doktora yapm\nı\nş\n olmak. F\nı\nk\nı\nh \nve nörobilim ili\nş\nkisine dair bilimsel çal\nı\nş\nmalar yapm\nı\nş\n olmak. \nMeslek Yüksekokulu \nElektronik ve Otomasyon \nBölümü/ Mekatronik Pr. \nDoktor \nÖ\nğ\nretim \nÜyesi \n1              3              \nMatematik anabilim dal\nı\nnda doktora yapm\nı\nş\n olmak. De\nğ\ni\nş\nken mertebeli ve \nSonin çekirdekli kesirli operatörler içeren integral e\nş\nitsizlikler üzerine bilimsel \nçal\nı\nş\nmalar yapm\nı\nş\n olmak. \nSa\nğ\nl\nı\nk Hizmetleri Meslek \nYüksekokulu \nSa\nğ\nl\nı\nk Bak\nı\nm Hizmetleri Bölümü\n \n/ Ya\nş\nl\nı\n Bak\nı\nm\nı\n Pr. \nDoktor \nÖ\nğ\nretim \nÜyesi \n1              1              \nFizyoterapi ve Rehabilitasyon alan\nı\nnda lisans, yüksek lisans ve doktora \nderecelerine sahip olmak. Vardiyal\nı\n çal\nı\nş\nanlarda uyku kalitesi ve fiziksel \naktivite konular\nı\nnda bilimsel çal\nı\nş\nma yapm\nı\nş\n olmak. \nSpor Bilimleri Fakültesi \nAntrenörlük E\nğ\nitimi Bölümü/ \nAntrenörlük E\nğ\nitimi A.B.D. \nDoktor \nÖ\nğ\nretim \nÜyesi \n1              3              \nBeden E\nğ\nitimi ve Spor alan\nı\nnda doktora derecesine sahip olmak. Sporcu \nbeslenmesi ve engelli sporcularda beslenme konular\nı\nnda bilimsel çal\nı\nş\nmalar \nyapm\nı\nş\n olmak. Ergojenik yard\nı\nmc\nı\nlar üzerine meta-analiz çal\nı\nş\nmalar\nı\n \nbulunmak. \nT\nı\np Fakültesi \nDahili T\nı\np Bilimleri Bölümü/ T\nı\nbbi\n \nGenetik A.B.D. \nDoktor \nÖ\nğ\nretim \nÜyesi \n1              5              \nT\nı\nbbi Genetikte TUS ile uzmanl\nı\nğ\nı\nn\nı\n alm\nı\nş\n olmak veya Genetik bilim dal\nı\nnda \ndoktora yapm\nı\nş\n olmak. En az 10 h-indeksine sahip olmak. Yürütücülü\nğ\nünü \nyapt\nı\nğ\nı\n en az bir TÜB\nİ\nTAK projesini tamamlam\nı\nş\n olmak. \n \n13589/1-1 ",
+      "kurumAdi": "Ağrı İbrahim Çeçen Üniversitesi Rektörlüğü",
+      "aiResult": {
+        "uygunMu": false,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan, Ağrı İbrahim Çeçen Üniversitesi Rektörlüğü'nün farklı fakülte ve meslek yüksekokullarına yönelik Akademik Personel (Doktor Öğretim Üyesi) alım ilanını içermektedir. İlanda Elektrik-Elektronik Mühendisliği bölümüne veya 4001 genel lisans mezunlarına yönelik herhangi bir kadro bulunmamaktadır.",
+        "kurumAdi": "Ağrı İbrahim Çeçen Üniversitesi Rektörlüğü",
+        "pozisyonAdi": "Doktor Öğretim Üyesi",
+        "kontenjan": "8",
+        "kpssSarti": "Aranmıyor (Akademik Kadro)",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "İlgili kadrolara göre değişmektedir",
+        "tecrubeVeSertifika": "Doktor Öğretim üyesi kadroları için ilgili alanda doktora derecesine sahip olmak ve özel bilimsel çalışma şartları aranmaktadır.",
+        "basvuruTarihleri": "31.12.2026 - 15.01.2027",
+        "basvuruYeri": "İlgili Fakülteye/Yüksekokula şahsen veya posta ile",
+        "onemliNotlar": "Bu ilan akademik personel alımı olup, mühendislik veya genel lisans (4001) memur kadrolarını içermemektedir."
+      },
+      "isSuitable": false,
+      "notifiedTelegram": false,
+      "shortId": "a1ac1741da",
+      "createdAt": "2026-12-31T10:05:16.824Z",
+      "notifiedChatIds": []
+    },
+    {
+      "id": "rg_20261231_20261231_4_23_pdf",
+      "source": "T.C. Resmî Gazete",
+      "title": "Batman Üniversitesi Rektörlüğünden: (31.12.2026)",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-23.pdf",
+      "date": "31.12.2026",
+      "content": "RESMÎ GAZETE PERSONEL ALIM İLANI\nKurum: Batman Üniversitesi Rektörlüğünden:\nTarih: 31.12.2026\nLink: https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-23.pdf\n\nİLAN METNİ:\n\n\n31.12.2026\n\t\n“PER\nŞ\nEMBE”\n\t\nNAMIK\n \n 13549 \n“EBYS”\n \n“ÇE\nŞİ\nTL\nİ\tİ\nLANLAR”\n\t\n1 \n \nBatman Üniversitesi Rektörlüğünden: Üniversitemizin aşağıda belirtil\nen birimlerine, 2547 sayılı Yük\nseköğretim Kanunu, Öğretim Üyeliğin\ne Yükseltilme \nve Atanma Yöne\ntmeliği ile \nBatman  Üniversitesi  Akademik  Yükseltilme  ve  Atanma  Kriterleri  Y\nönergesi  doğrultusunda  Profesör,  Doçent  ve  Doktor  Öğretim  Üyesi\n  alınacaktır. \nAdayların 657 sayılı Devlet Mem\nurları Kanunu'nun 48. maddesinde\nki genel şartları ve ilanda belirtilen diğer koşulları taşımala\nrı gerekmektedir. Profesör ve \nDoçent kadrosu daimi statüdedir. \nBAŞVURUDA İSTENİLEN BELGELER 1- Başvuru Dilekçesi ve 2 Adet \nFotoğraf (Adaylar başvurdukları \nanabilim dalını belirtecektir). \n2- Özgeçmiş. 3- Öğrenim Belgeleri ve Dil Belgesi. 4- Yayın Listesi. 5- Hizmet Belgesi. 6- Puanlama Şablonu. (Profesör, \nDoçent ve Doktor Öğretim Üyesi \nkadrosuna başvuran adaylar Ünive\nrsitemiz Akademik Yükseltilme v\ne Atanma \nKriterleri Yönergesinde yer alan \nEK-2, EK-3 ve Ek-4 Puanlama Şa\nblonunun doldurulmuş örneğini dosya\nlarına ekleyeceklerdir.)  \n7- Nüfus Cüzdan Fotokopisi. 8- Bilimsel Çalışma ve Yayın Dosyası. GENEL AÇIKLAMALAR 1- İlan başvuru evraklarına https://batman.edu.tr/Birimler/pers\nonel/sayfalar/15691 web sayfas\nından ulaşılabilmektedir. \n2- Profesör kadrosuna başvuracaklar adaylar ilan başvuru dilekç\nesi, başvuruda istenen belgeler ve bilimsel çalışma ve yayınlar\nı kapsayan, 1 (bir) \ntakımı basılı olmak üzere 6 takım dijital (Flash Bellek); Doçen\nt ve Doktor Öğretim Üyesi kadros\nuna başvuracak adaylar; İlan ba\nşvuru dilekçesi, başvuruda \nistenen  belgeler  ve  bilimsel  çalışma  ve  yayınları  kapsayan,  1  (\nbir)  takımı  basılı  olmak  üzere  4  takım  dijital  (Flash  Bellek)  d\nosyayı  teslim  etmeleri \ngerekmektedir. \n3- Yabancı ülkelerden alınan m\nezuniyet belgelerinin Yükseköğret\nim Kurulu Başkanlığı ve/veya Üniversitelerarası Kurul tarafında\nn denkliğinin \nonaylanmış olması şarttır. \n4- Teslim edilecek belgelerden e-\nDevlet üzerinden temin edilen \nve doğrulama kodu bulunan belgeler kabul edilecek, e-Devlet üze\nrinden temin \nedilemeyen belgelerin noterden ve\nya resmi kurumlarca onaylanmış\n olması gerekmektedir.  \n5- Profesör kadrosundakiler doçen\nt ve doktor öğretim üyesi kadr\nolarına, doçent ünvanı alanlar i\nse doktor öğretim üyesi kadrosu\nna başvuramazlar. \n6- Başvuru yapan adayların koşu\nllarının uygun olmadığının sonra\ndan anlaşılması halinde atamaları yapılmayacak, atamaları yapıl\nmış olanlar var ise \natamaları iptal edilecektir. \n7- Başvuru yapan adayların evrakl\narı iade edilmeyecek, adaylar \nilan edilen kadrolardan sadece b\nirine başvuru yapabileceklerdir\n. \n8- Batman Üniversitesi Rektörlüğü yayınlanmış ilanı her aşamada\n iptal etme hakkına sahiptir. \n\n31.12.2026\n\t\n“PER\nŞ\nEMBE”\n\t\nNAMIK\n \n 13549 \n“EBYS”\n \n“ÇE\nŞİ\nTL\nİ\tİ\nLANLAR”\n\t\n2 \n \nBAŞVURU TARİHİ VE YERİ 1- Başvuru süresi ilanı\nn Resmî Gazete’de yayımlandığı tarihten \nitibaren (ilanın yayımlandığı tarih dahil) 15 (on beş) gündür. \n2- Profesör ve Doçent kadrosuna başvuracak adaylar Personel Dai\nre Başkanlığına, Doktor Öğretim Üyesi kadrolarına başvuracak ad\naylar ilanda \nbelirtilen birimlere başvuru evra\nkları ile birlikte şahsen veya\n posta ile başvurmaları gerekmektedir. \n3- Süresi içinde yapılmayan başvurular değerlendirmeye alınmaya\ncaktır. Ayrıca postada meydana gelebilecek gecikmelerden Üniver\nsitemiz sorumlu \ndeğildir. \nİLAN \nNO \nBİRİM \nBÖLÜM PROGRAM \nÜNVAN     DER.   ADET \nİLANDA ARANAN ÖZEL ŞARTLAR \n1 \nİKTİSADİ VE İDARİ \nBİLİMLER \nFAKÜLTESİ \nİKTİSAT İKTİSADİ GELİŞME VE \nULUSLARARASI İKTİSAT \nPROFESÖR     1 \n1 \nMakro İktisat alanında doçent ünvanı almış olup gelişme ekonomisi ve bölgesel iktisat alanlarında bilimsel çalışmalar yapmış olmak. \n2 \nİKTİSADİ VE İDARİ \nBİLİMLER \nFAKÜLTESİ \nSİYASET BİLİMİ VE KAMU \nYÖNETİMİ KENTLEŞME VE \nÇEVRE SORUNLARI \nPROFESÖR     1 \n1 \nYerel Yönetimler, Kent ve Çevre Politikaları alanında doçent ünvanı almış olup ik\nlim ve su politikaları ile \npolitik ekoloji konularında bili\nmsel çalışmalar yapmış \nolmak. \n3 \nMÜHENDİSLİK \nMİMARLIK \nFAKÜLTESİ \nELEKTRİK-ELEKTRONİK \nMÜHENDİSLİĞİ ELEKTR. \nALANLAR VE MİKRODALGA \nTEKNİĞİ \nPROFESÖR     1 \n1 \nElektrik-Elektronik Mühendisliği bilim alanında doçent ünvanı almış olup elektromanyetik, mikrodalga ve anten teknolojileri ile mak\nine öğrenmesi konularında \nbilimsel çalışmalar yapmış olmak. \n4 \nMÜHENDİSLİK \nMİMARLIK \nFAKÜLTESİ \nİNŞAAT MÜHENDİSLİĞİ \nULAŞTIRMA \nPROFESÖR     1 \n1 \nİnşaat Mühendisliği alanında doçent ünvanı almış olup ulaşım ve trafik ile ulaş\ntırma yapıları mühendisliği \nalanlarında bilimsel çalışmalar yapmış olmak. \n5 \nMÜHENDİSLİK \nMİMARLIK \nFAKÜLTESİ \nMAKİNE MÜHENDİSLİĞİ ENERJİ    DOÇENT \n1 \n1 \nMakine Mühendisliği alanında doçent ünvanı almış olup nanoteknoloji ve hesapla\nmalı akışkanlar dinamiği \nkonularında bilimsel çalışmalar yapmış olmak. \n6 \nMÜHENDİSLİK \nMİMARLIK \nFAKÜLTESİ \nİNŞAAT MÜHENDİSLİĞİ YAPI \nDOÇENT \n1 \n1 \nİnşaat Mühendisliği alanında doçent unvanı almış olup betonarme yapılar ve dep\nrem konularında bilimsel \nçalışmalar yapmış olmak. \n\n31.12.2026\n\t\n“PER\nŞ\nEMBE”\n\t\nNAMIK\n \n 13549 \n“EBYS”\n \n“ÇE\nŞİ\nTL\nİ\tİ\nLANLAR”\n\t\n3 \n \n7 \nFEN-EDEBİYAT \nFAKÜLTESİ \nKİMYA ORGANİK KİMYA \nDOÇENT \n1 \n1 \nKimya bilim alanında doçent unvanı almış olup fotokimya ve enerji depolama konularında bilimsel çalışmalar yapmış olmak. \n8 \nSAĞLIK BİLİMLERİ \nFAKÜLTESİ \nEBELİK EBELİK \nDOÇENT \n1 \n1 \nEbelik alanında doçent ünvanı almış olup adli ebelik ve gebe bilgilendirme konuları\nnda bilimsel çalışmalar \nyapmış olmak. \n9 \nBEŞİRİ ORGANİZE \nSANAYİ MYO \nTEKSTİL GİYİM AYAKKABI VE \nDERİ TEKSTİL TEKNOLOJİSİ \nDOÇENT \n1 \n1 \nTekstil Bilimleri ve Mühe\nndisliği veya Endüstri \nMühendisliği alanında doçent unvanı almış olup tedarik zinciri yönetimi\n ve simülasyon konularında \nbilimsel çalışmalar yapmış olmak. \n10 \nBEŞİRİ ORGANİZE \nSANAYİ MYO \nELEKTRONİK VE OTOMASYON \nMEKATRONİK \nDOÇENT \n1 \n1 \nMakine Mühendisliği alanında doçent unvanı almış olup yenilenebilir enerji si\nstemleri ile yakıtlar ve \nyanma konularında çalışmalar yapmış olmak. \n11 \nDİŞ HEKİMLİĞİ \nFAKÜLTESİ \nKLİNİK BİLİMLER \nPERİODONTOLOJİ \nDOKTOR \nÖĞRETİM \nÜYESİ \n3 \n1 \nPeriodontoloji Anabilim Dalında uzmanlık yapmış olup diş hekimliğinde yapay zekâ uygulamaları ve meta-analiz alanlarında bilimsel çalışmalar yapmış olmak. \n12 \nDİŞ HEKİMLİĞİ \nFAKÜLTESİ \nKLİNİK BİLİMLER AĞIZ, DİŞ VE \nÇENE RADYOLOJİSİ \nDOKTOR \nÖĞRETİM \nÜYESİ \n3 \n1 \nAğız, Diş ve Çene Radyo\nlojisi Anabilim Dalında \nuzmanlık yapmış olup dental radyolojik görüntüleme yöntemleri ile yapay zekây\nla dental görüntü analizi \nkonularında bilimsel çalışmalar yapmış olmak. \n13 \nDİŞ HEKİMLİĞİ \nFAKÜLTESİ \nKLİNİK BİLİMLER RESTORATİF \nDİŞ TEDAVİSİ \nDOKTOR \nÖĞRETİM \nÜYESİ \n3 \n1 \nRestoratif Diş Tedavisi \nAnabilim Dalında uzmanlık \nyapmış olup kompozit rezinlerin ön ısıtılması konusunda bilimsel çalışmalar yapmış olmak. \n14 \nDİŞ HEKİMLİĞİ \nFAKÜLTESİ \nKLİNİK BİLİMLER PEDODONTİ \nDOKTOR \nÖĞRETİM \nÜYESİ \n3 \n1 \nPedodonti Anabilim Dalında uzmanlık yapmış olup diş hekimliğinde yapay zekâ uygulamaları ve dental materyallerin dijital üret\nim teknolojileri konusunda \nbilimsel çalışmalar yapmış olmak. \n\n31.12.2026\n\t\n“PER\nŞ\nEMBE”\n\t\nNAMIK\n \n 13549 \n“EBYS”\n \n“ÇE\nŞİ\nTL\nİ\tİ\nLANLAR”\n\t\n4 \n \n15 \nDİŞ HEKİMLİĞİ \nFAKÜLTESİ \nKLİNİK BİLİMLER ORTODONTİ \nDOKTOR \nÖĞRETİM \nÜYESİ \n3 \n1 \nOrtodonti anabilim dalında uzmanlık yapmış olup ilgili alanda bilimsel çalışmalar yapmış olmak. \n16 \nFEN-EDEBİYAT \nFAKÜLTESİ \nBATI DİLLERİ VE EDEBİYATI \nİNGİLİZ DİLİ VE EDEBİYATI \nDOKTOR \nÖĞRETİM \nÜYESİ \n1 \n1 \nİngiliz Dili Eğitim veya İngiliz Dili ve Edebiyatı anabilim dallarından birinden doktora yapmış olup İngiliz Dili Eğitimi ve Amerikan Edebiyatı alanlarında bilimsel çalışmalar yapmış olmak. \n17 \nMÜHENDİSLİK \nMİMARLIK \nFAKÜLTESİ \nELEKTRİK-ELEKTRONİK \nMÜHENDİSLİĞİ ELEKTRİK \nTESİSLERİ \nDOKTOR \nÖĞRETİM \nÜYESİ \n1 \n1 \nElektrik-Elektronik Mühendisliği alanında doktora yapmış olup enerji depolama \nsistemleri ve yenilenebilir \nenerji sistemleri alanlarında bilimsel çalışmalar yapmış olmak. \n18 \nMÜHENDİSLİK \nMİMARLIK \nFAKÜLTESİ \nİNŞAAT MÜHENDİSLİĞİ \nHİDROLİK \nDOKTOR \nÖĞRETİM \nÜYESİ \n1 \n1 \nİnşaat Mühendisliği anabilim dalında doktorasını yapmış olup hidroloji ile optimizasyon ve teknikleri alanlarında bilimsel çalışmalar yapmış olmak. \n19 \nİSLAMİ İLİMLER \nFAKÜLTESİ \nTEMEL İSLAM BİLİMLERİ \nKUR'AN-I KERİM OKUMA VE \nKIRAAT İLMİ \nDOKTOR \nÖĞRETİM \nÜYESİ \n5 \n1 \nKur'an-ı Kerim Okuma ve Kıraat İlmi alanında doktora yapmış olup ilgili alanda bilimsel çalışmalar yapmış olmak. \n20    TURİZM FAKÜLTESİ \nTURİZM İŞLETMECİLİĞİ \nTURİZM İŞLETMECİLİĞİ \nDOKTOR \nÖĞRETİM \nÜYESİ \n1 \n1 \nTurizm İşletmeciliği alanında doktora yapmış olup turizm planlaması ve turizm pazarlaması konularında bilimsel çalışmalar yapmış olmak. \n21 \nTEKNİK BİLİMLER \nMYO \nMOTORLU ARAÇLAR VE \nULAŞTIRMA TEKN. OTOMOTİV \nTEKNOLOJİSİ \nDOKTOR \nÖĞRETİM \nÜYESİ \n3 \n1 \nOtomotiv Mühendisliği anabilim dalında doktora yapmış olup içten yanmalı motorlar ve otonom taşıtlar alanlarında bilimsel çalışmalar yapmış olmak. \n22 \nTEKNİK BİLİMLER \nMYO \nGIDA İŞLEME GIDA \nTEKNOLOJİSİ \nDOKTOR \nÖĞRETİM \nÜYESİ \n3 \n1 \nGıda Mühendisliği anabilim dalında doktora yapmış olup fermantasyon teknolojileri\n ve gıda biyoteknolojisi \nalanlarında bilimsel çalışmalar yapmış olmak. \n    \n13549/1/1-1 \n\n31.12.2026\n\t\n“PER\nŞ\nEMBE”\n\t\nNAMIK\n \n 13549 \n“EBYS”\n \n“ÇE\nŞİ\nTL\nİ\tİ\nLANLAR”\n\t\n5 \n \nBatman Üniversitesi Rektörlüğünden: Üniversitemiz  birimlerine  09  Kasım  2018  tarihli  ve  30590  sayılı\n  Resmî  Gazete'de  yayımlanan  \"Öğretim  Üyesi  Dışındaki  Öğretim  El\nemanı \nKadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav İle \nGiriş Sınavlarına İlişkin Usul\n ve Esaslar Hakkında Yönetmelik\" \nhükümleri uyarınca \nÖğretim Görevlisi alınacaktır. \nGENEL VE ÖZEL ŞARTLAR 1- 657 sayılı Devlet Memurlar\nı Kanunu’nun 48’inci maddesinde be\nlirtilen şartları taşımak. \n2- Araştırma görevlisi kadrosuna\n başvurabilmek için giriş sınav\nının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz b\neş yaşını doldurmamış \nolmak gerekir. \n3- ALES’ten en az 70, Y\nükseköğretim Kurulu tarafından kabul edi\nlen merkezi yabancı dil sınavı\nndan en az 50 puan veya eşdeğerli\nği kabul edilen bir \nsınavdan bu puan muadili bir puan almış olmak gerekir. Doktora \nveya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlik\nte uzmanlık ya da sanatta \nyeterlik eğitimini tamamlamış o\nlanlarda, meslek yüksekokulların\nın Yükseköğretim Kurulu tarafında\nn belirlenen uzmanlık alanları\nna atanacak olanlarda, \nyükseköğretim kurumlarında öğre\ntim elemanı kadrolarında çalışmı\nş veya çalışmakta olanlarda merkezi sınav şartı aranmaz. Merkez\ni sınav şartı aranmayan \nadayların ön değerlendirme ve nihai değerlendirme aşamalarında \nALES puanı 70 olar\nak kabul edilir. \n4- Adaylarda, yabancı dille eğitim ve öğretim yapılan programla\nrdaki öğretim görevlisi kadrolarına yapılacak atamalarda atama \nyapılacak programın \neğitim dilinde; bilim alanı yabancı dille ilgili kadrolara yapı\nlacak öğretim görevlisi atamaları ile 4/11/1981 tarihli ve 2547\n sayılı Yükseköğretim Kanununun \n5 inci maddesinin birinci fıkrasının (ı) bendi uyarınca zorunlu\n yabancı dil dersini vermek üzere\n öğretim görevlisi kadrolarına\n yapılacak atamalarda ilgili \ndilde; yükseköğretim kurumlarını\nn uluslararası ilişkiler ile ya\nbancı dille ilgili uygulamalı birimlerinde istihdam edilecek öğ\nretim görevlisi atamalarında, en \naz bir dilde Yükseköğretim Kurulu \ntarafından kabul edilen merke\nzi yabancı dil sınavından en az (Değişik ibare:RG-18/5/2021-314\n85) 85 puan veya \neşdeğerliği kabul edilen bir sına\nvdan bu puan muadili bir puana\n sahip olma şartı aranır. \n5- 06.02.2013 tarihinde Resmî Gazete ’de yayımlanan Lisansüstü \nEğitim Öğretim Yönetmeliği’nde tanımlanan azami öğrenim süresin\ni dolduran \nancak  2016-2017  eğitim-öğretim  güz  yarıyılından  itibaren  azami \nsüreleri  tekrar  başlatılan  öğrencilerin  Araştırma  Görevlisi  kad\nrolarına  başvuruları \nYükseköğretim Kurulu Başkanlığının kararı doğrultusunda değerle\nndirmeye alınmayacaktır. \n6- 20 Nisan 2016 tarihinden itibaren 2017 Güz dönemine kadar ge\nçen sürede azami öğrenim sürelerin dolması nedeniyle kadro ile \nilişkileri kesilen \nAraştırma  Görevlilerinden  2016-2017  güz  döneminde  azami  öğrenim\n  süreleri  tekrar  başlatılanların  Araştırma  Görevlisi  kadroların\na  başvuruları \nYükseköğretim Kurulu Başkanlığının kararı doğrultusunda değerle\nndirmeye alınmayacaktır.  \n\n31.12.2026\n\t\n“PER\nŞ\nEMBE”\n\t\nNAMIK\n \n 13549 \n“EBYS”\n \n“ÇE\nŞİ\nTL\nİ\tİ\nLANLAR”\n\t\n6 \n \nSINAV TAKVİMİ, BAŞVURU ADRESİ VE İLETİŞİM BİLGİLERİ Sınav Takvimi İLAN YAYIM TARİHİ \n: 31.12.2026 \nBAŞVURU BAŞLANGIÇ TA\nRİHİ \n: 31.12.2026 \nSON BAŞVURU TARİ\nHİ \n: 14.01.2027 \nÖN DEĞERLENDİRME SONUÇ İL\nAN TARİHİ \n: 20.01.2027 \nGİRİŞ SINAVI \n: 26.01.2027 \nNİHAİ DEĞERLENDİRME SONUÇ İ\nLAN TARİHİ    : 29.01.2027 \nSONUÇLARIN İLAN EDİLECEĞİ İNTERNE\nT SİTESİ  : https://www.batman.\nedu.tr/ \nİLAN EDİLEN KADROLARA AİT BİLGİLER \nİlan No \nBirim \nBölüm \nAnabilim Dalı / \nProgram \nÜnvan \nAdet   Dr. \nALES \nPuanı \nYabancı \nDil \nİlanda Aranan Özel Şartlar \n2026/6 \nDiş Hekimliği \nFakültesi \nKlinik \nBilimler \nEndodonti \nÖğretim \nGörevlisi \n(Uygulamalı \nBirim) \n1    5    70 \n50    Diş Hekimliği Fakültesi mezunu olmak.\n \n2026/7 \nDiş Hekimliği \nFakültesi \nKlinik \nBilimler \nPeriodontoloji \nÖğretim \nGörevlisi \n(Uygulamalı \nBirim) \n1    4    70 \n50    Diş Hekimliği Fakültesi mezunu olmak. \n2026/8 \nDiş Hekimliği \nFakültesi \nKlinik \nBilimler \nAğız, Diş ve \nÇene Radyolojisi \nÖğretim \nGörevlisi \n(Uygulamalı \nBirim) \n1    4    70 \n50    Diş Hekimliği Fakültesi mezunu olmak. \n2026/9 \nİlahiyat \nFakültesi \nTemel İslam \nBilimleri \nKur'an-I Kerim \nOkuma ve Kıraat \nİlmi \nÖğretim \nGörevlisi  \n(Ders Verecek) \n1    7    70 \n50 \nİlahiyat veya İslami İli\nmler Fakültesi lisans \nmezunu olup Kur'an-ı Kerim Okuma ve Kıraat İlmi alanında tezli yüksek lisans yapmış olmak. \n\n31.12.2026\n\t\n“PER\nŞ\nEMBE”\n\t\nNAMIK\n \n 13549 \n“EBYS”\n \n“ÇE\nŞİ\nTL\nİ\tİ\nLANLAR”\n\t\n7 \n \n2026/10 \nTeknik Bilimler \nMYO \nTasarım \nİç Mekan \nTasarımı \nÖğretim \nGörevlisi  \n(Ders Verecek) \n1    6    70 \n- \nMobilya ve Dekorasyon Öğretmenliği, Mobilya ve Dekorasyon Eğitimi veya Ağaç İşleri Endüstri Mühendisliği lisans mezunu olup bu alanların birinde tezli yüksek lisans yapmış olmak. \n2026/11 \nYabancı Diller \nYüksekokulu \nYabancı Diller    Yabancı Diller \nÖğretim \nGörevlisi  \n(Ders Verecek) \n1    7    70 \n85 \nİngiliz Dili ve Edebiyatı, İngiliz Dili ve Eğitimi, İngilizce Mütercim Tercümanlık, İngiliz Dil Bilimi veya İngilizce Öğretmenliği lisans mezunu olup bu alanların birinde tezli yüksek lisans yapmış olmak. \n2026/12 \nMühendislik \nMimarlık \nFakültesi \nBilgisayar \nMühendisliği \nBilgisayar \nYazılımı \nAraştırma \nGörevlisi \n1    6    70 \n50 \nBilgisayar Mühendisliği, Yazılım Mühendisliği veya Elektrik Elektronik Mühendisliği bölümünden lisans mezunu olup bu alanların birinde tezli yüksek lisans yapıyor olmak. \nBAŞVURUDA İSTENİLEN BELGELER Öğretim Görevlisi ve Araştırma G\nörevlisi kadrolarına başvuracak\n adaylarda istenilen belgeler; \nİlan edilen kadrolar için aranan genel şartlar ve özel şartlar \nile ilanda belirtilen diğer koşullara sahip adayların aşağıdaki\n belgeleri eksiksiz şekilde \nkuruma ibraz etmeleri gerekir. \n1-Akademik  Kadro  Başvuru  Formunun  eksiksiz  şekilde  doldurulmuş \nörneği  (https://personel.batman.e\ndu.tr)  adresi  belgeler  kısmınd\na  yer \nalmaktadır.) \n2-ALES Sonuç Belgesinin Çıktısı, 3-Yükseköğretim Kurulu tarafından \nkabul edilen merkezi yabancı \ndil sınavı veya eşdeğerliği ka\nbul edilen bir sınava ait sonuç b\nelgesinin çıktısı, \n4-Diploma, Geçici Mezu\nniyet Belgesi ve Öğrenci Belgesi (E-devle\ntten alınan karekodlu belgeler ön \ndeğerlendirme aş\namasında kabu\nl edilir. E-Devlet \nharici diploma/mezuniyet belgelerinin mutlaka aslı veya ıslak i\nmzalı/mühürlü onaylı olmalıdır. Yurtdışından alınan diplomaları\nn ise denkliğinin onaylanmış \nolması gerekmektedir.) \n5-Lisans Transkripti (Aslı veya ıslak imzalı/mühürlü onaylı bel\nge olmalıdır. Karekodlu transkriptler kabul edilecektir. Adayla\nrın transkriptlerinde \nhem dörtlük/beşlik hem yüzlük no\nt sistemi olması halinde mezun \noldukları üniversitenin resmi not \nsistemini gösteren belge başv\nuruya eklenecektir.) \n\n31.12.2026\n\t\n“PER\nŞ\nEMBE”\n\t\nNAMIK\n \n 13549 \n“EBYS”\n \n“ÇE\nŞİ\nTL\nİ\tİ\nLANLAR”\n\t\n8 \n \n6-Nüfus cüzdan fotokopisi. 7-İlanda  Aranan  Özel  Şartlar  kısmında  istenen  koşullara  ilişkin\n  (SGK  Hizmet  Dökümü,  öğrenci  bel\ngesi,  sertifika  vb.)  kanıtlayıc\nı  belgelerini \neklenmesi zorunludur. \nDiğer Açıklamalar ve Önemli Hususlar 1-Adaylar son başvuru tarihi m\nesai saati bitimine kadar bu ilan\nda belirtilen başvuru adresine ş\nahsen veya posta ile başvuruda \nbulunacaklardır. İlgili \nbirime ve süresi içinde yapılmayan ya da eksik belgeyle yapılan\n başvurular ile internet üzerinden yapılacak başvurular işleme \nalınmayacaktır. Ayrıca postada \nmeydana gelebilecek gecikmelerden Üniversitemiz sorumlu değildi\nr. \n2-Adaylar aynı ilan dönemi içer\nisinde sadece bir ilana başvurab\nilecektir. Birden fazla ilana başvurusu bulunduğu tespit edilen\n adayların başvuruları \niptal edilecektir. \n3-Aslı  veya  onaylı  sureti  istenilen  belgelerin  herhangi  birinin\n  onaysız  bir  belge  olması  durum\nunda  adayların  başvurusu  değerle\nndirmeye \nalınmayacaktır. \n4-Yurtdışından alınmış diplomal\narın Yükseköğretim Kurulu Başkan\nlığınca denkliğinin onaylandığını gösterir belgenin aslının vey\na onaylı suretinin \nbaşvurulara eklenmes\ni gerekmektedir. \n5-Başvuru evrakları iade edilmeyecektir. 6-İdarenin uygun görmesi halinde\n ilanın her aşamasında ilanımız\n kısmen ya da tamamen iptal edilebilir. \nBaşvuru Yeri ve İletişim Bilgileri \nKADRO BİRİMİ \nBAŞVURU YERİ VE ADRESİ \nTELEFON NUMARASI \nELEKTRONİK\n POSTA \nDiş Hekimliği Fakültesi \nDiş Hekimliği Fakültesi/Merkez Kampüs \n0488 217 39 88 \ndishekimligi@batman.edu.tr \nTeknik Bilimler MYO \nTeknik B\nilimler MYO/ Merkez Kampüs \n0488 217 40 40 \ntbmyo@batman.edu.tr \nYabancı Diller Yüksekokulu \nYabanc\nı Diller Yüksekokulu/ Batı Ram\nan Kampüsü \n0488 217 40 08 \nyabancidiller@batman.edu.tr \nİlahiyat Fakültesi \nİlahiyat Fakültesi / Batı Raman Kampüsü \n0488 217 43 11 \nilahiyatfakultesi@batman.edu.tr \nMühendislik-Mimarlık Fakültesi     M\nühendislik-Mimarlık Fakültesi /\n Batı Raman Kampüsü \n0488 217 37 62 \nmmf@batman.edu.tr \n    \n13549/2/1-1 ",
+      "kurumAdi": "Batman Üniversitesi",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": false,
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlanda Mühendislik-Mimarlık Fakültesi Elektrik-Elektronik Mühendisliği bölümü için Profesör, Doktor Öğretim Üyesi ve Araştırma Görevlisi kadroları yer almaktadır.",
+        "kurumAdi": "Batman Üniversitesi",
+        "pozisyonAdi": "Profesör / Doktor Öğretim Üyesi / Araştırma Görevlisi (Elektrik-Elektronik Mühendisliği)",
+        "kontenjan": "Belirtilmemiş",
+        "kpssSarti": "Araştırma görevlisi kadrosu için ALES/Sözlü sınav şartı (Akademik ilan)",
+        "yasSiniri": "Araştırma görevlisi için 35 yaşını doldurmamış olmak",
+        "yabanciDil": "50 Puan (Araştırma görevlisi için)",
+        "tecrubeVeSertifika": "İlgili alanda doçent, doktora veya tezli yüksek lisans yapıyor olmak",
+        "basvuruTarihleri": "31.12.2026 - 14.01.2027",
+        "basvuruYeri": "Batman Üniversitesi Rektörlüğü / Mühendislik-Mimarlık Fakültesi",
+        "onemliNotlar": "Akademik kadro alım ilanıdır, ilgili kriterleri sağlamak gereklidir."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "c5691fb9be",
+      "createdAt": "2026-12-31T10:05:18.492Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "kadroTuru": "EEM",
+      "notifiedAt": "2026-12-31T10:05:19.596Z"
     }
   ],
   "reminders": [
@@ -32153,7 +33046,9 @@
     "memurlar_turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-5-uzman-yardimcisi-alim-ilan",
     "66bad4e4a4",
     "ilangov_2344671",
-    "e94845e378"
+    "e94845e378",
+    "rg_20261231_20261231_4_23_pdf",
+    "c5691fb9be"
   ],
   "notifiedJobs": [
     {
@@ -32939,6 +33834,14 @@
       "id": "ilangov_2344671",
       "shortId": "e94845e378",
       "sentAt": "2026-12-30T23:38:20.831Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "rg_20261231_20261231_4_23_pdf",
+      "shortId": "c5691fb9be",
+      "sentAt": "2026-12-31T10:05:19.595Z",
       "recipients": [
         "5204394626"
       ]
