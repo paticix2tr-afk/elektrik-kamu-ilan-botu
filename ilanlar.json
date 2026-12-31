@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-31T18:19:12.768Z",
+  "lastRun": "2026-12-31T23:57:19.353Z",
   "subscribers": [
     "5204394626"
   ],
@@ -3609,7 +3609,8 @@
       "isSuitable": false,
       "notifiedTelegram": false,
       "shortId": "358ffe1063",
-      "createdAt": "2026-12-04T12:57:43.151Z"
+      "createdAt": "2026-12-04T12:57:43.151Z",
+      "isExpired": true
     },
     {
       "id": "memurlar_rekabet-kurumu-55-uzman-yardimcisi-alacak-basvuru-7-aralik-ta",
@@ -4207,7 +4208,8 @@
       "shortId": "7417f9a53a",
       "createdAt": "2026-12-04T20:34:54.464Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_20ca8689de38",
@@ -6253,7 +6255,8 @@
       "shortId": "83d984375d",
       "createdAt": "2026-12-07T19:38:56.068Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_c4808f1aab57",
@@ -6655,7 +6658,8 @@
       "notifiedTelegram": false,
       "shortId": "f71793dfc7",
       "createdAt": "2026-12-07T19:40:14.125Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "memurlar_karayollari-genel-mudurlugu-2-mufettis-yardimcisi-alacak",
@@ -7489,7 +7493,8 @@
       "notifiedTelegram": false,
       "shortId": "e743e50376",
       "createdAt": "2026-12-07T19:45:18.145Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261207_20261207_4_5_pdf",
@@ -8319,7 +8324,8 @@
       "notifiedTelegram": false,
       "shortId": "afa0f7b183",
       "createdAt": "2026-12-07T19:48:23.519Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_cb6c793e158a",
@@ -8467,7 +8473,8 @@
       "notifiedTelegram": false,
       "shortId": "380bafef17",
       "createdAt": "2026-12-07T19:49:00.862Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "memurlar_sanliurfa-eyyubiye-belediyesi-9-zabita-memuru-alacak",
@@ -10814,7 +10821,8 @@
       "shortId": "0d7adc209c",
       "createdAt": "2026-12-15T19:49:44.792Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_91ee7514d478",
@@ -11669,7 +11677,8 @@
       "shortId": "73af825cca",
       "createdAt": "2026-12-15T20:06:16.751Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_35c6479baca9",
@@ -11782,7 +11791,8 @@
       "shortId": "3d4c90ed88",
       "createdAt": "2026-12-15T20:06:30.613Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_70aa5a1f0ba2",
@@ -11800,7 +11810,8 @@
       "shortId": "f970136089",
       "createdAt": "2026-12-15T20:06:31.448Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_0371f97d508d",
@@ -12008,7 +12019,8 @@
       "shortId": "fb3ad78761",
       "createdAt": "2026-12-15T20:08:18.750Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_0b2f9785ec84",
@@ -12063,7 +12075,8 @@
       "shortId": "3303214e47",
       "createdAt": "2026-12-15T20:10:49.661Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_74bd6a4bdbdd",
@@ -16433,7 +16446,7 @@
         "basvuruYeri": "İstanbul Gelişim Üniversitesi Rektörlüğü / İlgili Dekanlık veya Müdürlüklere şahsen",
         "onemliNotlar": "Adaylar ilan edilen kadrolardan sadece 1 (bir) kadro ilanına başvuru yapabilir."
       },
-      "isSuitable": true,
+      "isSuitable": false,
       "notifiedTelegram": true,
       "shortId": "3c0ff372d6",
       "createdAt": "2026-12-20T01:19:49.463Z",
@@ -16441,7 +16454,8 @@
         "5204394626"
       ],
       "kadroTuru": "EEM",
-      "notifiedAt": "2026-12-20T01:19:50.383Z"
+      "notifiedAt": "2026-12-20T01:19:50.383Z",
+      "isExpired": true
     },
     {
       "id": "rg_20261217_20261217_4_11_pdf",
@@ -16471,7 +16485,8 @@
       "notifiedTelegram": false,
       "shortId": "ecee2325eb",
       "createdAt": "2026-12-20T01:21:30.993Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261216_20261216_4_10_pdf",
@@ -17571,7 +17586,8 @@
       "notifiedTelegram": false,
       "shortId": "a0e78c9676",
       "createdAt": "2026-12-20T01:27:55.176Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_12f96fba858e",
@@ -17890,7 +17906,8 @@
       "isDuplicate": true,
       "duplicateOf": "rg_20261217_20261217_4_10_pdf",
       "notifiedAt": "2026-12-20T01:30:37.692Z",
-      "updatedAt": "2026-12-20T01:30:39.196Z"
+      "updatedAt": "2026-12-20T01:30:39.196Z",
+      "isExpired": true
     },
     {
       "id": "ilangov_2329060",
@@ -19438,7 +19455,8 @@
       "shortId": "d8cdbed543",
       "createdAt": "2026-12-23T15:50:46.722Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_19804af9c98a",
@@ -19854,7 +19872,8 @@
       "shortId": "8fd7f656fb",
       "createdAt": "2026-12-23T15:51:48.003Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_89804f9dee2f",
@@ -21656,7 +21675,8 @@
       "notifiedTelegram": false,
       "shortId": "161497d66f",
       "createdAt": "2026-12-24T00:42:29.909Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261224_20261224_4_4_pdf",
@@ -21902,7 +21922,8 @@
       "shortId": "861ec062b2",
       "createdAt": "2026-12-24T09:09:56.852Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_8f387d7094ae",
@@ -22308,7 +22329,8 @@
       "notifiedTelegram": false,
       "shortId": "79e3d6b107",
       "createdAt": "2026-12-24T09:15:14.568Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2336850",
@@ -22508,7 +22530,8 @@
       "shortId": "f98a0ff027",
       "createdAt": "2026-12-24T17:33:43.785Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_ce3d5b85d72d",
@@ -23015,7 +23038,8 @@
       "shortId": "1b42d90bca",
       "createdAt": "2026-12-25T06:17:14.184Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_cb7e7a810d76",
@@ -23162,35 +23186,35 @@
       "isExpired": true
     },
     {
-      "id": "rg_20261225_20261225_4_9_pdf",
+      "id": "rg_20261225_20261225_4_8_pdf",
       "source": "T.C. Resmî Gazete",
       "title": "İçişleri Bakanlığından: (25.12.2026)",
-      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-9.pdf",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-8.pdf",
       "date": "25.12.2026",
-      "content": "RESMÎ GAZETE PERSONEL ALIM İLANI\nKurum: İçişleri Bakanlığından:\nTarih: 25.12.2026\nLink: https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-9.pdf\n\nİLAN METNİ:\n\n\n \nİçişleri Bakanlığından: \nİÇİŞLERİ BAKANLIĞI DERNEKLER DENETÇİ YARDIMCISI  \nGİRİŞ (SÖZLÜ) SINAV İLANI \nİçişleri Bakanlığı merkez teşkilatında Genel İdare Hizmetleri Sınıfında boş bulunan 15 \nadet İçişleri Bakanlığı Dernekler Denetçi Yardımcısı kadrosuna personel istihdam edilmek üzere \n03-04 Mayıs 2027 tarihleri arasında Ankara’da giriş(sözlü) sınavı yapılacaktır. \nA) GİRİŞ(SÖZLÜ) SINAVINA BAŞVURU ŞARTLARI \n1- 657 sayılı Devlet Memurları Kanunu’nun 48 inci maddesinin (A) fıkrasında sayılan \nşartları taşımak, \n2- En az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve \nidari bilimler fakültelerinden veya bunlara denkliği yetkili makamlarca kabul edilen yurt içi ve \nyurt dışındaki öğrenim kurumlarından birisini bitirmiş olmak, \n3- Giriş (sözlü) sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını \ndoldurmamış olmak (01.01.1992 tarihinden sonra doğanlar), \n4- Görev yapılmasına engel bir halin olmadığına dair yazılı beyanda bulunmuş olmak, \n5- Sınavın yapılacağı dönemde son başvuru tarihi itibariyle geçerlilik süresi dolmamış \n“Kamu Personel Seçme Sınavı KPSSP(23)” puan türünden en az 70 ve üzerinde KPSS puanı \nalmış  olmak  kaydıyla  ilan  edilen kadro  sayısının  en  fazla  dört katı  aday  arasına  girmek \n(sıralamaya giren son aday ile aynı puana sahip diğer adaylar da giriş (sözlü) sınavına alınır). \nB) GİRİŞ (SÖZLÜ) SINAV BAŞVURU ŞEKLİ, YERİ VE TARİHİ  \n1- Başvurular; e-Devlet şifresi ile yapılacaktır. Bu nedenle adayların www.turkiye.gov.tr \nhesabının bulunması zorunludur. Söz konusu hesabın kullanılabilmesi için, adayların e-Devlet \nşifresi  almaları  gerekmektedir.  Adaylar,  e-Devlet  şifresini  içeren  zarfı,  PTT  Merkez \nMüdürlüklerinden, şahsen başvuru ile üzerinde T.C. Kimlik numarasının bulunduğu kimliğini \nibraz ederek temin edebileceklerdir. \n2-  Başvurular;  29  Mart  –  02  Nisan  2027  tarihleri  arasında  Bakanlığımızın \nwww.icisleri.gov.tr  adresli  internet  sitesindeki  “Duyurular”  bölümünde  yayımlanacak  olan \n“İçişleri Bakanlığı Aday Profil Bilgileri Düzenleme ve Sınav Başvuru” linki aracılığıyla e-Devlet \nüzerinden elektronik ortamda alınacaktır. \n3- Başvurular elektronik ortamda alınacağından posta yolu ile ya da bizzat başvurular \nkabul edilmeyecektir.  \n4-  e-Devlet  üzerinden  “İçişleri  Bakanlığı  Aday  Profil  Bilgileri  Düzenleme  ve  Sınav \nBaşvuru”  linkine  erişim  sağlandığında,  kimlik,  öğrenim,  askerlik  ve  YDS  bilgileri  otomatik \nolarak  gelmektedir.  Profil  bilgileri  eksik  veya  hatalı  olan  adaylar  ilgili  kurumlarla  iletişime \ngeçerek, gerekli düzeltmeleri yaptırmak zorundadırlar. \n5-  Yükseköğrenim  mezuniyet  bilgileri  ile  başvuruda  bulunacak  adayların;  öğrenim \nbilgileri  e-Devlet  üzerinden  Yükseköğretim  Kurumundan  otomatik olarak  gelmektedir. \nBilgilerinde, hata/eksiklik olan veya Yükseköğretim Kurumundan mezuniyet bilgileri gelmeyen \nadaylar ekleme/düzeltme yapmak için mezun oldukları üniversitenin ilgili birimleri ile görüşerek \nYÖKSİS  üzerinden  bilgilerini  güncellettirmeleri  zorunludur.  Aksi  takdirde  bu  durumda  olan \nadaylar, sınava başvuruda bulunamayacaklardır.  \n\n \n6- Yurt içindeki veya yurt dışındaki öğretim kurumlarından mezun olup bu ilanda aranılan \nöğrenim durumuna ilişkin denkliği olan adayların, diploma veya mezuniyet belgesi yerine denklik \ngösterir belgelerini pdf ya da jpeg formatında sınav modülüne yüklemeleri gerekmektedir. \n7-  Erkek  adayların  askerlik  bilgileri  Milli  Savunma  Bakanlığından  otomatik  olarak \ngelmekte olup bilgilerinde hata olan adayların ilgili kutucuğu işaretleyip güncel bilgilerini manuel \nolarak  girmeleri,  askerlik  durum  belgelerini  pdf  ya  da  jpeg  formatında  sınav  modülüne \nyüklemeleri zorunludur. \n8-  E–Devlet  üzerinden  “İçişleri  Bakanlığı  Aday  Profil  Bilgileri  Düzenleme  ve  Sınav \nBaşvuru” linki aracılığı ile açılan uygulamada yer alan “Kişisel Bilgiler” sayfasında fotoğrafı \notomatik   gelmeyen   adayların,   Bakanlığımız   Personel   Genel   Müdürlüğünün \nhttps://www.icisleri.gov.tr/personel  internet  adresinin  “Personel  Kimlik  Kartı”  sekmesinin \n“Personel Kimlik Kartında Kullanılacak Fotoğraf Standartları” bölümünde yer alan özelliklere \nuygun olarak çektirilmiş fotoğrafını (600x800 boyutlarında 300 dpi çözünürlükte) pdf ya da jpeg \nformatında modüle yüklemeleri zorunludur. \n9-  Başvurusunu  tamamlayan  ve  bilgilerinin  doğruluğundan  emin  olan  adayların \n“Başvurumu  Tamamla”  butonuna  basmaları  zorunludur.  Aksi  takdirde  bu  işlemi \ngerçekleştirmeyen adayların başvuruları sisteme kaydedilmeyecek olup bu durumda olan adaylar \nherhangi bir hak talebinde bulunamayacaklardır. \n10- Başvurular 02 Nisan 2027 tarihinde saat 16.00’da sona ereceği ve modül kapanacağı \niçin, başvuru yapmayan adayların belirtilen tarih ve saate kadar “İçişleri Bakanlığı Aday Profil \nBilgileri Düzenleme ve Sınav Başvuru” linki aracılığıyla e-Devlet üzerinden elektronik ortamda \nyapmaları “Başvurumu Tamamla” butonuna basmaları gerekmektedir. Aksi takdirde bu işlemi \ngerçekleştirmeyen adayların başvuruları sisteme kaydedilmeyecek olup bu durumda olan adaylar \nherhangi bir hak talebinde bulunamayacaklardır. \n11- Başvuru tarihleri arasında bilgilerinde eksik veya hata olduğunu fark edip değişiklik \nyapmak isteyen adayların “Başvurumu İptal Et” butonuna basarak başvurularını iptal etmeleri \ngerekmektedir. Başvurusunu iptal eden adayın sistemdeki kayıtlı başvurusu silinmiş olacaktır. \nAdayların  tekrar  “Başvur”  butonuna  basarak  açılan  ekrandan  başvurularını  yenilemeleri \ngerekmektedir.  Başvurusunu  yenileyen  adayların  bu  işlemi  02  Nisan  2027  tarihinde  saat \n16.00’dan  önce  tamamlayarak  “Başvurumu  Tamamla”  butonuna  basmaları  zorunludur.  Aksi \ntakdirde  bu  işlemi  gerçekleştirmeyen  adayların  başvuruları  sisteme  kaydedilmeyecek  olup  bu \ndurumda olan adaylar herhangi bir hak talebinde bulunamayacaklardır. \n12-  Adaylar  başvurularını  tamamlayıp,  “Başvurumu  Tamamla”  butonuna  basıp \nbaşvurusunu modüle kaydettikten sonra “Başvurunuz tamamlanmıştır.” uyarısı ekrana gelecek \nolup aynı ekranda yer alan “İş Talep Formu İndir” butonuna basarak İş Talep Formunun çıktısını \nalabilecekleri gibi e-Devlet üzerinden “İçişleri Bakanlığı Aday Profil Bilgileri Düzenleme ve \nSınav Başvuru” linki aracılığı ile açılan uygulamadaki “Başvurularım” sekmesinden de İş Talep \nFormunun çıktısını istedikleri zaman alabileceklerdir.  \n13- Başvuru işleminin hatasız, eksiksiz ve bu ilanda belirtilen hususlara uygun olarak \nyapılmasından  ve  istenilen  belgelerin  modüle  yüklenmesinden  başvuruda  bulunan  adaylar \nsorumludur. Bu hususlara riayet etmeyen adaylar herhangi bir hak talebinde bulunamayacaklardır. \n14- Usulüne uygun ve/veya zamanında yapılmayan başvurular ile eksik veya hatalı sınav \nbaşvuru belgeleri kabul edilmeyecektir. \n\n \nC) ADAYLARA DUYURU ŞEKLİ \nAdaylar  sınav  sürecine  ait  durum  bilgilerini  (4  katı  aday  arasına  girip/giremediği, \nbaşvurusunun  kabul  edilip  edilmediği,  itiraz  sürecini,  giriş  (sözlü)  sınav  yeri/tarihi/saati \nbilgilerini, giriş (sözlü) sınava katılım durum bilgisini, giriş  (sözlü)  sınav  puanını,  asıl/yedek \nsonuç bilgisini) e-Devlet üzerinden “İçişleri Bakanlığı Aday Profil Bilgileri Düzenleme ve Sınav \nBaşvuru”  linki  aracılığı  ile  açılan  uygulamadaki  “Başvurularım”  sekmesinden  takip \nedebileceklerdir.  Ayrıca  sınav  sonuçları  ile  ilgili  adaylara  herhangi  bir  yazılı  bildirim \nyapılmayacaktır.  \n“İçişleri Bakanlığı Aday Profil Bilgileri Düzenleme ve Sınav Başvuru” linki aracılığı ile \naçılan  uygulamadaki  “Başvurularım”  sekmesinden  durum  bilgisinin  ve  duyuruların  takip \nedilmemesi nedeniyle oluşabilecek hak kayıplarından adayların kendileri sorumlu olacaktır. \nSınav  süreci  ile  ilgili  gerek  duyulması  halinde  İçişleri  Bakanlığının  resmi  internet \nadresinin “Duyurular” kısmında adayları bilgilendirme amacı ile duyuru yapılabilecektir. \nÇ) BAŞVURULARIN DEĞERLENDİRİLMESİ   \nSınavın  yapıldığı  dönem  itibarıyla  geçerliliği  bulunan  KPSSP(23)  puan  türü  ve \nsıralamasına göre ilan edilen kadro sayısının en fazla dört katı içerisine giren ve komisyonca \nyapılan  değerlendirme  sonucunda  başvuruları  kabul  edilen  adaylar, giriş (sözlü) sınava \nalınacaktır.  Son  sıradaki  aday  ile  aynı  puana  sahip  olan  adaylar  da  giriş  (sözlü)  sınavına \nalınacaktır.  \nAdayların  sınav  saatinden  en  az  yarım  saat  önce  sınava  girecekleri  yerde  hazır \nbulunmaları ve onaylı kimlik belgelerinden (T.C. kimlik kartı, nüfus cüzdanı, sürücü belgesi veya \ngeçerlilik süresi bitmemiş pasaport) herhangi birini yanlarında bulundurmaları gerekmektedir. \nSöz konusu belgeleri ibraz edemeyen adaylar sınava alınmayacak olup bu adaylar konu ile ilgili \nolarak herhangi bir hak talebinde bulunamayacaklardır. \nGerçeğe  aykırı  beyanda  bulunanlar,  atanma  şartlarını  taşımayanlar  ve/veya  atanma \nşartlarını kaybedenler ile başvuru aşamasında ilanda istenilen ilgili belgeler dışında farklı belgeler \nyükleyenler ve Bakanlıkça istenilmesi durumunda ilanda aranılan şartlara ilişkin ilgili belgeyi \nibraz  edemeyenler,  giriş  (sözlü)  sınavına  alınmayacaktır.  Bu  hususların  sonradan  anlaşılması \ndurumunda  ise  ilgili  adaylar  giriş  (sözlü)  sınavını  kazanmış  olsalar  dahi  sınavları  geçersiz \nsayılarak atamaları yapılmayacak, ataması yapılmış olanların da atamaları iptal edilecektir. Bu \nadaylar hakkında, ayrıca 5237 sayılı Türk Ceza Kanununun ilgili hükümleri uygulanmak üzere \nCumhuriyet Başsavcılığına suç duyurusunda bulunulacaktır. \nD) İTİRAZ \nKPSSP(23) başarı puan sıralamasına göre belirlenen değerlendirme sonuçlarına itirazlar; \n“İçişleri Bakanlığı Aday Profil Bilgileri Düzenleme ve Sınav Başvuru” linki aracılığı ile açılan \nuygulamadaki  “Başvurularım”  sekmesinden  ve  SMS  ile  başvurularının  reddedildiğine  ilişkin \nbilgilendirmenin adayların erişimine açıldığı tarihten itibaren üç iş günü içinde hafta içi (09.30-\n16.00)  mesai  saatleri  arasında  ilgili  Sınav  Komisyonuna  yazılı olarak,  itirazda  bulunulan \nhususların belgelendirilmesi şartı ile kabul edilecektir. \nGiriş (sözlü) sınav sonuçlarına itirazlar ise; sonuçların duyurulmasından itibaren üç iş \ngünü içinde hafta içi (09.30-16.00) mesai saatleri arasında ilgili Sınav Komisyonuna yazılı olarak, \nitirazda bulunulan hususların belgelendirilmesi şartı ile kabul edilecektir. \n\n \nİtiraz için belirtilen tarih ve saat aralığında Bakanlığımız evrak  kaydına  veya  faksına \niletilen  itirazlar  değerlendirilecek  olup  belirtilen  itiraz  tarihleri  ve  saati  dışında  Bakanlığımız \nevrak kaydına veya faksına iletilen itiraz dilekçeleri ise işleme alınmayacaktır. \nE) GİRİŞ (SÖZLÜ) SINAVININ ŞEKLİ VE KONULARI \nKPSSP(23) puanı en yüksek olan adaydan başlamak üzere ilan edilen kadro sayısının en \nfazla dört katı arasına belirlenen ve başvuruları komisyonca kabul edilen adaylar, KPSS puan \nsıralamasına  göre  giriş  (sözlü) sınavına  alınacaktır.  Giriş  (sözlü)  sınavında  adaylar,  sınav \nkonularına  ilişkin  bilgi  düzeyi  (50)  puan,  bir  konuyu  kavrayıp özetleme,  ifade  yeteneği  ve \nmuhakeme gücü (10) puan, liyakati, temsil kabiliyeti, davranış ve tepkilerinin mesleğe uygunluğu \n(10) puan, özgüveni, ikna kabiliyeti ve inandırıcılığı (10) puan, genel yetenek ve genel kültür (10) \npuan, bilimsel ve teknolojik gelişmelere açıklığı (10) puan üzerinden değerlendirilecektir.  \nF) GİRİŞ (SÖZLÜ) SINAV SONUÇLARININ DEĞERLENDİRİLMESİ  \nGiriş (sözlü) sınav 100 tam puan üzerinden değerlendirilir ve en az 70 puan alan adaylar \nbaşarılı  sayılır.  Giriş  (sözlü)  sınavda,  her  üyenin  vermiş  olduğu  puanın  aritmetik  ortalaması \nalınarak adayların giriş (sözlü) sınav puanı tespit edilecektir. Her aday için verilen giriş (sözlü) \nsınav puanı adayın başarı puanını oluşturur. Giriş (sözlü) puanları aynı olan adayların olması \ndurumunda, yabancı dil puanı en yüksek olan adaya öncelik verilecektir. \nGiriş (sözlü) sınavında değerlendirme tutanağı dışında sesli ve görüntülü herhangi bir \nkayıt sistemi kullanılmamaktadır. \nGiriş (sözlü) sınavından en az 70 puan almış olmak, sınav sonuçlarına göre asıl ve yedek \naday sıralamasına giremeyen adaylar için herhangi bir hak teşkil etmeyecektir. \nGiriş  (sözlü)  sınav  sonuçları,  asıl  ve  yedek  adaylar  ile  ilgili  bilgilendirmeler, \nBakanlığımızca belirlenecek tarihte e-Devlet üzerinden “İçişleri Bakanlığı Aday Profil Bilgileri \nDüzenleme  ve  Sınav  Başvuru”  linki  aracılığı  ile  açılan  uygulamadaki  “Başvurularım” \nsekmesinden adaylara bildirilecektir. \nG) ATAMA İŞLEMLERİNE ESAS İSTENİLECEK BELGELER \nGiriş (sözlü) sınavında başarılı olarak atanmaya hak kazanan adaylar; \n1- Diploma veya mezuniyet belgesinin aslı veya onaylı örneği (eğitimini yurt dışında \ntamamlamış  olanlar  için  Yükseköğretim  Kurulu  tarafından  onaylanmış  diploma  denklik \nbelgesinin aslı veya onaylı örneği), \n2- Aday tarafından imzalı İş Talep Formu çıktısı (Adaylar bu belgeleri sınav başvurularını \ntamamladıktan  sonra  hemen  alabilecekleri  gibi  e-  Devlet  üzerinden  “İçişleri  Bakanlığı  Aday \nProfil  Bilgileri  Düzenleme  ve  Sınav  Başvuru”  linki  aracılığı  ile  açılan  uygulamadaki \n“Başvurularım” sekmesinden başvuru süreci sonrasında da alabileceklerdir.) \n3-Bakanlığımız  Personel  Genel Müdürlüğünün  https://www.icisleri.gov.tr/personel \ninternet  adresinin  \"Örnek  Formlar  ve  Dilekçeler\"  linkinden  temin  edilip,  doldurulacak  ve \nimzalanacak  “Mal  Bildirim  Formu”,  “Kamu  Görevlileri  Etik  Sözleşmesi  Formu”  ve  “Devlet \nMemurluğuna  İlk  Defa  veya  Yeniden  Atama  Başvuru  Formu”nu  Bakanlığımızca  belirtilen \ntarihlerde İçişleri Bakanlığı Personel Genel Müdürlüğüne elden teslim etmeleri gerekmektedir. \n4- Bakanlığımızca belirtilen tarihlerde atama evraklarını teslim etmeyen adaylar atanma \nhakkından  vazgeçmiş  sayılacaklardır.  Bu  durumda  olan  adaylar  herhangi  bir  hak  talebinde \nbulunamayacaklardır. \nKamuoyuna ilanen duyurulur. \n       13274/1-1 ",
+      "content": "RESMÎ GAZETE PERSONEL ALIM İLANI\nKurum: İçişleri Bakanlığından:\nTarih: 25.12.2026\nLink: https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-8.pdf\n\nİLAN METNİ:\n\n\n \nİçişleri Bakanlığından: \nSTAJYER KONTROLÖR GİRİŞ (SÖZLÜ) SINAV İLANI \nİçişleri Bakanlığı merkez teşkilatında Genel İdare Hizmetleri Sınıfında boş bulunan 10 \nStajyer  Kontrolör  kadrosunda  personel  istihdam  edilmek  üzere  05  Mayıs  2027  tarihinde \nAnkara’da giriş (sözlü) sınavı yapılacaktır.  \nA) GİRİŞ (SÖZLÜ) SINAVINA KATILMA ŞARTLARI  \n1- 657 sayılı Devlet Memurları Kanunu’nun 48 inci maddesinin (A) fıkrasında sayılan \nşartları taşımak,  \n2- En az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve \nidari bilimler fakültelerinden veya bunlara denkliği yetkili makamlarca kabul edilen yurt içi ve \nyurt dışındaki öğrenim kurumlarından birisini bitirmiş olmak,  \n3- Giriş (sözlü) sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını \ndoldurmamış olmak (01.01.1992 tarihinden sonra doğanlar),  \n4- 2025-2026 yıllarına ait Kamu Personel Seçme Sınavı KPSSP(9) puan türünden en az \n70 ve üzerinde KPSS puanı almış olmak kaydıyla ilan edilen kadro sayısının en fazla dört katı \naday arasına girmek. (Sıralamaya giren son aday ile aynı puana sahip diğer adaylar da giriş \n(sözlü) sınavına alınır.)  \nB) GİRİŞ (SÖZLÜ) SINAV BAŞVURU ŞEKLİ, YERİ VE TARİHİ   \n1- Başvurular e-Devlet şifresi ile yapılacaktır. Bu nedenle adayların www.turkiye.gov.tr \nhesabının bulunması zorunludur. Söz konusu hesabın kullanılabilmesi  için adayların e-Devlet \nşifresi  almaları  gerekmektedir.  Adaylar  e-Devlet  şifresini  içeren  zarfı  PTT  Merkez \nMüdürlüklerinden  şahsen  başvuru ile  üzerinde  T.C.  Kimlik  numarasının  bulunduğu  kimliğini \nibraz ederek temin edebileceklerdir.  \n2- Başvurular 22-26 Mart 2027 tarihleri arasında e-Devlet üzerinden İçişleri Bakanlığı \nKariyer Kapısı-Kamu İşe Alım ve/veya Kariyer Kapısı (https://kariyerkapisi.gov.tr/) aracılığıyla \nelektronik ortamda alınacaktır.  \n3- Başvurular elektronik ortamda alınacağından posta yolu ile ya da bizzat başvurular \nkabul edilmeyecektir.  \n4- e-Devlet üzerinden “İçişleri Bakanlığı Kariyer Kapısı-Kamu İşe Alım” linkine erişim \nsağlandığında kimlik, öğrenim, askerlik ve YDS bilgileri otomatik olarak gelmektedir. Bilgileri \neksik veya hatalı olan adaylar ilgili kurumlarla iletişime geçerek gerekli düzeltmeleri yaptırmak \nzorundadırlar.  \n5-  Yükseköğrenim  mezuniyet  bilgileri  ile  başvuruda  bulunacak  adayların,  öğrenim \nbilgileri  e-Devlet  üzerinden  Yükseköğretim  Kurumundan  otomatik olarak  gelmektedir. \nBilgilerinde hata/eksiklik olan veya Yükseköğretim Kurumundan mezuniyet bilgileri gelmeyen \nadaylar ekleme/düzeltme yapmak için mezun oldukları üniversitenin ilgili birimleri ile görüşerek \nYÖKSİS  üzerinden  bilgilerini  güncelleştirmeleri  zorunludur.  Aksi  takdirde  bu  durumda  olan \nadaylar sınava başvuruda bulunamayacaklardır. Ayrıca, adaylar güncel bilgilerini manuel olarak \ngirip  onaylı  diploma  örneği  veya mezuniyet  belgelerini  pdf  formatında  sisteme \nyükleyebileceklerdir. \n\n \n6- Yurt içindeki veya yurt dışındaki öğretim kurumlarından mezun olup bu ilanda aranılan \nöğrenim durumuna ilişkin denkliği olan adayların diploma veya mezuniyet belgesi yerine denklik \ngösterir belgelerini jpeg formatında e-Devlet üzerinden yüklemeleri gerekmektedir.  \n7-  Erkek  adayların  askerlik  bilgileri  Milli  Savunma  Bakanlığından  otomatik  olarak \ngelmektedir. Bilgilerinde eksiklik/yanlışlık olduğunu düşünen adaylar ilgili kurumla görüşerek \nbilgilerini güncelleştirebilirler. \n8- e-Devlet üzerinden “İçişleri Bakanlığı Kariyer Kapısı-Kamu İşe Alım” linki aracılığı \nile  açılan  uygulamada  yer  alan  “Kişisel  Bilgiler”  sayfasında  fotoğrafı  otomatik  gelmeyen \nadayların  Bakanlığımız  Personel  Genel  Müdürlüğünün  https://www.icisleri.gov.tr/personel \ninternet adresinin “Personel Kimlik Kartı” sekmesinin “Personel Kimlik Kartında Kullanılacak \nFotoğraf  Standartları”  bölümünde  yer  alan  özelliklere  uygun  olarak  çektirilmiş  fotoğrafını \n(600x800 boyutlarında 300 dpi çözünürlükte) pdf ya da jpeg formatında sisteme yüklemeleri \nzorunludur.  \n9- Başvurusunu tamamlayan ve bilgilerinin doğruluğundan emin olan adayların “Başvur” \nbutonuna basmaları zorunludur. Aksi takdirde bu işlemi gerçekleştirmeyen adayların başvuruları \nsisteme  kaydedilmeyecek  olup  bu durumda  olan  adaylar  herhangi  bir  hak  talebinde \nbulunamayacaklardır.  \n10- Başvurular 26 Mart 2027 tarihi saat: 16.00’da sona erecek olup başvuru yapmayan \nadayların  belirtilen  tarih  ve  saate  kadar  e-Devlet  üzerinden  elektronik  ortamda  yapmaları \n“Başvur” butonuna basmaları gerekmektedir. Aksi takdirde bu işlemi gerçekleştirmeyen adayların \nbaşvuruları sisteme kaydedilmeyecek olup bu durumda olan adaylar herhangi bir hak talebinde \nbulunamayacaklardır.  \n11- Başvuru tarihleri arasında bilgilerinde eksik veya hata olduğunu fark edip değişiklik \nyapmak isteyen adayların “İptal Et” butonuna basarak başvurularını iptal etmeleri gerekmektedir. \nBaşvurusunu iptal eden adayın sistemdeki kayıtlı başvurusu silinmiş olacaktır. Adayların tekrar \n“Yeni  Başvuru”  butonuna  basarak açılan  ekrandan  başvurularını  yenilemeleri  gerekmektedir. \nBaşvurusunu  yenileyen  adayların bu  işlemi  26  Mart  2027  tarihinde  saat  16.00’dan  önce \ntamamlayarak  “Başvur”  butonuna  basmaları  zorunludur.  Aksi  takdirde  bu  işlemi \ngerçekleştirmeyen adayların başvuruları sisteme kaydedilmeyecek olup bu durumda olan adaylar \nherhangi bir hak talebinde bulunamayacaklardır.  \n12- Başvurularını başarıyla gerçekleştiren adaylar, başvuru sürecini tamamladıktan sonra \nKariyer  Kapısı  Platformu  (https://kariyerkapisi.gov.tr)  üzerinden  “Başvuru  Bilgileri”  çıktısını \nalabileceklerdir. \n13- Başvuru işleminin hatasız, eksiksiz ve bu ilanda belirtilen hususlara uygun olarak \nyapılmasından  ve  istenilen  belgelerin  e-Devlete  yüklenmesinden başvuruda  bulunan  adaylar \nsorumludur. Bu hususlara riayet etmeyen adaylar herhangi bir hak talebinde bulunamayacaklardır.  \n14- Usulüne uygun ve/veya zamanında yapılmayan başvurular ile eksik veya hatalı sınav \nbaşvuru belgeleri kabul edilmeyecektir.  \n\n \nC) ADAYLARA DUYURU ŞEKLİ  \nAdaylar  sınav  sürecine  ait  durum  bilgilerini  (4  katı  aday  arasına  girip/giremediği, \nbaşvurusunun  kabul  edilip  edilmediği,  itiraz  sürecini,  giriş  (sözlü)  sınav  yeri/tarihi/saati \nbilgilerini, giriş (sözlü) sınava katılım durum bilgisini, giriş  (sözlü)  sınav  puanını,  asıl/yedek \nsonuç  bilgisini)  Kariyer  Kapısı  Platformu  (https://kariyerkapisi.gov.tr/)  üzerinden  takip \nedebileceklerdir.  Ayrıca  sınav  sonuçları  ile  ilgili  adaylara  herhangi  bir  yazılı  bildirim \nyapılmayacaktır.  \nSınav  süreci  ile  ilgili  gerek  duyulması  halinde  İçişleri  Bakanlığının  resmi  internet \nadresinin “Duyurular” kısmında adayları bilgilendirme amacı ile duyuru yapılabilecektir.  \nÇ) BAŞVURULARIN DEĞERLENDİRİLMESİ    \nSınavın  yapıldığı  dönem  itibarıyla  geçerliliği  bulunan  KPSSP(9)  puan  türü  ve \nsıralamasına göre ilan edilen kadro sayısının en fazla dört katı içerisine giren ve komisyonca \nyapılan değerlendirme sonucunda başvuruları kabul edilen adaylar giriş (sözlü) sınava alınacaktır. \nSon sıradaki aday ile aynı puana sahip olan adaylar da giriş (sözlü) sınavına alınacaktır.  \nAdayların  sınav  saatinden  en  az  yarım  saat  önce  sınava  girecekleri  yerde  hazır \nbulunmaları ve onaylı kimlik belgelerinden (T.C. kimlik kartı, nüfus cüzdanı, sürücü belgesi veya \ngeçerlilik süresi bitmemiş pasaport) herhangi birini yanlarında bulundurmaları gerekmektedir. \nSöz konusu belgeleri ibraz edemeyen adaylar sınava alınmayacak olup bu adaylar konu ile ilgili \nolarak herhangi bir hak talebinde bulunamayacaklardır.  \n Gerçeğe  aykırı  beyanda  bulunanlar,  atanma  şartlarını  taşımayanlar  ve/veya  atanma \nşartlarını kaybedenler ile başvuru aşamasında ilanda istenilen ilgili belgeler dışında farklı belgeler \nyükleyenler ve Bakanlıkça istenilmesi durumunda ilanda aranılan şartlara ilişkin ilgili belgeyi \nibraz  edemeyenler  giriş  (sözlü)  sınavına  alınmayacaktır.  Bu  hususların  sonradan  anlaşılması \ndurumunda  ise  ilgili  adaylar  giriş  (sözlü)  sınavını  kazanmış  olsalar  dahi  sınavları  geçersiz \nsayılarak atamaları yapılmayacak, ataması yapılmış olanların da atamaları iptal edilecektir. Bu \nadaylar hakkında ayrıca 5237 sayılı Türk Ceza Kanunu’nun ilgili hükümleri uygulanmak üzere \nCumhuriyet Başsavcılığına suç duyurusunda bulunulacaktır.  \nD) İTİRAZ  \nKPSSP(9) başarı puan sıralamasına göre belirlenen değerlendirme sonuçlarına itirazlar; \nKariyer Kapısı Platformu (https://kariyerkapisi.gov.tr/) üzerinden başvurularının reddedildiğine \nilişkin bilgilendirmenin adayların erişimine açıldığı tarihten itibaren üç iş günü içinde hafta içi \n(09.30-16.00) mesai saatleri arasında ilgili Sınav Komisyonuna yazılı olarak itirazda bulunulan \nhususların belgelendirilmesi şartı ile kabul edilecektir.  \nGiriş  (sözlü)  sınav  sonuçlarına  itirazlar  ise  sonuçların  duyurulmasından  itibaren  üç  iş \ngünü içinde hafta içi (09.30-16.00) mesai saatleri arasında ilgili Sınav Komisyonuna yazılı olarak \nitirazda bulunulan hususların belgelendirilmesi şartı ile kabul edilecektir.  \n İtiraz için belirtilen tarih ve saat aralığında Bakanlığımız evrak kaydına veya faksına \niletilen  itirazlar  değerlendirilecek  olup  belirtilen  itiraz  tarihleri  ve  saati  dışında  Bakanlığımız \nevrak kaydına veya faksına iletilen itiraz dilekçeleri ise işleme alınmayacaktır.  \nE) GİRİŞ (SÖZLÜ) SINAVININ ŞEKLİ VE KONULARI  \nGiriş  (sözlü)  sınavı  İçişleri  Bakanlığı  Mahalli  İdareler  Kontrolörleri  Yönetmeliği’nin \n“Sınav Konuları” başlıklı 8 inci maddesinde yer alan konu gruplarındaki bilgi düzeyi göz önünde \nbulundurularak tek aşamada yapılacaktır.  \n\n \nKPSSP(9) puanı en yüksek olan adaydan başlamak üzere ilan edilen kadro sayısının en \nfazla dört katı kadar aday arasına giren ve başvuruları komisyonca kabul edilen adaylar KPSS \npuan sıralamasına göre giriş (sözlü) sınavına alınacaktır. Giriş (sözlü) sınavında adaylar sınav \nkonularına  ilişkin  bilgi  düzeyi  (50)  puan,  bir  konuyu  kavrayıp özetleme,  ifade  yeteneği  ve \nmuhakeme gücü (10) puan, liyakati, temsil kabiliyeti, davranış ve tepkilerinin mesleğe uygunluğu \n(10) puan, özgüveni, ikna kabiliyeti ve inandırıcılığı (10) puan, genel yetenek ve genel kültür (10) \npuan, bilimsel ve teknolojik gelişmelere açıklığı (10) puan üzerinden değerlendirilecektir.   \nF) GİRİŞ (SÖZLÜ) SINAV SONUÇLARININ DEĞERLENDİRİLMESİ   \nGiriş (sözlü) sınavı 100 tam puan üzerinden değerlendirilir ve en az 70 puan alan adaylar \nbaşarılı sayılır. Giriş (sözlü) sınavında her üyenin vermiş olduğu puanın aritmetik ortalaması \nalınarak adayların giriş (sözlü) sınav puanı tespit edilecektir. Her aday için verilen giriş (sözlü) \nsınav puanı adayın başarı puanını oluşturur. Giriş (sözlü) puanları aynı olan adayların olması \ndurumunda KPSS puanı en yüksek olan adaya öncelik verilecektir.  \nGiriş (sözlü) sınavında değerlendirme tutanağı dışında sesli ve görüntülü herhangi bir \nkayıt sistemi kullanılmayacaktır.  \nGiriş (sözlü) sınavından en az 70 puan almış olmak, sınav sonuçlarına göre asıl ve yedek \naday sıralamasına giremeyen adaylar için herhangi bir hak teşkil etmeyecektir.  \nGiriş  (sözlü)  sınav  sonuçları, asıl  ve  yedek  adaylar  ile  ilgili  bilgilendirmeler \nBakanlığımızca  belirlenecek  tarihte  Kariyer  Kapısı  Platformu  (https://kariyerkapisi.gov.tr/) \nüzerinden adaylara bildirilecektir.   \nG) YEDEK ADAY BELİRLENMESİ   \nİlan edilen kadro sayısı kadar asıl aday ve yeteri kadar yedek aday belirlenir.  \nĞ) ATAMA İŞLEMLERİNE ESAS İSTENİLECEK BELGELER  \nGiriş (sözlü) sınav sonucuna göre atanmaya hak kazanan adaylar;  \n1- Diploma veya mezuniyet belgesinin aslı veya onaylı örneği (eğitimini yurt dışında \ntamamlamış  olanlar  için  Yükseköğretim  Kurulu  tarafından  onaylanmış  diploma  denklik \nbelgesinin aslı veya onaylı örneği),  \n2-  Aday  tarafından  imzalı  “Başvuru  Bilgileri”  çıktısı  (Adaylar bu  belgeyi  sınav \nbaşvurularını  tamamladıktan  sonra  Kariyer  Kapısı  Platformu  (https://kariyerkapisi.gov.tr/) \nüzerinden alabileceklerdir.) \n3-  Bakanlığımız  Personel  Genel Müdürlüğünün  https://www.icisleri.gov.tr/personel \ninternet  adresinin  \"Örnek  Formlar  ve  Dilekçeler\"  linkinden  temin  edilip,  doldurularak \nimzalanacak  “Mal  Bildirim  Formu”,  “Kamu  Görevlileri  Etik  Sözleşmesi  Formu”  ve  “Devlet \nMemurluğuna İlk Defa veya Yeniden Atama Başvuru Formu”nu Bakanlığımızca belirlenecek \ntarihlerde İçişleri Bakanlığı Personel Genel Müdürlüğüne elden teslim etmeleri gerekmektedir.  \n4-  Bakanlığımızca  belirlenecek  tarihlerde  atama  evraklarını  teslim  etmeyen  adaylar \natanma  haklarından  vazgeçmiş  sayılacaklardır.  Bu  durumda  olan  adaylar  herhangi  bir  hak \ntalebinde bulunamayacaklardır.  \nKamuoyuna ilanen duyurulur.  \n       13275/1-1 ",
       "kurumAdi": "İçişleri Bakanlığı",
       "aiResult": {
         "uygunMu": false,
         "icerikYetersiz": false,
-        "kadroTuru": "TUM_LISANS_4001",
-        "uygunlukNedeni": "İlan sadece hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakülteleri mezunlarına yönelik olduğundan Elektrik-Elektronik Mühendisliği veya 4001 (tüm lisans) şartı taşımamaktadır.",
+        "kadroTuru": "EEM",
+        "uygunlukNedeni": "İlan edilen Stajyer Kontrolör kadrosu için aranan lisans mezuniyeti şartları sadece hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakülteleri olup, Elektrik-Elektronik Mühendisliği veya 4001 (tüm lisans) mezuniyetine yer verilmemiştir.",
         "kurumAdi": "İçişleri Bakanlığı",
-        "pozisyonAdi": "Dernekler Denetçi Yardımcısı",
-        "kontenjan": "15",
-        "kpssSarti": "KPSSP23 en az 70 puan",
-        "yasSiniri": "01.01.1992 tarihinden sonra doğanlar (35 yaşını doldurmamış olmak)",
+        "pozisyonAdi": "Stajyer Kontrolör",
+        "kontenjan": "10",
+        "kpssSarti": "KPSSP(9) puan türünden en az 70 puan",
+        "yasSiniri": "35 yaşını doldurmamış olmak (01.01.1992 ve sonra doğanlar)",
         "yabanciDil": "Aranmıyor",
         "tecrubeVeSertifika": "Hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerinden mezun olmak",
-        "basvuruTarihleri": "29 Mart – 02 Nisan 2027",
-        "basvuruYeri": "e-Devlet üzerinden elektronik ortamda",
+        "basvuruTarihleri": "22-26 Mart 2027",
+        "basvuruYeri": "e-Devlet üzerinden İçişleri Bakanlığı Kariyer Kapısı-Kamu İşe Alım (https://kariyerkapisi.gov.tr/)",
         "onemliNotlar": "Giriş sınavı sözlü olarak yapılacaktır."
       },
       "isSuitable": false,
       "notifiedTelegram": false,
-      "shortId": "25945ab5c4",
+      "shortId": "52d153a26c",
       "createdAt": "2026-12-25T06:21:45.056Z",
       "notifiedChatIds": [],
-      "updatedAt": "2026-12-31T18:18:36.207Z"
+      "updatedAt": "2026-12-31T23:57:18.912Z"
     },
     {
       "id": "rg_20261225_20261225_4_15_pdf",
@@ -23720,7 +23744,8 @@
       "shortId": "3cbf119d76",
       "createdAt": "2026-12-25T14:04:50.039Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_b4f613616178",
@@ -23738,7 +23763,8 @@
       "shortId": "fc6405a15c",
       "createdAt": "2026-12-25T14:04:52.878Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_7de0b28f9d0d",
@@ -23756,7 +23782,8 @@
       "shortId": "66571eb070",
       "createdAt": "2026-12-25T14:04:55.742Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_61ba3813bdfc",
@@ -23906,7 +23933,8 @@
       "shortId": "9ad09d633d",
       "createdAt": "2026-12-25T14:05:19.907Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_9751a296aaa9",
@@ -23924,7 +23952,8 @@
       "shortId": "3d26ee9b55",
       "createdAt": "2026-12-25T14:05:23.653Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_8b000ac2ac38",
@@ -23942,7 +23971,8 @@
       "shortId": "9018178108",
       "createdAt": "2026-12-25T14:05:23.750Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_a2edf5197180",
@@ -24017,7 +24047,8 @@
       "shortId": "937a6021db",
       "createdAt": "2026-12-25T14:05:50.916Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2338745",
@@ -24504,7 +24535,7 @@
       "createdAt": "2026-12-26T00:12:43.694Z",
       "notifiedTelegram": false,
       "notifiedChatIds": [],
-      "updatedAt": "2026-12-31T18:12:32.246Z",
+      "updatedAt": "2026-12-31T23:53:48.498Z",
       "isExpired": true
     },
     {
@@ -25287,7 +25318,8 @@
       "shortId": "6c11abc506",
       "createdAt": "2026-12-28T06:54:06.001Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_ba3a0779b6c4",
@@ -25305,7 +25337,8 @@
       "shortId": "bee0b76b77",
       "createdAt": "2026-12-28T06:54:27.073Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_2a5ddb395d5e",
@@ -25323,7 +25356,8 @@
       "shortId": "919b471f7c",
       "createdAt": "2026-12-28T06:54:27.110Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_fa73f1655dec",
@@ -25434,7 +25468,8 @@
       "shortId": "3a3acdd1aa",
       "createdAt": "2026-12-28T06:54:59.416Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2340393",
@@ -25786,7 +25821,8 @@
       "shortId": "e7f329d746",
       "createdAt": "2026-12-28T19:16:26.466Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_ce7d5612b083",
@@ -25804,7 +25840,8 @@
       "shortId": "e6d6aa2e8d",
       "createdAt": "2026-12-28T19:16:26.496Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_d87bf232452f",
@@ -25897,7 +25934,8 @@
       "shortId": "cdb20106e0",
       "createdAt": "2026-12-28T19:16:57.703Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_3fa6aaa28569",
@@ -25915,7 +25953,8 @@
       "shortId": "9658bc9623",
       "createdAt": "2026-12-28T19:16:57.780Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_d1e397a6732d",
@@ -25933,7 +25972,8 @@
       "shortId": "b7e58683f8",
       "createdAt": "2026-12-28T19:17:01.913Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_3a8e953976c7",
@@ -25970,7 +26010,8 @@
       "shortId": "4fd7b11f0b",
       "createdAt": "2026-12-28T19:17:10.906Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_ee85c2abd5e9",
@@ -25988,7 +26029,8 @@
       "shortId": "b58690a568",
       "createdAt": "2026-12-28T19:17:13.667Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_42b1f9684ec5",
@@ -26062,7 +26104,8 @@
       "shortId": "84eb1896f6",
       "createdAt": "2026-12-28T19:17:31.586Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_2acca172a525",
@@ -26099,7 +26142,8 @@
       "shortId": "92fc1cdd32",
       "createdAt": "2026-12-28T19:17:49.271Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2340616",
@@ -27498,7 +27542,8 @@
       "shortId": "b6dfeb6210",
       "createdAt": "2026-12-29T12:47:55.092Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_36b05060c4a8",
@@ -27572,7 +27617,8 @@
       "shortId": "dec4caa7c7",
       "createdAt": "2026-12-29T12:48:10.263Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_b5e3adeb257f",
@@ -27609,7 +27655,8 @@
       "shortId": "2ee11598eb",
       "createdAt": "2026-12-29T12:48:21.527Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_93d98ab62a9c",
@@ -27738,7 +27785,8 @@
       "shortId": "eaa97c060e",
       "createdAt": "2026-12-29T12:49:04.560Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_de2f5120fc8e",
@@ -27925,7 +27973,8 @@
       "shortId": "427b09595a",
       "createdAt": "2026-12-29T12:49:38.018Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2342318",
@@ -30342,7 +30391,8 @@
       "shortId": "f6e3a498d5",
       "createdAt": "2026-12-30T12:08:42.672Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_dde8d40a4950",
@@ -30360,7 +30410,8 @@
       "shortId": "df7ad5ba1d",
       "createdAt": "2026-12-30T12:08:46.705Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_9f4c9714146d",
@@ -30524,7 +30575,8 @@
       "shortId": "864617358f",
       "createdAt": "2026-12-30T12:09:48.852Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2344590",
@@ -31200,7 +31252,8 @@
       "shortId": "e71ab2ef46",
       "createdAt": "2026-12-30T23:33:55.265Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_f82f27db6121",
@@ -31272,7 +31325,8 @@
       "shortId": "91ceb2d99e",
       "createdAt": "2026-12-30T23:34:21.887Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_661b6490bb02",
@@ -31326,7 +31380,8 @@
       "shortId": "cc0d2c5e89",
       "createdAt": "2026-12-30T23:34:40.165Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_2b1e0b279cdc",
@@ -31767,7 +31822,8 @@
       "shortId": "085546ad78",
       "createdAt": "2026-12-31T01:18:27.653Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_3_pdf",
@@ -31783,7 +31839,8 @@
       "shortId": "08c8503329",
       "createdAt": "2026-12-31T01:18:37.197Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_97_pdf",
@@ -31800,7 +31857,8 @@
       "createdAt": "2026-12-31T01:18:40.057Z",
       "notifiedTelegram": false,
       "notifiedChatIds": [],
-      "updatedAt": "2026-12-31T18:12:24.428Z"
+      "updatedAt": "2026-12-31T23:53:45.865Z",
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_7_pdf",
@@ -31816,7 +31874,8 @@
       "shortId": "895369c5c5",
       "createdAt": "2026-12-31T01:18:40.466Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_8_pdf",
@@ -31832,7 +31891,8 @@
       "shortId": "05a42f1fb4",
       "createdAt": "2026-12-31T01:18:42.604Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_9_pdf",
@@ -31848,7 +31908,8 @@
       "shortId": "b89641a1c2",
       "createdAt": "2026-12-31T01:18:52.486Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_2_pdf",
@@ -31881,35 +31942,24 @@
       "notifiedChatIds": []
     },
     {
-      "id": "rg_20261231_20261231_4_4_pdf",
+      "id": "rg_20261231_20261231_4_22_pdf",
       "source": "T.C. Resmî Gazete",
       "title": "Bandırma Onyedi Eylül Üniversitesi Rektörlüğünden: (31.12.2026)",
-      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-4.pdf",
+      "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-22.pdf",
       "date": "31.12.2026",
       "content": "RESMÎ GAZETE PERSONEL ALIM İLANI\nKurum: Bandırma Onyedi Eylül Üniversitesi Rektörlüğünden:\nTarih: 31.12.2026\nLink: https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-4.pdf\n\nİLAN METNİ:\n\n\n \nBandırma Onyedi Eylül Üniversitesi Rektörlüğünden: \nDÜZELTME İLANI \n30.12.2026 tarihli ve 33476 sayılı Resmî Gazete’de aslına uygun olarak yayımlanan \n2026.03 numaralı Öğretim Elemanı Alım İlanı kapsamında yer alan Öğretim Görevlisi (Ders \nVermekle Görevli) ve Araştırma Görevlisi kadrolarına ilişkin ilan metninde kadro sayıları revize \nedilmiştir. Her bir ilan sıra numarası için alınacak kadro sayısı 1 (bir) olarak belirlenmiştir. \n 13721/1-1 ",
       "kurumAdi": "Bandırma Onyedi Eylül Üniversitesi",
       "aiResult": {
         "uygunMu": false,
-        "icerikYetersiz": false,
-        "kadroTuru": "EEM",
-        "uygunlukNedeni": "İlan, Bandırma Onyedi Eylül Üniversitesi'ne ait akademik personel (Öğretim Görevlisi ve Araştırma Görevlisi) alım ilanına dair bir düzeltme ilanıdır. Genel personel alımı, EEM veya 4001 nitelikli lisans kadrosu içermediğinden uygun değildir.",
-        "kurumAdi": "Bandırma Onyedi Eylül Üniversitesi",
-        "pozisyonAdi": "Öğretim Görevlisi / Araştırma Görevlisi",
-        "kontenjan": "Belirtilmemiş",
-        "kpssSarti": "Akademik personel alımı (ALES ve YDS şartları aranır)",
-        "yasSiniri": "Belirtilmemiş",
-        "yabanciDil": "Akademik kadro için geçerli YDS/YÖKDİL şartı",
-        "tecrubeVeSertifika": "Akademik kadro şartları",
-        "basvuruTarihleri": "Belirtilmemiş (Düzeltme ilanı)",
-        "basvuruYeri": "Üniversite resmi web sayfası",
-        "onemliNotlar": "Akademik kadro düzeltme ilanıdır."
+        "uygunlukNedeni": "İlan içeriğinde EEM veya 4001 Tüm Lisans kadrosu bulunmamaktadır."
       },
       "isSuitable": false,
       "notifiedTelegram": false,
-      "shortId": "3c3e9a7969",
+      "shortId": "336736ec33",
       "createdAt": "2026-12-31T01:40:42.876Z",
       "notifiedChatIds": [],
-      "updatedAt": "2026-12-31T18:16:28.166Z"
+      "updatedAt": "2026-12-31T23:53:43.165Z",
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_5_pdf",
@@ -32137,7 +32187,8 @@
       "shortId": "31a96c1934",
       "createdAt": "2026-12-31T09:45:10.329Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_11_pdf",
@@ -32153,7 +32204,8 @@
       "shortId": "3ccbfa63ef",
       "createdAt": "2026-12-31T09:45:14.217Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_12_pdf",
@@ -32169,7 +32221,8 @@
       "shortId": "879514e49b",
       "createdAt": "2026-12-31T09:45:18.826Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_13_pdf",
@@ -32185,7 +32238,8 @@
       "shortId": "da5fd85e08",
       "createdAt": "2026-12-31T09:45:24.183Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_14_pdf",
@@ -32201,7 +32255,8 @@
       "shortId": "3d6d1348b4",
       "createdAt": "2026-12-31T09:45:27.623Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_15_pdf",
@@ -32217,7 +32272,8 @@
       "shortId": "cefbfdf741",
       "createdAt": "2026-12-31T09:45:28.884Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_17_pdf",
@@ -32233,7 +32289,8 @@
       "shortId": "bb440bbee3",
       "createdAt": "2026-12-31T09:45:34.875Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_19_pdf",
@@ -32249,7 +32306,8 @@
       "shortId": "dc248c2022",
       "createdAt": "2026-12-31T09:45:35.551Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_20_pdf",
@@ -32265,7 +32323,8 @@
       "shortId": "48bd0d5b2d",
       "createdAt": "2026-12-31T09:45:36.011Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_21_pdf",
@@ -32281,7 +32340,8 @@
       "shortId": "d052764aaa",
       "createdAt": "2026-12-31T09:45:38.691Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_25_pdf",
@@ -32297,7 +32357,8 @@
       "shortId": "281aee42f6",
       "createdAt": "2026-12-31T09:45:41.963Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_26_pdf",
@@ -32313,7 +32374,8 @@
       "shortId": "d78dd59911",
       "createdAt": "2026-12-31T09:45:43.624Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_28_pdf",
@@ -32329,7 +32391,8 @@
       "shortId": "3d6f3bea23",
       "createdAt": "2026-12-31T09:45:52.280Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_29_pdf",
@@ -32345,7 +32408,8 @@
       "shortId": "766b5cb32f",
       "createdAt": "2026-12-31T09:45:57.243Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_34_pdf",
@@ -32361,7 +32425,8 @@
       "shortId": "c2ff94422d",
       "createdAt": "2026-12-31T09:46:34.191Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_40_pdf",
@@ -32377,7 +32442,8 @@
       "shortId": "a9bf498cf3",
       "createdAt": "2026-12-31T09:47:30.322Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_d53590c44ce6",
@@ -32431,7 +32497,8 @@
       "shortId": "c5ede42be2",
       "createdAt": "2026-12-31T10:01:05.656Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_2e89f353114c",
@@ -32521,7 +32588,8 @@
       "shortId": "3d80c24f1d",
       "createdAt": "2026-12-31T10:01:52.213Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_cb0f13d1d180",
@@ -32539,7 +32607,8 @@
       "shortId": "c14be91c93",
       "createdAt": "2026-12-31T10:01:56.488Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_ed4537f86096",
@@ -32557,7 +32626,8 @@
       "shortId": "cc9b3cb34d",
       "createdAt": "2026-12-31T10:02:07.267Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_1fad60e69d8e",
@@ -32575,7 +32645,8 @@
       "shortId": "8de5146d63",
       "createdAt": "2026-12-31T10:02:22.147Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_fdb9d518f68d",
@@ -32611,7 +32682,8 @@
       "shortId": "fd0efbfad4",
       "createdAt": "2026-12-31T10:02:31.298Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2345665",
@@ -32629,7 +32701,8 @@
       "shortId": "83e9251ed3",
       "createdAt": "2026-12-31T10:02:39.139Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2345620",
@@ -32647,7 +32720,8 @@
       "shortId": "cfd4bfbfcf",
       "createdAt": "2026-12-31T10:02:40.033Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2345603",
@@ -32696,7 +32770,8 @@
       "shortId": "d81710688c",
       "createdAt": "2026-12-31T10:02:41.192Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2345584",
@@ -32732,7 +32807,8 @@
       "shortId": "e660e5e94a",
       "createdAt": "2026-12-31T10:02:42.735Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "memurlar_istanbul-teknik-universitesi-ogretim-uyesi-ve-elemani-alim-ilani",
@@ -32792,7 +32868,8 @@
       "notifiedTelegram": false,
       "shortId": "94328f6eaf",
       "createdAt": "2026-12-31T10:05:14.954Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_18_pdf",
@@ -32980,7 +33057,8 @@
       "notifiedTelegram": false,
       "shortId": "8c0bb5b4c2",
       "createdAt": "2026-12-31T10:05:27.664Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2345660",
@@ -33010,7 +33088,8 @@
       "notifiedTelegram": false,
       "shortId": "9475950805",
       "createdAt": "2026-12-31T10:05:29.500Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2345630",
@@ -33040,7 +33119,8 @@
       "notifiedTelegram": false,
       "shortId": "6b80f39e0a",
       "createdAt": "2026-12-31T10:05:31.391Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2345602",
@@ -33070,7 +33150,8 @@
       "notifiedTelegram": false,
       "shortId": "5a769afbe0",
       "createdAt": "2026-12-31T10:05:37.122Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2345585",
@@ -33130,7 +33211,8 @@
       "notifiedTelegram": false,
       "shortId": "5dfd8d2cfa",
       "createdAt": "2026-12-31T10:09:35.905Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2345576",
@@ -33224,7 +33306,8 @@
       "notifiedTelegram": false,
       "shortId": "d446135734",
       "createdAt": "2026-12-31T10:09:42.081Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2345561",
@@ -33250,7 +33333,7 @@
         "basvuruYeri": "Batman Üniversitesi Personel Daire Başkanlığı",
         "onemliNotlar": "Adaylar ilan edilen kadrolardan sadece birine başvuru yapabilir."
       },
-      "isSuitable": true,
+      "isSuitable": false,
       "notifiedTelegram": true,
       "shortId": "e0fc425d19",
       "createdAt": "2026-12-31T10:09:43.811Z",
@@ -33258,7 +33341,8 @@
         "5204394626"
       ],
       "kadroTuru": "EEM",
-      "notifiedAt": "2026-12-31T10:09:44.497Z"
+      "notifiedAt": "2026-12-31T10:09:44.497Z",
+      "isExpired": true
     },
     {
       "id": "ilangov_2345552",
@@ -33516,7 +33600,8 @@
       "shortId": "5b3ba0a0d9",
       "createdAt": "2026-12-31T18:11:55.454Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_35_pdf",
@@ -33532,7 +33617,8 @@
       "shortId": "6fc5fb1063",
       "createdAt": "2026-12-31T18:11:55.813Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_36_pdf",
@@ -33548,7 +33634,8 @@
       "shortId": "161e0315b0",
       "createdAt": "2026-12-31T18:11:56.280Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_37_pdf",
@@ -33564,7 +33651,8 @@
       "shortId": "3a732f4402",
       "createdAt": "2026-12-31T18:11:56.773Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_38_pdf",
@@ -33580,7 +33668,8 @@
       "shortId": "234ac0fd7a",
       "createdAt": "2026-12-31T18:11:58.006Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_39_pdf",
@@ -33596,7 +33685,8 @@
       "shortId": "4a9ad6b17a",
       "createdAt": "2026-12-31T18:11:58.419Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_41_pdf",
@@ -33612,7 +33702,8 @@
       "shortId": "2928ef3a47",
       "createdAt": "2026-12-31T18:11:58.878Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_42_pdf",
@@ -33628,7 +33719,8 @@
       "shortId": "ddeb2d8fdf",
       "createdAt": "2026-12-31T18:11:59.124Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_43_pdf",
@@ -33644,7 +33736,8 @@
       "shortId": "679ecdc89a",
       "createdAt": "2026-12-31T18:11:59.361Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_45_pdf",
@@ -33660,7 +33753,8 @@
       "shortId": "2386d8a57d",
       "createdAt": "2026-12-31T18:11:59.780Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_46_pdf",
@@ -33676,7 +33770,8 @@
       "shortId": "287ccc5dc1",
       "createdAt": "2026-12-31T18:12:00.197Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_47_pdf",
@@ -33692,7 +33787,8 @@
       "shortId": "a5de3d7c23",
       "createdAt": "2026-12-31T18:12:00.625Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_48_pdf",
@@ -33708,7 +33804,8 @@
       "shortId": "0f15adc8ce",
       "createdAt": "2026-12-31T18:12:00.819Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_50_pdf",
@@ -33724,7 +33821,8 @@
       "shortId": "804f9d70c4",
       "createdAt": "2026-12-31T18:12:01.948Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_52_pdf",
@@ -33740,7 +33838,8 @@
       "shortId": "29b02b06bc",
       "createdAt": "2026-12-31T18:12:03.063Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_54_pdf",
@@ -33756,7 +33855,8 @@
       "shortId": "2a2b9347a0",
       "createdAt": "2026-12-31T18:12:05.214Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_55_pdf",
@@ -33772,7 +33872,8 @@
       "shortId": "5d3328f162",
       "createdAt": "2026-12-31T18:12:06.110Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_58_pdf",
@@ -33788,7 +33889,8 @@
       "shortId": "146c17dacd",
       "createdAt": "2026-12-31T18:12:07.203Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_60_pdf",
@@ -33804,7 +33906,8 @@
       "shortId": "d0d38f9931",
       "createdAt": "2026-12-31T18:12:07.591Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_61_pdf",
@@ -33820,7 +33923,8 @@
       "shortId": "650deb4f32",
       "createdAt": "2026-12-31T18:12:07.994Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_62_pdf",
@@ -33836,7 +33940,8 @@
       "shortId": "3b8b247dc3",
       "createdAt": "2026-12-31T18:12:08.468Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_63_pdf",
@@ -33852,7 +33957,8 @@
       "shortId": "6f99bba0a9",
       "createdAt": "2026-12-31T18:12:09.049Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_64_pdf",
@@ -33868,7 +33974,8 @@
       "shortId": "7f4efcc899",
       "createdAt": "2026-12-31T18:12:09.417Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_65_pdf",
@@ -33884,7 +33991,8 @@
       "shortId": "0b213290f8",
       "createdAt": "2026-12-31T18:12:09.651Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_66_pdf",
@@ -33900,7 +34008,8 @@
       "shortId": "636ad87b81",
       "createdAt": "2026-12-31T18:12:09.996Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_67_pdf",
@@ -33916,7 +34025,8 @@
       "shortId": "13697a15dc",
       "createdAt": "2026-12-31T18:12:10.392Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_68_pdf",
@@ -33932,7 +34042,8 @@
       "shortId": "02df2b2f68",
       "createdAt": "2026-12-31T18:12:11.193Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_69_pdf",
@@ -33948,7 +34059,8 @@
       "shortId": "cdfcf27396",
       "createdAt": "2026-12-31T18:12:11.864Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_70_pdf",
@@ -33964,7 +34076,8 @@
       "shortId": "ff4a075743",
       "createdAt": "2026-12-31T18:12:12.081Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_71_pdf",
@@ -33980,7 +34093,8 @@
       "shortId": "d09a3d9d90",
       "createdAt": "2026-12-31T18:12:12.736Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_73_pdf",
@@ -33996,7 +34110,8 @@
       "shortId": "f33e8a14f8",
       "createdAt": "2026-12-31T18:12:13.397Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_74_pdf",
@@ -34012,7 +34127,8 @@
       "shortId": "eee1a83a0e",
       "createdAt": "2026-12-31T18:12:14.313Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_76_pdf",
@@ -34028,7 +34144,8 @@
       "shortId": "ea233ce189",
       "createdAt": "2026-12-31T18:12:14.938Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_78_pdf",
@@ -34044,7 +34161,8 @@
       "shortId": "6654be95e5",
       "createdAt": "2026-12-31T18:12:15.798Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_79_pdf",
@@ -34060,7 +34178,8 @@
       "shortId": "e5ebbdd96c",
       "createdAt": "2026-12-31T18:12:16.413Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_80_pdf",
@@ -34076,7 +34195,8 @@
       "shortId": "4b88f5f66a",
       "createdAt": "2026-12-31T18:12:16.834Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_81_pdf",
@@ -34092,7 +34212,8 @@
       "shortId": "f9ca640c7b",
       "createdAt": "2026-12-31T18:12:17.512Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_82_pdf",
@@ -34108,7 +34229,8 @@
       "shortId": "b60836ebd4",
       "createdAt": "2026-12-31T18:12:17.775Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_84_pdf",
@@ -34124,7 +34246,8 @@
       "shortId": "9593d57d81",
       "createdAt": "2026-12-31T18:12:18.680Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_86_pdf",
@@ -34140,7 +34263,8 @@
       "shortId": "5c4102ef62",
       "createdAt": "2026-12-31T18:12:19.109Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_87_pdf",
@@ -34156,7 +34280,8 @@
       "shortId": "754b3c7cf0",
       "createdAt": "2026-12-31T18:12:19.819Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_88_pdf",
@@ -34172,7 +34297,8 @@
       "shortId": "04c6eefaff",
       "createdAt": "2026-12-31T18:12:20.171Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_91_pdf",
@@ -34188,7 +34314,8 @@
       "shortId": "0e0808cb5a",
       "createdAt": "2026-12-31T18:12:22.123Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_92_pdf",
@@ -34204,7 +34331,8 @@
       "shortId": "88b4d5cfa6",
       "createdAt": "2026-12-31T18:12:22.339Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_93_pdf",
@@ -34220,7 +34348,8 @@
       "shortId": "eed6856e3c",
       "createdAt": "2026-12-31T18:12:22.789Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_94_pdf",
@@ -34236,7 +34365,8 @@
       "shortId": "998f880899",
       "createdAt": "2026-12-31T18:12:23.019Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_95_pdf",
@@ -34252,7 +34382,8 @@
       "shortId": "6fc87fea81",
       "createdAt": "2026-12-31T18:12:23.483Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_96_pdf",
@@ -34268,7 +34399,8 @@
       "shortId": "e0e2d739c6",
       "createdAt": "2026-12-31T18:12:23.970Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_98_pdf",
@@ -34284,7 +34416,8 @@
       "shortId": "50036a95e5",
       "createdAt": "2026-12-31T18:12:24.655Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_99_pdf",
@@ -34300,7 +34433,8 @@
       "shortId": "cdb43b7894",
       "createdAt": "2026-12-31T18:12:27.142Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_102_pdf",
@@ -34316,7 +34450,8 @@
       "shortId": "6efef61820",
       "createdAt": "2026-12-31T18:12:28.118Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_105_pdf",
@@ -34332,7 +34467,8 @@
       "shortId": "5403aef7b4",
       "createdAt": "2026-12-31T18:12:28.801Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_883815029752",
@@ -34494,7 +34630,8 @@
       "shortId": "8c8eaecea0",
       "createdAt": "2026-12-31T18:13:21.995Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "iskur_6472c4e586c2",
@@ -34620,7 +34757,8 @@
       "shortId": "67ccb54a74",
       "createdAt": "2026-12-31T18:13:59.366Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2346139",
@@ -34638,7 +34776,8 @@
       "shortId": "61684792bc",
       "createdAt": "2026-12-31T18:13:59.548Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2346133",
@@ -34656,7 +34795,8 @@
       "shortId": "1e5c89b190",
       "createdAt": "2026-12-31T18:13:59.724Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2346039",
@@ -34674,7 +34814,8 @@
       "shortId": "1edae8c8cb",
       "createdAt": "2026-12-31T18:14:00.011Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2346028",
@@ -34692,7 +34833,8 @@
       "shortId": "490584a846",
       "createdAt": "2026-12-31T18:14:00.187Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2346018",
@@ -34710,7 +34852,8 @@
       "shortId": "ac1f7d39d7",
       "createdAt": "2026-12-31T18:14:00.364Z",
       "notifiedTelegram": false,
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "memurlar_karaman-ermenek-belediyesi-1-mimar-ve-1-muhendis-alacak",
@@ -34902,7 +35045,7 @@
         "basvuruYeri": "Hakkari Üniversitesi Mühendislik Fakültesi Dekanlığı Yazı İşleri",
         "onemliNotlar": "Adayların başvuru dilekçesi, özgeçmiş, diplomalar ve bilimsel çalışmalarını içeren 1 nüsha fiziki dosya ve 4 adet flash belleği ilgili birime şahsen, posta veya kargo yoluyla teslim etmesi gerekmektedir."
       },
-      "isSuitable": true,
+      "isSuitable": false,
       "notifiedTelegram": true,
       "shortId": "bdb0cfd0d6",
       "createdAt": "2026-12-31T18:17:14.243Z",
@@ -34910,7 +35053,8 @@
         "5204394626"
       ],
       "kadroTuru": "EEM",
-      "notifiedAt": "2026-12-31T18:17:14.925Z"
+      "notifiedAt": "2026-12-31T18:17:14.925Z",
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_49_pdf",
@@ -35098,7 +35242,8 @@
       "notifiedTelegram": false,
       "shortId": "294a30b273",
       "createdAt": "2026-12-31T18:17:28.600Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_72_pdf",
@@ -35196,7 +35341,8 @@
       "notifiedTelegram": false,
       "shortId": "dbc1f25162",
       "createdAt": "2026-12-31T18:17:37.507Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_85_pdf",
@@ -35226,7 +35372,8 @@
       "notifiedTelegram": false,
       "shortId": "3c55185702",
       "createdAt": "2026-12-31T18:17:41.501Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_89_pdf",
@@ -35354,7 +35501,8 @@
       "notifiedTelegram": false,
       "shortId": "61673718d5",
       "createdAt": "2026-12-31T18:17:50.071Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "rg_20261231_20261231_4_103_pdf",
@@ -35453,7 +35601,8 @@
       "shortId": "9a3d8a1c99",
       "createdAt": "2026-12-31T18:18:37.798Z",
       "notifiedChatIds": [],
-      "updatedAt": "2026-12-31T18:18:43.766Z"
+      "updatedAt": "2026-12-31T18:18:43.766Z",
+      "isExpired": true
     },
     {
       "id": "ilangov_2346187",
@@ -35606,7 +35755,7 @@
         "basvuruYeri": "https://aydek.yildiz.edu.tr/ web sitesi üzerinden ve ilgili Fakülte Sekreterliğine şahsen/posta yoluyla",
         "onemliNotlar": "Adaylar ilan edilen kadrolardan yalnızca birine başvuru yapabilecektir."
       },
-      "isSuitable": true,
+      "isSuitable": false,
       "notifiedTelegram": true,
       "shortId": "302d395a4e",
       "createdAt": "2026-12-31T18:18:56.245Z",
@@ -35614,7 +35763,8 @@
         "5204394626"
       ],
       "kadroTuru": "EEM",
-      "notifiedAt": "2026-12-31T18:18:57.031Z"
+      "notifiedAt": "2026-12-31T18:18:57.031Z",
+      "isExpired": true
     },
     {
       "id": "ilangov_2346017",
@@ -35644,7 +35794,8 @@
       "notifiedTelegram": false,
       "shortId": "3d653eb734",
       "createdAt": "2026-12-31T18:18:58.817Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
     },
     {
       "id": "ilangov_2346003",
@@ -35768,7 +35919,25 @@
       "notifiedTelegram": false,
       "shortId": "c11a57146a",
       "createdAt": "2026-12-31T18:19:12.309Z",
-      "notifiedChatIds": []
+      "notifiedChatIds": [],
+      "isExpired": true
+    },
+    {
+      "id": "memurlar_akdagmadeni-belediyesi-2-memur-ve-itfaiye-eri-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Akdağmadeni Belediyesi 2 Memur ve İtfaiye Eri Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87578/akdagmadeni-belediyesi-2-memur-ve-itfaiye-eri-alim-ilani.html",
+      "date": "İlan detayında",
+      "isSuitable": false,
+      "aiResult": {
+        "uygunMu": false,
+        "uygunlukNedeni": "Belediye ilanında Elektrik-Elektronik Mühendisliği, Mühendislik Fakültesi veya metin üzerinden teyitli 4001 (tüm lisans) şartı bulunmamaktadır."
+      },
+      "shortId": "e6e8c4b866",
+      "createdAt": "2026-12-31T23:53:40.655Z",
+      "notifiedTelegram": false,
+      "notifiedChatIds": [],
+      "updatedAt": "2026-12-31T23:53:40.758Z"
     }
   ],
   "reminders": [
