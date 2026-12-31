@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-31T18:16:17.987Z",
+  "lastRun": "2026-12-31T18:16:24.206Z",
   "subscribers": [
     "5204394626"
   ],
@@ -34759,11 +34759,48 @@
         "onemliNotlar": "İlan detayları resmi başvuru sayfasından kontrol edilmelidir."
       },
       "isSuitable": true,
-      "notifiedTelegram": false,
+      "notifiedTelegram": true,
       "shortId": "6e4f9bd1e0",
       "createdAt": "2026-12-31T18:16:17.954Z",
-      "notifiedChatIds": [],
-      "kadroTuru": "EEM"
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "kadroTuru": "EEM",
+      "notifiedAt": "2026-12-31T18:16:18.553Z"
+    },
+    {
+      "id": "memurlar_doga-koruma-ve-milli-parklar-genel-mudurlugu-9-uzman-yardimcisi-alim-ilani",
+      "source": "Memurlar.Net (ilan.memurlar.net)",
+      "title": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü 9 Uzman Yardımcısı Alım İlanı",
+      "link": "https://ilan.memurlar.net/ilan/87532/doga-koruma-ve-milli-parklar-genel-mudurlugu-9-uzman-yardimcisi-alim-ilani.html",
+      "date": "İlan detayında",
+      "content": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü 9 Uzman Yardımcısı Alım İlanı",
+      "kurumAdi": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü",
+      "aiResult": {
+        "uygunMu": true,
+        "icerikYetersiz": false,
+        "kadroTuru": "TUM_LISANS_4001",
+        "uygunlukNedeni": "İlan metninde veya başlığında uzman yardımcılığı alımı için spesifik bir fakülte/bölüm kısıtlaması (mühendislik/hukuk vb.) detaylıca verilmemiş olup genel lisans mezunu adayların başvuru ihtimali bulunan kariyer meslek (uzman yardımcılığı) kadrolarını kapsamaktadır. İçerik yetersizliği kuralı gereği ve genel lisans uzman yardımcılığı kadrolarının niteliği göz önüne alınarak uygun kabul edilmiştir.",
+        "kurumAdi": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü",
+        "pozisyonAdi": "Uzman Yardımcısı",
+        "kontenjan": "9",
+        "kpssSarti": "Belirtilmemiş (Genellikle KPSS P3 veya ilgili puan türü)",
+        "yasSiniri": "Belirtilmemiş",
+        "yabanciDil": "Belirtilmemiş",
+        "tecrubeVeSertifika": "Belirtilmemiş",
+        "basvuruTarihleri": "Belirtilmemiş",
+        "basvuruYeri": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü",
+        "onemliNotlar": "Uzman yardımcılığı alımı olduğu için kurumun kendi resmi web sitesinden yayınlanacak detaylı kılavuzun incelenmesi gerekmektedir."
+      },
+      "isSuitable": true,
+      "notifiedTelegram": true,
+      "shortId": "2ca981aa7f",
+      "createdAt": "2026-12-31T18:16:24.165Z",
+      "notifiedChatIds": [
+        "5204394626"
+      ],
+      "kadroTuru": "TUM_LISANS_4001",
+      "notifiedAt": "2026-12-31T18:16:24.962Z"
     }
   ],
   "reminders": [
@@ -34989,7 +35026,11 @@
     "ilangov_2345561",
     "e0fc425d19",
     "memurlar_karaman-ermenek-belediyesi-1-mimar-ve-1-muhendis-alacak",
-    "31fecdb261"
+    "31fecdb261",
+    "memurlar_manisa-turgutlu-belediyesi-muhendis-alacak",
+    "6e4f9bd1e0",
+    "memurlar_doga-koruma-ve-milli-parklar-genel-mudurlugu-9-uzman-yardimcisi-alim-ilani",
+    "2ca981aa7f"
   ],
   "notifiedJobs": [
     {
@@ -35815,6 +35856,22 @@
       "id": "memurlar_karaman-ermenek-belediyesi-1-mimar-ve-1-muhendis-alacak",
       "shortId": "31fecdb261",
       "sentAt": "2026-12-31T18:16:17.885Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "memurlar_manisa-turgutlu-belediyesi-muhendis-alacak",
+      "shortId": "6e4f9bd1e0",
+      "sentAt": "2026-12-31T18:16:18.551Z",
+      "recipients": [
+        "5204394626"
+      ]
+    },
+    {
+      "id": "memurlar_doga-koruma-ve-milli-parklar-genel-mudurlugu-9-uzman-yardimcisi-alim-ilani",
+      "shortId": "2ca981aa7f",
+      "sentAt": "2026-12-31T18:16:24.960Z",
       "recipients": [
         "5204394626"
       ]
